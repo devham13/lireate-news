@@ -2101,7 +2101,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L89 — Как доказать авторство и исключительное право в суде
 
-- **status:** new
+- **status:** written
 - **priority:** P1
 - **site:** lireate
 - **lireate_category_id:** 8
