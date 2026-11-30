@@ -31,7 +31,7 @@
 | `cover/cover-collage-qa.md` | PASS после `lireate_collage_pipeline.py` |
 | `schema.jsonld` | BlogPosting + FAQPage (в мета темы или вручную) |
 
-**Gate L07+:** `python3 scripts/lireate_collage_publish_gate.py --article-dir …` и тот же check внутри `lireate_hosting_publish.py` (BLOCKER без collage). Очередь cron: `next_unpublished_article` пропускает `sample: true` и L90+.
+**Gate L07+:** `python3 scripts/lireate_collage_publish_gate.py --article-dir …` и тот же check внутри `lireate_hosting_publish.py` (BLOCKER без collage). Очередь cron: `next_unpublished_article` пропускает `sample: true` и невалидные Lxx; числового потолка L89 больше нет.
 
 ## Поля CMS (наблюдаемое поведение сайта)
 
