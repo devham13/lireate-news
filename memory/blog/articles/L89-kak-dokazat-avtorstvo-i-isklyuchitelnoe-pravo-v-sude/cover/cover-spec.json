@@ -1,0 +1,32 @@
+{
+  "headline_lines": [
+    "Доказательства авторства в суде"
+  ],
+  "highlight": "Доказательства",
+  "sticky_text": "1257",
+  "sticky_underline": "1257",
+  "sticky_color": "yellow",
+  "badge_label": "©",
+  "label_chips": [
+    [
+      "1228",
+      "black"
+    ],
+    [
+      "1234",
+      "white"
+    ],
+    [
+      "ППВС 10",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "Пакет к иску",
+  "ui_card_rows": [
+    "исходник",
+    "договор",
+    "публикация"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": ""
+}
