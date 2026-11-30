@@ -1,0 +1,94 @@
+{
+  "article": "memory/blog/articles/L91-spor-s-dizaynerom-kak-proverit-peredachu-prav-na-rezultat/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "warning",
+  "total_extracted_facts": 12,
+  "verified_facts_count": 1,
+  "unverified_facts_count": 11,
+  "facts": [
+    {
+      "fact": "10 000 000 руб",
+      "kind": "price_or_currency",
+      "context": "денежных требований по ст. 1301 - вилка 10 000 - 10 000 000 руб. или удвоение стоимости права. Логотип в споре -",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "и. Ниже - аудит пакета без обещания исхода. 30.11.2026; не замена консультации. TL;DR / Быстрый инсайт:",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "1234",
+      "kind": "large_number",
+      "context": "файл PNG не заменяют письменное отчуждение по ст. 1234 или лицензию по ст. 1286 . Фраза \"результат работ",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1286",
+      "kind": "large_number",
+      "context": "менное отчуждение по ст. 1234 или лицензию по ст. 1286 . Фраза \"результат работ передаётся заказчику\" ча",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1288",
+      "kind": "large_number",
+      "context": "начает носитель , а не исключительное право ( ст. 1288 ). Без согласия правообладателя использование нез",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1229",
+      "kind": "large_number",
+      "context": "утствие запрета не считается согласием ( п. 1 ст. 1229 ). Риск денежных требований по ст. 1301 - вилка 1",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1301",
+      "kind": "large_number",
+      "context": "п. 1 ст. 1229 ). Риск денежных требований по ст. 1301 - вилка 10 000 - 10 000 000 руб. или удвоение сто",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000",
+      "kind": "large_number",
+      "context": "9 ). Риск денежных требований по ст. 1301 - вилка 10 000 - 10 000 000 руб. или удвоение стоимости права. Л",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000 000",
+      "kind": "large_number",
+      "context": "денежных требований по ст. 1301 - вилка 10 000 - 10 000 000 руб. или удвоение стоимости права. Логотип в споре",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1257",
+      "kind": "large_number",
+      "context": "наш макет\". Сначала разложите папку: автор по ст. 1257 , подписи, назначение платежей. Выпишите предмет",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1235",
+      "kind": "large_number",
+      "context": "договоре, не считается предоставленным ( п. 1 ст. 1235 ). Договор подряда или оказания услуг на вёрстку",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1228",
+      "kind": "large_number",
+      "context": "туальной собственности. Достоверность данных: ст. 1228, 1229, 1234, 1235, 1257, 1286, 1288, 1301 ГК РФ с",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}
