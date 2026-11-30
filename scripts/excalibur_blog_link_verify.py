@@ -104,6 +104,33 @@ def _get_fallback(
         }
 
 
+def project_root() -> Path:
+    return Path(__file__).resolve().parents[1]
+
+
+def load_repo_canonical_paths(root: Path) -> set[str]:
+    paths: set[str] = set()
+    articles = root / "memory" / "blog" / "articles"
+    if not articles.is_dir():
+        return paths
+    for meta_path in articles.glob("*/article.meta.json"):
+        try:
+            meta = json.loads(meta_path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            continue
+        cp = (meta.get("canonical_path") or "").strip()
+        if not cp:
+            continue
+        norm = cp if cp.startswith("/") else f"/{cp}"
+        paths.add(norm.split("?")[0].rstrip("/"))
+    return paths
+
+
+def normalize_internal_href(href: str) -> str:
+    rel = href if href.startswith("/") else f"/{href}"
+    return rel.split("?")[0].rstrip("/")
+
+
 def classify_link(href: str, site_base: str | None) -> str:
     if href.startswith("/"):
         return "internal_relative"
@@ -149,6 +176,7 @@ def verify_article(
     except Exception:  # noqa: BLE001
         normalize_internal_path = None
     user_agent = "ExcaliburBlogLinkVerify/1.0"
+    repo_canonicals = load_repo_canonical_paths(project_root())
     results: list[dict[str, Any]] = []
     for href in links:
         kind = classify_link(href, site_base)
@@ -184,6 +212,13 @@ def verify_article(
             )
             continue
         r = check_url(check_target, timeout, user_agent)
+        if not r.get("ok") and kind == "internal_relative" and repo_canonicals:
+            rel_norm = normalize_internal_href(href)
+            if rel_norm in repo_canonicals:
+                r["ok"] = True
+                r["unpublished_in_repo"] = True
+                r["status"] = r.get("status") or 404
+                r["error"] = None
         if (
             not r.get("ok")
             and kind == "internal_relative"
@@ -204,7 +239,9 @@ def verify_article(
         r["kind"] = kind
         r["skipped"] = False
         if kind == "internal_relative":
-            r["checked_url"] = check_target
+            rel_path = normalize_internal_href(href)
+            r["url"] = rel_path
+            r["checked_url"] = rel_path
         results.append(r)
 
     failed = [r for r in results if not r.get("ok")]

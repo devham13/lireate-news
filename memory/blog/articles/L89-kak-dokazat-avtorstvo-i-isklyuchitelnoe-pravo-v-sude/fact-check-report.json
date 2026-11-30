@@ -1,0 +1,101 @@
+{
+  "article": "memory/blog/articles/L89-kak-dokazat-avtorstvo-i-isklyuchitelnoe-pravo-v-sude/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 13,
+  "verified_facts_count": 2,
+  "unverified_facts_count": 11,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "жого использования оставите смежным гайдам. 30.11.2026; материал не заменяет индивидуальную консультацию",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "30 дней",
+      "kind": "metric_or_duration",
+      "context": "между юрлицами или ИП нужна претензия и выжидание 30 дней ( п. 5.1 ст. 1252 ). Пакет доказательств авторств",
+      "verified": true,
+      "reason": "Numerical value '30' matched in fact-bank context"
+    },
+    {
+      "fact": "110",
+      "kind": "large_number",
+      "context": "сходники, публикации и договоры в пакет по п. 109-110 ППВС № 10 , а фиксацию чужого использования остави",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1228",
+      "kind": "large_number",
+      "context": "инсайт: Авторство - личный творческий вклад ( ст. 1228 ); указание на экземпляре даёт презумпцию по ст.",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1257",
+      "kind": "large_number",
+      "context": "); указание на экземпляре даёт презумпцию по ст. 1257 , пока не доказано иное. Исключительное право у а",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1229",
+      "kind": "large_number",
+      "context": "ала, переходит только договором или законом ( ст. 1229 , ст. 1234 ). Исчерпывающего списка доказательств",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1234",
+      "kind": "large_number",
+      "context": "дит только договором или законом ( ст. 1229 , ст. 1234 ). Исчерпывающего списка доказательств нет - суд",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1255",
+      "kind": "large_number",
+      "context": "право разрешать или запрещать использование ( ст. 1255 , ст. 1229 ). Пока не доказано иное, автором счит",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1300",
+      "kind": "large_number",
+      "context": "ре обычным способом - в том числе по правилам ст. 1300 ( ст. 1257 ; разъяснения в п. 109 ППВС № 10 ). Ес",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "109",
+      "kind": "large_number",
+      "context": "о правилам ст. 1300 ( ст. 1257 ; разъяснения в п. 109 ППВС № 10 ). Если вы истец-не-автор (ООО после дог",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1259",
+      "kind": "large_number",
+      "context": "и шаблонами, пояснение уникальных элементов ( ст. 1259 ) В споре о логотипе те же правила, но часто смеш",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1288",
+      "kind": "large_number",
+      "context": "переданы отчуждением или не выдана лицензия ( ст. 1288 ). В акте укажите описание или миниатюру версии,",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1252",
+      "kind": "large_number",
+      "context": "нужна претензия и выжидание 30 дней ( п. 5.1 ст. 1252 ). Пакет доказательств авторства и права собирают",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "source": "memory/blog/articles/L91-spor-s-dizaynerom-kak-proverit-peredachu-prav-na-rezultat/article.html",
+  "total_links": 14,
+  "failed_count": 0,
+  "privacy_policy_violations": [],
+  "verdict": "pass",
+  "links": [
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/5023e7ec1885fe99c14e29a9e328c664a001f599/",
+      "status": 200,
+      "ok": true,
+      "method": "GET",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/8729a73d82e444f858aa833f74191fd5de2f508d/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/c2f79b53ce582e92680379e2ebd23eeb9fb7855a/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/spor_o_logotipe_avtorskoe_pravo_i_tovarnyiy_znak",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/spor_o_logotipe_avtorskoe_pravo_i_tovarnyiy_znak"
+    },
+    {
+      "url": "/spor_o_sluzhebnom_proizvedenii_komu_prinadlezhat_prava",
+      "status": 404,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "unpublished_in_repo": true,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/spor_o_sluzhebnom_proizvedenii_komu_prinadlezhat_prava"
+    },
+    {
+      "url": "/kak_dokazat_avtorstvo_i_isklyuchitelnoe_pravo_v_sude",
+      "status": 404,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "unpublished_in_repo": true,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/kak_dokazat_avtorstvo_i_isklyuchitelnoe_pravo_v_sude"
+    },
+    {
+      "url": "/ukrali_dizayn_kartochki_tovara_chto_mozhno_zaschitit",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/ukrali_dizayn_kartochki_tovara_chto_mozhno_zaschitit"
+    },
+    {
+      "url": "/dogovor_na_razrabotku_logotipa_kak_poluchit_prava_ot_dizaynera",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/dogovor_na_razrabotku_logotipa_kak_poluchit_prava_ot_dizaynera"
+    },
+    {
+      "url": "https://base.garant.ru/413646606/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.ippro.ru/prakticheskie-situatsii/peredacha-iskhodnikov-i-prav-na-dizayn/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/kak_zashchitit_intellektualnye_prava_v_sude",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/kak_zashchitit_intellektualnye_prava_v_sude"
+    },
+    {
+      "url": "/uslugi",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/uslugi"
+    },
+    {
+      "url": "/contacts",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/contacts"
+    }
+  ]
+}
