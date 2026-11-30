@@ -11,8 +11,10 @@ import re
 from pathlib import Path
 
 ALWAYS_PUBLISHED = {"L01"}
-# Auto-publish cron only considers L01–L89 (defense in depth vs test/sample dirs).
-MAX_AUTO_PUBLISH_L_NUM = 89
+# Sample/test dirs are skipped via meta["sample"] is True.
+# Do not place samples in memory/blog/articles/. Hosting publishes only from main.
+# There is no numeric Lxx cap: L90+ are real queue articles.
+PUBLISHED_VERDICTS = ("published", "already_published")
 CARD_RE = re.compile(r"^##\s+(L\d+)\s+—[^\n]*\n(.*?)(?=^---|^##\s|\Z)", re.DOTALL | re.MULTILINE)
 STATUS_RE = re.compile(r"\*\*status:\*\*\s*([a-z_]+)", re.I)
 CAT_ID_RE = re.compile(r"\*\*lireate_category_id:\*\*\s*(\d+)", re.I)
@@ -106,10 +108,10 @@ def _load_article_meta(article_dir):
 
 
 def is_auto_publish_article(topic_id, article_dir):
-    """False for sample meta, invalid Lxx, or L90+ (not real queue articles)."""
+    """False for sample meta, invalid Lxx, or meta.topic_id mismatch."""
     tid = (topic_id or "").strip().upper()
     n = _num(tid)
-    if n < 1 or n > MAX_AUTO_PUBLISH_L_NUM:
+    if n < 1:
         return False
     meta = _load_article_meta(article_dir)
     if meta.get("sample") is True:
@@ -117,30 +119,46 @@ def is_auto_publish_article(topic_id, article_dir):
     meta_tid = (meta.get("topic_id") or "").strip().upper()
     if meta_tid:
         mn = _num(meta_tid)
-        if meta_tid != tid or mn < 1 or mn > MAX_AUTO_PUBLISH_L_NUM:
+        if meta_tid != tid or mn < 1:
             return False
     return True
+
+
+def _add_topic_id(done, value):
+    m = re.match(r"^(L\d+)", str(value or "").strip().upper())
+    if m and _num(m.group(1)) >= 1:
+        done.add(m.group(1))
+
+
+def _walk_published_state(obj, done, scan_keys=False):
+    """Collect topic_id values; optionally also Lxx keys (hosting workaround)."""
+    if isinstance(obj, dict):
+        if "topic_id" in obj:
+            _add_topic_id(done, obj.get("topic_id"))
+        if scan_keys:
+            for k in obj.keys():
+                _add_topic_id(done, k)
+        for v in obj.values():
+            # Nested records (state["articles"][slug]) still expose topic_id;
+            # Lxx keys are only trusted at the top level of the state file.
+            _walk_published_state(v, done, scan_keys=False)
+    elif isinstance(obj, list):
+        for it in obj:
+            _walk_published_state(it, done, scan_keys=False)
 
 
 def published_ids(state_file, dirs):
     done = set(ALWAYS_PUBLISHED)
     try:
         data = json.loads(Path(state_file).read_text(encoding="utf-8"))
-        items = data.values() if isinstance(data, dict) else data
-        for it in items:
-            if isinstance(it, dict) and it.get("topic_id"):
-                done.add(str(it["topic_id"]).upper())
-        if isinstance(data, dict):
-            for k in data.keys():
-                m = re.match(r"^(L\d+)", str(k).upper())
-                if m:
-                    done.add(m.group(1))
+        _walk_published_state(data, done, scan_keys=isinstance(data, dict))
     except (OSError, ValueError):
         pass
     for tid, d in dirs.items():
         res = d / "lireate-publish-result.json"
         try:
-            if json.loads(res.read_text(encoding="utf-8")).get("verdict") == "published":
+            verdict = json.loads(res.read_text(encoding="utf-8")).get("verdict")
+            if verdict in PUBLISHED_VERDICTS:
                 done.add(tid)
         except (OSError, ValueError):
             pass
