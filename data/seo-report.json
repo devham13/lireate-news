@@ -1,132 +1,132 @@
 {
-  "generated_at": "2026-11-30T08:25:55+03:00",
+  "generated_at": "2026-12-01T08:22:42+03:00",
   "site": "lireate.ru",
   "counter_id": 52622734,
   "period": {
     "last7": [
-      "2026-11-23",
-      "2026-11-29"
+      "2026-11-24",
+      "2026-11-30"
     ],
     "prev7": [
-      "2026-11-16",
-      "2026-11-22"
+      "2026-11-17",
+      "2026-11-23"
     ],
     "last28": [
-      "2026-11-02",
-      "2026-11-29"
+      "2026-11-03",
+      "2026-11-30"
     ]
   },
   "totals": {
     "last7": {
-      "visits": 4921.0,
-      "users": 4864.0,
-      "bounce_rate": 54.12,
-      "page_depth": 2.43,
-      "avg_duration_sec": 30.34
+      "visits": 4747.0,
+      "users": 4691.0,
+      "bounce_rate": 56.22,
+      "page_depth": 2.48,
+      "avg_duration_sec": 31.37
     },
     "prev7": {
-      "visits": 1740.0,
-      "users": 1703.0,
-      "bounce_rate": 31.67,
-      "page_depth": 1.49,
-      "avg_duration_sec": 34.61
+      "visits": 2176.0,
+      "users": 2136.0,
+      "bounce_rate": 27.85,
+      "page_depth": 1.39,
+      "avg_duration_sec": 30.86
     },
     "last28": {
-      "visits": 8990.0,
-      "users": 8714.0,
-      "bounce_rate": 50.01,
-      "page_depth": 1.99,
-      "avg_duration_sec": 33.05
+      "visits": 9277.0,
+      "users": 9003.0,
+      "bounce_rate": 49.27,
+      "page_depth": 1.97,
+      "avg_duration_sec": 32.9
     },
     "wow_delta": {
       "visits": {
-        "abs": 3181.0,
-        "pct": 182.8
+        "abs": 2571.0,
+        "pct": 118.2
       },
       "users": {
-        "abs": 3161.0,
-        "pct": 185.6
+        "abs": 2555.0,
+        "pct": 119.6
       },
       "bounce_rate": {
-        "abs": 22.45,
-        "pct": 70.9
+        "abs": 28.37,
+        "pct": 101.9
       },
       "page_depth": {
-        "abs": 0.94,
-        "pct": 63.1
+        "abs": 1.09,
+        "pct": 78.4
       },
       "avg_duration_sec": {
-        "abs": -4.27,
-        "pct": -12.3
+        "abs": 0.51,
+        "pct": 1.7
       }
     }
   },
   "sources": [
     {
       "source": "Прямые заходы",
-      "visits": 4290.0,
-      "prev7_visits": 1531.0,
-      "bounce_rate": 53.54,
-      "page_depth": 2.33
+      "visits": 4104.0,
+      "prev7_visits": 1977.0,
+      "bounce_rate": 55.95,
+      "page_depth": 2.39
     },
     {
       "source": "Переходы с сохранённых страниц",
       "visits": 402.0,
-      "prev7_visits": 35.0,
+      "prev7_visits": 34.0,
       "bounce_rate": 81.59,
       "page_depth": 1.96
     },
     {
       "source": "Переходы из поисковых систем",
-      "visits": 160.0,
-      "prev7_visits": 124.0,
-      "bounce_rate": 16.88,
-      "page_depth": 4.22
+      "visits": 157.0,
+      "prev7_visits": 120.0,
+      "bounce_rate": 17.83,
+      "page_depth": 4.26
     },
     {
       "source": "Внутренние переходы",
-      "visits": 26.0,
+      "visits": 27.0,
       "prev7_visits": 10.0,
-      "bounce_rate": 19.23,
-      "page_depth": 5.58
+      "bounce_rate": 22.22,
+      "page_depth": 5.41
     },
     {
       "source": "Переходы по ссылкам на сайтах",
-      "visits": 22.0,
-      "prev7_visits": 23.0,
+      "visits": 23.0,
+      "prev7_visits": 20.0,
       "bounce_rate": 0.0,
-      "page_depth": 13.55
-    },
-    {
-      "source": "Переходы из рекомендательных систем",
-      "visits": 10.0,
-      "prev7_visits": 11.0,
-      "bounce_rate": 0.0,
-      "page_depth": 2.3
+      "page_depth": 13.17
     },
     {
       "source": "Переходы по рекламе",
-      "visits": 9.0,
-      "prev7_visits": 1.0,
-      "bounce_rate": 44.44,
-      "page_depth": 1.0
+      "visits": 15.0,
+      "prev7_visits": 2.0,
+      "bounce_rate": 46.67,
+      "page_depth": 1.4
+    },
+    {
+      "source": "Переходы из рекомендательных систем",
+      "visits": 15.0,
+      "prev7_visits": 8.0,
+      "bounce_rate": 0.0,
+      "page_depth": 2.33
     },
     {
       "source": "Переходы из социальных сетей",
-      "visits": 0,
+      "visits": 1.0,
       "prev7_visits": 4.0,
-      "bounce_rate": null,
-      "page_depth": null
+      "bounce_rate": 100.0,
+      "page_depth": 1.0
     }
   ],
   "search_engines": [
     {
       "engine": "Google",
-      "visits": 96.0
+      "visits": 92.0
     },
     {
       "engine": "Яндекс",
-      "visits": 54.0
+      "visits": 55.0
     },
     {
       "engine": "Bing",
@@ -141,17 +141,10 @@
     "last7": [
       {
         "phrase": "лирейт",
-        "visits": 9.0,
-        "bounce_rate": 11.11,
-        "page_depth": 26.11,
-        "avg_duration_sec": 1649.33
-      },
-      {
-        "phrase": "лирейт патентное бюро",
-        "visits": 3.0,
+        "visits": 11.0,
         "bounce_rate": 0.0,
-        "page_depth": 6.0,
-        "avg_duration_sec": 1036.33
+        "page_depth": 22.18,
+        "avg_duration_sec": 1456.55
       },
       {
         "phrase": "регистрация товарного знака под ключ",
@@ -159,6 +152,13 @@
         "bounce_rate": 0.0,
         "page_depth": 50.67,
         "avg_duration_sec": 3789.33
+      },
+      {
+        "phrase": "лирейт патентное бюро",
+        "visits": 2.0,
+        "bounce_rate": 0.0,
+        "page_depth": 8.0,
+        "avg_duration_sec": 1526.0
       },
       {
         "phrase": "авторское вознаграждение размер и порядок в 2026 году",
@@ -187,13 +187,6 @@
         "bounce_rate": 100.0,
         "page_depth": 1.0,
         "avg_duration_sec": 0.0
-      },
-      {
-        "phrase": "бюро «лирейт»",
-        "visits": 1.0,
-        "bounce_rate": 0.0,
-        "page_depth": 2.0,
-        "avg_duration_sec": 30.0
       },
       {
         "phrase": "возражение на решение роспатента о выдаче",
@@ -252,13 +245,6 @@
         "avg_duration_sec": 0.0
       },
       {
-        "phrase": "ооо лирейт",
-        "visits": 1.0,
-        "bounce_rate": 0.0,
-        "page_depth": 2.0,
-        "avg_duration_sec": 39.0
-      },
-      {
         "phrase": "ответ на претензию о товарном знаке",
         "visits": 1.0,
         "bounce_rate": 0.0,
@@ -271,6 +257,13 @@
         "bounce_rate": 0.0,
         "page_depth": 2.0,
         "avg_duration_sec": 192.0
+      },
+      {
+        "phrase": "после отказ патент пп3.9.ст.18.закона куда обращаться можно",
+        "visits": 1.0,
+        "bounce_rate": 0.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 13.0
       },
       {
         "phrase": "сделала перевод книги а кому это надо",
@@ -290,10 +283,10 @@
     "last28": [
       {
         "phrase": "лирейт",
-        "visits": 24.0,
-        "bounce_rate": 4.17,
-        "page_depth": 12.54,
-        "avg_duration_sec": 877.88
+        "visits": 28.0,
+        "bounce_rate": 3.57,
+        "page_depth": 11.14,
+        "avg_duration_sec": 795.07
       },
       {
         "phrase": "лирейт патентное бюро",
@@ -688,6 +681,13 @@
         "avg_duration_sec": 192.0
       },
       {
+        "phrase": "после отказ патент пп3.9.ст.18.закона куда обращаться можно",
+        "visits": 1.0,
+        "bounce_rate": 0.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 13.0
+      },
+      {
         "phrase": "сделала перевод книги а кому это надо",
         "visits": 1.0,
         "bounce_rate": 0.0,
@@ -724,23 +724,23 @@
       }
     ],
     "note": "Метрика: ym:s:lastSearchPhrase (большая часть фраз скрыта поисковиками)",
-    "brand_share_pct_28d": 54.5
+    "brand_share_pct_28d": 55.8
   },
   "top_landing_pages": {
     "last7": [
       {
         "url": "https://lireate.ru/",
-        "visits": 814.0,
-        "bounce_rate": 46.56,
+        "visits": 813.0,
+        "bounce_rate": 46.74,
         "page_depth": 3.61,
-        "avg_duration_sec": 76.29
+        "avg_duration_sec": 77.59
       },
       {
         "url": "https://lireate.ru/news",
-        "visits": 244.0,
-        "bounce_rate": 35.25,
-        "page_depth": 1.1,
-        "avg_duration_sec": 15.39
+        "visits": 230.0,
+        "bounce_rate": 37.83,
+        "page_depth": 1.11,
+        "avg_duration_sec": 14.71
       },
       {
         "url": "https://lireate.ru/findtz/",
@@ -751,10 +751,10 @@
       },
       {
         "url": "https://lireate.ru/mktu",
-        "visits": 218.0,
-        "bounce_rate": 29.82,
-        "page_depth": 4.91,
-        "avg_duration_sec": 27.19
+        "visits": 207.0,
+        "bounce_rate": 31.4,
+        "page_depth": 5.11,
+        "avg_duration_sec": 27.02
       },
       {
         "url": "http://127.0.0.1:19081/",
@@ -765,73 +765,66 @@
       },
       {
         "url": "https://lireate.ru/uslugi/",
-        "visits": 170.0,
-        "bounce_rate": 19.41,
+        "visits": 171.0,
+        "bounce_rate": 19.88,
         "page_depth": 1.04,
-        "avg_duration_sec": 19.52
+        "avg_duration_sec": 19.39
       },
       {
         "url": "https://lireate.ru/registraciya_tovarnogo_znaka/",
-        "visits": 163.0,
-        "bounce_rate": 86.5,
-        "page_depth": 2.52,
-        "avg_duration_sec": 125.42
+        "visits": 169.0,
+        "bounce_rate": 85.21,
+        "page_depth": 2.46,
+        "avg_duration_sec": 128.21
       },
       {
         "url": "https://lireate.ru/patent_prom_obr",
-        "visits": 156.0,
-        "bounce_rate": 24.36,
+        "visits": 152.0,
+        "bounce_rate": 26.32,
         "page_depth": 1.12,
-        "avg_duration_sec": 17.76
-      },
-      {
-        "url": "https://lireate.ru/patent",
-        "visits": 146.0,
-        "bounce_rate": 36.99,
-        "page_depth": 1.05,
-        "avg_duration_sec": 14.71
-      },
-      {
-        "url": "https://lireate.ru/prodlenie_tovarnogo_znaka/",
-        "visits": 138.0,
-        "bounce_rate": 92.03,
-        "page_depth": 1.55,
-        "avg_duration_sec": 2.57
+        "avg_duration_sec": 17.25
       },
       {
         "url": "https://lireate.ru/contacts/",
-        "visits": 136.0,
-        "bounce_rate": 22.79,
+        "visits": 146.0,
+        "bounce_rate": 26.71,
         "page_depth": 1.0,
-        "avg_duration_sec": 18.73
+        "avg_duration_sec": 17.64
+      },
+      {
+        "url": "https://lireate.ru/prodlenie_tovarnogo_znaka/",
+        "visits": 137.0,
+        "bounce_rate": 91.97,
+        "page_depth": 1.55,
+        "avg_duration_sec": 2.59
+      },
+      {
+        "url": "https://lireate.ru/patent",
+        "visits": 136.0,
+        "bounce_rate": 39.71,
+        "page_depth": 1.05,
+        "avg_duration_sec": 14.03
       },
       {
         "url": "https://lireate.ru/reviews",
-        "visits": 135.0,
-        "bounce_rate": 2.96,
-        "page_depth": 1.01,
-        "avg_duration_sec": 23.25
-      },
-      {
-        "url": "https://lireate.ru/poisk_tovarnyh_znakov/",
-        "visits": 124.0,
-        "bounce_rate": 2.42,
-        "page_depth": 1.01,
-        "avg_duration_sec": 24.02
+        "visits": 118.0,
+        "bounce_rate": 4.24,
+        "page_depth": 1.0,
+        "avg_duration_sec": 22.92
       },
       {
         "url": "https://lireate.ru/portfolio",
-        "visits": 120.0,
-        "bounce_rate": 10.0,
-        "page_depth": 1.08,
-        "avg_duration_sec": 23.48
+        "visits": 113.0,
+        "bounce_rate": 11.5,
+        "page_depth": 1.09,
+        "avg_duration_sec": 23.29
       },
       {
-        "url": "https://lireate.ru/ekspertiza_tovarnogo_znaka/",
-        "visits": 86.0,
-        "bounce_rate": 6.98,
-        "page_depth": 1.0,
-        "avg_duration_sec": 22.51
+        "url": "https://lireate.ru/poisk_tovarnyh_znakov/",
+        "visits": 112.0,
+        "bounce_rate": 3.57,
+        "page_depth": 1.01,
+        "avg_duration_sec": 23.71
       },
       {
         "url": "https://lireate.ru/team",
@@ -842,10 +835,17 @@
       },
       {
         "url": "https://lireate.ru/dogovory/",
-        "visits": 69.0,
+        "visits": 68.0,
         "bounce_rate": 100.0,
         "page_depth": 1.0,
         "avg_duration_sec": 0.0
+      },
+      {
+        "url": "https://lireate.ru/ekspertiza_tovarnogo_znaka/",
+        "visits": 66.0,
+        "bounce_rate": 12.12,
+        "page_depth": 1.0,
+        "avg_duration_sec": 21.18
       },
       {
         "url": "https://lireate.ru/avtor/",
@@ -855,25 +855,18 @@
         "avg_duration_sec": 0.63
       },
       {
-        "url": "https://lireate.ru/process_registracii_tovarnogo_znaka/",
-        "visits": 49.0,
-        "bounce_rate": 0.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 24.43
-      },
-      {
-        "url": "https://lireate.ru/registraciya_tovarnogo_znaka_s_oplatoy_za_rezultat/",
-        "visits": 41.0,
-        "bounce_rate": 95.12,
-        "page_depth": 1.39,
-        "avg_duration_sec": 44.73
-      },
-      {
         "url": "file:///agent/repos/lireate/tests/fixtures/live-render/after/home.html",
         "visits": 40.0,
         "bounce_rate": 100.0,
         "page_depth": 1.0,
         "avg_duration_sec": 0.0
+      },
+      {
+        "url": "https://lireate.ru/registraciya_tovarnogo_znaka_s_oplatoy_za_rezultat/",
+        "visits": 40.0,
+        "bounce_rate": 95.0,
+        "page_depth": 1.4,
+        "avg_duration_sec": 45.85
       },
       {
         "url": "https://lireate.ru/portfolio/svoya-kultura/",
@@ -883,6 +876,13 @@
         "avg_duration_sec": 3.78
       },
       {
+        "url": "https://lireate.ru/vsyo_chto_nuzhno_znat_o_dogovore_franchayzinga_/",
+        "visits": 36.0,
+        "bounce_rate": 8.33,
+        "page_depth": 1.89,
+        "avg_duration_sec": 101.31
+      },
+      {
         "url": "http://127.0.0.1:8799/pages/avtor/_preview/rendered-preview.html",
         "visits": 35.0,
         "bounce_rate": 97.14,
@@ -890,11 +890,18 @@
         "avg_duration_sec": 0.4
       },
       {
-        "url": "https://lireate.ru/vsyo_chto_nuzhno_znat_o_dogovore_franchayzinga_/",
+        "url": "https://lireate.ru/process_registracii_tovarnogo_znaka/",
+        "visits": 32.0,
+        "bounce_rate": 6.25,
+        "page_depth": 1.0,
+        "avg_duration_sec": 22.62
+      },
+      {
+        "url": "https://lireate.ru/sroki_deystviya_avtorskix_prav_na_kakoy_srok_predostavlyayutsya_avtorskie_prava_i_chto_proisxodit_posle_ix_istecheniya/",
         "visits": 31.0,
-        "bounce_rate": 9.68,
-        "page_depth": 1.77,
-        "avg_duration_sec": 86.9
+        "bounce_rate": 0.0,
+        "page_depth": 2.1,
+        "avg_duration_sec": 140.58
       },
       {
         "url": "https://lireate.ru/patentnye-zadachi/",
@@ -904,18 +911,18 @@
         "avg_duration_sec": 0.0
       },
       {
+        "url": "https://lireate.ru/docs",
+        "visits": 26.0,
+        "bounce_rate": 15.38,
+        "page_depth": 1.38,
+        "avg_duration_sec": 24.19
+      },
+      {
         "url": "https://lireate.ru/registraciya_tovarnogo_znaka_v_kitae/",
         "visits": 26.0,
         "bounce_rate": 100.0,
         "page_depth": 1.0,
         "avg_duration_sec": 0.0
-      },
-      {
-        "url": "https://lireate.ru/sroki_deystviya_avtorskix_prav_na_kakoy_srok_predostavlyayutsya_avtorskie_prava_i_chto_proisxodit_posle_ix_istecheniya/",
-        "visits": 26.0,
-        "bounce_rate": 0.0,
-        "page_depth": 2.08,
-        "avg_duration_sec": 142.15
       },
       {
         "url": "https://lireate.ru/contacts/?view=contacts",
@@ -926,96 +933,96 @@
       },
       {
         "url": "https://lireate.ru/registraciya_programm_evm/",
-        "visits": 25.0,
+        "visits": 24.0,
         "bounce_rate": 100.0,
         "page_depth": 1.0,
         "avg_duration_sec": 0.0
-      },
-      {
-        "url": "https://lireate.ru/kak-zapatentovat-nazvanie-i-logotip/",
-        "visits": 24.0,
-        "bounce_rate": 54.17,
-        "page_depth": 1.0,
-        "avg_duration_sec": 11.46
       }
     ],
     "last28": [
       {
         "url": "https://lireate.ru/",
-        "visits": 1612.0,
-        "bounce_rate": 45.29,
-        "page_depth": 2.6,
-        "avg_duration_sec": 58.68
+        "visits": 1673.0,
+        "bounce_rate": 45.01,
+        "page_depth": 2.55,
+        "avg_duration_sec": 57.82
       },
       {
         "url": "https://lireate.ru/news",
-        "visits": 362.0,
-        "bounce_rate": 31.22,
+        "visits": 379.0,
+        "bounce_rate": 30.08,
         "page_depth": 1.07,
-        "avg_duration_sec": 16.34
+        "avg_duration_sec": 16.61
       },
       {
         "url": "https://lireate.ru/mktu",
-        "visits": 339.0,
-        "bounce_rate": 25.37,
-        "page_depth": 3.6,
-        "avg_duration_sec": 25.3
+        "visits": 356.0,
+        "bounce_rate": 24.16,
+        "page_depth": 3.48,
+        "avg_duration_sec": 25.23
       },
       {
         "url": "https://lireate.ru/uslugi/",
-        "visits": 314.0,
-        "bounce_rate": 28.34,
-        "page_depth": 1.04,
-        "avg_duration_sec": 17.89
+        "visits": 330.0,
+        "bounce_rate": 27.27,
+        "page_depth": 1.03,
+        "avg_duration_sec": 18.12
       },
       {
         "url": "https://lireate.ru/findtz/",
-        "visits": 309.0,
-        "bounce_rate": 82.85,
-        "page_depth": 2.19,
-        "avg_duration_sec": 16.63
+        "visits": 314.0,
+        "bounce_rate": 83.12,
+        "page_depth": 2.17,
+        "avg_duration_sec": 16.37
       },
       {
         "url": "https://lireate.ru/registraciya_tovarnogo_znaka/",
-        "visits": 295.0,
-        "bounce_rate": 78.31,
-        "page_depth": 2.18,
-        "avg_duration_sec": 90.35
+        "visits": 299.0,
+        "bounce_rate": 77.59,
+        "page_depth": 2.16,
+        "avg_duration_sec": 93.13
       },
       {
         "url": "https://lireate.ru/patent_prom_obr",
-        "visits": 237.0,
-        "bounce_rate": 18.99,
+        "visits": 250.0,
+        "bounce_rate": 19.2,
         "page_depth": 1.14,
-        "avg_duration_sec": 28.89
+        "avg_duration_sec": 28.34
       },
       {
         "url": "https://lireate.ru/reviews",
-        "visits": 227.0,
-        "bounce_rate": 3.96,
+        "visits": 241.0,
+        "bounce_rate": 4.15,
         "page_depth": 1.02,
-        "avg_duration_sec": 23.78
-      },
-      {
-        "url": "https://lireate.ru/patent",
-        "visits": 220.0,
-        "bounce_rate": 35.45,
-        "page_depth": 1.04,
-        "avg_duration_sec": 20.14
+        "avg_duration_sec": 23.65
       },
       {
         "url": "https://lireate.ru/portfolio",
-        "visits": 216.0,
-        "bounce_rate": 11.57,
+        "visits": 237.0,
+        "bounce_rate": 10.97,
         "page_depth": 1.06,
         "avg_duration_sec": 22.75
       },
       {
+        "url": "https://lireate.ru/patent",
+        "visits": 232.0,
+        "bounce_rate": 34.05,
+        "page_depth": 1.03,
+        "avg_duration_sec": 20.22
+      },
+      {
         "url": "https://lireate.ru/poisk_tovarnyh_znakov/",
-        "visits": 202.0,
-        "bounce_rate": 3.47,
+        "visits": 214.0,
+        "bounce_rate": 3.74,
         "page_depth": 1.0,
-        "avg_duration_sec": 23.61
+        "avg_duration_sec": 23.52
+      },
+      {
+        "url": "https://lireate.ru/contacts/",
+        "visits": 189.0,
+        "bounce_rate": 31.75,
+        "page_depth": 1.04,
+        "avg_duration_sec": 17.42
       },
       {
         "url": "http://127.0.0.1:19081/",
@@ -1026,24 +1033,17 @@
       },
       {
         "url": "https://lireate.ru/prodlenie_tovarnogo_znaka/",
-        "visits": 167.0,
-        "bounce_rate": 92.81,
-        "page_depth": 1.46,
-        "avg_duration_sec": 2.13
-      },
-      {
-        "url": "https://lireate.ru/contacts/",
-        "visits": 161.0,
-        "bounce_rate": 32.3,
-        "page_depth": 1.04,
-        "avg_duration_sec": 17.5
+        "visits": 172.0,
+        "bounce_rate": 93.02,
+        "page_depth": 1.44,
+        "avg_duration_sec": 2.06
       },
       {
         "url": "https://lireate.ru/ekspertiza_tovarnogo_znaka/",
-        "visits": 128.0,
-        "bounce_rate": 8.59,
+        "visits": 133.0,
+        "bounce_rate": 9.77,
         "page_depth": 1.01,
-        "avg_duration_sec": 22.4
+        "avg_duration_sec": 22.05
       },
       {
         "url": "https://lireate.ru/team",
@@ -1054,31 +1054,31 @@
       },
       {
         "url": "https://lireate.ru/dogovory/",
-        "visits": 94.0,
-        "bounce_rate": 98.94,
+        "visits": 99.0,
+        "bounce_rate": 98.99,
         "page_depth": 1.01,
         "avg_duration_sec": 0.06
       },
       {
         "url": "https://lireate.ru/vsyo_chto_nuzhno_znat_o_dogovore_franchayzinga_/",
-        "visits": 88.0,
-        "bounce_rate": 14.77,
-        "page_depth": 1.76,
-        "avg_duration_sec": 84.66
+        "visits": 95.0,
+        "bounce_rate": 13.68,
+        "page_depth": 1.79,
+        "avg_duration_sec": 88.79
       },
       {
         "url": "https://lireate.ru/process_registracii_tovarnogo_znaka/",
-        "visits": 83.0,
-        "bounce_rate": 1.2,
+        "visits": 93.0,
+        "bounce_rate": 3.23,
         "page_depth": 1.0,
-        "avg_duration_sec": 23.95
+        "avg_duration_sec": 23.42
       },
       {
         "url": "https://lireate.ru/sroki_deystviya_avtorskix_prav_na_kakoy_srok_predostavlyayutsya_avtorskie_prava_i_chto_proisxodit_posle_ix_istecheniya/",
-        "visits": 82.0,
-        "bounce_rate": 6.1,
+        "visits": 88.0,
+        "bounce_rate": 5.68,
         "page_depth": 2.16,
-        "avg_duration_sec": 135.6
+        "avg_duration_sec": 134.7
       },
       {
         "url": "https://lireate.ru/avtor/",
@@ -1089,31 +1089,24 @@
       },
       {
         "url": "https://lireate.ru/registraciya_tovarnogo_znaka_s_oplatoy_za_rezultat/",
-        "visits": 50.0,
-        "bounce_rate": 96.0,
-        "page_depth": 1.32,
-        "avg_duration_sec": 36.68
+        "visits": 52.0,
+        "bounce_rate": 96.15,
+        "page_depth": 1.31,
+        "avg_duration_sec": 35.27
       },
       {
         "url": "https://lireate.ru/registraciya_programm_evm/",
-        "visits": 44.0,
-        "bounce_rate": 97.73,
+        "visits": 47.0,
+        "bounce_rate": 97.87,
         "page_depth": 1.0,
-        "avg_duration_sec": 0.34
+        "avg_duration_sec": 0.32
       },
       {
         "url": "https://lireate.ru/vsyo_chto_nuzhno_znat_o_dogovore_franchayzinga_",
-        "visits": 44.0,
-        "bounce_rate": 6.82,
-        "page_depth": 1.8,
-        "avg_duration_sec": 108.8
-      },
-      {
-        "url": "https://lireate.ru/sroki_deystviya_avtorskix_prav_na_kakoy_srok_predostavlyayutsya_avtorskie_prava_i_chto_proisxodit_posle_ix_istecheniya",
         "visits": 41.0,
-        "bounce_rate": 14.63,
-        "page_depth": 1.71,
-        "avg_duration_sec": 85.49
+        "bounce_rate": 7.32,
+        "page_depth": 1.8,
+        "avg_duration_sec": 105.05
       },
       {
         "url": "file:///agent/repos/lireate/tests/fixtures/live-render/after/home.html",
@@ -1130,11 +1123,25 @@
         "avg_duration_sec": 20.73
       },
       {
+        "url": "https://lireate.ru/sroki_deystviya_avtorskix_prav_na_kakoy_srok_predostavlyayutsya_avtorskie_prava_i_chto_proisxodit_posle_ix_istecheniya",
+        "visits": 39.0,
+        "bounce_rate": 15.38,
+        "page_depth": 1.69,
+        "avg_duration_sec": 87.38
+      },
+      {
+        "url": "https://lireate.ru/docs",
+        "visits": 38.0,
+        "bounce_rate": 23.68,
+        "page_depth": 1.76,
+        "avg_duration_sec": 44.42
+      },
+      {
         "url": "https://lireate.ru/o_kompanii",
-        "visits": 37.0,
-        "bounce_rate": 37.84,
-        "page_depth": 45.7,
-        "avg_duration_sec": 25.7
+        "visits": 38.0,
+        "bounce_rate": 36.84,
+        "page_depth": 44.53,
+        "avg_duration_sec": 25.47
       },
       {
         "url": "https://lireate.ru/portfolio/svoya-kultura/",
@@ -1151,11 +1158,18 @@
         "avg_duration_sec": 0.4
       },
       {
-        "url": "https://lireate.ru/docs",
-        "visits": 35.0,
-        "bounce_rate": 25.71,
-        "page_depth": 1.83,
-        "avg_duration_sec": 46.14
+        "url": "https://lireate.ru/12/",
+        "visits": 30.0,
+        "bounce_rate": 50.0,
+        "page_depth": 1.9,
+        "avg_duration_sec": 42.43
+      },
+      {
+        "url": "https://lireate.ru/proverka_tovarnogo_znaka_na_unikalnost/",
+        "visits": 30.0,
+        "bounce_rate": 6.67,
+        "page_depth": 1.03,
+        "avg_duration_sec": 24.87
       },
       {
         "url": "https://lireate.ru/slabyie_i_silnyie_tovarnyie_znaki/",
@@ -1163,20 +1177,6 @@
         "bounce_rate": 0.0,
         "page_depth": 1.0,
         "avg_duration_sec": 24.26
-      },
-      {
-        "url": "https://lireate.ru/12/",
-        "visits": 26.0,
-        "bounce_rate": 53.85,
-        "page_depth": 1.81,
-        "avg_duration_sec": 40.58
-      },
-      {
-        "url": "https://lireate.ru/proverka_tovarnogo_znaka_na_unikalnost/",
-        "visits": 26.0,
-        "bounce_rate": 3.85,
-        "page_depth": 1.04,
-        "avg_duration_sec": 26.0
       },
       {
         "url": "https://lireate.ru/registraciya_tovarnogo_znaka_v_kitae/",
@@ -1214,6 +1214,20 @@
         "avg_duration_sec": 0.62
       },
       {
+        "url": "https://lireate.ru/brendyi_stavshie_naricatelnyimi/",
+        "visits": 22.0,
+        "bounce_rate": 27.27,
+        "page_depth": 1.27,
+        "avg_duration_sec": 77.64
+      },
+      {
+        "url": "https://lireate.ru/mezhdunarodnaja_registracija_tovarnogo_znaka/",
+        "visits": 22.0,
+        "bounce_rate": 13.64,
+        "page_depth": 1.0,
+        "avg_duration_sec": 20.73
+      },
+      {
         "url": "https://lireate.ru/patentnye-zadachi/redaktor-mktu/",
         "visits": 22.0,
         "bounce_rate": 90.91,
@@ -1228,32 +1242,11 @@
         "avg_duration_sec": 0.09
       },
       {
-        "url": "https://msk.lireate.ru/",
-        "visits": 22.0,
-        "bounce_rate": 86.36,
-        "page_depth": 1.05,
-        "avg_duration_sec": 57.5
-      },
-      {
-        "url": "https://lireate.ru/brendyi_stavshie_naricatelnyimi",
+        "url": "https://lireate.ru/19/",
         "visits": 21.0,
-        "bounce_rate": 4.76,
+        "bounce_rate": 76.19,
         "page_depth": 1.19,
-        "avg_duration_sec": 85.9
-      },
-      {
-        "url": "https://lireate.ru/brendyi_stavshie_naricatelnyimi/",
-        "visits": 21.0,
-        "bounce_rate": 23.81,
-        "page_depth": 1.29,
-        "avg_duration_sec": 81.33
-      },
-      {
-        "url": "https://lireate.ru/mezhdunarodnaja_registracija_tovarnogo_znaka/",
-        "visits": 21.0,
-        "bounce_rate": 14.29,
-        "page_depth": 1.0,
-        "avg_duration_sec": 20.95
+        "avg_duration_sec": 8.71
       },
       {
         "url": "https://lireate.ru/patentnye-zadachi/poshliny-registraciya/",
@@ -1261,6 +1254,20 @@
         "bounce_rate": 100.0,
         "page_depth": 1.0,
         "avg_duration_sec": 0.0
+      },
+      {
+        "url": "https://lireate.ru/27/",
+        "visits": 20.0,
+        "bounce_rate": 65.0,
+        "page_depth": 1.2,
+        "avg_duration_sec": 14.15
+      },
+      {
+        "url": "https://lireate.ru/kuda_podat_vozrazhenie_protiv_registracii_tovarnogo_znaka/",
+        "visits": 20.0,
+        "bounce_rate": 0.0,
+        "page_depth": 1.9,
+        "avg_duration_sec": 77.25
       },
       {
         "url": "https://lireate.ru/patentnye-zadachi/kontakty-fips/",
@@ -1277,55 +1284,48 @@
         "avg_duration_sec": 0.75
       },
       {
-        "url": "https://lireate.ru/registracija_torgovyh_marok_i_logotipov/",
+        "url": "https://lireate.ru/proverka_tovarnogo_znaka_pered_registraciey_chek_list_po_reestram_rospatenta/",
         "visits": 20.0,
-        "bounce_rate": 20.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 19.3
-      },
-      {
-        "url": "http://127.0.0.1:8891/patentnye-zadachi/oplata-patentnyh-poshlin/",
-        "visits": 19.0,
-        "bounce_rate": 0.0,
-        "page_depth": 23.63,
-        "avg_duration_sec": 38.11
+        "bounce_rate": 80.0,
+        "page_depth": 1.05,
+        "avg_duration_sec": 78.65
       }
     ],
     "organic_last28": [
       {
         "url": "https://lireate.ru/",
-        "visits": 105.0,
-        "bounce_rate": 19.05,
-        "page_depth": 4.73,
-        "avg_duration_sec": 304.18
+        "visits": 109.0,
+        "bounce_rate": 18.35,
+        "page_depth": 4.65,
+        "avg_duration_sec": 304.67
       },
       {
         "url": "https://lireate.ru/sroki_deystviya_avtorskix_prav_na_kakoy_srok_predostavlyayutsya_avtorskie_prava_i_chto_proisxodit_posle_ix_istecheniya/",
-        "visits": 42.0,
-        "bounce_rate": 2.38,
-        "page_depth": 2.07,
-        "avg_duration_sec": 139.67
+        "visits": 44.0,
+        "bounce_rate": 2.27,
+        "page_depth": 2.05,
+        "avg_duration_sec": 135.66
       },
       {
         "url": "https://lireate.ru/vsyo_chto_nuzhno_znat_o_dogovore_franchayzinga_/",
-        "visits": 41.0,
-        "bounce_rate": 4.88,
-        "page_depth": 1.71,
-        "avg_duration_sec": 85.41
+        "visits": 44.0,
+        "bounce_rate": 4.55,
+        "page_depth": 1.73,
+        "avg_duration_sec": 91.98
       },
       {
         "url": "https://lireate.ru/vsyo_chto_nuzhno_znat_o_dogovore_franchayzinga_",
-        "visits": 26.0,
-        "bounce_rate": 3.85,
-        "page_depth": 1.77,
-        "avg_duration_sec": 113.92
+        "visits": 23.0,
+        "bounce_rate": 4.35,
+        "page_depth": 1.78,
+        "avg_duration_sec": 107.91
       },
       {
         "url": "https://lireate.ru/sroki_deystviya_avtorskix_prav_na_kakoy_srok_predostavlyayutsya_avtorskie_prava_i_chto_proisxodit_posle_ix_istecheniya",
-        "visits": 21.0,
-        "bounce_rate": 4.76,
-        "page_depth": 1.67,
-        "avg_duration_sec": 82.0
+        "visits": 20.0,
+        "bounce_rate": 5.0,
+        "page_depth": 1.65,
+        "avg_duration_sec": 83.55
       },
       {
         "url": "https://lireate.ru/brendyi_stavshie_naricatelnyimi/",
@@ -1342,18 +1342,18 @@
         "avg_duration_sec": 110.62
       },
       {
+        "url": "https://lireate.ru/kuda_podat_vozrazhenie_protiv_registracii_tovarnogo_znaka/",
+        "visits": 14.0,
+        "bounce_rate": 0.0,
+        "page_depth": 1.64,
+        "avg_duration_sec": 58.21
+      },
+      {
         "url": "https://lireate.ru/mozhno_li_pokazyivat_chuzhie_logotipyi_i_emblemyi_v_video_i_na_oblozhkax/",
         "visits": 14.0,
         "bounce_rate": 21.43,
         "page_depth": 1.07,
         "avg_duration_sec": 22.14
-      },
-      {
-        "url": "https://lireate.ru/kuda_podat_vozrazhenie_protiv_registracii_tovarnogo_znaka/",
-        "visits": 12.0,
-        "bounce_rate": 0.0,
-        "page_depth": 1.5,
-        "avg_duration_sec": 52.08
       },
       {
         "url": "https://lireate.ru/mogu_li_ya_vyikladyivat_sobstvennyiy_perevod_zarubezhnogo_proizvedeniya/",
@@ -1363,18 +1363,11 @@
         "avg_duration_sec": 106.92
       },
       {
-        "url": "https://lireate.ru/brendyi_stavshie_naricatelnyimi",
+        "url": "https://lireate.ru/avtorskoe-voznagrazhdenie-po-gk-rf/",
         "visits": 8.0,
-        "bounce_rate": 0.0,
-        "page_depth": 1.38,
-        "avg_duration_sec": 38.0
-      },
-      {
-        "url": "https://lireate.ru/markirovka_importnyix_tovarov_chestnyiy_znak",
-        "visits": 8.0,
-        "bounce_rate": 0.0,
-        "page_depth": 1.75,
-        "avg_duration_sec": 104.25
+        "bounce_rate": 25.0,
+        "page_depth": 1.12,
+        "avg_duration_sec": 33.25
       },
       {
         "url": "https://lireate.ru/markirovka_importnyix_tovarov_chestnyiy_znak/",
@@ -1391,11 +1384,18 @@
         "avg_duration_sec": 205.38
       },
       {
-        "url": "https://lireate.ru/avtorskoe-voznagrazhdenie-po-gk-rf/",
+        "url": "https://lireate.ru/brendyi_stavshie_naricatelnyimi",
         "visits": 7.0,
-        "bounce_rate": 14.29,
-        "page_depth": 1.14,
-        "avg_duration_sec": 38.0
+        "bounce_rate": 0.0,
+        "page_depth": 1.43,
+        "avg_duration_sec": 41.29
+      },
+      {
+        "url": "https://lireate.ru/markirovka_importnyix_tovarov_chestnyiy_znak",
+        "visits": 7.0,
+        "bounce_rate": 0.0,
+        "page_depth": 1.57,
+        "avg_duration_sec": 91.86
       },
       {
         "url": "https://lireate.ru/docs",
@@ -1424,13 +1424,6 @@
         "bounce_rate": 0.0,
         "page_depth": 1.0,
         "avg_duration_sec": 15.0
-      },
-      {
-        "url": "https://lireate.ru/kuda_podat_vozrazhenie_protiv_registracii_tovarnogo_znaka",
-        "visits": 4.0,
-        "bounce_rate": 0.0,
-        "page_depth": 2.75,
-        "avg_duration_sec": 154.0
       },
       {
         "url": "https://lireate.ru/narushenie-tovarnogo-znaka-na-marketpleyse/",
@@ -1475,6 +1468,13 @@
         "avg_duration_sec": 0.0
       },
       {
+        "url": "https://lireate.ru/kuda_podat_vozrazhenie_protiv_registracii_tovarnogo_znaka",
+        "visits": 3.0,
+        "bounce_rate": 0.0,
+        "page_depth": 3.0,
+        "avg_duration_sec": 164.67
+      },
+      {
         "url": "https://lireate.ru/o_kompanii",
         "visits": 3.0,
         "bounce_rate": 33.33,
@@ -1510,13 +1510,13 @@
       "name": "Заявка",
       "type": "url",
       "last7": {
-        "reaches": 0.0,
-        "conversion_rate": 0.0,
-        "visits": 0.0
+        "reaches": 1.0,
+        "conversion_rate": 0.02,
+        "visits": 1.0
       },
       "prev7": {
         "reaches": 1.0,
-        "conversion_rate": 0.06,
+        "conversion_rate": 0.05,
         "visits": 1.0
       },
       "last28": {
@@ -1530,19 +1530,19 @@
       "name": "Автоцель: отправка формы",
       "type": "form",
       "last7": {
-        "reaches": 5.0,
-        "conversion_rate": 0.08,
-        "visits": 4.0
-      },
-      "prev7": {
-        "reaches": 7.0,
-        "conversion_rate": 0.34,
+        "reaches": 8.0,
+        "conversion_rate": 0.13,
         "visits": 6.0
       },
+      "prev7": {
+        "reaches": 6.0,
+        "conversion_rate": 0.23,
+        "visits": 5.0
+      },
       "last28": {
-        "reaches": 24.0,
-        "conversion_rate": 0.2,
-        "visits": 18.0
+        "reaches": 27.0,
+        "conversion_rate": 0.22,
+        "visits": 20.0
       }
     },
     {
@@ -1556,7 +1556,7 @@
       },
       "prev7": {
         "reaches": 2.0,
-        "conversion_rate": 0.11,
+        "conversion_rate": 0.09,
         "visits": 2.0
       },
       "last28": {
@@ -1591,13 +1591,13 @@
       "type": "phone",
       "last7": {
         "reaches": 11.0,
-        "conversion_rate": 0.22,
+        "conversion_rate": 0.23,
         "visits": 11.0
       },
       "prev7": {
-        "reaches": 3.0,
-        "conversion_rate": 0.17,
-        "visits": 3.0
+        "reaches": 2.0,
+        "conversion_rate": 0.09,
+        "visits": 2.0
       },
       "last28": {
         "reaches": 26.0,
@@ -1630,18 +1630,18 @@
       "name": "Автоцель: переход в мессенджер",
       "type": "messenger",
       "last7": {
-        "reaches": 20.0,
-        "conversion_rate": 0.3,
-        "visits": 15.0
+        "reaches": 23.0,
+        "conversion_rate": 0.38,
+        "visits": 18.0
       },
       "prev7": {
-        "reaches": 10.0,
-        "conversion_rate": 0.46,
-        "visits": 8.0
+        "reaches": 7.0,
+        "conversion_rate": 0.23,
+        "visits": 5.0
       },
       "last28": {
         "reaches": 68.0,
-        "conversion_rate": 0.55,
+        "conversion_rate": 0.53,
         "visits": 49.0
       }
     },
@@ -1656,7 +1656,7 @@
       },
       "prev7": {
         "reaches": 1.0,
-        "conversion_rate": 0.06,
+        "conversion_rate": 0.05,
         "visits": 1.0
       },
       "last28": {
@@ -1670,19 +1670,19 @@
       "name": "Автоцель: заполнил контактные данные",
       "type": "contact_data",
       "last7": {
-        "reaches": 1.0,
-        "conversion_rate": 0.02,
-        "visits": 1.0
+        "reaches": 3.0,
+        "conversion_rate": 0.06,
+        "visits": 3.0
       },
       "prev7": {
         "reaches": 3.0,
-        "conversion_rate": 0.17,
+        "conversion_rate": 0.14,
         "visits": 3.0
       },
       "last28": {
-        "reaches": 13.0,
-        "conversion_rate": 0.14,
-        "visits": 13.0
+        "reaches": 15.0,
+        "conversion_rate": 0.16,
+        "visits": 15.0
       }
     },
     {
@@ -1690,19 +1690,19 @@
       "name": "Переход в телеграмм",
       "type": "messenger",
       "last7": {
-        "reaches": 10.0,
-        "conversion_rate": 0.14,
-        "visits": 7.0
+        "reaches": 11.0,
+        "conversion_rate": 0.17,
+        "visits": 8.0
       },
       "prev7": {
-        "reaches": 5.0,
-        "conversion_rate": 0.29,
-        "visits": 5.0
+        "reaches": 2.0,
+        "conversion_rate": 0.09,
+        "visits": 2.0
       },
       "last28": {
-        "reaches": 31.0,
+        "reaches": 32.0,
         "conversion_rate": 0.28,
-        "visits": 25.0
+        "visits": 26.0
       }
     },
     {
@@ -1710,19 +1710,19 @@
       "name": "Автоцель: отправил контактные данные",
       "type": "contact_data_sent",
       "last7": {
-        "reaches": 0.0,
-        "conversion_rate": 0.0,
-        "visits": 0.0
+        "reaches": 2.0,
+        "conversion_rate": 0.04,
+        "visits": 2.0
       },
       "prev7": {
         "reaches": 3.0,
-        "conversion_rate": 0.17,
+        "conversion_rate": 0.14,
         "visits": 3.0
       },
       "last28": {
-        "reaches": 9.0,
-        "conversion_rate": 0.1,
-        "visits": 9.0
+        "reaches": 11.0,
+        "conversion_rate": 0.12,
+        "visits": 11.0
       }
     },
     {
@@ -1730,19 +1730,19 @@
       "name": "Заявка с сайта (JS)",
       "type": "action",
       "last7": {
-        "reaches": 0.0,
-        "conversion_rate": 0.0,
-        "visits": 0.0
+        "reaches": 1.0,
+        "conversion_rate": 0.02,
+        "visits": 1.0
       },
       "prev7": {
         "reaches": 3.0,
-        "conversion_rate": 0.17,
+        "conversion_rate": 0.14,
         "visits": 3.0
       },
       "last28": {
-        "reaches": 3.0,
-        "conversion_rate": 0.03,
-        "visits": 3.0
+        "reaches": 4.0,
+        "conversion_rate": 0.04,
+        "visits": 4.0
       }
     },
     {
@@ -1750,19 +1750,19 @@
       "name": "Переход в Telegram (JS)",
       "type": "action",
       "last7": {
-        "reaches": 10.0,
-        "conversion_rate": 0.14,
-        "visits": 7.0
+        "reaches": 11.0,
+        "conversion_rate": 0.17,
+        "visits": 8.0
       },
       "prev7": {
         "reaches": 2.0,
-        "conversion_rate": 0.11,
+        "conversion_rate": 0.09,
         "visits": 2.0
       },
       "last28": {
-        "reaches": 13.0,
-        "conversion_rate": 0.11,
-        "visits": 10.0
+        "reaches": 14.0,
+        "conversion_rate": 0.12,
+        "visits": 11.0
       }
     },
     {
@@ -1770,19 +1770,19 @@
       "name": "Переход в мессенджер (JS)",
       "type": "action",
       "last7": {
-        "reaches": 10.0,
-        "conversion_rate": 0.2,
-        "visits": 10.0
+        "reaches": 12.0,
+        "conversion_rate": 0.25,
+        "visits": 12.0
       },
       "prev7": {
         "reaches": 5.0,
-        "conversion_rate": 0.23,
+        "conversion_rate": 0.18,
         "visits": 4.0
       },
       "last28": {
-        "reaches": 15.0,
-        "conversion_rate": 0.16,
-        "visits": 14.0
+        "reaches": 17.0,
+        "conversion_rate": 0.17,
+        "visits": 16.0
       }
     }
   ],
@@ -1791,22 +1791,30 @@
     "goal_name": "Заявка",
     "note": "Цель «Заявка» срабатывает на URL со «spasibo». Исключены прямые заходы на /spasibo и служебные проверки форм (?nc=, ?qa=).",
     "raw_reaches": {
-      "last7": 0.0,
+      "last7": 1.0,
       "prev7": 1.0,
       "last28": 22.0
     },
     "real_reaches": {
-      "last7": 0,
+      "last7": 1.0,
       "prev7": 1.0,
-      "last28": 6.0
+      "last28": 7.0
     },
     "excluded_tests": {
       "last7": 0,
       "prev7": 0,
-      "last28": 16.0
+      "last28": 15.0
     },
     "real_events": {
-      "last7": [],
+      "last7": [
+        {
+          "date": "2026-11-30",
+          "start_url": "https://lireate.ru/",
+          "city": "Ижевск",
+          "source": "Прямые заходы",
+          "reaches": 1.0
+        }
+      ],
       "prev7": [
         {
           "date": "2026-11-19",
@@ -1844,6 +1852,13 @@
           "city": "Санкт-Петербург",
           "source": "Переходы из поисковых систем",
           "reaches": 1.0
+        },
+        {
+          "date": "2026-11-30",
+          "start_url": "https://lireate.ru/",
+          "city": "Ижевск",
+          "source": "Прямые заходы",
+          "reaches": 1.0
         }
       ]
     },
@@ -1864,13 +1879,6 @@
           "city": null,
           "source": "Прямые заходы",
           "reaches": 3.0
-        },
-        {
-          "date": "2026-11-02",
-          "start_url": "https://lireate.ru/spasibo",
-          "city": "Ростов-на-Дону",
-          "source": "Внутренние переходы",
-          "reaches": 1.0
         },
         {
           "date": "2026-11-08",
@@ -1896,8 +1904,8 @@
       ]
     },
     "real_wow": {
-      "abs": -1.0,
-      "pct": -100.0
+      "abs": 0.0,
+      "pct": 0.0
     }
   },
   "webmaster": {
@@ -2432,7 +2440,19 @@
             },
             {
               "date": "2026-11-27T18:00:00.000+03:00",
-              "value": 1137
+              "value": 1
+            },
+            {
+              "date": "2026-11-27T19:00:00.000+03:00",
+              "value": 2027
+            },
+            {
+              "date": "2026-11-28T21:00:00.000+03:00",
+              "value": 269
+            },
+            {
+              "date": "2026-11-29T16:00:00.000+03:00",
+              "value": 118
             }
           ],
           "HTTP_5XX": [
@@ -2507,8 +2527,16 @@
               "value": 42
             },
             {
-              "date": "2026-11-27T18:00:00.000+03:00",
-              "value": 32
+              "date": "2026-11-27T19:00:00.000+03:00",
+              "value": 45
+            },
+            {
+              "date": "2026-11-28T09:00:00.000+03:00",
+              "value": 1
+            },
+            {
+              "date": "2026-11-29T08:00:00.000+03:00",
+              "value": 1
             }
           ],
           "HTTP_4XX": [
@@ -2537,8 +2565,12 @@
               "value": 2
             },
             {
-              "date": "2026-11-27T12:00:00.000+03:00",
-              "value": 2
+              "date": "2026-11-27T21:00:00.000+03:00",
+              "value": 5
+            },
+            {
+              "date": "2026-11-28T08:00:00.000+03:00",
+              "value": 3
             }
           ]
         }
@@ -3051,47 +3083,37 @@
     },
     "errors": {
       "problems": {
-        "NO_METRIKA_COUNTER_BINDING": {
-          "severity": "POSSIBLE_PROBLEM",
-          "state": "ABSENT",
-          "last_state_update": null
-        },
-        "DOCUMENTS_MISSING_DESCRIPTION": {
-          "severity": "POSSIBLE_PROBLEM",
-          "state": "PRESENT",
-          "last_state_update": "2026-09-30T07:41:42.815+03:00"
-        },
-        "NOT_IN_SPRAV": {
-          "severity": "RECOMMENDATION",
-          "state": "ABSENT",
-          "last_state_update": null
-        },
-        "NO_METRIKA_COUNTER_CRAWL_ENABLED": {
-          "severity": "POSSIBLE_PROBLEM",
-          "state": "ABSENT",
-          "last_state_update": null
-        },
         "SOFT_404": {
           "severity": "POSSIBLE_PROBLEM",
           "state": "ABSENT",
           "last_state_update": "2026-10-06T08:07:54.295+03:00"
         },
-        "URL_ALERT_4XX": {
-          "severity": "RECOMMENDATION",
-          "state": "NOT_APPLICABLE",
-          "last_state_update": null
-        },
-        "DNS_ERROR": {
+        "DISALLOWED_IN_ROBOTS": {
           "severity": "FATAL",
           "state": "NOT_APPLICABLE",
           "last_state_update": null
         },
-        "FAVICON_ERROR": {
+        "CONNECT_FAILED": {
+          "severity": "FATAL",
+          "state": "NOT_APPLICABLE",
+          "last_state_update": null
+        },
+        "NO_SITEMAP_MODIFICATIONS": {
           "severity": "POSSIBLE_PROBLEM",
           "state": "ABSENT",
           "last_state_update": null
         },
-        "VIDEOHOST_OFFER_NEED_PAPER": {
+        "SLOW_AVG_RESPONSE_TIME": {
+          "severity": "CRITICAL",
+          "state": "NOT_APPLICABLE",
+          "last_state_update": null
+        },
+        "THREATS": {
+          "severity": "FATAL",
+          "state": "ABSENT",
+          "last_state_update": null
+        },
+        "VIDEOHOST_OFFER_FAILED": {
           "severity": "POSSIBLE_PROBLEM",
           "state": "ABSENT",
           "last_state_update": null
@@ -3106,44 +3128,19 @@
           "state": "PRESENT",
           "last_state_update": "2026-10-07T20:13:12.000+03:00"
         },
-        "FAVICON_PROBLEM": {
-          "severity": "RECOMMENDATION",
-          "state": "ABSENT",
-          "last_state_update": null
-        },
-        "MAIN_PAGE_REDIRECTS": {
-          "severity": "POSSIBLE_PROBLEM",
-          "state": "NOT_APPLICABLE",
-          "last_state_update": null
-        },
-        "TOO_MANY_DOMAINS_ON_SEARCH": {
-          "severity": "POSSIBLE_PROBLEM",
-          "state": "PRESENT",
-          "last_state_update": "2026-10-07T13:03:14.448+03:00"
-        },
-        "BIG_FAVICON_ABSENT": {
-          "severity": "RECOMMENDATION",
-          "state": "ABSENT",
-          "last_state_update": null
-        },
-        "DUPLICATE_CONTENT_ATTRS": {
+        "DUPLICATE_PAGES": {
           "severity": "POSSIBLE_PROBLEM",
           "state": "PRESENT",
           "last_state_update": "2026-09-30T07:41:42.815+03:00"
         },
-        "NO_SITEMAP_MODIFICATIONS": {
+        "MAIN_MIRROR_IS_NOT_HTTPS": {
           "severity": "POSSIBLE_PROBLEM",
           "state": "ABSENT",
           "last_state_update": null
         },
-        "DOCUMENTS_MISSING_TITLE": {
+        "NO_METRIKA_COUNTER_BINDING": {
           "severity": "POSSIBLE_PROBLEM",
           "state": "ABSENT",
-          "last_state_update": null
-        },
-        "DISALLOWED_IN_ROBOTS": {
-          "severity": "FATAL",
-          "state": "NOT_APPLICABLE",
           "last_state_update": null
         },
         "URL_ALERT_5XX": {
@@ -3151,57 +3148,12 @@
           "state": "NOT_APPLICABLE",
           "last_state_update": null
         },
-        "SLOW_AVG_RESPONSE_TIME": {
-          "severity": "CRITICAL",
-          "state": "NOT_APPLICABLE",
-          "last_state_update": null
-        },
-        "DUPLICATE_PAGES": {
-          "severity": "POSSIBLE_PROBLEM",
-          "state": "PRESENT",
-          "last_state_update": "2026-09-30T07:41:42.815+03:00"
-        },
-        "VIDEOHOST_OFFER_FAILED": {
+        "DOCUMENTS_MISSING_TITLE": {
           "severity": "POSSIBLE_PROBLEM",
           "state": "ABSENT",
           "last_state_update": null
         },
-        "NO_SITEMAPS": {
-          "severity": "POSSIBLE_PROBLEM",
-          "state": "ABSENT",
-          "last_state_update": null
-        },
-        "MAIN_PAGE_ERROR": {
-          "severity": "FATAL",
-          "state": "NOT_APPLICABLE",
-          "last_state_update": null
-        },
-        "INSIGNIFICANT_CGI_PARAMETER": {
-          "severity": "RECOMMENDATION",
-          "state": "NOT_APPLICABLE",
-          "last_state_update": null
-        },
-        "THREATS": {
-          "severity": "FATAL",
-          "state": "ABSENT",
-          "last_state_update": null
-        },
-        "NO_ROBOTS_TXT": {
-          "severity": "POSSIBLE_PROBLEM",
-          "state": "NOT_APPLICABLE",
-          "last_state_update": "2026-10-07T20:13:12.000+03:00"
-        },
-        "CONNECT_FAILED": {
-          "severity": "FATAL",
-          "state": "NOT_APPLICABLE",
-          "last_state_update": null
-        },
-        "ERRORS_IN_SITEMAPS": {
-          "severity": "POSSIBLE_PROBLEM",
-          "state": "ABSENT",
-          "last_state_update": null
-        },
-        "MAIN_MIRROR_IS_NOT_HTTPS": {
+        "VIDEOHOST_OFFER_NEED_PAPER": {
           "severity": "POSSIBLE_PROBLEM",
           "state": "ABSENT",
           "last_state_update": null
@@ -3210,6 +3162,86 @@
           "severity": "RECOMMENDATION",
           "state": "NOT_APPLICABLE",
           "last_state_update": "2026-10-07T00:10:46.000+03:00"
+        },
+        "FAVICON_ERROR": {
+          "severity": "POSSIBLE_PROBLEM",
+          "state": "ABSENT",
+          "last_state_update": null
+        },
+        "NO_ROBOTS_TXT": {
+          "severity": "POSSIBLE_PROBLEM",
+          "state": "NOT_APPLICABLE",
+          "last_state_update": "2026-10-07T20:13:12.000+03:00"
+        },
+        "NO_SITEMAPS": {
+          "severity": "POSSIBLE_PROBLEM",
+          "state": "ABSENT",
+          "last_state_update": null
+        },
+        "DOCUMENTS_MISSING_DESCRIPTION": {
+          "severity": "POSSIBLE_PROBLEM",
+          "state": "PRESENT",
+          "last_state_update": "2026-09-30T07:41:42.815+03:00"
+        },
+        "DNS_ERROR": {
+          "severity": "FATAL",
+          "state": "NOT_APPLICABLE",
+          "last_state_update": null
+        },
+        "MAIN_PAGE_REDIRECTS": {
+          "severity": "POSSIBLE_PROBLEM",
+          "state": "NOT_APPLICABLE",
+          "last_state_update": null
+        },
+        "BIG_FAVICON_ABSENT": {
+          "severity": "RECOMMENDATION",
+          "state": "ABSENT",
+          "last_state_update": null
+        },
+        "URL_ALERT_4XX": {
+          "severity": "RECOMMENDATION",
+          "state": "NOT_APPLICABLE",
+          "last_state_update": null
+        },
+        "ERRORS_IN_SITEMAPS": {
+          "severity": "POSSIBLE_PROBLEM",
+          "state": "ABSENT",
+          "last_state_update": null
+        },
+        "DUPLICATE_CONTENT_ATTRS": {
+          "severity": "POSSIBLE_PROBLEM",
+          "state": "PRESENT",
+          "last_state_update": "2026-09-30T07:41:42.815+03:00"
+        },
+        "FAVICON_PROBLEM": {
+          "severity": "RECOMMENDATION",
+          "state": "ABSENT",
+          "last_state_update": null
+        },
+        "TOO_MANY_DOMAINS_ON_SEARCH": {
+          "severity": "POSSIBLE_PROBLEM",
+          "state": "PRESENT",
+          "last_state_update": "2026-10-07T13:03:14.448+03:00"
+        },
+        "NO_METRIKA_COUNTER_CRAWL_ENABLED": {
+          "severity": "POSSIBLE_PROBLEM",
+          "state": "ABSENT",
+          "last_state_update": null
+        },
+        "INSIGNIFICANT_CGI_PARAMETER": {
+          "severity": "RECOMMENDATION",
+          "state": "NOT_APPLICABLE",
+          "last_state_update": null
+        },
+        "NOT_IN_SPRAV": {
+          "severity": "RECOMMENDATION",
+          "state": "ABSENT",
+          "last_state_update": null
+        },
+        "MAIN_PAGE_ERROR": {
+          "severity": "FATAL",
+          "state": "NOT_APPLICABLE",
+          "last_state_update": null
         }
       }
     },
@@ -3522,6 +3554,14 @@
         "reason": "небрендовый информационный запрос с единичными визитами — потенциал роста позиций"
       },
       {
+        "query": "после отказ патент пп3.9.ст.18.закона куда обращаться можно",
+        "source": "metrika",
+        "visits_28d": 1.0,
+        "bounce_rate": 0.0,
+        "landing": null,
+        "reason": "короткий визит"
+      },
+      {
         "query": "сделала перевод книги а кому это надо",
         "source": "metrika",
         "visits_28d": 1.0,
@@ -3597,13 +3637,13 @@
           "возражение на решение роспатента о выдаче",
           "как защитить дизайн упаковки от копий на маркетплейсах",
           "патентные бюро владивосток",
+          "после отказ патент пп3.9.ст.18.закона куда обращаться можно",
           "юрий горбачёв патентное бюро",
           "регистрация мобильного приложения в роспатенте",
           "патентование дизайна",
-          "решением роспатента от 12 апреля 2022 г. досрочно прекращена правовая охрана товарного знака зао «рассвет» в виде шахматной фигуры ферзя на голубом фоне, так как он не использовался в течение 3 лет со дня выдачи свидетельства. первоначальная стоимость товарного знака по данным бухгалтерского учета зао «рассвет» составляла 125 000 руб., срок действия свидетельства на товарный знак – 10 лет; пошлина",
-          "лирейт патентное бюро"
+          "решением роспатента от 12 апреля 2022 г. досрочно прекращена правовая охрана товарного знака зао «рассвет» в виде шахматной фигуры ферзя на голубом фоне, так как он не использовался в течение 3 лет со дня выдачи свидетельства. первоначальная стоимость товарного знака по данным бухгалтерского учета зао «рассвет» составляла 125 000 руб., срок действия свидетельства на товарный знак – 10 лет; пошлина"
         ],
-        "query_count": 10
+        "query_count": 11
       },
       {
         "topic": "Авторское право: сроки, вознаграждение, нарушения",
@@ -3640,27 +3680,9 @@
   "new_topics_status": "есть новые темы",
   "new_topics": [
     {
-      "topic": "Товарные знаки: регистрация, возражения, споры",
-      "new_queries": [
-        "без ошибок как сохранить бренд"
-      ]
-    },
-    {
-      "topic": "Логотипы и чужие эмблемы в контенте/видео",
-      "new_queries": [
-        "можно ли в своём видео на ютуб показывать логотипы известных брендов"
-      ]
-    },
-    {
       "topic": "Промышленный дизайн и патенты",
       "new_queries": [
-        "патентные бюро владивосток"
-      ]
-    },
-    {
-      "topic": "Авторское право: сроки, вознаграждение, нарушения",
-      "new_queries": [
-        "авторское вознаграждение размер и порядок в 2026 году"
+        "после отказ патент пп3.9.ст.18.закона куда обращаться можно"
       ]
     }
   ],
@@ -3669,31 +3691,31 @@
     "lireate.com": {
       "totals": {
         "last7": {
-          "visits": 40.0,
-          "users": 37.0,
-          "bounce_rate": 55.0,
-          "page_depth": 1.02,
-          "avg_duration_sec": 9.18
+          "visits": 39.0,
+          "users": 36.0,
+          "bounce_rate": 51.28,
+          "page_depth": 1.03,
+          "avg_duration_sec": 9.13
         },
         "prev7": {
           "visits": 37.0,
-          "users": 31.0,
-          "bounce_rate": 48.65,
+          "users": 32.0,
+          "bounce_rate": 56.76,
           "page_depth": 1.03,
-          "avg_duration_sec": 11.3
+          "avg_duration_sec": 10.62
         },
         "last28": {
-          "visits": 445.0,
-          "users": 378.0,
-          "bounce_rate": 53.48,
-          "page_depth": 1.03,
-          "avg_duration_sec": 22.83
+          "visits": 371.0,
+          "users": 309.0,
+          "bounce_rate": 53.64,
+          "page_depth": 1.04,
+          "avg_duration_sec": 24.96
         }
       },
       "sources_last7": [
         {
           "source": "Прямые заходы",
-          "visits": 25.0
+          "visits": 22.0
         },
         {
           "source": "Переходы по рекламе",
@@ -3701,7 +3723,7 @@
         },
         {
           "source": "Переходы из поисковых систем",
-          "visits": 3.0
+          "visits": 4.0
         },
         {
           "source": "Внутренние переходы",
