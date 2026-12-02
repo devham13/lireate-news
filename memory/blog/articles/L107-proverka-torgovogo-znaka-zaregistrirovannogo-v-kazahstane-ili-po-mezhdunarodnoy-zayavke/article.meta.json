@@ -53,12 +53,25 @@
   "cover_sticky": "WIPO",
   "cover_sticky_underline": "WIPO",
   "cover_label_chips": [
-    ["KZ", "black"],
-    ["IR", "white"],
-    ["МКТУ", "pink"]
+    [
+      "KZ",
+      "black"
+    ],
+    [
+      "IR",
+      "white"
+    ],
+    [
+      "МКТУ",
+      "pink"
+    ]
   ],
   "cover_ui_title": "Реестры",
-  "cover_ui_rows": ["kazpatent", "madrid", "срок"],
+  "cover_ui_rows": [
+    "kazpatent",
+    "madrid",
+    "срок"
+  ],
   "cover_renderer": "html_chromium",
   "cover_stage_background": "#ffffff"
 }

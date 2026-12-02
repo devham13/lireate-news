@@ -28,7 +28,7 @@
     "патентная чистота поиск",
     "самостоятельный патентный поиск"
   ],
-  "char_count": 8775,
+  "char_count": 9420,
   "article_mode": "B",
   "site": "lireate",
   "lireate_category_id": 20,
@@ -57,12 +57,25 @@
   "cover_sticky": "ФИПС",
   "cover_sticky_underline": "ФИПС",
   "cover_label_chips": [
-    ["МПК", "black"],
-    ["ФИПС", "white"],
-    ["ГОСТ", "pink"]
+    [
+      "МПК",
+      "black"
+    ],
+    [
+      "ФИПС",
+      "white"
+    ],
+    [
+      "ГОСТ",
+      "pink"
+    ]
   ],
   "cover_ui_title": "Маршрут",
-  "cover_ui_rows": ["идея", "реестры", "отчёт"],
+  "cover_ui_rows": [
+    "идея",
+    "реестры",
+    "отчёт"
+  ],
   "cover_renderer": "html_chromium",
   "cover_stage_background": "#ffffff"
 }
