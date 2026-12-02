@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "style": "collage-v1",
+  "illustrations": [
+    {
+      "slot": "inline_1",
+      "template": "bad_good",
+      "headline": "Скачали бесплатно ≠ свидетельство ТЗ",
+      "chips": [
+        {"icon": "doc", "text": "1256"},
+        {"icon": "layers", "text": "1483"},
+        {"icon": "shield", "text": "оферта"}
+      ],
+      "sticky": {"text": "лицензия до PNG", "color": "pink"},
+      "bad": {
+        "header": "BAD",
+        "lines": [
+          "PNG сразу на упаковку",
+          "Не читали пользовательское соглашение",
+          "Ждут ® без поиска в ФИПС"
+        ]
+      },
+      "good": {
+        "header": "GOOD",
+        "lines": [
+          "Оферта сохранена с датой",
+          "Скрин поиска по классам МКТУ",
+          "Черновик до доработки или заявки"
+        ]
+      },
+      "side_checklist": ["оферта", "ФИПС", "слои"],
+      "conclusion": {
+        "box_lines": ["подача", "≠ регистрация"],
+        "highlight_word": "регистрация",
+        "chip": "1483"
+      },
+      "alt": "Бесплатный онлайн-логотип: сравнение ошибки файл мой и проверки лицензии и реестра перед заявкой",
+      "figcaption": "Кнопка \"бесплатно\" даёт право по оферте сервиса, а не обещание записи товарного знака в реестре."
+    },
+    {
+      "slot": "inline_2",
+      "template": "process",
+      "headline": "Логотип из слов в браузере",
+      "chips": [
+        {"icon": "doc", "text": "1257"},
+        {"icon": "warning", "text": "шрифт"},
+        {"icon": "layers", "text": "шаблон"}
+      ],
+      "sticky": {"text": "реестр слоёв", "color": "yellow"},
+      "steps": [
+        {"title": "Название", "subtitle": "слова и МКТУ", "chip": "L64", "variant": "icon"},
+        {"title": "Каталог", "subtitle": "иконка и рамка", "chip": "слой", "variant": "lines"},
+        {"title": "Оферта", "subtitle": "PDF до экспорта", "chip": "1256", "variant": "toggles"},
+        {"title": "Экспорт", "subtitle": "PNG и дата", "chip": "папка", "variant": "checklist"}
+      ],
+      "conclusion": {
+        "box_lines": ["права", "не только ваши"],
+        "highlight_word": "права",
+        "chip": "ст. 1257"
+      },
+      "alt": "Создание логотипа из слов онлайн: этапы фиксации названия, шаблона и лицензии до экспорта",
+      "figcaption": "Запишите, что пришло из каталога сервиса, а что вы ввели сами - это основа для проверки прав на макет."
+    },
+    {
+      "slot": "inline_3",
+      "template": "checklist",
+      "headline": "Оферта конструктора",
+      "chips": [
+        {"icon": "doc", "text": "EULA"},
+        {"icon": "shield", "text": "коммерция"},
+        {"icon": "warning", "text": "trademark"}
+      ],
+      "sticky": {"text": "читать до Export", "color": "pink"},
+      "checklist_title": "Пункты в тексте",
+      "checklist_rows": [
+        {"text": "Коммерческое использование на free-тарифе", "icon": "doc"},
+        {"text": "Разрешение подавать заявку на ТЗ", "icon": "shield"},
+        {"text": "Сублицензия и передача макета", "icon": "layers"},
+        {"text": "Иконки из библиотеки платформы", "icon": "globe"},
+        {"text": "Шрифт: logo / commercial в EULA", "icon": "warning"}
+      ],
+      "conclusion": {
+        "box_lines": ["оферта", "важнее цены"],
+        "highlight_word": "оферта",
+        "chip": "PDF"
+      },
+      "alt": "Чек-лист: что искать в пользовательском соглашении онлайн-конструктора логотипа перед скачиванием",
+      "figcaption": "Сохраните PDF соглашения с датой - без этого спор о праве на элементы шаблона почти не доказать."
+    }
+  ]
+}
