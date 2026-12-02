@@ -1,0 +1,77 @@
+{
+  "topic_id": "L107",
+  "slug": "proverka-torgovogo-znaka-zaregistrirovannogo-v-kazahstane-ili-po-mezhdunarodnoy-zayavke",
+  "h1": "Проверка торгового знака, зарегистрированного в Казахстане или по международной заявке",
+  "title": "Проверка торгового знака в Казахстане и за рубежом",
+  "description": "Как проверить торговый знак, зарегистрированный в Казахстане или по международной регистрации, и где смотреть срок действия и продление охраны знака.",
+  "keywords": [
+    "проверка торгового знака казахстан",
+    "международная регистрация торгового знака",
+    "madrid monitor проверка",
+    "gosreestr kazpatent",
+    "срок действия торгового знака казахстан",
+    "продление торгового знака мадрид",
+    "проверить товарный знак кз",
+    "международная заявка торговый знак"
+  ],
+  "primary_query": "проверка торгового знака казахстан",
+  "secondary_queries": [
+    "международная регистрация торгового знака",
+    "madrid monitor проверка",
+    "gosreestr kazpatent",
+    "срок действия торгового знака казахстан",
+    "продление торгового знака мадрид",
+    "проверить товарный знак кз",
+    "международная заявка торговый знак"
+  ],
+  "char_count": 8749,
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 9,
+  "lireate_category_name": "Товарный знак",
+  "canonical_path": "/proverka_torgovogo_znaka_zaregistrirovannogo_v_kazahstane_ili_po_mezhdunarodnoy_zayavke",
+  "lireate_seo_url": "proverka_torgovogo_znaka_zaregistrirovannogo_v_kazahstane_ili_po_mezhdunarodnoy_zayavke",
+  "news_list_url": "/news?num=2&category=9",
+  "anchor_variants": [
+    "проверка торгового знака в Казахстане: gosreestr и срок охраны",
+    "международная регистрация: Madrid Monitor и статус KZ",
+    "как сверить знак партнёра по международной заявке"
+  ],
+  "meta_ab": {
+    "title_seo": "Проверка торгового знака в Казахстане и за рубежом",
+    "title_ctr": "Знак на договоре, а в KZ нет охраны? Реестр и Madrid Monitor",
+    "title_aeo": "Как проверить торговый знак, зарегистрированный в Казахстане или по Мадриду?",
+    "description_seo": "Как проверить торговый знак, зарегистрированный в Казахстане или по международной регистрации, и где смотреть срок действия и продление охраны знака.",
+    "description_ctr": "7 шагов, таблица KZ vs Madrid, типичные ошибки - без обещания регистрации.",
+    "description_aeo": "Официальные реестры KAZPATENT и Madrid Monitor WIPO: правообладатель, классы МКТУ, статус Казахстана и дата продления."
+  },
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "реестр Казахстана, Madrid Monitor, срок охраны",
+  "cover_headline": "Проверка знака: KZ и Мадрид",
+  "cover_highlight": "KZ",
+  "cover_sticky": "WIPO",
+  "cover_sticky_underline": "WIPO",
+  "cover_label_chips": [
+    [
+      "KZ",
+      "black"
+    ],
+    [
+      "IR",
+      "white"
+    ],
+    [
+      "МКТУ",
+      "pink"
+    ]
+  ],
+  "cover_ui_title": "Реестры",
+  "cover_ui_rows": [
+    "kazpatent",
+    "madrid",
+    "срок"
+  ],
+  "cover_renderer": "html_chromium",
+  "cover_stage_background": "#ffffff"
+}

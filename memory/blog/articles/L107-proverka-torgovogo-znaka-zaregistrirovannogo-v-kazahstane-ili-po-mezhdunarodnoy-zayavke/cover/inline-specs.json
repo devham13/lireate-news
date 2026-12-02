@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "style": "collage-v1",
+  "illustrations": [
+    {
+      "slot": "inline_1",
+      "template": "bad_good",
+      "headline": "Казахстан: госреестр и номер свидетельства",
+      "chips": [
+        {"icon": "doc", "text": "KZ"},
+        {"icon": "tag", "text": "знак"},
+        {"icon": "shield", "text": "срок"}
+      ],
+      "sticky": {"text": "РФ ≠ KZ", "color": "pink"},
+      "bad": {
+        "header": "BAD — догадка",
+        "lines": [
+          "Искать только в ФИПС",
+          "Путать заявку и регистрацию",
+          "Игнор владельца и МКТУ"
+        ]
+      },
+      "good": {
+        "header": "GOOD — реестр",
+        "lines": [
+          "gosreestr.kazpatent.kz",
+          "Номер + дата приоритета",
+          "Классы и правообладатель"
+        ]
+      },
+      "side_checklist": ["номер", "срок", "МКТУ"],
+      "conclusion": {
+        "box_lines": ["отдельная", "охрана"],
+        "highlight_word": "охрана",
+        "chip": "без автопереноса из РФ"
+      },
+      "alt": "Правильная и ошибочная проверка торгового знака в Казахстане",
+      "figcaption": "Российская регистрация сама по себе не даёт охрану в Казахстане."
+    },
+    {
+      "slot": "inline_2",
+      "template": "process",
+      "headline": "Мадрид: Madrid Monitor и продление",
+      "chips": [
+        {"icon": "layers", "text": "WIPO"},
+        {"icon": "clock", "text": "10 лет"},
+        {"icon": "warning", "text": "KZ"}
+      ],
+      "sticky": {"text": "страна в списке", "color": "pink"},
+      "steps": [
+        {"title": "Номер IR", "subtitle": "Madrid Monitor", "chip": "WIPO", "variant": "icon"},
+        {"title": "Территории", "subtitle": "есть ли KZ", "chip": "статус", "variant": "toggles"},
+        {"title": "Срок", "subtitle": "продление", "chip": "дата", "variant": "lines"}
+      ],
+      "conclusion": {
+        "box_lines": ["не", "путать"],
+        "highlight_word": "путать",
+        "marker_underline": true,
+        "chip": "с нац. реестром KZ"
+      },
+      "alt": "Проверка международной регистрации знака и территории Казахстан",
+      "figcaption": "По международной заявке смотрите список стран и дату следующего продления."
+    },
+    {
+      "slot": "inline_3",
+      "template": "checklist",
+      "headline": "Где смотреть срок и статус охраны",
+      "chips": [
+        {"icon": "doc", "text": "реестр"},
+        {"icon": "clock", "text": "продление"}
+      ],
+      "sticky": {"text": "дата в карточке", "color": "yellow"},
+      "checklist_title": "Поля карточки знака",
+      "checklist_rows": [
+        {"text": "Правообладатель совпадает?", "icon": "shield"},
+        {"text": "МКТУ и товар?", "icon": "tag"},
+        {"text": "Дата окончания охраны?", "icon": "clock"},
+        {"text": "Межд. рег. действует в KZ?", "icon": "layers"},
+        {"text": "Нет ли ограничений?", "icon": "warning"}
+      ],
+      "conclusion": {
+        "box_lines": ["за", "год"],
+        "highlight_word": "год",
+        "marker_underline": true,
+        "chip": "до выхода на рынок"
+      },
+      "alt": "Чеклист проверки торгового знака в Казахстане и по международной заявке",
+      "figcaption": "Срок продления смотрите в официальной карточке, не по памяти контрагента."
+    }
+  ]
+}
