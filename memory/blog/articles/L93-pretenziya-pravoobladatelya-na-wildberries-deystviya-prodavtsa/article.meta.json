@@ -1,0 +1,80 @@
+{
+  "topic_id": "L93",
+  "slug": "pretenziya-pravoobladatelya-na-wildberries-deystviya-prodavtsa",
+  "h1": "Претензия правообладателя на Wildberries: действия продавца",
+  "title": "Претензия правообладателя на Wildberries: действия продавца",
+  "description": "Что проверить в требовании по бренду, фото или дизайну на Wildberries. Какие данные карточки и документы поставщика сохранить для ответа.",
+  "keywords": [
+    "претензия правообладателя wildberries",
+    "как ответить продавцу на wildberries",
+    "претензия правообладателя вайлдберриз",
+    "обращение правообладателя wildberries",
+    "цифровой арбитраж wildberries ответ",
+    "нарушение товарного знака wildberries продавец",
+    "ответ на претензию правообладателя вб 10 дней",
+    "документы поставщика wildberries претензия"
+  ],
+  "primary_query": "претензия правообладателя wildberries",
+  "secondary_queries": [
+    "претензия правообладателя вайлдберриз",
+    "обращение правообладателя wildberries",
+    "цифровой арбитраж wildberries ответ",
+    "нарушение товарного знака wildberries продавец",
+    "ответ на претензию правообладателя вб 10 дней",
+    "документы поставщика wildberries претензия",
+    "жалоба правообладателя блокировка карточки",
+    "суд за бренд на вайлдберриз"
+  ],
+  "char_count": 8599,
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 15,
+  "lireate_category_name": "Бизнес",
+  "canonical_path": "/pretenziya_pravoobladatelya_na_wildberries_deystviya_prodavtsa",
+  "lireate_seo_url": "pretenziya_pravoobladatelya_na_wildberries_deystviya_prodavtsa",
+  "news_list_url": "/news?num=2&category=15",
+  "cluster_id": "A50",
+  "anchor_variants": [
+    "претензия правообладателя на Wildberries: ответ в ЛК за 10 дней и документы поставщика",
+    "обращение правообладателя в кабинете WB: цифровой арбитраж, карточка и досудебка отдельно",
+    "как ответить продавцу на жалобу по бренду или фото на Wildberries без признания всех требований"
+  ],
+  "meta_ab": {
+    "title_seo": "Претензия правообладателя Wildberries: ответ продавца в ЛК",
+    "title_ctr": "Жалоба в кабинете WB? ⏱ Ответ за 10 дней, поставщик и цифровой арбитраж",
+    "title_aeo": "Как ответить продавцу на претензию правообладателя на Wildberries?",
+    "description_seo": "Что проверить в требовании по бренду, фото или дизайну на Wildberries. Какие данные карточки и документы поставщика сохранить для ответа.",
+    "description_ctr": "Сохраните карточку до правок, соберите УПД и лицензию, разведите ответ в ЛК и денежную претензию - пошагово для селлера WB.",
+    "description_aeo": "При обращении правообладателя в Wildberries продавцу нужно зафиксировать карточку, проверить поставщика и ответить в цифровом арбитраже с учетом таймера в ЛК."
+  },
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "карточка Wildberries, претензия, документы поставщика",
+  "cover_headline": "Претензия правообладателя WB",
+  "cover_highlight": "10 дней",
+  "cover_sticky": "цифровой арбитраж",
+  "cover_sticky_underline": "WB",
+  "cover_label_chips": [
+    [
+      "ЛК",
+      "black"
+    ],
+    [
+      "поставщик",
+      "white"
+    ],
+    [
+      "карточка",
+      "pink"
+    ]
+  ],
+  "cover_ui_title": "Ответ продавца",
+  "cover_ui_rows": [
+    "объект жалобы",
+    "фиксация SKU",
+    "документы",
+    "арбитраж"
+  ],
+  "cover_renderer": "html_chromium",
+  "cover_stage_background": "#ffffff"
+}
