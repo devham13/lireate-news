@@ -1,0 +1,65 @@
+{
+  "topic_id": "L100",
+  "slug": "sayt-s-patentami-gde-iskat-patentyi-rf-i-kak-otkryit-nuzhnyy-dokument",
+  "h1": "Сайт с патентами: где искать патенты РФ и как открыть нужный документ",
+  "title": "Сайт с патентами: где найти патент в базе Роспатента",
+  "description": "Где искать патенты: официальная база Роспатента и ФИПС. Как выполнить поиск патентов по номеру или теме, проверить патент и найти информацию о патенте.",
+  "keywords": [
+    "сайт с патентами",
+    "поиск патентов роспатент",
+    "патентная база фипс",
+    "проверить патент роспатент",
+    "информация о патенте",
+    "поиск патентов по номеру",
+    "база патентов россии"
+  ],
+  "primary_query": "сайт с патентами",
+  "secondary_queries": [
+    "поиск патентов роспатент",
+    "патентная база фипс",
+    "проверить патент роспатент",
+    "информация о патенте"
+  ],
+  "char_count": 8637,
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 20,
+  "lireate_category_name": "Патент",
+  "canonical_path": "/sayt_s_patentami_gde_iskat_patentyi_rf_i_kak_otkryit_nuzhnyy_dokument",
+  "lireate_seo_url": "sayt_s_patentami_gde_iskat_patentyi_rf_i_kak_otkryit_nuzhnyy_dokument",
+  "news_list_url": "/news?num=2&category=20",
+  "anchor_variants": [
+    "сайт с патентами: fips.ru/registers-web и searchplatform patents",
+    "поиск патентов Роспатент по номеру и теме в открытом реестре ФИПС",
+    "проверить патент: формула, статус и правообладатель в карточке"
+  ],
+  "meta_ab": {
+    "title_seo": "Сайт с патентами: где найти патент в базе Роспатента",
+    "title_ctr": "Сайт с патентами РФ: от номера до PDF в ФИПС за 5 минут",
+    "title_aeo": "Где на официальном сайте искать патенты Роспатента по номеру?",
+    "description_seo": "Где искать патенты: официальная база Роспатента и ФИПС. Как выполнить поиск патентов по номеру или теме, проверить патент и найти информацию о патенте.",
+    "description_ctr": "Путаете патент с брендом? Откройте реестр ФИПС, введите номер и скачайте формулу без платной подписки.",
+    "description_aeo": "Официальный сайт с патентами России - открытые реестры fips.ru и Поисковая платформа patents; по номеру открывают карточку и PDF с формулой и статусом."
+  },
+  "cover_family": "lireate_collage_v1",
+  "cover_headline": "САЙТ С ПАТЕНТАМИ: ФИПС И РОСПАТЕНТ",
+  "cover_stage_background": "#ffffff",
+  "cover_left_memo": "ФИПС · registers-web · номер",
+  "cover_highlight": "PDF",
+  "cover_sticky": "сайт с патентами",
+  "cover_sticky_underline": "патент",
+  "cover_label_chips": [
+    ["ФИПС", "black"],
+    ["1350", "white"],
+    ["формула", "pink"]
+  ],
+  "cover_ui_title": "Поиск патента",
+  "cover_ui_rows": [
+    "номер",
+    "карточка",
+    "статус"
+  ],
+  "cover_scene_hint": "патентная база, формула, номер патента",
+  "cover_style": "collage-v1",
+  "cover_renderer": "html_chromium"
+}
