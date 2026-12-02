@@ -1,0 +1,108 @@
+{
+  "article": "memory/blog/articles/L94-pretenziya-pravoobladatelya-na-ozon-chto-proverit-prodavtsu/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "warning",
+  "total_extracted_facts": 14,
+  "verified_facts_count": 6,
+  "unverified_facts_count": 8,
+  "facts": [
+    {
+      "fact": "10 000 000 руб",
+      "kind": "price_or_currency",
+      "context": "ть или компенсация по ст. 1515 (в 2026 - 10 000 - 10 000 000 руб. ). Объект в карточке Что проверить Типовой пакет",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "тексту и подготовить согласованные ответы. 02.12.2026; не замена консультации. TL;DR / Быстрый инсайт:",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "48 часов",
+      "kind": "metric_or_duration",
+      "context": "ованное уведомление, отмена после устранения - до 48 часов ( ч. 5 ст. 13 ). Закон не задаёт один федеральный",
+      "verified": true,
+      "reason": "Numerical value '48' matched in fact-bank context"
+    },
+    {
+      "fact": "15 дней",
+      "kind": "metric_or_duration",
+      "context": "отрения жалобы правообладателя ( pravo.ru ); зато 15 дней по ст. 14 - на ответ оператора на жалобу продавца",
+      "verified": true,
+      "reason": "Numerical value '15' matched in fact-bank context"
+    },
+    {
+      "fact": "24 часов",
+      "kind": "metric_or_duration",
+      "context": "ться проверки Готовы убрать спорный контент Около 24 часов на удаление по договору Исправить карточку, уведо",
+      "verified": true,
+      "reason": "Numerical value '24' matched in fact-bank context"
+    },
+    {
+      "fact": "30 дней",
+      "kind": "metric_or_duration",
+      "context": "нежная претензия - претензия по п. 5.1 ст. 1252 , 30 дней на ответ. Делайте: просите письменный отзыв жалоб",
+      "verified": true,
+      "reason": "Numerical value '30' matched in fact-bank context"
+    },
+    {
+      "fact": "1253",
+      "kind": "large_number",
+      "context": "Площадка как информационный посредник по п. 3 ст. 1253.1 ГК РФ обязана своевременно принять меры по прек",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1515",
+      "kind": "large_number",
+      "context": "ебование: снять, исправить или компенсация по ст. 1515 (в 2026 - 10 000 - 10 000 000 руб. ). Объект в ка",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000",
+      "kind": "large_number",
+      "context": ", исправить или компенсация по ст. 1515 (в 2026 - 10 000 - 10 000 000 руб. ). Объект в карточке Что провер",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000 000",
+      "kind": "large_number",
+      "context": "ть или компенсация по ст. 1515 (в 2026 - 10 000 - 10 000 000 руб. ). Объект в карточке Что проверить Типовой па",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1483",
+      "kind": "large_number",
+      "context": "инал партии, классы товаров, сходство по п. 6 ст. 1483 УПД, договор с поставщиком, ГТД при импорте; довод",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "1487",
+      "kind": "large_number",
+      "context": "договор с поставщиком, ГТД при импорте; довод ст. 1487 - см. L84 Название / инфографика со знаком Способ",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1252",
+      "kind": "large_number",
+      "context": "очке Денежная претензия - претензия по п. 5.1 ст. 1252 , 30 дней на ответ. Делайте: просите письменный о",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "289",
+      "kind": "large_number",
+      "context": "n перед судом о блокировке? Да, по ч. 1 ст. 14 ФЗ 289 до суда из‑за ограничения кабинета или карточки ну",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

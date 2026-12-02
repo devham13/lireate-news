@@ -1,0 +1,110 @@
+{
+  "agent": "excalibur-blog",
+  "step": "research_start",
+  "date_context": {
+    "timezone": "Europe/Moscow",
+    "today_iso": "2026-12-02",
+    "today_ru": "02.12.2026",
+    "year": 2026,
+    "month": 12,
+    "month_name_ru": "декабрь",
+    "weekday_ru": "среда",
+    "freshness_window": {
+      "prefer_sources_after": "2026-09-03",
+      "note": "Предпочитай источники не старше ~90 дней; версии продуктов — актуальные на today_iso."
+    },
+    "research_disclaimer": "Все даты, версии и статистика в статье должны быть проверены на 2026-12-02 (2026 год)."
+  },
+  "topic": {
+    "topic_id": "L93",
+    "priority": "P1",
+    "slug": "pretenziya-pravoobladatelya-na-wildberries-deystviya-prodavtsa",
+    "h1": "Претензия правообладателя на Wildberries: действия продавца",
+    "primary_query": "претензия правообладателя wildberries; как ответить продавцу",
+    "secondary_queries": [
+      "претензия правообладателя вайлдберриз",
+      "иск правообладателя wildberries",
+      "требуют компенсацию на вб",
+      "нарушение товарного знака wildberries",
+      "ответ на претензию правообладателя вб",
+      "суд за бренд на вайлдберриз",
+      "письмо правообладателя wildberries что делать",
+      "нарушение интеллектуальных прав вб"
+    ],
+    "search_intent": "how_to",
+    "article_mode": "B"
+  },
+  "utility_gate": {
+    "gate": "topic",
+    "topic_id": "L93",
+    "status": "PASS",
+    "search_intent": "how_to",
+    "article_mode": "B",
+    "errors": [],
+    "warnings": []
+  },
+  "search_queries": [
+    {
+      "id": "primary_fresh",
+      "query": "претензия правообладателя wildberries; как ответить продавцу 2026",
+      "purpose": "актуальный SERP по главному запросу"
+    },
+    {
+      "id": "primary_recent",
+      "query": "претензия правообладателя wildberries; как ответить продавцу декабрь 2026",
+      "purpose": "свежее за текущий месяц"
+    },
+    {
+      "id": "news_angle",
+      "query": "претензия правообладателя wildberries; как ответить продавцу новости 2026",
+      "purpose": "новости и обновления"
+    },
+    {
+      "id": "secondary_1",
+      "query": "претензия правообладателя вайлдберриз 2026",
+      "purpose": "вторичный запрос: претензия правообладателя вайлдберриз"
+    },
+    {
+      "id": "secondary_2",
+      "query": "иск правообладателя wildberries 2026",
+      "purpose": "вторичный запрос: иск правообладателя wildberries"
+    },
+    {
+      "id": "secondary_3",
+      "query": "требуют компенсацию на вб 2026",
+      "purpose": "вторичный запрос: требуют компенсацию на вб"
+    },
+    {
+      "id": "secondary_4",
+      "query": "нарушение товарного знака wildberries 2026",
+      "purpose": "вторичный запрос: нарушение товарного знака wildberries"
+    },
+    {
+      "id": "secondary_5",
+      "query": "ответ на претензию правообладателя вб 2026",
+      "purpose": "вторичный запрос: ответ на претензию правообладателя вб"
+    },
+    {
+      "id": "secondary_6",
+      "query": "суд за бренд на вайлдберриз 2026",
+      "purpose": "вторичный запрос: суд за бренд на вайлдберриз"
+    },
+    {
+      "id": "secondary_7",
+      "query": "письмо правообладателя wildberries что делать 2026",
+      "purpose": "вторичный запрос: письмо правообладателя wildberries что делать"
+    },
+    {
+      "id": "secondary_8",
+      "query": "нарушение интеллектуальных прав вб 2026",
+      "purpose": "вторичный запрос: нарушение интеллектуальных прав вб"
+    },
+    {
+      "id": "h1_fresh",
+      "query": "Претензия правообладателя на Wildberries: действия продавца 2026",
+      "purpose": "SERP по H1"
+    }
+  ],
+  "output_dir": "memory/blog/articles/L93-pretenziya-pravoobladatelya-na-wildberries-deystviya-prodavtsa",
+  "next_step": "Прочитай research-serp.json, дополни web research, напиши research-notes.md"
+}
