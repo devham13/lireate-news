@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "style": "collage-v1",
+  "illustrations": [
+    {
+      "slot": "inline_1",
+      "template": "bad_good",
+      "headline": "Объект жалобы vs один ответ",
+      "chips": [
+        {"icon": "layers", "text": "ТЗ"},
+        {"icon": "doc", "text": "1484"},
+        {"icon": "shield", "text": "фото"}
+      ],
+      "sticky": {"text": "разнести треки", "color": "pink"},
+      "bad": {
+        "header": "BAD",
+        "lines": [
+          "Смешать ЛК и досудебку",
+          "Один PDF на все объекты",
+          "Признать все требования"
+        ]
+      },
+      "good": {
+        "header": "GOOD",
+        "lines": [
+          "ТЗ, фото, текст, патент — отдельно",
+          "Документ под артикул",
+          "Позиция без признания вины"
+        ]
+      },
+      "side_checklist": ["ТЗ", "фото", "текст"],
+      "conclusion": {
+        "box_lines": ["объект", "1484"],
+        "highlight_word": "объект",
+        "chip": "ветка L79"
+      },
+      "alt": "Сравнение ошибок и правильной разбивки объекта претензии правообладателя на Wildberries",
+      "figcaption": "Разведите товарный знак, фото, текст и патент — у каждого объекта свой набор документов и доводов."
+    },
+    {
+      "slot": "inline_2",
+      "template": "process",
+      "headline": "Фиксация карточки до правок",
+      "chips": [
+        {"icon": "globe", "text": "SKU"},
+        {"icon": "clock", "text": "таймер"},
+        {"icon": "doc", "text": "обращение"}
+      ],
+      "sticky": {"text": "до замены слайдов", "color": "yellow"},
+      "steps": [
+        {"title": "URL и слайды", "subtitle": "скрин с датой", "chip": "галерея", "variant": "icon"},
+        {"title": "Артикулы", "subtitle": "остатки и продажи", "chip": "SKU", "variant": "lines"},
+        {"title": "Номер ЛК", "subtitle": "таймер обращения", "chip": "10 дней", "variant": "toggles"},
+        {"title": "Досудебка", "subtitle": "отдельная папка", "chip": "1252", "variant": "checklist"}
+      ],
+      "conclusion": {
+        "box_lines": ["фиксация", "SKU"],
+        "highlight_word": "фиксация",
+        "chip": "до правок"
+      },
+      "alt": "Этапы фиксации карточки Wildberries и продаж до ответа правообладателю",
+      "figcaption": "Сохраните галерею, описание и продажи по SKU до устранения — и не смешивайте письмо с компенсацией с черновиком ЛК."
+    },
+    {
+      "slot": "inline_3",
+      "template": "checklist",
+      "headline": "Документы поставщика к артикулу",
+      "chips": [
+        {"icon": "doc", "text": "УПД"},
+        {"icon": "shield", "text": "лицензия"},
+        {"icon": "layers", "text": "1487"}
+      ],
+      "sticky": {"text": "подпись к каждому файлу", "color": "pink"},
+      "checklist_title": "Запрос к поставщику",
+      "checklist_rows": [
+        {"text": "Договор и УПД по SKU", "icon": "doc"},
+        {"text": "Лицензия на бренд или цепочка", "icon": "shield"},
+        {"text": "Договор с копирайтером и акт", "icon": "layers"},
+        {"text": "Инвойс и таможня при импорте", "icon": "globe"},
+        {"text": "RAW и акт подрядчика контента", "icon": "warning"}
+      ],
+      "conclusion": {
+        "box_lines": ["документ", "артикулу"],
+        "highlight_word": "артикулу",
+        "chip": "PRO WB"
+      },
+      "alt": "Чек-лист документов поставщика для ответа на претензию правообладателя Wildberries",
+      "figcaption": "К каждому вложению — подпись «документ X по артикулу Y»; список вложений в цифровом арбитраже не закрытый."
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "article": "memory/blog/articles/L93-pretenziya-pravoobladatelya-na-wildberries-deystviya-prodavtsa/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 13,
+  "verified_facts_count": 4,
+  "unverified_facts_count": 9,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "рбитраже и отличие от досудебной претензии. 02.12.2026; не заменяет консультацию юриста. TL;DR / Быстрый",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "10 дней",
+      "kind": "metric_or_duration",
+      "context": "после первого ( PRO Wildberries ); заявителю - до 10 дней на каждый ваш ответ; при втором отклонении подклю",
+      "verified": true,
+      "reason": "Numerical value '10' matched in fact-bank context"
+    },
+    {
+      "fact": "30 дней",
+      "kind": "metric_or_duration",
+      "context": "втором отклонении подключаются юристы WB. Цифру \"30 дней на ответ в ЛК\" из старых гайдов не переносите без",
+      "verified": true,
+      "reason": "Numerical value '30' matched in fact-bank context"
+    },
+    {
+      "fact": "1252",
+      "kind": "large_number",
+      "context": "е требование денег - для него смотрите п. 5.1 ст. 1252 . Компенсацию площадка правообладателю не взыскив",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1253",
+      "kind": "large_number",
+      "context": "на реагировать на заявление правообладателя ( ст. 1253.1 ), поэтому смотрите таймер в обращении и оферту",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1484",
+      "kind": "large_number",
+      "context": "каналах. Разложите требование: ТЗ на бренде ( ст. 1484 , ветка L79 ), фото ( L86 ), текст (договор с коп",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1487",
+      "kind": "large_number",
+      "context": "в описании Лицензия, дистрибьютор, цепочка по ст. 1487 L79 Фото, рендер, инфографика Конкретный слайд в г",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1301",
+      "kind": "large_number",
+      "context": "енит масштаб использования при компенсации по ст. 1301 или ст. 1515 (10 000 - 10 000 000 ₽ с 04.01.2026).",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1515",
+      "kind": "large_number",
+      "context": "использования при компенсации по ст. 1301 или ст. 1515 (10 000 - 10 000 000 ₽ с 04.01.2026). Письмо с су",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000",
+      "kind": "large_number",
+      "context": "зования при компенсации по ст. 1301 или ст. 1515 (10 000 - 10 000 000 ₽ с 04.01.2026). Письмо с суммой вед",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000 000",
+      "kind": "large_number",
+      "context": "ри компенсации по ст. 1301 или ст. 1515 (10 000 - 10 000 000 ₽ с 04.01.2026). Письмо с суммой ведите в отдельн",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1250",
+      "kind": "large_number",
+      "context": "пись \"документ X по артикулу Y\". Вина по п. 3 ст. 1250 не снимает ответственность, но задает выбор мер: з",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1483",
+      "kind": "large_number",
+      "context": "стоверность данных: ст. 1250, 1252, 1253.1, 1301, 1483, 1484, 1487, 1515 ГК РФ (ред. с 04.01.2026), инст",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    }
+  ]
+}
