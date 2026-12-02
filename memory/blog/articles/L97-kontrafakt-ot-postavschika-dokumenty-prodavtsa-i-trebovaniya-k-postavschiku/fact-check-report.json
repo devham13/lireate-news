@@ -1,0 +1,101 @@
+{
+  "article": "memory/blog/articles/L97-kontrafakt-ot-postavschika-dokumenty-prodavtsa-i-trebovaniya-k-postavschiku/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 13,
+  "verified_facts_count": 3,
+  "unverified_facts_count": 10,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "первичка, ответ без ложного признания вины. 02.12.2026; не юрконсультация. TL;DR / Быстрый инсайт: Контр",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2016",
+      "kind": "date_or_year",
+      "context": "ессе без причинной связи отказывают ( СИП С01-567/2016 ). Документ Зачем в споре Типовая дыра Договор по",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2023",
+      "kind": "date_or_year",
+      "context": "есс: поставка, выплата бренду, связь ( А56-127874/2023 ). Отказ: не доказана поставка ответчика ( С01-56",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "30 дней",
+      "kind": "metric_or_duration",
+      "context": "ля предпринимателей - п. 5.1 ст. 1252 (претензия, 30 дней до иска в арбитраже, если договор не иное). Два ф",
+      "verified": true,
+      "reason": "Numerical value '30' matched in fact-bank context"
+    },
+    {
+      "fact": "1515",
+      "kind": "large_number",
+      "context": "накладной - оптовик. Бренд требует платить по ст. 1515 , маркетплейс - цепочку закупки, поставщик - \"у м",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1252",
+      "kind": "large_number",
+      "context": "маркетплейсе отвечает сам (часто без вины по ст. 1252.1 ); к поставщику - договор, ст. 460–461 , ст. 43",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1250",
+      "kind": "large_number",
+      "context": "т. 431.2 , иногда ст. 406.1 и регресс по п. 4 ст. 1250 (ст. 1081 при этом не подставляют). Устное \"мы оф",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1081",
+      "kind": "large_number",
+      "context": "иногда ст. 406.1 и регресс по п. 4 ст. 1250 (ст. 1081 при этом не подставляют). Устное \"мы официальные\"",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000",
+      "kind": "large_number",
+      "context": "обладатель (прекратить использование, компенсация 10 000–10 000 000 ₽ по п. 4 ст. 1515 , блокировка карточ",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000 000",
+      "kind": "large_number",
+      "context": "ель (прекратить использование, компенсация 10 000–10 000 000 ₽ по п. 4 ст. 1515 , блокировка карточки) → ваш п",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "460",
+      "kind": "large_number",
+      "context": "те убытки и гарантии в договоре с поставщиком Ст. 460 ГК РФ: товар должен быть свободен от прав третьих",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "461",
+      "kind": "large_number",
+      "context": "ор 406.1 ). Норма Кому пишете Что взыскиваете 460–461 Поставщик / продавец вам по цепочке Возврат цены,",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "127874",
+      "kind": "large_number",
+      "context": "ый регресс: поставка, выплата бренду, связь ( А56-127874/2023 ). Отказ: не доказана поставка ответчика ( С",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}
