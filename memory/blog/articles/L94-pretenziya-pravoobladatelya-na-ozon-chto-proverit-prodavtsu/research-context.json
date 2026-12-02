@@ -1,0 +1,110 @@
+{
+  "agent": "excalibur-blog",
+  "step": "research_start",
+  "date_context": {
+    "timezone": "Europe/Moscow",
+    "today_iso": "2026-12-02",
+    "today_ru": "02.12.2026",
+    "year": 2026,
+    "month": 12,
+    "month_name_ru": "декабрь",
+    "weekday_ru": "среда",
+    "freshness_window": {
+      "prefer_sources_after": "2026-09-03",
+      "note": "Предпочитай источники не старше ~90 дней; версии продуктов — актуальные на today_iso."
+    },
+    "research_disclaimer": "Все даты, версии и статистика в статье должны быть проверены на 2026-12-02 (2026 год)."
+  },
+  "topic": {
+    "topic_id": "L94",
+    "priority": "P1",
+    "slug": "pretenziya-pravoobladatelya-na-ozon-chto-proverit-prodavtsu",
+    "h1": "Претензия правообладателя на Ozon: что проверить продавцу",
+    "primary_query": "претензия правообладателя ozon; как проверить требования продавцу",
+    "secondary_queries": [
+      "претензия правообладателя озон",
+      "иск правообладателя ozon",
+      "нарушение товарного знака ozon",
+      "ответ на претензию правообладателя озон",
+      "требуют компенсацию за фото на ozon",
+      "суд за товарный знак озон",
+      "жалоба правообладателя ozon",
+      "нарушение интеллектуальных прав озон"
+    ],
+    "search_intent": "how_to",
+    "article_mode": "B"
+  },
+  "utility_gate": {
+    "gate": "topic",
+    "topic_id": "L94",
+    "status": "PASS",
+    "search_intent": "how_to",
+    "article_mode": "B",
+    "errors": [],
+    "warnings": []
+  },
+  "search_queries": [
+    {
+      "id": "primary_fresh",
+      "query": "претензия правообладателя ozon; как проверить требования продавцу 2026",
+      "purpose": "актуальный SERP по главному запросу"
+    },
+    {
+      "id": "primary_recent",
+      "query": "претензия правообладателя ozon; как проверить требования продавцу декабрь 2026",
+      "purpose": "свежее за текущий месяц"
+    },
+    {
+      "id": "news_angle",
+      "query": "претензия правообладателя ozon; как проверить требования продавцу новости 2026",
+      "purpose": "новости и обновления"
+    },
+    {
+      "id": "secondary_1",
+      "query": "претензия правообладателя озон 2026",
+      "purpose": "вторичный запрос: претензия правообладателя озон"
+    },
+    {
+      "id": "secondary_2",
+      "query": "иск правообладателя ozon 2026",
+      "purpose": "вторичный запрос: иск правообладателя ozon"
+    },
+    {
+      "id": "secondary_3",
+      "query": "нарушение товарного знака ozon 2026",
+      "purpose": "вторичный запрос: нарушение товарного знака ozon"
+    },
+    {
+      "id": "secondary_4",
+      "query": "ответ на претензию правообладателя озон 2026",
+      "purpose": "вторичный запрос: ответ на претензию правообладателя озон"
+    },
+    {
+      "id": "secondary_5",
+      "query": "требуют компенсацию за фото на ozon 2026",
+      "purpose": "вторичный запрос: требуют компенсацию за фото на ozon"
+    },
+    {
+      "id": "secondary_6",
+      "query": "суд за товарный знак озон 2026",
+      "purpose": "вторичный запрос: суд за товарный знак озон"
+    },
+    {
+      "id": "secondary_7",
+      "query": "жалоба правообладателя ozon 2026",
+      "purpose": "вторичный запрос: жалоба правообладателя ozon"
+    },
+    {
+      "id": "secondary_8",
+      "query": "нарушение интеллектуальных прав озон 2026",
+      "purpose": "вторичный запрос: нарушение интеллектуальных прав озон"
+    },
+    {
+      "id": "h1_fresh",
+      "query": "Претензия правообладателя на Ozon: что проверить продавцу 2026",
+      "purpose": "SERP по H1"
+    }
+  ],
+  "output_dir": "memory/blog/articles/L94-pretenziya-pravoobladatelya-na-ozon-chto-proverit-prodavtsu",
+  "next_step": "Прочитай research-serp.json, дополни web research, напиши research-notes.md"
+}

@@ -1,0 +1,108 @@
+{
+  "article": "memory/blog/articles/L92-kompensatsiya-za-narushenie-avtorskih-prav-kak-podgotovit-raschet/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 14,
+  "verified_facts_count": 2,
+  "unverified_facts_count": 12,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "ю собрать расчёт без обещания исхода спора. 02.12.2026; материал не заменяет консультацию. TL;DR / Быстр",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2024",
+      "kind": "date_or_year",
+      "context": "(кассация от 18.08.2026, первичный спор А51-20880/2024 ) не принял лицензии на иные снимки как базу для",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "30 дней",
+      "kind": "metric_or_duration",
+      "context": "70 . Между ЮЛ и ИП в арбитраже обычны претензия и 30 дней ( п. 5.1 ст. 1252 ); маршрут иска - L74 . Цена ис",
+      "verified": true,
+      "reason": "Numerical value '30' matched in fact-bank context"
+    },
+    {
+      "fact": "1301",
+      "kind": "large_number",
+      "context": "нгом и превращается в таблицу: способ по п. 1 ст. 1301 , число эпизодов, база цены лицензии и пакет прил",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000",
+      "kind": "large_number",
+      "context": "ает один способ: твёрдая сумма (с 04.01.2026 чаще 10 000 - 10 000 000 ₽ по ст. 1301 и ст. 1252.1 ), 2× сто",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000 000",
+      "kind": "large_number",
+      "context": "способ: твёрдая сумма (с 04.01.2026 чаще 10 000 - 10 000 000 ₽ по ст. 1301 и ст. 1252.1 ), 2× стоимость контра",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1252",
+      "kind": "large_number",
+      "context": "2026 чаще 10 000 - 10 000 000 ₽ по ст. 1301 и ст. 1252.1 ), 2× стоимость контрафактных экземпляров или 2",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "4459",
+      "kind": "large_number",
+      "context": "произведения тем же способом (линия ВС № 303-ЭС26-4459 ). Фиксацию чужого показа - в L85 ; цепочку прав",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1270",
+      "kind": "large_number",
+      "context": "ительное право и способ использования по п. 2 ст. 1270, иначе расчёт компенсации останется голой цифрой.",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1515",
+      "kind": "large_number",
+      "context": "по ст. 1301 , а не по товарному знаку ( L81 , ст. 1515). Выпишите способ нарушения по п. 2 ст. 1270 . Ме",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "5 000 000",
+      "kind": "large_number",
+      "context": "пизода : до 04.01.2026 потолок твёрдой суммы чаще 5 000 000 ₽ ; с 04.01.2026 - до 10 000 000 ₽ ( ФЗ № 214-ФЗ",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1259",
+      "kind": "large_number",
+      "context": "текст, фото, макет - отдельное произведение ( ст. 1259 ). Серия из десяти разных снимков в галерее - дес",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "20880",
+      "kind": "large_number",
+      "context": "-4459 (кассация от 18.08.2026, первичный спор А51-20880/2024 ) не принял лицензии на иные снимки как базу",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "100",
+      "kind": "large_number",
+      "context": "р/формат. Не делайте: подставлять цену \"пакета из 100 фото\" за один использованный кадр. Документы и оши",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}
