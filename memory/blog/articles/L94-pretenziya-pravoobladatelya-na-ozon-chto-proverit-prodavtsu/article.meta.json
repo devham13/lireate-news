@@ -50,13 +50,13 @@
   "cover_family": "lireate_collage_v1",
   "cover_style": "collage-v1",
   "cover_scene_hint": "карточка Ozon, претензия, лицензии",
-  "cover_headline": "Претензия на Ozon",
+  "cover_headline": "Претензия на Ozon Seller",
   "cover_highlight": "Ozon",
-  "cover_sticky": "7 / 24 / 48",
+  "cover_sticky": "7 / 24 / 48 суток по договору",
   "cover_sticky_underline": "48",
   "cover_label_chips": [
     [
-      "289-ФЗ",
+      "Seller",
       "black"
     ],
     [
@@ -64,15 +64,15 @@
       "white"
     ],
     [
-      "ТЗ",
+      "48 часов",
       "pink"
     ]
   ],
-  "cover_ui_title": "Проверка",
+  "cover_ui_title": "Чек-лист Seller",
   "cover_ui_rows": [
-    "товар",
-    "фото",
-    "ответ"
+    "объект и документ",
+    "фиксация SKU",
+    "ответ двум каналам"
   ],
   "cover_renderer": "html_chromium",
   "cover_stage_background": "#ffffff"
