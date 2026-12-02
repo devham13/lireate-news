@@ -2302,3 +2302,45 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **h2_outline:** Документы закупки и гарантии; Претензия правообладателя; Объем требований к продавцу; Убытки и договор с поставщиком; Доказательства и отдельный спор
 - **internal_links:** L84, L75, L79, L27
 - **cover_scene_hint:** накладная, претензия, договор поставки
+
+---
+
+## L105 — Патентный поиск: как провести самому и когда нужно патентное исследование
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** patentnyy-poisk-kak-provesti-samomu-i-kogda-nuzhno-patentnoe-issledovanie
+- **h1:** Патентный поиск: как провести самому и когда нужно патентное исследование
+- **primary_query:** патентный поиск
+- **secondary_queries:** патентное исследование; патентный поиск роспатент; как провести патентный поиск; поиск аналогов патента; патентный поиск фипс; заказать патентный поиск; отличие патентного поиска от исследования
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** Самопоиск в ФИПС и searchplatform vs формальное патентное исследование
+- **target_service:** uslugi
+- **h2_outline:** Поиск vs исследование; Реестры Роспатента; Самостоятельный маршрут; Сравнение с поверенным; Когда заказывать исследование; Ошибки; Шаги до заявки
+- **internal_links:** L51, L43, L05, proverka_tovarnogo_znaka
+- **cover_scene_hint:** реестр ФИПС, МПК, отчёт исследования
+
+---
+
+## L107 — Проверка торгового знака, зарегистрированного в Казахстане или по международной заявке
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** proverka-torgovogo-znaka-zaregistrirovannogo-v-kazahstane-ili-po-mezhdunarodnoy-zayavke
+- **h1:** Проверка торгового знака, зарегистрированного в Казахстане или по международной заявке
+- **primary_query:** проверка торгового знака казахстан
+- **secondary_queries:** международная регистрация торгового знака; madrid monitor; gosreestr kazpatent; срок действия торгового знака; продление мадрид
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** KAZPATENT и Madrid Monitor без повторения подачи заявки L12
+- **target_service:** uslugi
+- **h2_outline:** Реестр KZ; РФ vs KZ; Madrid Monitor; Срок и продление; Ошибки; Договор и товар; Шаги проверки
+- **internal_links:** L12, mezhdunarodnaja_registracija, proverka_tovarnogo_znaka
+- **cover_scene_hint:** реестр Казахстана, Madrid Monitor, срок охраны
