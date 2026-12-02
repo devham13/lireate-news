@@ -1,0 +1,150 @@
+{
+  "article": "memory/blog/articles/L95-kartochku-zablokirovali-po-zhalobe-pravoobladatelya-chto-podgotovit/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "warning",
+  "total_extracted_facts": 20,
+  "verified_facts_count": 6,
+  "unverified_facts_count": 14,
+  "facts": [
+    {
+      "fact": "10 000 000 руб",
+      "kind": "price_or_currency",
+      "context": "нтальную линию. Вилка компенсации в суде - 10 000-10 000 000 руб. ( п. 4 ст. 1515 , п. 1 ст. 1301 , ред. с 04.01.2",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "суда, без обещания восстановления карточки. 02.12.2026; материал не заменяет консультацию. TL;DR / Быстр",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2024",
+      "kind": "date_or_year",
+      "context": "тва; практика разная (например, по делу А65-29794/2024 суд отказал в требованиях о ТЗ на МП - без перенос",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2026 года",
+      "kind": "date_or_year",
+      "context": "ы по теме прошли редакционную проверку на декабрь 2026 года. Частые вопросы Как оспорить жалобу правообладате",
+      "verified": true,
+      "reason": "Numerical value '2026' matched in fact-bank context"
+    },
+    {
+      "fact": "10 дней",
+      "kind": "metric_or_duration",
+      "context": "ы → ответ в срок ЛК (у WB в открытых материалах - 10 дней ) → контроль иска. Исход не гарантируем. Типичная",
+      "verified": true,
+      "reason": "Numerical value '10' matched in fact-bank context"
+    },
+    {
+      "fact": "48 часов",
+      "kind": "metric_or_duration",
+      "context": "снятии оснований оператор должен отменить меры в 48 часов - но только если основания действительно устранен",
+      "verified": true,
+      "reason": "Numerical value '48' matched in fact-bank context"
+    },
+    {
+      "fact": "15 дней",
+      "kind": "metric_or_duration",
+      "context": "е с оператором: жалоба по ст. 14 289-ФЗ (ответ до 15 дней) → мониторинг иска правообладателя Шапка: ИНН, на",
+      "verified": true,
+      "reason": "Numerical value '15' matched in fact-bank context"
+    },
+    {
+      "fact": "7 дней",
+      "kind": "metric_or_duration",
+      "context": "У Ozon в сводках встречаются иные сроки (например 7 дней) - сверяйте оферту. Это процедура по ИС, а не жал",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "30 дней",
+      "kind": "metric_or_duration",
+      "context": "оценке юриста. Делайте: вести календарь: срок ЛК, 30 дней после претензии (п. 5.1 ст. 1252), ответ по ст. 1",
+      "verified": true,
+      "reason": "Numerical value '30' matched in fact-bank context"
+    },
+    {
+      "fact": "1252",
+      "kind": "large_number",
+      "context": "р суда ( КС № 39-П ). Правообладатель идёт по ст. 1252 , 1515 или 1301 ГК . Маршрут: уведомление → копия",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1515",
+      "kind": "large_number",
+      "context": "( КС № 39-П ). Правообладатель идёт по ст. 1252 , 1515 или 1301 ГК . Маршрут: уведомление → копия карточк",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1301",
+      "kind": "large_number",
+      "context": "-П ). Правообладатель идёт по ст. 1252 , 1515 или 1301 ГК . Маршрут: уведомление → копия карточки → докум",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1487",
+      "kind": "large_number",
+      "context": "спорны и нарушение, и доводы об оригинале по ст. 1487 . Параллельная претензия на почту - другой контур",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1484",
+      "kind": "large_number",
+      "context": "есть ли ваш класс МКТУ, не истёк ли срок. По ст. 1484 спорят о сходных обозначениях для однородных товар",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000",
+      "kind": "large_number",
+      "context": "документальную линию. Вилка компенсации в суде - 10 000-10 000 000 руб. ( п. 4 ст. 1515 , п. 1 ст. 1301 ,",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000 000",
+      "kind": "large_number",
+      "context": "нтальную линию. Вилка компенсации в суде - 10 000-10 000 000 руб. ( п. 4 ст. 1515 , п. 1 ст. 1301 , ред. с 04.0",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "13 289",
+      "kind": "large_number",
+      "context": "заменить фото), зафиксируйте дату правки: по ст. 13 289-ФЗ при снятии оснований оператор должен отменить",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "14 289",
+      "kind": "large_number",
+      "context": "арбитраж → при споре с оператором: жалоба по ст. 14 289-ФЗ (ответ до 15 дней) → мониторинг иска правообла",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "29794",
+      "kind": "large_number",
+      "context": "ательства; практика разная (например, по делу А65-29794/2024 суд отказал в требованиях о ТЗ на МП - без п",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1253",
+      "kind": "large_number",
+      "context": "после снятия претензии или суда. Посредник ( ст. 1253.1 ГК ) действует по заявлению правообладателя; КС",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}
