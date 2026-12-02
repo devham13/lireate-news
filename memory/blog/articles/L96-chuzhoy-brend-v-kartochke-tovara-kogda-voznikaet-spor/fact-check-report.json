@@ -1,0 +1,115 @@
+{
+  "article": "memory/blog/articles/L96-chuzhoy-brend-v-kartochke-tovara-kogda-voznikaet-spor/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 15,
+  "verified_facts_count": 5,
+  "unverified_facts_count": 10,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "ответ без обещания победы. Нормы сверены на 02.12.2026; это не индивидуальная юридическая консультация.",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2020",
+      "kind": "date_or_year",
+      "context": "очка - витрина, не \"просто текст\" (дело А40-54574/2020 ). Правила МП часто жёстче закона: на WB в поле \"",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2023",
+      "kind": "date_or_year",
+      "context": "местимость - не авто-нарушение (дело СИП А76-8857/2023 , 16.05.2025). По п. 3 ст. 1484 и п. 162 смотрят",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2025",
+      "kind": "date_or_year",
+      "context": "не авто-нарушение (дело СИП А76-8857/2023 , 16.05.2025). По п. 3 ст. 1484 и п. 162 смотрят опасность сме",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "10 дней",
+      "kind": "metric_or_duration",
+      "context": "ходимости; для WB ответьте в арбитраже в пределах 10 дней. Направьте правообладателю позицию с оговоркой \"б",
+      "verified": true,
+      "reason": "Numerical value '10' matched in fact-bank context"
+    },
+    {
+      "fact": "1484",
+      "kind": "large_number",
+      "context": "к в карточке маркетплейса оценивают по п. 2–3 ст. 1484 : витрина в интернете - это предложение о продаже",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "157",
+      "kind": "large_number",
+      "context": "на в интернете - это предложение о продаже. По п. 157 Пленума ВС № 10 важно, индивидуализирует ли знак в",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1487",
+      "kind": "large_number",
+      "context": "дель и совместимость. Документы на оригинал и ст. 1487 - ветка исчерпания права ; жалобу правообладателя",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "54574",
+      "kind": "large_number",
+      "context": "; карточка - витрина, не \"просто текст\" (дело А40-54574/2020 ). Правила МП часто жёстче закона: на WB в п",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "8857",
+      "kind": "large_number",
+      "context": "я совместимость - не авто-нарушение (дело СИП А76-8857/2023 , 16.05.2025). По п. 3 ст. 1484 и п. 162 смо",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "162",
+      "kind": "large_number",
+      "context": "76-8857/2023 , 16.05.2025). По п. 3 ст. 1484 и п. 162 смотрят опасность смешения на однородных товарах (",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1483",
+      "kind": "large_number",
+      "context": "асность смешения на однородных товарах ( п. 6 ст. 1483 ). Сверьте МКТУ в Поисковой платформе . Чужой лог",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "1229",
+      "kind": "large_number",
+      "context": "на использование знака в карточке: это логика ст. 1229 и договоров, а не \"молчание = можно всё\". Делайте:",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1515",
+      "kind": "large_number",
+      "context": "признанном нарушении возможна компенсация по ст. 1515 ; до иска часто нужна претензия по п. 5.1 ст. 125",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1252",
+      "kind": "large_number",
+      "context": "515 ; до иска часто нужна претензия по п. 5.1 ст. 1252 . Пошаговый workflow аудита карточки: экспорт вит",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}
