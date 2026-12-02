@@ -40,4 +40,4 @@ Live URL: `{LIREATE_PUBLIC_SITE_URL}/kak_nayti_tovarnyy_znak_po_nomeru_svidetels
 
 ## Notes
 
-Indexer (2026-12-02): interlinker 1×L06; ручные L99, L101. // pragma: allowlist secret
+Indexer (2026-12-02): interlinker 1×L06; ручные L99, L101.

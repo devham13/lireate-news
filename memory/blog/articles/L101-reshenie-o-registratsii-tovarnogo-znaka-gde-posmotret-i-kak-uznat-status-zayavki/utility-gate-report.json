@@ -1,0 +1,23 @@
+{
+  "policy_id": "utility_only_v1",
+  "overall": "PASS",
+  "reports": [
+    {
+      "gate": "article",
+      "article_dir": "memory/blog/articles/L101-reshenie-o-registratsii-tovarnogo-znaka-gde-posmotret-i-kak-uznat-status-zayavki",
+      "status": "PASS",
+      "metrics": {
+        "numbered_list_items": 18,
+        "h2_sections": 8,
+        "faq_h3": 6,
+        "tables": 1,
+        "blockquotes": 2,
+        "ul_lists": 1,
+        "action_markers": 13,
+        "water_hits": []
+      },
+      "errors": [],
+      "warnings": []
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "article": "memory/blog/articles/L101-reshenie-o-registratsii-tovarnogo-znaka-gde-posmotret-i-kak-uznat-status-zayavki/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 7,
+  "verified_facts_count": 1,
+  "unverified_facts_count": 6,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "L48 . Гайд для заявителя. Каналы сверены на 02.12.2026; это не индивидуальная юридическая консультация.",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "6 месяцев",
+      "kind": "metric_or_duration",
+      "context": "или об отказе - разные документы и разные сроки: 6 месяцев на доводы по уведомлению, 4 месяца на возражение",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "3 месяцев",
+      "kind": "metric_or_duration",
+      "context": "ет обычно в срок, указанный в письме (часто около 3 месяцев). Уведомление о результатах проверки (п. 3 ст. 14",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1497",
+      "kind": "large_number",
+      "context": "не заменяет личную корреспонденцию. Запрос ( ст. 1497 ), уведомление ( п. 3 ст. 1499 ) и решение о реги",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1499",
+      "kind": "large_number",
+      "context": "нцию. Запрос ( ст. 1497 ), уведомление ( п. 3 ст. 1499 ) и решение о регистрации или об отказе - разные",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1500",
+      "kind": "large_number",
+      "context": "едомлению, 4 месяца на возражение по отказу ( ст. 1500 ). Этапы экспертизы - в гайде L48 . Гайд для заяв",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1501",
+      "kind": "large_number",
+      "context": "ение или ходатайство о восстановлении срока ( ст. 1501 ). Оплатите пошлину и подайте комплект через onli",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

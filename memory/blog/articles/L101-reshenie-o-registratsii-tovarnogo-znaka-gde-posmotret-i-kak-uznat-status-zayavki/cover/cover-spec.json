@@ -1,0 +1,30 @@
+{
+  "headline_lines": [
+    "Решение по",
+    "заявке на ТЗ"
+  ],
+  "highlight": "Решение",
+  "sticky_text": "статус",
+  "sticky_underline": "статус",
+  "sticky_color": "yellow",
+  "badge_label": "ТЗ",
+  "label_chips": [
+    [
+      "1499",
+      "black"
+    ],
+    [
+      "1500",
+      "white"
+    ]
+  ],
+  "ui_card_title": "Заявка",
+  "ui_card_rows": [
+    "номер",
+    "почта",
+    "online",
+    "реестр"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": ""
+}

@@ -16,7 +16,7 @@
     "роспатент решение экспертизы",
     "если на госуслуги не пришло решение"
   ],
-  "char_count": 9298,
+  "char_count": 9375,
   "article_mode": "B",
   "site": "lireate",
   "lireate_category_id": 9,
@@ -39,16 +39,27 @@
   },
   "cover_family": "lireate_collage_v1",
   "cover_scene_hint": "кабинет online.rospatent, уведомление ЕПГУ, реестр заявок",
-  "cover_headline": "РЕШЕНИЕ КАБИНЕТ РЕЕСТР УВЕДОМЛЕНИЕ",
-  "cover_highlight": "решение",
-  "cover_sticky": "не только почта",
-  "cover_sticky_underline": "почта",
-  "cover_ui_title": "Статус заявки ТЗ",
+  "cover_headline": "Решение по заявке на ТЗ",
+  "cover_highlight": "Решение",
+  "cover_sticky": "статус",
+  "cover_sticky_underline": "статус",
+  "cover_ui_title": "Заявка",
   "cover_ui_rows": [
-    "online.rospatent",
-    "Госуслуги",
-    "registers-web",
-    "6 и 4 месяца"
+    "номер",
+    "почта",
+    "online",
+    "реестр"
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_label_chips": [
+    [
+      "1499",
+      "black"
+    ],
+    [
+      "1500",
+      "white"
+    ]
   ],
   "cover_style": "collage-v1",
   "cover_renderer": "html_chromium",

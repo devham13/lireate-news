@@ -20,7 +20,7 @@
     "товарный знак проверка по номеру",
     "реестр товарных знаков по номеру"
   ],
-  "char_count": 9145,
+  "char_count": 9406,
   "article_mode": "B",
   "site": "lireate",
   "lireate_category_id": 9,
@@ -50,9 +50,18 @@
   "cover_sticky": "ФИПС",
   "cover_sticky_underline": "registers",
   "cover_label_chips": [
-    ["МКТУ", "black"],
-    ["1491", "white"],
-    ["статус", "pink"]
+    [
+      "МКТУ",
+      "black"
+    ],
+    [
+      "1491",
+      "white"
+    ],
+    [
+      "статус",
+      "pink"
+    ]
   ],
   "cover_ui_title": "Карточка ТЗ",
   "cover_ui_rows": [

@@ -1,0 +1,33 @@
+{
+  "headline_lines": [
+    "Сайт с патентами:",
+    "PDF в базе"
+  ],
+  "highlight": "PDF",
+  "sticky_text": "сайт с патентами",
+  "sticky_underline": "патент",
+  "sticky_color": "yellow",
+  "badge_label": "ПАТЕНТ",
+  "label_chips": [
+    [
+      "ФИПС",
+      "black"
+    ],
+    [
+      "1350",
+      "white"
+    ],
+    [
+      "формула",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "Поиск патента",
+  "ui_card_rows": [
+    "номер",
+    "карточка",
+    "статус"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": "ФИПС · registers-web · номер"
+}

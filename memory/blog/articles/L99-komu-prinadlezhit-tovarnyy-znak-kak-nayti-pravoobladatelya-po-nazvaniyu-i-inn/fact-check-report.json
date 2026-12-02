@@ -1,0 +1,59 @@
+{
+  "article": "memory/blog/articles/L99-komu-prinadlezhit-tovarnyy-znak-kak-nayti-pravoobladatelya-po-nazvaniyu-i-inn/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 7,
+  "verified_facts_count": 2,
+  "unverified_facts_count": 5,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "предпринимателя и закупки. Нормы сверены на 02.12.2026; это не индивидуальная консультация. Товарный зна",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "1481",
+      "kind": "large_number",
+      "context": "Правообладатель - лицо в реестре, которое по ст. 1481 ГК РФ решает, кому можно пользоваться знаком. Собе",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1232",
+      "kind": "large_number",
+      "context": "без лицензии не становится правообладателем ( ст. 1232, 1494 ГК РФ ). Делайте: сверить ИНН контрагента и",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1494",
+      "kind": "large_number",
+      "context": "цензии не становится правообладателем ( ст. 1232, 1494 ГК РФ ). Делайте: сверить ИНН контрагента и ИНН из",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1490",
+      "kind": "large_number",
+      "context": "запись: без регистрации лицензии права нет ( ст. 1490 ГК РФ ). При покупке бренда смена владельца должна",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1483",
+      "kind": "large_number",
+      "context": "веренному → выбор: лицензия, согласие по п. 6 ст. 1483, доработка обозначения или смена бренда ( что дел",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "1484",
+      "kind": "large_number",
+      "context": "идетельстве и может предъявлять требования по ст. 1484 ГК РФ. В карточках заявок смотрите заявителя, в ре",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

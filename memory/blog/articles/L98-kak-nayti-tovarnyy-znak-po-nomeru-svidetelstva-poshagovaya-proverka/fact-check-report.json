@@ -1,0 +1,38 @@
+{
+  "article": "memory/blog/articles/L98-kak-nayti-tovarnyy-znak-po-nomeru-svidetelstva-poshagovaya-proverka/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 4,
+  "verified_facts_count": 3,
+  "unverified_facts_count": 1,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "у и не перепутать заявку со свидетельством. 02.12.2026; материал не заменяет юридическую консультацию. T",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "10 лет",
+      "kind": "metric_or_duration",
+      "context": "оваров и услуг), статус и срок по ст. 1491 ГК РФ (10 лет с продлением). Общий маршрут по сайтам - в гайде",
+      "verified": true,
+      "reason": "Numerical value '10' matched in fact-bank context"
+    },
+    {
+      "fact": "1491",
+      "kind": "large_number",
+      "context": "ТУ (классы товаров и услуг), статус и срок по ст. 1491 ГК РФ (10 лет с продлением). Общий маршрут по сайт",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1483",
+      "kind": "large_number",
+      "context": "ение использовать знак - нужна оценка по п. 6 ст. 1483 ГК РФ , которую реестр не выносит автоматически. П",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    }
+  ]
+}
