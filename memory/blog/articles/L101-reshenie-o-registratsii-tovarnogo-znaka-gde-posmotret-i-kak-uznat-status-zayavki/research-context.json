@@ -1,0 +1,80 @@
+{
+  "agent": "excalibur-blog",
+  "step": "research_start",
+  "date_context": {
+    "timezone": "Europe/Moscow",
+    "today_iso": "2026-12-02",
+    "today_ru": "02.12.2026",
+    "year": 2026,
+    "month": 12,
+    "month_name_ru": "декабрь",
+    "weekday_ru": "среда",
+    "freshness_window": {
+      "prefer_sources_after": "2026-09-03",
+      "note": "Предпочитай источники не старше ~90 дней; версии продуктов — актуальные на today_iso."
+    },
+    "research_disclaimer": "Все даты, версии и статистика в статье должны быть проверены на 2026-12-02 (2026 год)."
+  },
+  "topic": {
+    "topic_id": "L101",
+    "priority": "P1",
+    "slug": "reshenie-o-registratsii-tovarnogo-znaka-gde-posmotret-i-kak-uznat-status-zayavki",
+    "h1": "Решение о регистрации товарного знака: где посмотреть и как узнать статус заявки",
+    "primary_query": "решение о регистрации товарного знака где посмотреть",
+    "secondary_queries": [
+      "найти по номеру заявки",
+      "роспатент решение экспертизы",
+      "если на госуслуги не пришло решение"
+    ],
+    "search_intent": "how_to",
+    "article_mode": "B"
+  },
+  "utility_gate": {
+    "gate": "topic",
+    "topic_id": "L101",
+    "status": "PASS",
+    "search_intent": "how_to",
+    "article_mode": "B",
+    "errors": [],
+    "warnings": []
+  },
+  "search_queries": [
+    {
+      "id": "primary_fresh",
+      "query": "решение о регистрации товарного знака где посмотреть 2026",
+      "purpose": "актуальный SERP по главному запросу"
+    },
+    {
+      "id": "primary_recent",
+      "query": "решение о регистрации товарного знака где посмотреть декабрь 2026",
+      "purpose": "свежее за текущий месяц"
+    },
+    {
+      "id": "news_angle",
+      "query": "решение о регистрации товарного знака где посмотреть новости 2026",
+      "purpose": "новости и обновления"
+    },
+    {
+      "id": "secondary_1",
+      "query": "найти по номеру заявки 2026",
+      "purpose": "вторичный запрос: найти по номеру заявки"
+    },
+    {
+      "id": "secondary_2",
+      "query": "роспатент решение экспертизы 2026",
+      "purpose": "вторичный запрос: роспатент решение экспертизы"
+    },
+    {
+      "id": "secondary_3",
+      "query": "если на госуслуги не пришло решение 2026",
+      "purpose": "вторичный запрос: если на госуслуги не пришло решение"
+    },
+    {
+      "id": "h1_fresh",
+      "query": "Решение о регистрации товарного знака: где посмотреть и как узнать статус заявки 2026",
+      "purpose": "SERP по H1"
+    }
+  ],
+  "output_dir": "memory/blog/articles/L101-reshenie-o-registratsii-tovarnogo-znaka-gde-posmotret-i-kak-uznat-status-zayavki",
+  "next_step": "Прочитай research-serp.json, дополни web research, напиши research-notes.md"
+}

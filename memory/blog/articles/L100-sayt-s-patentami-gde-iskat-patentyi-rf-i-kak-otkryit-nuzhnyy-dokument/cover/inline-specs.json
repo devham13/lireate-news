@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "style": "collage-v1",
+  "illustrations": [
+    {
+      "slot": "inline_1",
+      "template": "bad_good",
+      "headline": "Сайт с патентами, не ТЗ",
+      "chips": [
+        {"icon": "globe", "text": "ФИПС"},
+        {"icon": "warning", "text": "не ПСН"},
+        {"icon": "doc", "text": "1350"}
+      ],
+      "sticky": {"text": "сайт с патентами", "color": "pink"},
+      "bad": {
+        "header": "BAD",
+        "lines": [
+          "Искать бренд в реестре ТЗ",
+          "Путать миграционный патент",
+          "Ждать PDF без номера"
+        ]
+      },
+      "good": {
+        "header": "GOOD",
+        "lines": [
+          "fips.ru/registers-web",
+          "searchplatform patents",
+          "Номер патента или заявки"
+        ]
+      },
+      "side_checklist": ["ФИПС", "патент", "РФ"],
+      "conclusion": {
+        "box_lines": ["реестр", "не знак"],
+        "highlight_word": "реестр",
+        "chip": "L100"
+      },
+      "alt": "Сравнение ошибки поиска бренда в ТЗ и правильного входа в патентную базу Роспатента",
+      "figcaption": "Официальный сайт с патентами РФ - открытые реестры ФИПС и Поисковая платформа по патентам, не реестр товарных знаков."
+    },
+    {
+      "slot": "inline_2",
+      "template": "process",
+      "headline": "Поиск патента по номеру",
+      "chips": [
+        {"icon": "doc", "text": "№ патента"},
+        {"icon": "globe", "text": "registers-web"},
+        {"icon": "layers", "text": "карточка"}
+      ],
+      "sticky": {"text": "номер без пробелов", "color": "yellow"},
+      "steps": [
+        {"title": "Тип", "subtitle": "изобретение / ПМ / образец", "chip": "1350", "variant": "icon"},
+        {"title": "Номер", "subtitle": "патент или заявка", "chip": "без мат.", "variant": "lines"},
+        {"title": "Реестр", "subtitle": "fips.ru", "chip": "открыть", "variant": "toggles"},
+        {"title": "PDF", "subtitle": "описание + формула", "chip": "скачать", "variant": "checklist"}
+      ],
+      "conclusion": {
+        "box_lines": ["формула", "статус"],
+        "highlight_word": "формула",
+        "chip": "L100"
+      },
+      "alt": "Пошаговый поиск патента в базе Роспатента: тип объекта, номер, реестр ФИПС и открытие PDF",
+      "figcaption": "Номер → реестр → карточка → описание, формула и чертежи; при тематическом запросе - Поисковая платформа patents."
+    },
+    {
+      "slot": "inline_3",
+      "template": "checklist",
+      "headline": "Что смотреть в карточке",
+      "chips": [
+        {"icon": "calendar", "text": "срок"},
+        {"icon": "shield", "text": "владелец"},
+        {"icon": "doc", "text": "формула"}
+      ],
+      "sticky": {"text": "действует ли патент", "color": "pink"},
+      "checklist_title": "Минимум полей",
+      "checklist_rows": [
+        {"text": "Дата приоритета и публикации", "icon": "calendar"},
+        {"text": "Патентообладатель и адрес", "icon": "shield"},
+        {"text": "Независимые пункты формулы", "icon": "doc"},
+        {"text": "Статус: действует / прекращён", "icon": "warning"},
+        {"text": "МПК - для соседнего поиска", "icon": "layers"}
+      ],
+      "conclusion": {
+        "box_lines": ["конкурент", "L43"],
+        "highlight_word": "конкурент",
+        "chip": "чек-лист"
+      },
+      "alt": "Чек-лист чтения патента: срок действия, владелец, формула и статус в реестре ФИПС",
+      "figcaption": "Перед выводами о нарушении или оспаривании сверьте срок, формулу и действие патента в официальной карточке."
+    }
+  ]
+}
