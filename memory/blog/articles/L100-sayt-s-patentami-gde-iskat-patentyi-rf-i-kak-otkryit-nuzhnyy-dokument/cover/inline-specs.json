@@ -51,7 +51,7 @@
         {"title": "Тип", "subtitle": "изобретение / ПМ / образец", "chip": "1350", "variant": "icon"},
         {"title": "Номер", "subtitle": "патент или заявка", "chip": "без мат.", "variant": "lines"},
         {"title": "Реестр", "subtitle": "fips.ru", "chip": "открыть", "variant": "toggles"},
-        {"title": "PDF", "subtitle": "описание + формула", "chip": "скачать", "variant": "checklist"}
+        {"title": "PDF", "subtitle": "описание + формула", "chip": "скачать", "variant": "lines"}
       ],
       "conclusion": {
         "box_lines": ["формула", "статус"],

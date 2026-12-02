@@ -1,0 +1,32 @@
+{
+  "headline_lines": [
+    "Решение по заявке ТЗ"
+  ],
+  "highlight": "Решение",
+  "sticky_text": "не только почта",
+  "sticky_underline": "почта",
+  "sticky_color": "yellow",
+  "badge_label": "ТЗ",
+  "label_chips": [
+    [
+      "ЕПГУ",
+      "black"
+    ],
+    [
+      "4 мес.",
+      "white"
+    ],
+    [
+      "ФИПС",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "Статус заявки ТЗ",
+  "ui_card_rows": [
+    "кабинет",
+    "реестр",
+    "статус"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": ""
+}

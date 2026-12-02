@@ -41,16 +41,30 @@
   },
   "cover_family": "lireate_collage_v1",
   "cover_scene_hint": "правообладатель, реестр, ИНН компании",
-  "cover_headline": "ТОВАРНЫЙ ЗНАК КОМУ ПРИНАДЛЕЖИТ ПРАВООБЛАДАТЕЛЬ РЕЕСТР",
-  "cover_highlight": "ПРАВООБЛАДАТЕЛЬ",
-  "cover_sticky": "ИНН → ЕГРЮЛ → имя",
+  "cover_headline": "Кому принадлежит ТЗ: реестр",
+  "cover_stage_background": "#ffffff",
+  "cover_highlight": "принадлежит",
+  "cover_sticky": "ИНН через ЕГРЮЛ",
   "cover_sticky_underline": "ЕГРЮЛ",
-  "cover_ui_title": "Кто владелец знака",
+  "cover_label_chips": [
+    [
+      "ИНН",
+      "black"
+    ],
+    [
+      "732",
+      "white"
+    ],
+    [
+      "ФИПС",
+      "pink"
+    ]
+  ],
+  "cover_ui_title": "Владелец ТЗ",
   "cover_ui_rows": [
-    "Поисковая платформа",
-    "ЕГРЮЛ по ИНН",
-    "карточка 732",
-    "занятый бренд"
+    "владелец",
+    "МКТУ",
+    "статус"
   ],
   "cover_style": "collage-v1",
   "cover_renderer": "html_chromium",

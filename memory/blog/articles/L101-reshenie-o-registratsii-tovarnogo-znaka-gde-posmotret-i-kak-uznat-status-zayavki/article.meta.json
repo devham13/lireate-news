@@ -39,16 +39,30 @@
   },
   "cover_family": "lireate_collage_v1",
   "cover_scene_hint": "кабинет online.rospatent, уведомление ЕПГУ, реестр заявок",
-  "cover_headline": "РЕШЕНИЕ КАБИНЕТ РЕЕСТР УВЕДОМЛЕНИЕ",
-  "cover_highlight": "решение",
+  "cover_headline": "Решение по заявке ТЗ",
+  "cover_stage_background": "#ffffff",
+  "cover_highlight": "Решение",
   "cover_sticky": "не только почта",
   "cover_sticky_underline": "почта",
   "cover_ui_title": "Статус заявки ТЗ",
+  "cover_label_chips": [
+    [
+      "ЕПГУ",
+      "black"
+    ],
+    [
+      "4 мес.",
+      "white"
+    ],
+    [
+      "ФИПС",
+      "pink"
+    ]
+  ],
   "cover_ui_rows": [
-    "online.rospatent",
-    "Госуслуги",
-    "registers-web",
-    "6 и 4 месяца"
+    "кабинет",
+    "реестр",
+    "статус"
   ],
   "cover_style": "collage-v1",
   "cover_renderer": "html_chromium",
