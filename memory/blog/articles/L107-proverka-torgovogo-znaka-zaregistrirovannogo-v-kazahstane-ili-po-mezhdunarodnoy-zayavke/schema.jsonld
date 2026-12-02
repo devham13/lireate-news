@@ -1,0 +1,128 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#lireate-organization",
+      "name": "Лирейт"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "#article-l107",
+      "headline": "Проверка торгового знака, зарегистрированного в Казахстане или по международной заявке",
+      "description": "Как проверить торговый знак, зарегистрированный в Казахстане или по международной регистрации, и где смотреть срок действия и продление охраны знака.",
+      "dateModified": "2026-12-02",
+      "inLanguage": "ru",
+      "url": "/proverka_torgovogo_znaka_zaregistrirovannogo_v_kazahstane_ili_po_mezhdunarodnoy_zayavke",
+      "image": "/template/images/blog/l107_proverka_torgovogo_znaka_zaregistrirovannogo_v_kazahstane_ili_po_mezhdunarodnoy_zayavke_cover.png",
+      "author": {
+        "@id": "#lireate-organization"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "#howto-l107",
+      "name": "Проверка торгового знака, зарегистрированного в Казахстане или по международной заявке",
+      "description": "Как проверить торговый знак, зарегистрированный в Казахстане или по международной регистрации, и где смотреть срок действия и продление охраны знака.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": "Шаг 1",
+          "text": "Запросите у контрагента номер казахстанской регистрации или международный номер IR."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Шаг 2",
+          "text": "Откройте карточку в gosreestr.kazpatent.kz или Madrid Monitor."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Шаг 3",
+          "text": "Сверьте правообладателя с договором и ИНН/BIN при необходимости."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Шаг 4",
+          "text": "Проверьте классы МКТУ на ваш товар и услуги."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Шаг 5",
+          "text": "Зафиксируйте дату окончания охраны и статус продления."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Шаг 6",
+          "text": "Для Madrid убедитесь, что KZ в статусе активной охраны, а не отказа."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Шаг 7",
+          "text": "Сохраните PDF карточки и дату проверки в папку сделки."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "#faq-l107",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Действует ли российский товарный знак в Казахстане?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет автоматически. Нужна регистрация в Казахстане или международная регистрация с охраной по KZ. Проверяйте отдельно в kazpatent и при IR - в Madrid Monitor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Где проверить торговый знак Казахстана по номеру?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "В государственном реестре по номеру свидетельства или через расширенный поиск по слову и классу."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как по международной заявке понять, есть ли охрана в KZ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Найдите IR в Madrid Monitor и откройте статус Kazakhstan в списке designated countries."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как узнать срок действия и когда продлевать?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Дата окончания и история продлений - в карточке национальной регистрации или в данных международной регистрации WIPO. Заложите напоминание заранее."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли доверять письму дистрибьютора без реестра?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Только выписка из официального реестра на дату сделки. Письмо - вспомогательный документ."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чем Madrid Monitor отличается от Global Brand Database?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Madrid Monitor точен для международных регистраций по номеру IR. Global Brand Database удобен для визуального и текстового поиска по разным странам, но для срока и статуса KZ лучше сверить оба с первоисточником."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Нужно ли читать статью про подачу по Мадриду, если я только проверяю чужой знак?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Для проверки достаточно реестров. Статья про подачу из России нужна, когда оформляете свою международную заявку, а не при due diligence партнёра."
+          }
+        }
+      ]
+    }
+  ]
+}
