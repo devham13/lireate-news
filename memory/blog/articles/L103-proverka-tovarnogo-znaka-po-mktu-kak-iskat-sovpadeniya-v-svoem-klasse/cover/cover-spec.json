@@ -1,0 +1,33 @@
+{
+  "headline_lines": [
+    "Проверка товарного",
+    "знака по МКТУ"
+  ],
+  "highlight": "МКТУ",
+  "sticky_text": "класс ≠ перечень",
+  "sticky_underline": "перечень",
+  "sticky_color": "yellow",
+  "badge_label": "ТЗ",
+  "label_chips": [
+    [
+      "1483",
+      "black"
+    ],
+    [
+      "МКТУ",
+      "white"
+    ],
+    [
+      "45 классов",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "Поиск в классе",
+  "ui_card_rows": [
+    "searchplatform.rospatent",
+    "фильтр класса МКТУ",
+    "п. 6 ст. 1483"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": ""
+}
