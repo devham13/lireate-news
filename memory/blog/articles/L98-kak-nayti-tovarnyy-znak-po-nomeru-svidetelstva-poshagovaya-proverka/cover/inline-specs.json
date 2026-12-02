@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "style": "collage-v1",
+  "illustrations": [
+    {
+      "slot": "inline_1",
+      "template": "bad_good",
+      "headline": "Номер на бумаге: свидетельство, заявка или опечатка",
+      "chips": [
+        {"icon": "doc", "text": "свидетельство"},
+        {"icon": "tag", "text": "заявка"},
+        {"icon": "warning", "text": "маски"}
+      ],
+      "sticky": {"text": "без маски * в реестре", "color": "pink"},
+      "bad": {
+        "header": "BAD — путаница",
+        "lines": [
+          "Вводят номер заявки в реестр ТЗ",
+          "Обрезают ведущие нули",
+          "Ищут через Google вместо ФИПС"
+        ]
+      },
+      "good": {
+        "header": "GOOD — точный номер",
+        "lines": [
+          "Цифры с бланка свидетельства",
+          "Реестр ТЗ на registers-web",
+          "Сверка с Поисковой платформой"
+        ]
+      },
+      "side_checklist": ["бланк", "договор", "претензия"],
+      "conclusion": {
+        "box_lines": ["один", "номер"],
+        "highlight_word": "номер",
+        "chip": "один документ - один реестр"
+      },
+      "alt": "Сравнение ошибочного и правильного ввода номера свидетельства в реестр ФИПС",
+      "figcaption": "Свидетельство и заявка живут в разных контурах реестра."
+    },
+    {
+      "slot": "inline_2",
+      "template": "process",
+      "headline": "Маршрут: цифры → registers-web → карточка",
+      "chips": [
+        {"icon": "layers", "text": "ФИПС"},
+        {"icon": "clock", "text": "2 мин"},
+        {"icon": "tag", "text": "МКТУ"}
+      ],
+      "sticky": {"text": "точное совпадение", "color": "pink"},
+      "steps": [
+        {"title": "Номер", "subtitle": "с бланка целиком", "chip": "без пробелов", "variant": "icon"},
+        {"title": "Реестр ТЗ", "subtitle": "fips.ru/registers-web", "chip": "открыто", "variant": "toggles"},
+        {"title": "Карточка", "subtitle": "владелец, классы", "chip": "статус", "variant": "lines"}
+      ],
+      "conclusion": {
+        "box_lines": ["сохраните", "скрин"],
+        "highlight_word": "скрин",
+        "marker_underline": true,
+        "chip": "дата проверки в папке"
+      },
+      "alt": "Пошаговая схема поиска товарного знака по номеру в открытом реестре",
+      "figcaption": "Поисковая платформа помогает найти номер; карточку по цифрам открывают на ФИПС."
+    },
+    {
+      "slot": "inline_3",
+      "template": "checklist",
+      "headline": "Что прочитать в карточке после поиска",
+      "chips": [
+        {"icon": "doc", "text": "владелец"},
+        {"icon": "layers", "text": "МКТУ"}
+      ],
+      "sticky": {"text": "срок 10 лет", "color": "yellow"},
+      "checklist_title": "Поля карточки",
+      "checklist_rows": [
+        {"text": "Обозначение совпадает с письмом?", "icon": "tag"},
+        {"text": "Правообладатель и адрес?", "icon": "doc"},
+        {"text": "Классы и перечень товаров?", "icon": "layers"},
+        {"text": "Статус: действует или прекращён?", "icon": "shield"},
+        {"text": "Дата окончания охраны?", "icon": "clock"}
+      ],
+      "conclusion": {
+        "box_lines": ["сходство", "1491"],
+        "highlight_word": "сходство",
+        "marker_underline": true,
+        "chip": "реестр не заменяет экспертизу"
+      },
+      "alt": "Чеклист полей открытой карточки товарного знака по номеру регистрации",
+      "figcaption": "Реестр даёт факты; оценка смешения - отдельный этап."
+    }
+  ]
+}
