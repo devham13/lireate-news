@@ -50,30 +50,29 @@
   "cover_family": "lireate_collage_v1",
   "cover_style": "collage-v1",
   "cover_scene_hint": "карточка Wildberries, претензия, документы поставщика",
-  "cover_headline": "Претензия правообладателя WB",
-  "cover_highlight": "10 дней",
-  "cover_sticky": "цифровой арбитраж",
-  "cover_sticky_underline": "WB",
+  "cover_headline": "Претензия на WB: ответ",
+  "cover_highlight": "WB",
+  "cover_sticky": "ст. 1253.1",
+  "cover_sticky_underline": "1253",
   "cover_label_chips": [
     [
-      "ЛК",
+      "1252",
       "black"
     ],
     [
-      "поставщик",
+      "УПД",
       "white"
     ],
     [
-      "карточка",
+      "1484",
       "pink"
     ]
   ],
-  "cover_ui_title": "Ответ продавца",
+  "cover_ui_title": "ЛК WB",
   "cover_ui_rows": [
-    "объект жалобы",
-    "фиксация SKU",
-    "документы",
-    "арбитраж"
+    "объект",
+    "карточка",
+    "ответ"
   ],
   "cover_renderer": "html_chromium",
   "cover_stage_background": "#ffffff"
