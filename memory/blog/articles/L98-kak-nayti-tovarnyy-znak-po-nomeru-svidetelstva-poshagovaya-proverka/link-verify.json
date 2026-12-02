@@ -1,0 +1,107 @@
+{
+  "source": "memory/blog/articles/L98-kak-nayti-tovarnyy-znak-po-nomeru-svidetelstva-poshagovaya-proverka/article.html",
+  "total_links": 10,
+  "failed_count": 0,
+  "privacy_policy_violations": [],
+  "verdict": "pass",
+  "links": [
+    {
+      "url": "/kak-opredelit-klass-mktu",
+      "status": 404,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/kak-opredelit-klass-mktu"
+    },
+    {
+      "url": "/rospatent-fips-proverit-tovarnyy-znak-onlayn-besplatno",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/rospatent-fips-proverit-tovarnyy-znak-onlayn-besplatno"
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/proverka_tovarnogo_znaka_pered_registraciey_chek_list_po_reestram_rospatenta",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/proverka_tovarnogo_znaka_pered_registraciey_chek_list_po_reestram_rospatenta"
+    },
+    {
+      "url": "/reshenie_o_registratsii_tovarnogo_znaka_gde_posmotret_i_kak_uznat_status_zayavki",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/reshenie_o_registratsii_tovarnogo_znaka_gde_posmotret_i_kak_uznat_status_zayavki"
+    },
+    {
+      "url": "/komu_prinadlezhit_tovarnyy_znak_kak_nayti_pravoobladatelya_po_nazvaniyu_i_inn",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/komu_prinadlezhit_tovarnyy_znak_kak_nayti_pravoobladatelya_po_nazvaniyu_i_inn"
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/2e83c7a3d54808ca80d8f0b2a034caa0f7122b57/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/prodlenie_tovarnogo_znaka_gosposhlina",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/prodlenie_tovarnogo_znaka_gosposhlina"
+    },
+    {
+      "url": "/uslugi",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/uslugi"
+    },
+    {
+      "url": "/contacts",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/contacts"
+    }
+  ]
+}
