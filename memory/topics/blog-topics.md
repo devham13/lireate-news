@@ -2305,6 +2305,72 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ---
 
+## L102 — Реестр программ для ЭВМ Роспатента: как найти запись и проверить свидетельство
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 19
+- **lireate_category_name:** Программа ЭВМ
+- **slug:** reestr-programm-dlya-evm-rospatenta-kak-nayti-zapis-i-proverit-svidetelstvo
+- **h1:** Реестр программ для ЭВМ Роспатента: как найти запись и проверить свидетельство
+- **primary_query:** реестр программ для эвм роспатента
+- **secondary_queries:** официальный бюллетень роспатента; реестр патентных поверенных рф; справочник роспатент; роспатент открытые данные
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** Яндекс Директ N06 01-02.12.2026: реестры Роспатента кроме ТЗ, фокус на программы для ЭВМ
+- **target_service:** registraciya_programm_evm
+- **cluster_id:** A58
+- **h2_outline:** Реестры кроме ТЗ; Поиск в реестре ЭВМ; Чтение записи; Бюллетень; Патентные поверенные; Открытые данные; Лимиты реестра
+- **internal_links:** L20, L32, L23
+- **cover_scene_hint:** registers-web, номер свидетельства, searchplatform
+
+---
+
+## L103 — Проверка товарного знака по МКТУ: как искать совпадения в своем классе
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** proverka-tovarnogo-znaka-po-mktu-kak-iskat-sovpadeniya-v-svoem-klasse
+- **h1:** Проверка товарного знака по МКТУ: как искать совпадения в своем классе
+- **primary_query:** проверка товарного знака мкту
+- **secondary_queries:** где посмотреть зарегистрированный товарный знак по мкту; как совместить классы услуг у товарного знака; класс мкту
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** Яндекс Директ N11: проверка совпадений в классе МКТУ без дубля L06
+- **target_service:** uslugi
+- **cluster_id:** A9
+- **h2_outline:** Зачем класс; Определить класс; Поиск в классе; Однородность; Несколько классов; Чужой класс; Занятый класс
+- **internal_links:** L06, L44, L01, L19
+- **cover_scene_hint:** МКТУ, searchplatform, однородность
+
+---
+
+## L104 — Как посмотреть, можно ли назвать магазин своим названием: проверка до вывески
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 14
+- **lireate_category_name:** Фирменное наименование
+- **slug:** kak-posmotret-mozhno-li-nazvat-magazin-svoim-nazvaniem-proverka-do-vyiveski
+- **h1:** Как посмотреть, можно ли назвать магазин своим названием: проверка до вывески
+- **primary_query:** как посмотреть можно ли назвать магазин своим названием
+- **secondary_queries:** проверить перед регистрацией ооо свободно ли название; проверить торговое название на уникальность; проверка названия компании на аутентичность
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** Яндекс Директ N07: ЕГРЮЛ, ТЗ и вывеска до запуска магазина
+- **target_service:** uslugi
+- **cluster_id:** A59
+- **h2_outline:** Фирменное vs торговое vs ТЗ; ЕГРЮЛ; Реестр ТЗ; Домен и карты; Риск спора; Название занято; Чек-лист вывески
+- **internal_links:** L38, L45, L40
+- **cover_scene_hint:** вывеска, ЕГРЮЛ, реестр ТЗ
+
+---
+
 ## L105 — Патентный поиск: как провести самому и когда нужно патентное исследование
 
 - **status:** written

@@ -1,0 +1,76 @@
+{
+  "topic_id": "L102",
+  "slug": "reestr-programm-dlya-evm-rospatenta-kak-nayti-zapis-i-proverit-svidetelstvo",
+  "h1": "Реестр программ для ЭВМ Роспатента: как найти запись и проверить свидетельство",
+  "title": "Реестр программ для ЭВМ Роспатента: как найти запись",
+  "description": "Как искать в реестре программ для ЭВМ и других базах Роспатента: официальный бюллетень, реестр патентных поверенных, справочник и открытые данные.",
+  "keywords": [
+    "реестр программ для эвм роспатента",
+    "найти свидетельство на программу эвм",
+    "проверить регистрацию программы роспатент",
+    "реестр программ эвм по номеру",
+    "searchplatform программы для эвм",
+    "fips registers web программа",
+    "официальный реестр программ роспатента"
+  ],
+  "primary_query": "реестр программ для эвм роспатента",
+  "secondary_queries": [
+    "найти свидетельство на программу эвм",
+    "проверить регистрацию программы роспатент",
+    "реестр программ эвм по номеру",
+    "searchplatform программы для эвм",
+    "fips registers web программа",
+    "официальный реестр программ роспатента"
+  ],
+  "char_count": 9435,
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 19,
+  "lireate_category_name": "Программа ЭВМ",
+  "canonical_path": "/reestr_programm_dlya_evm_rospatenta_kak_nayti_zapis_i_proverit_svidetelstvo",
+  "lireate_seo_url": "reestr_programm_dlya_evm_rospatenta_kak_nayti_zapis_i_proverit_svidetelstvo",
+  "news_list_url": "/news?num=2&category=19",
+  "anchor_variants": [
+    "реестр программ для ЭВМ Роспатента: поиск по номеру на new.fips.ru/registers-web",
+    "Поисковая платформа и реестр патентных поверенных при проверке свидетельства на ПО",
+    "бюллетень ФИПС и opendata: как подтвердить запись о программе для ЭВМ"
+  ],
+  "meta_ab": {
+    "title_seo": "Реестр программ для ЭВМ Роспатента: как найти запись и проверить свидетельство",
+    "title_ctr": "Реестр программ для ЭВМ: найти запись по номеру 💻 registers-web + Поисковая платформа",
+    "title_aeo": "Как найти запись в реестре программ для ЭВМ Роспатента и проверить свидетельство?",
+    "description_seo": "Как искать в реестре программ для ЭВМ и других базах Роспатента: официальный бюллетень, реестр патентных поверенных, справочник и открытые данные.",
+    "description_ctr": "Пошагово: new.fips.ru/registers-web, searchplatform, бюллетень и opendata. Сверка правообладателя до сделки с IT-активом.",
+    "description_aeo": "Чтобы проверить свидетельство на программу, ищите номер в открытых реестрах ФИПС, название на Поисковой платформе, дату - в бюллетене."
+  },
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "экран registers-web, номер свидетельства, реферат ПО",
+  "cover_headline": "Реестр программ для ЭВМ",
+  "cover_highlight": "программ",
+  "cover_sticky": "реестр ≠ ТЗ",
+  "cover_sticky_underline": "ТЗ",
+  "cover_ui_title": "Поиск в реестре",
+  "cover_ui_rows": [
+    "номер",
+    "ФИПС",
+    "бюллетень"
+  ],
+  "cover_label_chips": [
+    [
+      "1262",
+      "black"
+    ],
+    [
+      "ФИПС",
+      "white"
+    ],
+    [
+      "№ ЭВМ",
+      "pink"
+    ]
+  ],
+  "cover_renderer": "html_chromium",
+  "cover_stage_background": "#ffffff",
+  "seo_title": "Реестр программ для ЭВМ Роспатента: как найти запись"
+}

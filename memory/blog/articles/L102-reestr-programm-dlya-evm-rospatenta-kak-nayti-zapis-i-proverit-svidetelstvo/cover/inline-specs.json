@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "style": "collage-v1",
+  "illustrations": [
+    {
+      "slot": "inline_1",
+      "template": "bad_good",
+      "headline": "ФИПС vs «одна база»",
+      "chips": [
+        {"icon": "doc", "text": "1262"},
+        {"icon": "globe", "text": "ФИПС"},
+        {"icon": "layers", "text": "searchplatform"}
+      ],
+      "sticky": {"text": "реестр ≠ ТЗ", "color": "pink"},
+      "bad": {
+        "header": "BAD — due diligence",
+        "lines": [
+          "Искать ПО только в реестре знаков",
+          "Путать registers-web и trademarks",
+          "Сохранить только скрин без URL"
+        ]
+      },
+      "good": {
+        "header": "GOOD — контуры",
+        "lines": [
+          "Номер → registers-web",
+          "Название → searchplatform",
+          "Дата → бюллетень и opendata"
+        ]
+      },
+      "side_checklist": ["номер", "ФИПС", "бюллетень"],
+      "conclusion": {
+        "box_lines": ["1262", "ФИПС"],
+        "highlight_word": "1262",
+        "chip": "ст. 1262 добровольная"
+      },
+      "alt": "Разделение ФИПС, Поисковой платформы и портала Роспатента при проверке реестра программ для ЭВМ",
+      "figcaption": "Для сверки свидетельства используйте открытые реестры ФИПС и searchplatform, а не только витрину товарных знаков."
+    },
+    {
+      "slot": "inline_2",
+      "template": "process",
+      "headline": "Номер → карточка → PDF",
+      "chips": [
+        {"icon": "doc", "text": "registers-web"},
+        {"icon": "warning", "text": "без маски"},
+        {"icon": "layers", "text": "ЭВМ"}
+      ],
+      "sticky": {"text": "точный номер", "color": "yellow"},
+      "steps": [
+        {"title": "Блок ПО", "subtitle": "зарег. программы для ЭВМ"},
+        {"title": "Номер целиком", "subtitle": "без * и ?"},
+        {"title": "Сверка года", "subtitle": "с датой на бланке"},
+        {"title": "PDF карточки", "subtitle": "в папку сделки"}
+      ],
+      "conclusion": {
+        "box_lines": ["registers-web", "номер"],
+        "highlight_word": "номер",
+        "chip": "new.fips.ru/registers-web"
+      },
+      "alt": "Пошаговый поиск в реестре программ для ЭВМ на registers-web по регистрационному номеру",
+      "figcaption": "В открытом реестре ЭВМ работает поиск по полному номеру: символы подстановки из справок по знакам здесь не применяются."
+    },
+    {
+      "slot": "inline_3",
+      "template": "checklist",
+      "headline": "Название и правообладатель",
+      "chips": [
+        {"icon": "globe", "text": "searchplatform"},
+        {"icon": "doc", "text": "ЕГРЮЛ"},
+        {"icon": "clock", "text": "62"}
+      ],
+      "sticky": {"text": "2–4 варианта имени", "color": "pink"},
+      "checklist_title": "Маршрут поиска",
+      "checklist_rows": [
+        {"text": "2–4 варианта названия: договор, сайт, стор", "icon": "layers"},
+        {"text": "Поиск на searchplatform по ПО и БД", "icon": "globe"},
+        {"text": "Каждый номер — карточка на registers-web", "icon": "doc"},
+        {"text": "Правообладатель vs ЕГРЮЛ / договор", "icon": "shield"},
+        {"text": "Таблица: номер, дата, владелец", "icon": "clock"}
+      ],
+      "conclusion": {
+        "box_lines": ["название", "ТЗ"],
+        "highlight_word": "название",
+        "chip": "имя витрины ≠ монополия"
+      },
+      "alt": "Чек-лист поиска записи о программе по названию и правообладателю через Поисковую платформу и ФИПС",
+      "figcaption": "Совпадение названия в реестре ЭВМ не равно охране торгового имени: знак на витрине ищите в реестре товарных знаков отдельно."
+    }
+  ]
+}
