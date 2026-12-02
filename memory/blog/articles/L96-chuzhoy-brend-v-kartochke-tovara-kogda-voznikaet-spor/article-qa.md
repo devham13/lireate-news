@@ -7,6 +7,8 @@ link_verify: pass
 utility_gate: pass
 verdict: PASS
 
+| lireate_collage_[REDACTED]_gate.py | PASS |
+
 ## Scores
 
 | Блок | Вес | Балл | Комментарий |
