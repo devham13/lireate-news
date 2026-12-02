@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "style": "collage-v1",
+  "illustrations": [
+    {
+      "slot": "inline_1",
+      "template": "process",
+      "headline": "Поиск по названию",
+      "chips": [
+        {"icon": "globe", "text": "platform"},
+        {"icon": "layers", "text": "МКТУ"},
+        {"icon": "shield", "text": "732"}
+      ],
+      "sticky": {"text": "владелец в карточке", "color": "yellow"},
+      "steps": [
+        {
+          "title": "Слово",
+          "subtitle": "из упаковки",
+          "chip": "текст",
+          "variant": "icon"
+        },
+        {
+          "title": "Классы",
+          "subtitle": "фильтр МКТУ",
+          "chip": "25 / 35",
+          "variant": "lines"
+        },
+        {
+          "title": "Номер",
+          "subtitle": "свидетельство",
+          "chip": "ФИПС",
+          "variant": "doc"
+        },
+        {
+          "title": "Правообладатель",
+          "subtitle": "имя + адрес",
+          "chip": "732",
+          "variant": "checklist"
+        }
+      ],
+      "conclusion": {
+        "box_lines": ["заявки", "тоже риск"],
+        "highlight_word": "заявки",
+        "chip": "searchplatform"
+      },
+      "alt": "Пошаговый поиск правообладателя товарного знака по названию в Поисковой платформе Роспатента",
+      "figcaption": "После выдачи выпишите номер, классы и поле правообладателя, затем сверьте карточку в открытом реестре ФИПС."
+    },
+    {
+      "slot": "inline_2",
+      "template": "checklist",
+      "headline": "Карточка знака",
+      "chips": [
+        {"icon": "doc", "text": "ФИПС"},
+        {"icon": "warning", "text": "без ИНН"},
+        {"icon": "shield", "text": "статус"}
+      ],
+      "sticky": {"text": "ИНН → ЕГРЮЛ", "color": "pink"},
+      "checklist_title": "Проверка владельца",
+      "checklist_rows": [
+        {"text": "статус: действует", "icon": "shield"},
+        {"text": "правообладатель 732", "icon": "doc"},
+        {"text": "сверить с ЕГРЮЛ", "icon": "globe"},
+        {"text": "лицензия в истории", "icon": "layers"}
+      ],
+      "conclusion": {
+        "box_lines": ["имя", "не ИНН в реестре"],
+        "highlight_word": "имя",
+        "chip": "registers-web"
+      },
+      "alt": "Чек-лист чтения карточки товарного знака: правообладатель, статус и сверка с ЕГРЮЛ",
+      "figcaption": "По ИНН сначала узнайте наименование в ЕГРЮЛ; в открытом реестре ТЗ поиск идёт по названию правообладателя."
+    }
+  ]
+}
