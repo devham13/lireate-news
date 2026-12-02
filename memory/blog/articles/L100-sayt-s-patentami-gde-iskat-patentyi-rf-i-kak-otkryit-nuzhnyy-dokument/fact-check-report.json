@@ -1,0 +1,87 @@
+{
+  "article": "memory/blog/articles/L100-sayt-s-patentami-gde-iskat-patentyi-rf-i-kak-otkryit-nuzhnyy-dokument/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 11,
+  "verified_facts_count": 4,
+  "unverified_facts_count": 7,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "апатентовать\" название и логотип . Нормы на 02.12.2026. Различите, какой патент вы ищете в базе Роспатен",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "18 месяцев",
+      "kind": "metric_or_duration",
+      "context": ". Материалы заявки публикуют не сразу: ориентир - 18 месяцев с даты подачи ( ст. 1385 ). Для тех, кому прислал",
+      "verified": true,
+      "reason": "Numerical value '18' matched in fact-bank context"
+    },
+    {
+      "fact": "20 лет",
+      "kind": "metric_or_duration",
+      "context": "ехническое решение (способ, устройство, вещество) 20 лет ( ст. 1363 ) Реестр изобретений Полезная модель У",
+      "verified": true,
+      "reason": "Numerical value '20' matched in fact-bank context"
+    },
+    {
+      "fact": "10 лет",
+      "kind": "metric_or_duration",
+      "context": "3 ) Реестр изобретений Полезная модель Устройство 10 лет Реестр полезных моделей; подача - гайд по полезно",
+      "verified": true,
+      "reason": "Numerical value '10' matched in fact-bank context"
+    },
+    {
+      "fact": "5 лет",
+      "kind": "metric_or_duration",
+      "context": "й модели Промышленный образец Внешний вид изделия 5 лет с возможностью продления (см. ст. 1363-1365 ГК РФ",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1350",
+      "kind": "large_number",
+      "context": ", полнотекст). Три типа охраны: изобретение ( ст. 1350 ), полезная модель ( ст. 1351 ), промышленный обр",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1351",
+      "kind": "large_number",
+      "context": ": изобретение ( ст. 1350 ), полезная модель ( ст. 1351 ), промышленный образец ( ст. 1352 ). Номер патен",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1352",
+      "kind": "large_number",
+      "context": "я модель ( ст. 1351 ), промышленный образец ( ст. 1352 ). Номер патента и номер заявки - разные карточки",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1385",
+      "kind": "large_number",
+      "context": "сразу: ориентир - 18 месяцев с даты подачи ( ст. 1385 ). Для тех, кому прислали номер патента или нужно",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1363",
+      "kind": "large_number",
+      "context": "шение (способ, устройство, вещество) 20 лет ( ст. 1363 ) Реестр изобретений Полезная модель Устройство 1",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1365",
+      "kind": "large_number",
+      "context": "елия 5 лет с возможностью продления (см. ст. 1363-1365 ГК РФ) Реестр промышленных образцов Делайте: перед",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

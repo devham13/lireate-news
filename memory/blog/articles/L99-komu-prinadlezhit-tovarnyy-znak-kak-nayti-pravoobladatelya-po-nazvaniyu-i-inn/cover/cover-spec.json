@@ -1,0 +1,29 @@
+{
+  "headline_lines": [
+    "Чей бренд в реестре"
+  ],
+  "highlight": "бренд",
+  "sticky_text": "реестр",
+  "sticky_underline": "ЕГРЮЛ",
+  "sticky_color": "yellow",
+  "badge_label": "ТЗ",
+  "label_chips": [
+    [
+      "732",
+      "black"
+    ],
+    [
+      "511",
+      "white"
+    ]
+  ],
+  "ui_card_title": "Владелец",
+  "ui_card_rows": [
+    "имя",
+    "732",
+    "класс",
+    "статус"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": ""
+}

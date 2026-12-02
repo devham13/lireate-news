@@ -1,0 +1,128 @@
+{
+  "agent": "excalibur-blog",
+  "date_context": {
+    "timezone": "Europe/Moscow",
+    "today_iso": "2026-12-02",
+    "today_ru": "02.12.2026",
+    "year": 2026,
+    "month": 12,
+    "month_name_ru": "декабрь",
+    "weekday_ru": "среда",
+    "freshness_window": {
+      "prefer_sources_after": "2026-09-03",
+      "note": "Предпочитай источники не старше ~90 дней; версии продуктов — актуальные на today_iso."
+    },
+    "research_disclaimer": "Все даты, версии и статистика в статье должны быть проверены на 2026-12-02 (2026 год)."
+  },
+  "topic": {
+    "topic_id": "L99",
+    "priority": "P1",
+    "slug": "komu-prinadlezhit-tovarnyy-znak-kak-nayti-pravoobladatelya-po-nazvaniyu-i-inn",
+    "h1": "Кому принадлежит товарный знак: как найти правообладателя по названию и ИНН",
+    "primary_query": "товарный знак кому принадлежит",
+    "secondary_queries": [
+      "проверить права на бренд",
+      "проверить товарные знаки по инн",
+      "проверить товарный знак по огрн",
+      "товарные знаки компании"
+    ],
+    "search_intent": "how_to",
+    "article_mode": "B"
+  },
+  "searches": [
+    {
+      "query_id": "primary_fresh",
+      "query": "товарный знак кому принадлежит 2026",
+      "purpose": "актуальный SERP по главному запросу",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-02"
+    },
+    {
+      "query_id": "primary_recent",
+      "query": "товарный знак кому принадлежит декабрь 2026",
+      "purpose": "свежее за текущий месяц",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-02"
+    },
+    {
+      "query_id": "news_angle",
+      "query": "товарный знак кому принадлежит новости 2026",
+      "purpose": "новости и обновления",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-02"
+    },
+    {
+      "query_id": "secondary_1",
+      "query": "проверить права на бренд 2026",
+      "purpose": "вторичный запрос: проверить права на бренд",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-02"
+    },
+    {
+      "query_id": "secondary_2",
+      "query": "проверить товарные знаки по инн 2026",
+      "purpose": "вторичный запрос: проверить товарные знаки по инн",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-02"
+    },
+    {
+      "query_id": "secondary_3",
+      "query": "проверить товарный знак по огрн 2026",
+      "purpose": "вторичный запрос: проверить товарный знак по огрн",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-02"
+    },
+    {
+      "query_id": "secondary_4",
+      "query": "товарные знаки компании 2026",
+      "purpose": "вторичный запрос: товарные знаки компании",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-02"
+    },
+    {
+      "query_id": "h1_fresh",
+      "query": "Кому принадлежит товарный знак: как найти правообладателя по названию и ИНН 2026",
+      "purpose": "SERP по H1",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-02"
+    }
+  ],
+  "errors": [],
+  "unique_urls": [
+    "https://searchplatform.rospatent.gov.ru/trademarks",
+    "https://rospatent.gov.ru/opendata/7730176088-tz",
+    "https://rospatent.gov.ru/ru/faq/gde-samostoyatelno-provesti-poisk-tovarnyh-znakov-v-internete",
+    "https://egrul.nalog.gov.ru/index.html"
+  ],
+  "cursor_websearch_supplement": {
+    "source": "cursor WebSearch",
+    "searched_at": "2026-12-02",
+    "note": "DDG step-0 returned 0 URLs",
+    "results": [
+      {
+        "url": "https://searchplatform.rospatent.gov.ru/trademarks",
+        "title": "Поисковая платформа"
+      },
+      {
+        "url": "https://rospatent.gov.ru/opendata/7730176088-tz",
+        "title": "Opendata ТЗ"
+      },
+      {
+        "url": "https://rospatent.gov.ru/ru/faq/gde-samostoyatelno-provesti-poisk-tovarnyh-znakov-v-internete",
+        "title": "FAQ Роспатент"
+      },
+      {
+        "url": "https://egrul.nalog.gov.ru/index.html",
+        "title": "ЕГРЮЛ / ФНС"
+      }
+    ]
+  }
+}
