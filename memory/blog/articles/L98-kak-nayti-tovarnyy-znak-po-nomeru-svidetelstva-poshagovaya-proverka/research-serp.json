@@ -87,5 +87,33 @@
     }
   ],
   "errors": [],
-  "unique_urls": []
+  "unique_urls": [
+    "https://www.fips.ru/registers-web/",
+    "https://searchplatform.rospatent.gov.ru/trademarks",
+    "https://new.fips.ru/registers-doc-view/fips_servlet?DB=RUTM&DocNumber=1089895&TypeFile=html",
+    "https://www1.fips.ru/documents/npa-rf/prikazy-rospatenta/Pologenie_TZ.pdf"
+  ],
+  "cursor_websearch_supplement": {
+    "source": "cursor WebSearch",
+    "searched_at": "2026-12-02",
+    "note": "DDG step-0 returned 0 URLs",
+    "results": [
+      {
+        "url": "https://www.fips.ru/registers-web/",
+        "title": "Открытые реестры ФИПС"
+      },
+      {
+        "url": "https://searchplatform.rospatent.gov.ru/trademarks",
+        "title": "Поисковая платформа — ТЗ"
+      },
+      {
+        "url": "https://new.fips.ru/registers-doc-view/fips_servlet?DB=RUTM&DocNumber=1089895&TypeFile=html",
+        "title": "Карточка ТЗ RUTM"
+      },
+      {
+        "url": "https://www1.fips.ru/documents/npa-rf/prikazy-rospatenta/Pologenie_TZ.pdf",
+        "title": "Положение о бюллетене ТЗ"
+      }
+    ]
+  }
 }

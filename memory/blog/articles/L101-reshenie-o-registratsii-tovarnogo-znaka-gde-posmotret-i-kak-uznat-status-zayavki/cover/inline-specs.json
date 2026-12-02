@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "style": "collage-v1",
+  "illustrations": [
+    {
+      "slot": "inline_1",
+      "template": "process",
+      "headline": "Номер заявки и реестр",
+      "chips": [
+        {"icon": "globe", "text": "ФИПС"},
+        {"icon": "layers", "text": "реестр"},
+        {"icon": "doc", "text": "статус"}
+      ],
+      "sticky": {"text": "сверка с кабинетом", "color": "yellow"},
+      "steps": [
+        {"title": "Номер из комплекта", "subtitle": "без пробелов", "chip": "заявка", "variant": "icon"},
+        {"title": "registers-web", "subtitle": "реестр заявок", "chip": "ФИПС", "variant": "lines"},
+        {"title": "Онлайн Роспатент", "subtitle": "переписка PDF", "chip": "решение", "variant": "toggles"}
+      ],
+      "conclusion": {
+        "box_lines": ["реестр", "кабинет"],
+        "highlight_word": "реестр",
+        "chip": "ТЗ"
+      },
+      "alt": "Поиск заявки на товарный знак по номеру в открытом реестре ФИПС и сверка статуса с личным кабинетом",
+      "figcaption": "Публичный статус подсказывает этап; текст решения - в авторизованной переписке."
+    },
+    {
+      "slot": "inline_2",
+      "template": "bad_good",
+      "headline": "Пустая почта не значит тишину",
+      "chips": [
+        {"icon": "warning", "text": "email"},
+        {"icon": "shield", "text": "ЕПГУ"},
+        {"icon": "globe", "text": "online"}
+      ],
+      "sticky": {"text": "два кабинета", "color": "pink"},
+      "bad": {
+        "header": "BAD",
+        "lines": [
+          "Ждать только push на телефон",
+          "Не смотреть online.rospatent",
+          "Игнорировать ящик поверенного"
+        ]
+      },
+      "good": {
+        "header": "GOOD",
+        "lines": [
+          "Проверить ЕПГУ и online",
+          "Спросить копию у бюро",
+          "Заказать копию через ФИПС"
+        ]
+      },
+      "side_checklist": ["ЕПГУ", "online", "спам"],
+      "conclusion": {
+        "box_lines": ["кабинет", "решение"],
+        "highlight_word": "решение",
+        "chip": "ТЗ"
+      },
+      "alt": "Сравнение ожидания письма на email и проверки переписки в Онлайн Роспатент",
+      "figcaption": "Уведомление могло не дойти до почты, но лежать в переписке ФИПС."
+    },
+    {
+      "slot": "inline_3",
+      "template": "checklist",
+      "headline": "Отказ: 4 месяца на возражение",
+      "chips": [
+        {"icon": "clock", "text": "4 мес."},
+        {"icon": "doc", "text": "ст. 1500"},
+        {"icon": "shield", "text": "ППС"}
+      ],
+      "sticky": {"text": "не путать с уведомлением", "color": "pink"},
+      "checklist_title": "Шаги после отказа",
+      "checklist_rows": [
+        {"text": "Дата направления в шапке", "icon": "clock"},
+        {"text": "Мотивы и статьи ГК", "icon": "doc"},
+        {"text": "Пошлина 2.28.2", "icon": "layers"},
+        {"text": "Подача в online", "icon": "globe"}
+      ],
+      "conclusion": {
+        "box_lines": ["4", "месяца"],
+        "highlight_word": "4",
+        "chip": "отказ"
+      },
+      "alt": "Чек-лист при решении об отказе в регистрации товарного знака и срок на возражение",
+      "figcaption": "Уведомление даёт 6 месяцев на доводы; отказ - отдельный срок на возражение."
+    }
+  ]
+}

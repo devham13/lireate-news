@@ -1,0 +1,128 @@
+{
+  "agent": "excalibur-blog",
+  "date_context": {
+    "timezone": "Europe/Moscow",
+    "today_iso": "2026-12-02",
+    "today_ru": "02.12.2026",
+    "year": 2026,
+    "month": 12,
+    "month_name_ru": "декабрь",
+    "weekday_ru": "среда",
+    "freshness_window": {
+      "prefer_sources_after": "2026-09-03",
+      "note": "Предпочитай источники не старше ~90 дней; версии продуктов — актуальные на today_iso."
+    },
+    "research_disclaimer": "Все даты, версии и статистика в статье должны быть проверены на 2026-12-02 (2026 год)."
+  },
+  "topic": {
+    "topic_id": "L100",
+    "priority": "P1",
+    "slug": "sayt-s-patentami-gde-iskat-patentyi-rf-i-kak-otkryit-nuzhnyy-dokument",
+    "h1": "Сайт с патентами: где искать патенты РФ и как открыть нужный документ",
+    "primary_query": "сайт с патентами",
+    "secondary_queries": [
+      "поиск патентов роспатент",
+      "патентная база фипс",
+      "проверить патент роспатент",
+      "информация о патенте"
+    ],
+    "search_intent": "how_to",
+    "article_mode": "B"
+  },
+  "searches": [
+    {
+      "query_id": "primary_fresh",
+      "query": "сайт с патентами 2026",
+      "purpose": "актуальный SERP по главному запросу",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-02"
+    },
+    {
+      "query_id": "primary_recent",
+      "query": "сайт с патентами декабрь 2026",
+      "purpose": "свежее за текущий месяц",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-02"
+    },
+    {
+      "query_id": "news_angle",
+      "query": "сайт с патентами новости 2026",
+      "purpose": "новости и обновления",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-02"
+    },
+    {
+      "query_id": "secondary_1",
+      "query": "поиск патентов роспатент 2026",
+      "purpose": "вторичный запрос: поиск патентов роспатент",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-02"
+    },
+    {
+      "query_id": "secondary_2",
+      "query": "патентная база фипс 2026",
+      "purpose": "вторичный запрос: патентная база фипс",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-02"
+    },
+    {
+      "query_id": "secondary_3",
+      "query": "проверить патент роспатент 2026",
+      "purpose": "вторичный запрос: проверить патент роспатент",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-02"
+    },
+    {
+      "query_id": "secondary_4",
+      "query": "информация о патенте 2026",
+      "purpose": "вторичный запрос: информация о патенте",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-02"
+    },
+    {
+      "query_id": "h1_fresh",
+      "query": "Сайт с патентами: где искать патенты РФ и как открыть нужный документ 2026",
+      "purpose": "SERP по H1",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-02"
+    }
+  ],
+  "errors": [],
+  "unique_urls": [
+    "https://searchplatform.rospatent.gov.ru/patents",
+    "https://fips.ru/registers-web/",
+    "https://www.fips.ru/elektronnye-servisy/index.php",
+    "https://www.fips.ru/elektronnye-servisy/informatsionno-poiskovaya-sistema/promyshlennye-obraztsy-rude.php"
+  ],
+  "cursor_websearch_supplement": {
+    "source": "cursor WebSearch",
+    "searched_at": "2026-12-02",
+    "note": "DDG step-0 returned 0 URLs",
+    "results": [
+      {
+        "url": "https://searchplatform.rospatent.gov.ru/patents",
+        "title": "Платформа — патенты"
+      },
+      {
+        "url": "https://fips.ru/registers-web/",
+        "title": "Открытые реестры"
+      },
+      {
+        "url": "https://www.fips.ru/elektronnye-servisy/index.php",
+        "title": "Электронные сервисы ФИПС"
+      },
+      {
+        "url": "https://www.fips.ru/elektronnye-servisy/informatsionno-poiskovaya-sistema/promyshlennye-obraztsy-rude.php",
+        "title": "RUDE"
+      }
+    ]
+  }
+}
