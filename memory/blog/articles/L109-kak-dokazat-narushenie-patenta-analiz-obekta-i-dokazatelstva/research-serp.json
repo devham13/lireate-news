@@ -1,0 +1,136 @@
+{
+  "agent": "excalibur-blog",
+  "date_context": {
+    "timezone": "Europe/Moscow",
+    "today_iso": "2026-12-03",
+    "today_ru": "03.12.2026",
+    "year": 2026,
+    "month": 12,
+    "month_name_ru": "декабрь",
+    "weekday_ru": "четверг",
+    "freshness_window": {
+      "prefer_sources_after": "2026-09-04",
+      "note": "Предпочитай источники не старше ~90 дней; версии продуктов — актуальные на today_iso."
+    },
+    "research_disclaimer": "Все даты, версии и статистика в статье должны быть проверены на 2026-12-03 (2026 год)."
+  },
+  "topic": {
+    "topic_id": "L109",
+    "priority": "P1",
+    "slug": "kak-dokazat-narushenie-patenta-analiz-obekta-i-dokazatelstva",
+    "h1": "Как доказать нарушение патента: анализ объекта и доказательства",
+    "primary_query": "как доказать нарушение патента",
+    "secondary_queries": [
+      "нарушение патентных прав",
+      "использование изобретения без разрешения",
+      "доказательства нарушения патента",
+      "сравнение изделия с формулой патента",
+      "использование каждого признака патента",
+      "контрафакт по патенту",
+      "нарушение полезной модели доказательства",
+      "иск о нарушении патента"
+    ],
+    "search_intent": "how_to",
+    "article_mode": "B"
+  },
+  "searches": [
+    {
+      "query_id": "primary_fresh",
+      "query": "как доказать нарушение патента 2026",
+      "purpose": "актуальный SERP по главному запросу",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-03"
+    },
+    {
+      "query_id": "primary_recent",
+      "query": "как доказать нарушение патента декабрь 2026",
+      "purpose": "свежее за текущий месяц",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-03"
+    },
+    {
+      "query_id": "news_angle",
+      "query": "как доказать нарушение патента новости 2026",
+      "purpose": "новости и обновления",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-03"
+    },
+    {
+      "query_id": "secondary_1",
+      "query": "нарушение патентных прав 2026",
+      "purpose": "вторичный запрос: нарушение патентных прав",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-03"
+    },
+    {
+      "query_id": "secondary_2",
+      "query": "использование изобретения без разрешения 2026",
+      "purpose": "вторичный запрос: использование изобретения без разрешения",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-03"
+    },
+    {
+      "query_id": "secondary_3",
+      "query": "доказательства нарушения патента 2026",
+      "purpose": "вторичный запрос: доказательства нарушения патента",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-03"
+    },
+    {
+      "query_id": "secondary_4",
+      "query": "сравнение изделия с формулой патента 2026",
+      "purpose": "вторичный запрос: сравнение изделия с формулой патента",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-03"
+    },
+    {
+      "query_id": "secondary_5",
+      "query": "использование каждого признака патента 2026",
+      "purpose": "вторичный запрос: использование каждого признака патента",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-03"
+    },
+    {
+      "query_id": "secondary_6",
+      "query": "контрафакт по патенту 2026",
+      "purpose": "вторичный запрос: контрафакт по патенту",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-03"
+    },
+    {
+      "query_id": "secondary_7",
+      "query": "нарушение полезной модели доказательства 2026",
+      "purpose": "вторичный запрос: нарушение полезной модели доказательства",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-03"
+    },
+    {
+      "query_id": "secondary_8",
+      "query": "иск о нарушении патента 2026",
+      "purpose": "вторичный запрос: иск о нарушении патента",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-03"
+    },
+    {
+      "query_id": "h1_fresh",
+      "query": "Как доказать нарушение патента: анализ объекта и доказательства 2026",
+      "purpose": "SERP по H1",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-03"
+    }
+  ],
+  "errors": [],
+  "unique_urls": []
+}
