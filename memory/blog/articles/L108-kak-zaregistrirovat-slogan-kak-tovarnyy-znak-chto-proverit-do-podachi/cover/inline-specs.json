@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "style": "collage-v1",
+  "illustrations": [
+    {
+      "slot": "inline_1",
+      "template": "bad_good",
+      "headline": "Слоган: различительность или описание",
+      "chips": [
+        {"icon": "doc", "text": "1483"},
+        {"icon": "tag", "text": "фраза"},
+        {"icon": "shield", "text": "риск"}
+      ],
+      "sticky": {"text": "не лозунг отрасли", "color": "pink"},
+      "bad": {
+        "header": "BAD — отказ",
+        "lines": [
+          "Описывает качество товара",
+          "Общая рекламная формула",
+          "Нет доказательств оборота"
+        ]
+      },
+      "good": {
+        "header": "GOOD — знак",
+        "lines": [
+          "Фантазийный оборот",
+          "Узнаваемость у аудитории",
+          "Документы использования"
+        ]
+      },
+      "side_checklist": ["смысл", "обиход", "документы"],
+      "conclusion": {
+        "box_lines": ["ст.", "1483"],
+        "highlight_word": "1483",
+        "chip": "абсолютные основания"
+      },
+      "alt": "Различительная способность слогана и описательность фразы",
+      "figcaption": "Описательный слоган без доказательств оборота чаще получает отказ по ст. 1483."
+    },
+    {
+      "slot": "inline_2",
+      "template": "process",
+      "headline": "Реестр: поиск похожих слоганов",
+      "chips": [
+        {"icon": "layers", "text": "ФИПС"},
+        {"icon": "doc", "text": "текст"},
+        {"icon": "tag", "text": "МКТУ"}
+      ],
+      "sticky": {"text": "класс важен", "color": "pink"},
+      "steps": [
+        {"title": "Точный", "subtitle": "searchplatform", "chip": "фраза", "variant": "icon"},
+        {"title": "Слова", "subtitle": "варианты", "chip": "похожие", "variant": "toggles"},
+        {"title": "Карточка", "subtitle": "владелец", "chip": "класс", "variant": "lines"}
+      ],
+      "conclusion": {
+        "box_lines": ["не", "копируй"],
+        "highlight_word": "копируй",
+        "marker_underline": true,
+        "chip": "чужой знак в классе"
+      },
+      "alt": "Проверка слогана в реестре Роспатента",
+      "figcaption": "Ищите фразу и по отдельным словам в нужных классах МКТУ."
+    },
+    {
+      "slot": "inline_3",
+      "template": "checklist",
+      "headline": "Сборка словесной заявки",
+      "chips": [
+        {"icon": "doc", "text": "заявка"},
+        {"icon": "clock", "text": "пошлины"}
+      ],
+      "sticky": {"text": "перечень точный", "color": "yellow"},
+      "checklist_title": "Перед оплатой",
+      "checklist_rows": [
+        {"text": "Орфография слогана?", "icon": "doc"},
+        {"text": "Классы по факту продаж?", "icon": "tag"},
+        {"text": "Перечень без лишнего?", "icon": "shield"},
+        {"text": "Квитанции сохранены?", "icon": "layers"},
+        {"text": "Поиск зафиксирован PDF?", "icon": "warning"}
+      ],
+      "conclusion": {
+        "box_lines": ["без", "гарантии"],
+        "highlight_word": "гарантии",
+        "marker_underline": true,
+        "chip": "исход экспертизы"
+      },
+      "alt": "Чеклист подготовки заявки на словесный товарный знак",
+      "figcaption": "Сверьте перечень и пошлины на дату подачи в кабинете ФИПС."
+    }
+  ]
+}

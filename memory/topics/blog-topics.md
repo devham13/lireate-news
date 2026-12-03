@@ -2499,3 +2499,24 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **h2_outline:** Реестр KZ; РФ vs KZ; Madrid Monitor; Срок и продление; Ошибки; Договор и товар; Шаги проверки
 - **internal_links:** L12, mezhdunarodnaja_registracija, proverka_tovarnogo_znaka
 - **cover_scene_hint:** реестр Казахстана, Madrid Monitor, срок охраны
+
+----
+
+## L108 — Как зарегистрировать слоган как товарный знак: что проверить до подачи
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** kak-zaregistrirovat-slogan-kak-tovarnyy-znak-chto-proverit-do-podachi
+- **h1:** Как зарегистрировать слоган как товарный знак: что проверить до подачи
+- **primary_query:** зарегистрировать слоган как товарный знак
+- **secondary_queries:** можно ли зарегистрировать слоган; словесный знак фраза; различительная способность рекламного слогана; проверка слогана роспатент
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** Словесная заявка на рекламный девиз: ст. 1483, реестр, МКТУ без общего L30
+- **target_service:** uslugi
+- **h2_outline:** Когда охранять; Различительность; Реестр; МКТУ; Заявка; Отказы; Если не проходит
+- **internal_links:** L30, L34, L07, L64, proverka_tovarnogo_znaka
+- **cover_scene_hint:** словесный знак, реестр Роспатента, МКТУ
