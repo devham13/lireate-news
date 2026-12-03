@@ -1,0 +1,159 @@
+{
+  "source": "memory/blog/articles/L111-osparivanie-patenta-osnovaniya-poryadok-i-dokumenty/article.html",
+  "total_links": 16,
+  "failed_count": 0,
+  "privacy_policy_violations": [],
+  "verdict": "pass",
+  "links": [
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/d64961e488e2fc6119b55f68178ea9051a94353f/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_487430/8fc527f897d9582cf7202cbdeb16625354d7fd01/",
+      "status": 200,
+      "ok": true,
+      "method": "GET",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/vozrazhenie_protiv_vydachi_patenta_konkurentu",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/vozrazhenie_protiv_vydachi_patenta_konkurentu"
+    },
+    {
+      "url": "/otkazali_v_vyidache_patenta_chto_delat_dalshe_sroki_pps_i_povtornaya_zayavka",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/otkazali_v_vyidache_patenta_chto_delat_dalshe_sroki_pps_i_povtornaya_zayavka"
+    },
+    {
+      "url": "/poluchili_pretenziyu_o_narushenii_patenta_chto_proverit",
+      "status": 404,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/poluchili_pretenziyu_o_narushenii_patenta_chto_proverit"
+    },
+    {
+      "url": "https://searchplatform.rospatent.gov.ru/patents",
+      "status": 200,
+      "ok": true,
+      "method": "GET",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://patent-family.ru/journal/patenty/palata-po-patentnym-sporam/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/4b30fa7ca4e5733597a1bc9b2b12351cc5c430e6/",
+      "status": 200,
+      "ok": true,
+      "method": "GET",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/0860a4528690b4fcd09e759150c045c205b0eac3/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/sayt_s_patentami_gde_iskat_patentyi_rf_i_kak_otkryit_nuzhnyy_dokument",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/sayt_s_patentami_gde_iskat_patentyi_rf_i_kak_otkryit_nuzhnyy_dokument"
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/8ecd35fb877f51f660a6c6757fbc6f1e428dc226/",
+      "status": 200,
+      "ok": true,
+      "method": "GET",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/kak_dokazat_narushenie_patenta_analiz_obekta_i_dokazatelstva",
+      "status": 404,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/kak_dokazat_narushenie_patenta_analiz_obekta_i_dokazatelstva"
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_196496/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://ipc.arbitr.ru/process/analitika/9",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/d2dcd2977e647a08c6f2a264994c10c8b51bee1a/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/patent",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/patent"
+    }
+  ]
+}

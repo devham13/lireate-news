@@ -1,0 +1,129 @@
+{
+  "article": "memory/blog/articles/L110-poluchili-pretenziyu-o-narushenii-patenta-kak-proverit/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "warning",
+  "total_extracted_facts": 17,
+  "verified_facts_count": 2,
+  "unverified_facts_count": 15,
+  "facts": [
+    {
+      "fact": "10 000 000 руб",
+      "kind": "price_or_currency",
+      "context": "358 ). Компенсация по патенту - ориентир 50 000 - 10 000 000 руб. или удвоение стоимости права ( ст. 1406.1 ). Пре",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "айде L75 ; здесь только патент. Материал на 03.12.2026 для производителя, импортёра, селлера с контрактны",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "30 дней",
+      "kind": "metric_or_duration",
+      "context": "г между юрлицами и ИП даёт истцу окно в суд после 30 дней. Если вы получили такое письмо, пройдите патентны",
+      "verified": true,
+      "reason": "Numerical value '30' matched in fact-bank context"
+    },
+    {
+      "fact": "5 лет",
+      "kind": "metric_or_duration",
+      "context": "ет или прекращён ( ст. 1399 ). Срок: до 20 / 10 / 5 лет с подачи заявки ( ст. 1363 ). Скачайте PDF с форм",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1354",
+      "kind": "large_number",
+      "context": "документе, а не вокруг названия товара ( п. 2 ст. 1354 ГК РФ ). Нарушение - когда в продукте или способе",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1358",
+      "kind": "large_number",
+      "context": "вивалент, известный до даты приоритета ( п. 3 ст. 1358 ). Компенсация по патенту - ориентир 50 000 - 10",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "50 000",
+      "kind": "large_number",
+      "context": ". 3 ст. 1358 ). Компенсация по патенту - ориентир 50 000 - 10 000 000 руб. или удвоение стоимости права (",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000 000",
+      "kind": "large_number",
+      "context": "358 ). Компенсация по патенту - ориентир 50 000 - 10 000 000 руб. или удвоение стоимости права ( ст. 1406.1 ).",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1406",
+      "kind": "large_number",
+      "context": "0 000 000 руб. или удвоение стоимости права ( ст. 1406.1 ). Претензия о деньгах в арбитраже между предпр",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1252",
+      "kind": "large_number",
+      "context": "ного согласия или 30 дней без ответа ( п. 5.1 ст. 1252 ). Универсальный чек по любому объекту ИС - в гай",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1250",
+      "kind": "large_number",
+      "context": "еятельности в целом не зависит от вины ( п. 3 ст. 1250 ГК РФ ). Подборку статей по патентам смотрите в ру",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1359",
+      "kind": "large_number",
+      "context": ", эквиваленты, промобразец, исчерпание ( п. 6 ст. 1359 ), прекращение по пошлинам ( ст. 1399 ), поставщи",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1399",
+      "kind": "large_number",
+      "context": "( п. 6 ст. 1359 ), прекращение по пошлинам ( ст. 1399 ), поставщик и ст. 1406.1 . Смешанная претензия:",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1363",
+      "kind": "large_number",
+      "context": "). Срок: до 20 / 10 / 5 лет с подачи заявки ( ст. 1363 ). Скачайте PDF с формулой , описанием и чертежам",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1235",
+      "kind": "large_number",
+      "context": "нзия на патент подлежит госрегистрации ( п. 2 ст. 1235 ). При представителе проверьте доверенность на пр",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "123",
+      "kind": "large_number",
+      "context": "т. 1358 ). Часть признаков права не нарушает ( п. 123 ПП ВС № 10 ); лишние узлы у вас отсутствие использ",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1361",
+      "kind": "large_number",
+      "context": "датой запуска до приоритета чужого патента ( ст. 1361 ). Отметьте, покупали ли вы готовый товар у право",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

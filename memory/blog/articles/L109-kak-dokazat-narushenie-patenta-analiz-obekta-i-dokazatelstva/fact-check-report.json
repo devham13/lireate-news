@@ -1,0 +1,66 @@
+{
+  "article": "memory/blog/articles/L109-kak-dokazat-narushenie-patenta-analiz-obekta-i-dokazatelstva/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 8,
+  "verified_facts_count": 1,
+  "unverified_facts_count": 7,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "езные модели ; у промобразца иные критерии. 03.12.2026; не юрконсультация. TL;DR / Быстрый инсайт: Охран",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "1358",
+      "kind": "large_number",
+      "context": "а ФИПС , а не \"идея\" или картинка с сайта. По ст. 1358 ГК РФ изобретение считается использованным, если в",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "124",
+      "kind": "large_number",
+      "context": "юриста до претензии или иска по ст. 1358 и п. 123-124 ПП ВС № 10 . Иск может подать правообладатель или",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1359",
+      "kind": "large_number",
+      "context": "лицензиат, если договор это допускает ( п. 3 ст. 1359 ). Итог спора решает суд; здесь - проверяемый пак",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1354",
+      "kind": "large_number",
+      "context": "а описание и чертежи - для толкования ( п. 2 ст. 1354 ГК РФ ). Независимый пункт разберите в гайде сайт",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1398",
+      "kind": "large_number",
+      "context": "и сравнивают с формулой нового патента ( п. 4 ст. 1398 ) и свежим PDF из реестра. Сделайте: выпишите оди",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "123",
+      "kind": "large_number",
+      "context": "о пункта; частичное совпадение не достаточно ( п. 123 ПП ВС № 10 ). Лишние узлы у ответчика охрану не сн",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1406",
+      "kind": "large_number",
+      "context": "10 ). Спор о нарушении - в суде ( пп. 3 п. 1 ст. 1406 ); недействительность патента в Роспатенте - отде",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}
