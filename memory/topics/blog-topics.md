@@ -2527,7 +2527,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L110 — Получили претензию о нарушении патента: что проверить
 
-- **status:** new
+- **status:** written
 - **cluster_id:** A61
 - **priority:** P1
 - **site:** lireate
@@ -2535,6 +2535,9 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **lireate_category_name:** Патент
 - **slug:** poluchili-pretenziyu-o-narushenii-patenta-kak-proverit
 - **h1:** Получили претензию о нарушении патента: что проверить
+- **title:** Как проверить претензию о нарушении патента: чек-лист ответчика
+- **description:** Что проверить по номеру патента, формуле и изделию до ответа. Документы производства, требования ст. 1252 и 1406.1 и отличие от универсальной претензии по ИС.
+- **lireate_seo_url:** poluchili_pretenziyu_o_narushenii_patenta_chto_proverit
 - **primary_query:** как проверить претензию о нарушении патента
 - **secondary_queries:** ответ на претензию патентообладателя; нарушение патента что делать ответчику; пришла претензия за полезную модель; требуют деньги за промышленный образец; поставщик нарушил патент; защита от патентной претензии; как оспорить требования патентообладателя; претензия за копирование изделия
 - **search_intent:** how_to
