@@ -2504,7 +2504,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L109 — Как доказать нарушение патента: анализ объекта и доказательства
 
-- **status:** new
+- **status:** written
 - **cluster_id:** A60
 - **priority:** P1
 - **site:** lireate
