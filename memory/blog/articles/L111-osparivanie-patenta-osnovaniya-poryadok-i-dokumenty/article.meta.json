@@ -48,5 +48,31 @@
     "description_aeo": "Оспорить выданный патент в России можно возражением в ППС по пп. 1-4 ст. 1398; спор об авторе - в СИП; нужны доказательства до даты приоритета и пошлина по 1.27.3."
   },
   "cover_family": "lireate_collage_v1",
-  "cover_scene_hint": "ППС, уровень техники, суд СИП"
+  "cover_scene_hint": "ППС, уровень техники, суд СИП",
+  "cover_headline": "КАК ОСПОРИТЬ ПАТЕНТ: ППС ИЛИ СУД",
+  "cover_highlight": "ПАТЕНТ",
+  "cover_sticky": "возражение по ст. 1398",
+  "cover_sticky_underline": "1398",
+  "cover_label_chips": [
+    [
+      "1398",
+      "black"
+    ],
+    [
+      "1.27.3",
+      "white"
+    ],
+    [
+      "ППС",
+      "pink"
+    ]
+  ],
+  "cover_ui_title": "Ветка",
+  "cover_ui_rows": [
+    "ППС",
+    "уровень техники",
+    "СИП"
+  ],
+  "cover_style": "collage-v1",
+  "cover_renderer": "html_chromium"
 }
