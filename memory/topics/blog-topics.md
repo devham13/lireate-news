@@ -2622,7 +2622,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L113 — Чужой товарный знак в домене: как оценивают нарушение
 
-- **status:** new
+- **status:** written
 - **cluster_id:** A71
 - **priority:** P1
 - **site:** lireate

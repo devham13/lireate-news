@@ -1,0 +1,18 @@
+{
+  "verdict": "pass",
+  "total_slop_hits": 0,
+  "slop_hits": [],
+  "total_over_long_sentences": 1,
+  "over_long_sentences": [
+    {
+      "sentence": "RU смотрят не только буквы в адресе, а связку: права на знак, фактическое использование домена, однородность услуг на сайте и кто указан администратором в whois (публичная справка \"кто владеет доменом\")",
+      "word_count": 30
+    }
+  ],
+  "readability": {
+    "score": 57.9,
+    "level": "Standard (Intellectual editorial/expert text)",
+    "avg_sentence_len": 8.0,
+    "avg_syllables_per_word": 2.3
+  }
+}

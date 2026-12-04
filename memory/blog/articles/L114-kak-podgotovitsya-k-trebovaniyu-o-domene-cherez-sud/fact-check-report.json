@@ -1,0 +1,136 @@
+{
+  "article": "memory/blog/articles/L114-kak-podgotovitsya-k-trebovaniyu-o-domene-cherez-sud/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 18,
+  "verified_facts_count": 3,
+  "unverified_facts_count": 15,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "чек-лист от whois до 30 дней после решения. 04.12.2026; не юрконсультация. TL;DR / Быстрый инсайт: Снача",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2024",
+      "kind": "date_or_year",
+      "context": "ора. Домен раньше ТЗ - риск отказа (дело А20-3208/2024 ). Данные администратора для .RU - по инструкции",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2020",
+      "kind": "date_or_year",
+      "context": "и СП-21/4 ): отказ при неоднородности ( А40-32134/2020 ), удовлетворение при НК ( А40-25652/2016 ). Треб",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2016",
+      "kind": "date_or_year",
+      "context": "0-32134/2020 ), удовлетворение при НК ( А40-25652/2016 ). Требование Когда уместно Риск отказа Запрет ис",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "30 дней",
+      "kind": "metric_or_duration",
+      "context": "ечительные меры. Вы пройдете чек-лист от whois до 30 дней после решения. 04.12.2026; не юрконсультация. TL;",
+      "verified": true,
+      "reason": "Numerical value '30' matched in fact-bank context"
+    },
+    {
+      "fact": "14 дней",
+      "kind": "metric_or_duration",
+      "context": "омена ( п. 159 ПП ВС № 10 ). Для .RU: претензия + 14 дней досудебных ограничений у регистратора; компенсаци",
+      "verified": true,
+      "reason": "Numerical value '14' matched in fact-bank context"
+    },
+    {
+      "fact": "1484",
+      "kind": "large_number",
+      "context": "уд, а не только обсудить \"киберсквоттинг\". По ст. 1484 ГК РФ знак в домене без согласия может быть наруше",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "159",
+      "kind": "large_number",
+      "context": "тветчик по пресечению - администратор домена ( п. 159 ПП ВС № 10 ). Для .RU: претензия + 14 дней досудеб",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1252",
+      "kind": "large_number",
+      "context": "а; компенсация - претензия и 30 дней ( п. 5.1 ст. 1252 ). После решения суда на передачу - 30 календарны",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "3208",
+      "kind": "large_number",
+      "context": "стратора. Домен раньше ТЗ - риск отказа (дело А20-3208/2024 ). Данные администратора для .RU - по инстру",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "158",
+      "kind": "large_number",
+      "context": "ске с юристом понятно, но в иске опирайтесь на п. 158 ПП ВС № 10 и ФЗ о недобросовестной конкуренции , а",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1515",
+      "kind": "large_number",
+      "context": "лассы ТЗ с сайтом. Не делайте: компенсацию по ст. 1515 (10 000 - 10 000 000 ₽ с 04.01.2026) без претензи",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000",
+      "kind": "large_number",
+      "context": "ТЗ с сайтом. Не делайте: компенсацию по ст. 1515 (10 000 - 10 000 000 ₽ с 04.01.2026) без претензии 30 дне",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000 000",
+      "kind": "large_number",
+      "context": "ом. Не делайте: компенсацию по ст. 1515 (10 000 - 10 000 000 ₽ с 04.01.2026) без претензии 30 дней ( п. 5.1 ст",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "125",
+      "kind": "large_number",
+      "context": "дней после претензии. Подготовьте иск по ч. 2 ст. 125 АПК РФ , заявление об обеспечительных мерах и квит",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "32134",
+      "kind": "large_number",
+      "context": "ритерии СП-21/4 ): отказ при неоднородности ( А40-32134/2020 ), удовлетворение при НК ( А40-25652/2016 ).",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "25652",
+      "kind": "large_number",
+      "context": "и ( А40-32134/2020 ), удовлетворение при НК ( А40-25652/2016 ). Требование Когда уместно Риск отказа Запр",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "160",
+      "kind": "large_number",
+      "context": "ать домен или передавать права третьим лицам ( п. 160 ПП ВС № 10 , образцы в СП-23/3 ). Для доменного сп",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

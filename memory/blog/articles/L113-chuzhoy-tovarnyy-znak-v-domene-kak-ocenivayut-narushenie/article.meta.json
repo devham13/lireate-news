@@ -54,9 +54,18 @@
   "cover_sticky": "п. 158 ПП ВС № 10",
   "cover_sticky_underline": "158",
   "cover_label_chips": [
-    ["1484", "black"],
-    ["whois", "white"],
-    ["МКТУ", "pink"]
+    [
+      "1484",
+      "black"
+    ],
+    [
+      "whois",
+      "white"
+    ],
+    [
+      "МКТУ",
+      "pink"
+    ]
   ],
   "cover_ui_title": "Тест",
   "cover_ui_rows": [
@@ -65,5 +74,6 @@
     "администратор"
   ],
   "cover_style": "collage-v1",
-  "cover_renderer": "html_chromium"
+  "cover_renderer": "html_chromium",
+  "cover_stage_background": "#ffffff"
 }
