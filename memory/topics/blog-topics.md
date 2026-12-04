@@ -2648,7 +2648,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L114 — Как подготовиться к требованию о домене через суд
 
-- **status:** new
+- **status:** written
 - **cluster_id:** A72
 - **priority:** P1
 - **site:** lireate
