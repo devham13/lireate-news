@@ -55,9 +55,18 @@
   "cover_sticky": "30 дней на регистрацию",
   "cover_sticky_underline": "30",
   "cover_label_chips": [
-    ["whois", "black"],
-    ["14 д", "white"],
-    ["иск", "pink"]
+    [
+      "whois",
+      "black"
+    ],
+    [
+      "14 д",
+      "white"
+    ],
+    [
+      "иск",
+      "pink"
+    ]
   ],
   "cover_ui_title": "Маршрут",
   "cover_ui_rows": [
@@ -65,5 +74,6 @@
     "претензия",
     "обеспечение"
   ],
-  "cover_renderer": "html_chromium"
+  "cover_renderer": "html_chromium",
+  "cover_style": "collage-v1"
 }

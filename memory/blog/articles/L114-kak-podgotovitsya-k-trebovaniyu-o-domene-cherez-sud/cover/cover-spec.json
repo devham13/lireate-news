@@ -1,0 +1,33 @@
+{
+  "headline_lines": [
+    "Доменный спор:",
+    "пакет под иск"
+  ],
+  "highlight": "иск",
+  "sticky_text": "30 дней на регистрацию",
+  "sticky_underline": "30",
+  "sticky_color": "yellow",
+  "badge_label": "ТЗ",
+  "label_chips": [
+    [
+      "whois",
+      "black"
+    ],
+    [
+      "14 д",
+      "white"
+    ],
+    [
+      "иск",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "Маршрут",
+  "ui_card_rows": [
+    "оценка L113",
+    "претензия",
+    "обеспечение"
+  ],
+  "stage_background": "#0b1020",
+  "left_memo": ""
+}
