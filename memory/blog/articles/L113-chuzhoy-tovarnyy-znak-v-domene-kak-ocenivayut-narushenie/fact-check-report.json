@@ -1,0 +1,164 @@
+{
+  "article": "memory/blog/articles/L113-chuzhoy-tovarnyy-znak-v-domene-kak-ocenivayut-narushenie/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 22,
+  "verified_facts_count": 4,
+  "unverified_facts_count": 18,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "ист оценки до претензии и иска. Материал на 04.12.2026; не индивидуальная юридическая консультация. TL;D",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2020",
+      "kind": "date_or_year",
+      "context": "whois влияет на добросовестность (дело А40-70060/2020). Карточка знака в searchplatform : статус, приор",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2022",
+      "kind": "date_or_year",
+      "context": ": считать ранний whois \"победой\" (дела А40-229509/2022 и А20-3208/2024) или путать похожий домен без сайт",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2024",
+      "kind": "date_or_year",
+      "context": "whois \"победой\" (дела А40-229509/2022 и А20-3208/2024) или путать похожий домен без сайта с нарушением",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2021",
+      "kind": "date_or_year",
+      "context": "ожий домен без сайта с нарушением (дело А56-80453/2021, обычный ТЗ). Опишите содержание и назначение сай",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2025",
+      "kind": "date_or_year",
+      "context": "способ прекращения (дело А40-149116/2024; С01-730/2025 - отмена абстрактной формулировки). п. 57 ПП ВС №",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "14 дней",
+      "kind": "metric_or_duration",
+      "context": "ы сайта → претензия / досудебные ограничения .RU (14 дней по Положению КЦ ) Сравните словесную часть домена",
+      "verified": true,
+      "reason": "Numerical value '14' matched in fact-bank context"
+    },
+    {
+      "fact": "30 дней",
+      "kind": "metric_or_duration",
+      "context": ". Для денег в арбитраже между ЮЛ и ИП - претензия 30 дней ( п. 5.1 ст. 1252 ); для одного пресечения по час",
+      "verified": true,
+      "reason": "Numerical value '30' matched in fact-bank context"
+    },
+    {
+      "fact": "1484",
+      "kind": "large_number",
+      "context": "аете, это \"просто совпадение\" или уже спор по ст. 1484 ГК РФ . Суды и Координационный центр доменов .RU с",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "158",
+      "kind": "large_number",
+      "context": "ом имени сам по себе редко равен нарушению: по п. 158 ПП ВС РФ № 10 важны сходство , использование для о",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "70060",
+      "kind": "large_number",
+      "context": "дата в whois влияет на добросовестность (дело А40-70060/2020). Карточка знака в searchplatform : статус,",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "229509",
+      "kind": "large_number",
+      "context": "делайте: считать ранний whois \"победой\" (дела А40-229509/2022 и А20-3208/2024) или путать похожий домен бе",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "3208",
+      "kind": "large_number",
+      "context": "анний whois \"победой\" (дела А40-229509/2022 и А20-3208/2024) или путать похожий домен без сайта с наруше",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "80453",
+      "kind": "large_number",
+      "context": "ть похожий домен без сайта с нарушением (дело А56-80453/2021, обычный ТЗ). Опишите содержание и назначени",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "167263",
+      "kind": "large_number",
+      "context": "м товаров и услуг в свидетельстве на ТЗ. Дело А40-167263/2022: совпадение имени с доменом без аналогичной",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "149116",
+      "kind": "large_number",
+      "context": "трация сходного домена п. 158, практика вроде А40-149116/2024 Недобросовестная конкуренция Регистрация \"ра",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10388",
+      "kind": "large_number",
+      "context": "тива администратора Пример: апелляция по делу А21-10388/2024 при однородных услугах 09/35/42 МКТУ. Делайт",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "89514",
+      "kind": "large_number",
+      "context": "U/.РФ - к администратору из whois ( КЦ , дело А40-89514/2022). Регистратор лишь может ввести досудебные о",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1252",
+      "kind": "large_number",
+      "context": "же между ЮЛ и ИП - претензия 30 дней ( п. 5.1 ст. 1252 ); для одного пресечения по части оснований ст. 1",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1515",
+      "kind": "large_number",
+      "context": "прекращение и удаление знака из домена ( п. 3 ст. 1515 ), компенсация 10 000-10 000 000 ₽ при доказанном",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000",
+      "kind": "large_number",
+      "context": "ие знака из домена ( п. 3 ст. 1515 ), компенсация 10 000-10 000 000 ₽ при доказанном факте (п. 4). Запрет",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000 000",
+      "kind": "large_number",
+      "context": "а из домена ( п. 3 ст. 1515 ), компенсация 10 000-10 000 000 ₽ при доказанном факте (п. 4). Запрет указывает к",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

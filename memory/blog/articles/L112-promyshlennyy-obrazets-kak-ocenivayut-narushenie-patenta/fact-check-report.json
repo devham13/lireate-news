@@ -1,0 +1,227 @@
+{
+  "article": "memory/blog/articles/L112-promyshlennyy-obrazets-kak-ocenivayut-narushenie-patenta/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "warning",
+  "total_extracted_facts": 31,
+  "verified_facts_count": 6,
+  "unverified_facts_count": 25,
+  "facts": [
+    {
+      "fact": "10 000 000 руб",
+      "kind": "price_or_currency",
+      "context": "а промышленный образец - по ст. 1406.1 ( 50 000 - 10 000 000 руб. или 2× стоимость права). В арбитраже ЮЛ/ИП - пре",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "ТЗ ) и не про формулу изобретения ( L109 ). 04.12.2026; не юрконсультация. TL;DR / Быстрый инсайт: Патен",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2021",
+      "kind": "date_or_year",
+      "context": "е читаемые с изображений патента (дело № А28-8772/2021, С01-1236/2022 ). Сравните внешний вид спорного и",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2022",
+      "kind": "date_or_year",
+      "context": "ображений патента (дело № А28-8772/2021, С01-1236/2022 ). Сравните внешний вид спорного изделия с изобра",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2020",
+      "kind": "date_or_year",
+      "context": "атления - нарушение не доказано (дело № А05-13068/2020, С01-2218/2022 ) Лишние детали у ответчика тест н",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1940",
+      "kind": "date_or_year",
+      "context": "яют ( п. 123 ПП ВС № 10 ). Различение веток - С01-1940/2024 ( base.garant.ru ). Схема оценки: реестр ФИП",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2024",
+      "kind": "date_or_year",
+      "context": "п. 123 ПП ВС № 10 ). Различение веток - С01-1940/2024 ( base.garant.ru ). Схема оценки: реестр ФИПС → с",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2023",
+      "kind": "date_or_year",
+      "context": "енсации должен быть установлен ( практика С01-570/2023 ). Не подменяйте иск о нарушении ходатайством об",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2026 года",
+      "kind": "date_or_year",
+      "context": "ерена редакцией по данным Яндекс Вордстат на июнь 2026 года (точные показы в среде не получены). Частые вопро",
+      "verified": true,
+      "reason": "Numerical value '2026' matched in fact-bank context"
+    },
+    {
+      "fact": "5 лет",
+      "kind": "metric_or_duration",
+      "context": "одителя. Патент на дизайн (промобразец) действует 5 лет с возможностью продления ( ст. 1363 ). Нарушение",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "30 дней",
+      "kind": "metric_or_duration",
+      "context": "стоимость права). В арбитраже ЮЛ/ИП - претензия и 30 дней ( п. 5.1 ст. 1252 ); суд может истребовать докуме",
+      "verified": true,
+      "reason": "Numerical value '30' matched in fact-bank context"
+    },
+    {
+      "fact": "1358",
+      "kind": "large_number",
+      "context": "ента , сходное назначение и два теста по п. 3 ст. 1358 ГК РФ . Вы соберёте таблицу сравнения без вывода о",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1354",
+      "kind": "large_number",
+      "context": "ризнаки на опубликованных изображениях ( п. 3 ст. 1354 ГК РФ ). Нарушение патента на промышленный образец",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1363",
+      "kind": "large_number",
+      "context": "ц) действует 5 лет с возможностью продления ( ст. 1363 ). Нарушение - в суде ( пп. 3 п. 1 ст. 1406 ); сн",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1406",
+      "kind": "large_number",
+      "context": "( ст. 1363 ). Нарушение - в суде ( пп. 3 п. 1 ст. 1406 ); снять патент с реестра - L111 . См. рубрику Па",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1352",
+      "kind": "large_number",
+      "context": "то функциональные детали не охраняются ( п. 1 ст. 1352 , п. 120 ПП ВС № 10 ). Откройте номер патента на",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "120",
+      "kind": "large_number",
+      "context": "нальные детали не охраняются ( п. 1 ст. 1352 , п. 120 ПП ВС № 10 ). Откройте номер патента на реестре ФИ",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1399",
+      "kind": "large_number",
+      "context": "ерьте, что патент действует в нужный период ( ст. 1399 , ст. 1400 ); детали - в L110 . Выпишите с каждог",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1400",
+      "kind": "large_number",
+      "context": "патент действует в нужный период ( ст. 1399 , ст. 1400 ); детали - в L110 . Выпишите с каждого ракурса э",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "8772",
+      "kind": "large_number",
+      "context": "ки, не читаемые с изображений патента (дело № А28-8772/2021, С01-1236/2022 ). Сравните внешний вид спорн",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1236",
+      "kind": "large_number",
+      "context": "с изображений патента (дело № А28-8772/2021, С01-1236/2022 ). Сравните внешний вид спорного изделия с и",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "200",
+      "kind": "large_number",
+      "context": "овой грани На превью неразличимо Только миниатюра 200 px Да; нужен образец Цветовой акцент на крышке (ес",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "123",
+      "kind": "large_number",
+      "context": "Нужно изделие в обороте , а не только чертёж ( п. 123 ПП ВС № 10 ). Спор про карточку и упаковку - L37 .",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "13068",
+      "kind": "large_number",
+      "context": "\" впечатления - нарушение не доказано (дело № А05-13068/2020, С01-2218/2022 ) Лишние детали у ответчика т",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2218",
+      "kind": "large_number",
+      "context": "нарушение не доказано (дело № А05-13068/2020, С01-2218/2022 ) Лишние детали у ответчика тест не отменяют",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "50 000",
+      "kind": "large_number",
+      "context": "енсации за промышленный образец - по ст. 1406.1 ( 50 000 - 10 000 000 руб. или 2× стоимость права). В арби",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000 000",
+      "kind": "large_number",
+      "context": "а промышленный образец - по ст. 1406.1 ( 50 000 - 10 000 000 руб. или 2× стоимость права). В арбитраже ЮЛ/ИП -",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1252",
+      "kind": "large_number",
+      "context": "рбитраже ЮЛ/ИП - претензия и 30 дней ( п. 5.1 ст. 1252 ); суд может истребовать документы у ответчика (",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "124",
+      "kind": "large_number",
+      "context": "суд может истребовать документы у ответчика ( п. 124 ПП ВС № 10 ). Сделайте: один каталог \"документ → ч",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "5631",
+      "kind": "large_number",
+      "context": "хода спора. Компенсацию могут снизить (дело № А17-5631/2024: иск 5 млн ₽ , взыскано 500 тыс. ₽ , sudact.",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "500",
+      "kind": "large_number",
+      "context": "ить (дело № А17-5631/2024: иск 5 млн ₽ , взыскано 500 тыс. ₽ , sudact.ru ). Что дальше: храните таблицу",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    }
+  ]
+}
