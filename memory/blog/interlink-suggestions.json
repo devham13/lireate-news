@@ -1,35 +1,6 @@
 {
   "site_base": "https://example.com",
-  "total_articles": 118,
-  "opportunities_found": 4,
-  "suggestions": [
-    {
-      "source": "L20-registraciya-mobilnogo-prilozheniya-v-rospatente",
-      "target": "L102-reestr-programm-dlya-evm-rospatenta-kak-nayti-zapis-i-proverit-svidetelstvo",
-      "keyword": "реестр программ для эвм роспатента",
-      "context": "ме, на сайте</td>  </tr>  <tr>  <td><b>Реестр</b></td>  <td>Реестр программ для ЭВМ Роспатента</td>  <td>Реестр товарных знаков</td>  </tr>  <tr>  <td><b>",
-      "link_replacement": "<a href=\"/reestr-programm-dlya-evm-rospatenta-kak-nayti-zapis-i-proverit-svidetelstvo/\">Реестр программ для ЭВМ Роспатента</a>"
-    },
-    {
-      "source": "L114-kak-podgotovitsya-k-trebovaniyu-o-domene-cherez-sud",
-      "target": "L06-kak-opredelit-klass-mktu",
-      "keyword": "классы мкту",
-      "context": "и данные регистратора.</li> <li>Соберите свидетельство ТЗ, классы МКТУ и доказательства использования бренда до спорной даты.</li>",
-      "link_replacement": "<a href=\"/kak-opredelit-klass-mktu/\">классы МКТУ</a>"
-    },
-    {
-      "source": "L107-proverka-torgovogo-znaka-zaregistrirovannogo-v-kazahstane-ili-po-mezhdunarodnoy-zayavke",
-      "target": "L06-kak-opredelit-klass-mktu",
-      "keyword": "классы мкту",
-      "context": "с маркетплейса: нужны номер регистрации, правообладатель и классы МКТУ.</p>  <table>  <thead>  <tr>  <th>Поле в реестре</th>  <th>",
-      "link_replacement": "<a href=\"/kak-opredelit-klass-mktu/\">классы МКТУ</a>"
-    },
-    {
-      "source": "L24-sajt-klon-zashchita-brenda-v-internete",
-      "target": "L114-kak-podgotovitsya-k-trebovaniyu-o-domene-cherez-sud",
-      "keyword": "претензия администратору домена",
-      "context": "рутом: зарегистрированный товарный знак, фиксация смешения, претензия администратору домена или хостингу и при необходимости арбитраж по <a href=\"https",
-      "link_replacement": "<a href=\"/kak-podgotovitsya-k-trebovaniyu-o-domene-cherez-sud/\">претензия администратору домена</a>"
-    }
-  ]
+  "total_articles": 121,
+  "opportunities_found": 0,
+  "suggestions": []
 }
