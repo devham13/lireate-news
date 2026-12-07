@@ -1,0 +1,140 @@
+{
+  "source": "memory/blog/articles/L117-kak-zafiksirovat-narushenie-intellektualnyh-prav-v-internete/article.html",
+  "total_links": 14,
+  "failed_count": 0,
+  "privacy_policy_violations": [],
+  "verdict": "pass",
+  "links": [
+    {
+      "url": "/ukrali_fotografii_kak_zafiksirovat_narushenie_i_zashchitit_prava",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/ukrali_fotografii_kak_zafiksirovat_narushenie_i_zashchitit_prava"
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_323470/ecfb869390695100b73cc55eaa108fdfcb678072/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/kak_zashchitit_intellektualnye_prava_v_sude",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/kak_zashchitit_intellektualnye_prava_v_sude"
+    },
+    {
+      "url": "/narushenie-tovarnogo-znaka-na-marketpleyse",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/narushenie-tovarnogo-znaka-na-marketpleyse"
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_44664/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://base.garant.ru/405543619/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_323470/",
+      "status": 200,
+      "ok": true,
+      "method": "GET",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://base.garant.ru/71860878/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "http://government.ru/docs/all/97345/?page=5",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37800/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://ipc.arbitr.ru/storage/sites/ipc/files/288/presidium_docs/spravka_proofs_internet_%D0%A1%D0%9F_23_24_%D0%BE%D1%82_14.09.2017.pdf",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://ipcmagazine.ru/news/1816624/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/uslugi",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/uslugi"
+    },
+    {
+      "url": "/contacts",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/contacts"
+    }
+  ]
+}

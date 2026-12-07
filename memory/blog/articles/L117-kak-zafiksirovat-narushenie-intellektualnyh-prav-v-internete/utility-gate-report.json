@@ -1,0 +1,23 @@
+{
+  "policy_id": "utility_only_v1",
+  "overall": "PASS",
+  "reports": [
+    {
+      "gate": "article",
+      "article_dir": "memory/blog/articles/L117-kak-zafiksirovat-narushenie-intellektualnyh-prav-v-internete",
+      "status": "PASS",
+      "metrics": {
+        "numbered_list_items": 18,
+        "h2_sections": 6,
+        "faq_h3": 7,
+        "tables": 2,
+        "blockquotes": 3,
+        "ul_lists": 0,
+        "action_markers": 9,
+        "water_hits": []
+      },
+      "errors": [],
+      "warnings": []
+    }
+  ]
+}
