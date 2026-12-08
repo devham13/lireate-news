@@ -1,0 +1,73 @@
+{
+  "article": "memory/blog/articles/L118-skrinshoty-v-intellektualnom-spore-kak-otsenit-dokazatelstva/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 9,
+  "verified_facts_count": 2,
+  "unverified_facts_count": 7,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": ". 55 ППВС № 10 , оспаривание, совокупность. 08.12.2026; не консультация; исход спора не гарантируем. TL;",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2021",
+      "kind": "date_or_year",
+      "context": "ариус для допустимости не обязателен ( 07АП-11451/2021 , С01-1306/2022 ). Если реквизитов нет - доснимит",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2022",
+      "kind": "date_or_year",
+      "context": "имости не обязателен ( 07АП-11451/2021 , С01-1306/2022 ). Если реквизитов нет - доснимите по L117 ; для",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1257",
+      "kind": "large_number",
+      "context": "няет доказательства авторства и права на иск (ст. 1257, п. 109 ППВС № 10 ). По п. 55 допустимы распечатк",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "109",
+      "kind": "large_number",
+      "context": "зательства авторства и права на иск (ст. 1257, п. 109 ППВС № 10 ). По п. 55 допустимы распечатки участни",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "11451",
+      "kind": "large_number",
+      "context": "м; нотариус для допустимости не обязателен ( 07АП-11451/2021 , С01-1306/2022 ). Если реквизитов нет - дос",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1306",
+      "kind": "large_number",
+      "context": "опустимости не обязателен ( 07АП-11451/2021 , С01-1306/2022 ). Если реквизитов нет - доснимите по L117 ;",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "186",
+      "kind": "large_number",
+      "context": "съёмки. При острой подлинности - экспертиза (ст. 186 ГПК); при фальсификации - проверка заявления (ч. 7",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "103",
+      "kind": "large_number",
+      "context": "а (п. 55). Усиление - протокол нотариуса (ст. 102-103 Основ). Для допустимости нотариус не обязателен (0",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    }
+  ]
+}
