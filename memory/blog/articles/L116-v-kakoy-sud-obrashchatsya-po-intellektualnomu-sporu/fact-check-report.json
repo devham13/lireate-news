@@ -1,0 +1,150 @@
+{
+  "article": "memory/blog/articles/L116-v-kakoy-sud-obrashchatsya-po-intellektualnomu-sporu/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 20,
+  "verified_facts_count": 4,
+  "unverified_facts_count": 16,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "Роспатент и СИП - в гайде по обжалованию . 07.12.2026; не юрконсультация. TL;DR / Быстрый инсайт: Снача",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2025",
+      "kind": "date_or_year",
+      "context": "ика: компенсация по ТЗ в АС Москвы ( № А40-309323/2025 ), кассация С01-805/2026 . Не делайте: не подавай",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2020",
+      "kind": "date_or_year",
+      "context": "ИП-автора о дизайне в арбитраже - дело № А10-891/2020 , № А41-24690/2015 (авторство - общая юрисдикция)",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2015",
+      "kind": "date_or_year",
+      "context": "е в арбитраже - дело № А10-891/2020 , № А41-24690/2015 (авторство - общая юрисдикция). Московский городс",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2018",
+      "kind": "date_or_year",
+      "context": "та в сети ушёл в районный суд (определение М-2623/2018 ). Арбитраж не подменяет МГС по этой ветке ( ст.",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2011",
+      "kind": "date_or_year",
+      "context": "е споры рассматривает СИП СИП создан ФКЗ от 06.12.2011 № 4-ФЗ ; работает с 2013 года как 1-я и кассацион",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2013 года",
+      "kind": "date_or_year",
+      "context": "СИП создан ФКЗ от 06.12.2011 № 4-ФЗ ; работает с 2013 года как 1-я и кассационная инстанция по защите ИС ( с",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2024",
+      "kind": "date_or_year",
+      "context": "сть патента/ТЗ СИП Апелляция в СИП (дела СИП-1029/2024 , СИП-21/2026 ) Компенсация за нарушение ТЗ/патен",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2026 года",
+      "kind": "date_or_year",
+      "context": "ния СИП сверены по открытым источникам на декабрь 2026 года. Частые вопросы Всегда ли интеллектуальный спор п",
+      "verified": true,
+      "reason": "Numerical value '2026' matched in fact-bank context"
+    },
+    {
+      "fact": "30 дней",
+      "kind": "metric_or_duration",
+      "context": "ска между ЮЛ/ИП обычно нужна досудебная претензия 30 дней ( п. 5.1 ст. 1252 ) - детали в L74 . Проверьте су",
+      "verified": true,
+      "reason": "Numerical value '30' matched in fact-bank context"
+    },
+    {
+      "fact": "1252",
+      "kind": "large_number",
+      "context": "оку: кто истец, кто ответчик и что просите по ст. 1252 ГК РФ - пресечение, убытки или компенсация, призна",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "309323",
+      "kind": "large_number",
+      "context": ". Практика: компенсация по ТЗ в АС Москвы ( № А40-309323/2025 ), кассация С01-805/2026 . Не делайте: не по",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "24690",
+      "kind": "large_number",
+      "context": "дизайне в арбитраже - дело № А10-891/2020 , № А41-24690/2015 (авторство - общая юрисдикция). Московский г",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2623",
+      "kind": "large_number",
+      "context": "е сайта в сети ушёл в районный суд (определение М-2623/2018 ). Арбитраж не подменяет МГС по этой ветке (",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2013",
+      "kind": "large_number",
+      "context": "СИП создан ФКЗ от 06.12.2011 № 4-ФЗ ; работает с 2013 года как 1-я и кассационная инстанция по защите ИС",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "127254",
+      "kind": "large_number",
+      "context": "т. 43.2 ФКЗ об арбитражных судах ). Адрес подачи: 127254, Москва, Огородный проезд, д. 5, стр. 2 ( ipc.arb",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "274",
+      "kind": "large_number",
+      "context": "те ИС в арбитраже субъекта и апелляции ( ч. 3 ст. 274 АПК ). Пример: компенсация по ТЗ в АС Москвы, зате",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1029",
+      "kind": "large_number",
+      "context": "ельность патента/ТЗ СИП Апелляция в СИП (дела СИП-1029/2024 , СИП-21/2026 ) Компенсация за нарушение ТЗ/",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "129",
+      "kind": "large_number",
+      "context": "ара. Если ошиблись - возврат заявления ( ч. 1 ст. 129 АПК ). Делайте: до суда пройдите административный",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "15536",
+      "kind": "large_number",
+      "context": "тветчика. Пример - дела № А40-309323/2025 и № А40-15536/2025 в АС Москвы. Подготовку иска - в L74 . Чем о",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "article": "memory/blog/articles/L115-spor-zakazchika-i-razrabotchika-komu-prinadlezhit-prava-na-kod/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 21,
+  "verified_facts_count": 1,
+  "unverified_facts_count": 20,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "- переговоры, допсоглашение или претензия. 07.12.2026; не юрконсультация. TL;DR / Быстрый инсайт: Прогр",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2018",
+      "kind": "date_or_year",
+      "context": "олжностной и заданий - риск как в деле А40-202764/2018 . Фрилансер или ИП: чаще авторский заказ ( ст. 12",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2021",
+      "kind": "date_or_year",
+      "context": "в , а не на \"похожий функционал\" (дело № А84-7632/2021 , СИП ; модуль \"Alerts\" - № А56-69593/2010 , it-l",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2010",
+      "kind": "date_or_year",
+      "context": "4-7632/2021 , СИП ; модуль \"Alerts\" - № А56-69593/2010 , it-lex.ru ). Схема папки спора: Договор и ТЗ →",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1261",
+      "kind": "large_number",
+      "context": "- это в том числе исходный и объектный код ( ст. 1261 ГК РФ ). У фрилансера-автора исключительное право",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1288",
+      "kind": "large_number",
+      "context": "переходит только при письменном отчуждении ( ст. 1288 , п. 2 ст. 1234 ). У студии , которая создаёт про",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1234",
+      "kind": "large_number",
+      "context": "о при письменном отчуждении ( ст. 1288 , п. 2 ст. 1234 ). У студии , которая создаёт программу силами со",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1296",
+      "kind": "large_number",
+      "context": "дников, по умолчанию право у заказчика ( п. 1 ст. 1296 ), но не , если код писал лично сам исполнитель-ф",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1228",
+      "kind": "large_number",
+      "context": "тельное право изначально принадлежит автору ( ст. 1228 ). В споре важно, кто коммитил и в каких отношени",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1295",
+      "kind": "large_number",
+      "context": "Штат заказчика: служебное произведение ( п. 2 ст. 1295 ); обязанности доказывает работодатель ( п. 104 П",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "104",
+      "kind": "large_number",
+      "context": "1295 ); обязанности доказывает работодатель ( п. 104 ПП ВС № 10 ). Без должностной и заданий - риск как",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "202764",
+      "kind": "large_number",
+      "context": ". Без должностной и заданий - риск как в деле А40-202764/2018 . Фрилансер или ИП: чаще авторский заказ ( с",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "107",
+      "kind": "large_number",
+      "context": "ммистом как с автором - снова 1288 , не 1296 ( п. 107 ПП ВС № 10 ). Делайте: выгрузить историю git с авт",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1286",
+      "kind": "large_number",
+      "context": "прав Ищите в договоре отчуждение , лицензию ( ст. 1286 ) или пробел: при молчании у автора остаётся искл",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1301",
+      "kind": "large_number",
+      "context": "нный договор, скрины использования, расчёт по ст. 1301 Служебное произведение в штате заказчика Сотрудник",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "7632",
+      "kind": "large_number",
+      "context": "дников , а не на \"похожий функционал\" (дело № А84-7632/2021 , СИП ; модуль \"Alerts\" - № А56-69593/2010 ,",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "69593",
+      "kind": "large_number",
+      "context": "о № А84-7632/2021 , СИП ; модуль \"Alerts\" - № А56-69593/2010 , it-lex.ru ). Схема папки спора: Договор и",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000",
+      "kind": "large_number",
+      "context": "фиксируйте деплой и домен. Компенсация ст. 1301 : 10 000-10 000 000 ₽ или 2× стоимость права; претензия -",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000 000",
+      "kind": "large_number",
+      "context": "йте деплой и домен. Компенсация ст. 1301 : 10 000-10 000 000 ₽ или 2× стоимость права; претензия - см. L32 . В",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "500 000",
+      "kind": "large_number",
+      "context": "тензия - см. L32 . В деле А56-69593/2010 взыскали 500 000 ₽ за модуль \"Alerts\". Итоговый вердикт: Чтобы пон",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "21788",
+      "kind": "large_number",
+      "context": "ицами - по аналогии с делами А56-69593/2010 , А40-21788/2018 , А84-7632/2021 . Без сопоставления файлов \"",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

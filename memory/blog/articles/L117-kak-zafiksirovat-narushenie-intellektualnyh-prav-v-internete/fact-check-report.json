@@ -1,0 +1,52 @@
+{
+  "article": "memory/blog/articles/L117-kak-zafiksirovat-narushenie-intellektualnyh-prav-v-internete/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 6,
+  "verified_facts_count": 3,
+  "unverified_facts_count": 3,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "ариусом и обеспечением по п. 55 ППВС № 10 . 07.12.2026; не замена консультации. TL;DR / Быстрый инсайт:",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2022",
+      "kind": "date_or_year",
+      "context": "е обязан требовать только нотариуса (СИП С01-1306/2022 по делу А42-175/2022). Для снимков с отдельным мар",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2025",
+      "kind": "date_or_year",
+      "context": "нца спора. Чек и видео выдачи учитывали в С01-310/2025 ( обзор ); для одной скопированной инфографики за",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "1306",
+      "kind": "large_number",
+      "context": "Суд не обязан требовать только нотариуса (СИП С01-1306/2022 по делу А42-175/2022). Для снимков с отдельн",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "103",
+      "kind": "large_number",
+      "context": "снимут быстро, усильте пакет: нотариус по ст. 102-103 Основ фиксирует, что данные были на ресурсе ( СП-2",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "1301",
+      "kind": "large_number",
+      "context": "очен под снимок: авторство, EXIF, претензия и ст. 1301. Здесь - любой объект ИС в сети (текст, дизайн, а",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}
