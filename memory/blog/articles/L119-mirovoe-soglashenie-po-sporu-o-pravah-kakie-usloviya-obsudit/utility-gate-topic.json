@@ -1,0 +1,11 @@
+{
+  "gate": "topic",
+  "topic_id": "L119",
+  "status": "BLOCK",
+  "search_intent": "how_to",
+  "article_mode": "B",
+  "errors": [
+    "h1/primary_query не содержит маркер практической темы (как/чек-лист/гайд/…)"
+  ],
+  "warnings": []
+}

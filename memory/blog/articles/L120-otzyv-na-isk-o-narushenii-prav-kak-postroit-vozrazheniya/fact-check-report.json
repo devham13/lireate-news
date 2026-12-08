@@ -1,0 +1,101 @@
+{
+  "article": "memory/blog/articles/L120-otzyv-na-isk-o-narushenii-prav-kak-postroit-vozrazheniya/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 13,
+  "verified_facts_count": 6,
+  "unverified_facts_count": 7,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "в суде (L74) ; подсудность - в гайде L116 . 08.12.2026; не индивидуальная юрконсультация. TL;DR / Быстры",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2026 года",
+      "kind": "date_or_year",
+      "context": "ВС № 10 сверены по открытым источникам на декабрь 2026 года. Частые вопросы Как защищаться в суде по авторски",
+      "verified": true,
+      "reason": "Numerical value '2026' matched in fact-bank context"
+    },
+    {
+      "fact": "15 дней",
+      "kind": "metric_or_duration",
+      "context": "Ю Глава 29 АПК - свой срок в определении Не менее 15 дней на возражения ( ч. 2 ст. 232.3 ГПК ) Как проверит",
+      "verified": true,
+      "reason": "Numerical value '15' matched in fact-bank context"
+    },
+    {
+      "fact": "30 дней",
+      "kind": "metric_or_duration",
+      "context": "рбитраже убедитесь, что была досудебная претензия 30 дней ( п. 5.1 ст. 1252 ) - иначе заявите о несоблюдени",
+      "verified": true,
+      "reason": "Numerical value '30' matched in fact-bank context"
+    },
+    {
+      "fact": "131",
+      "kind": "large_number",
+      "context": "отзыв с возражениями по каждому доводу ( ч. 1 ст. 131 АПК РФ ); в СОЮ тот же смысл несут письменные возр",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "149",
+      "kind": "large_number",
+      "context": "ьменные возражения при подготовке дела ( ч. 2 ст. 149 ГПК РФ ). Ст. 131 ГПК описывает содержание иска ис",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1252",
+      "kind": "large_number",
+      "context": "ельства ( п. 55 ППВС № 10 ) → расчёт ( п. 1.1 ст. 1252 ГК РФ , методы суммы - в L92 ). Пропуск срока из о",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "150",
+      "kind": "large_number",
+      "context": "ветчика ст. 131 АПК ст. 149 ГПК , срок - ч. 2 ст. 150 ГПК Что даёт ст. 131 ГПК Не применяется Требования",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "110",
+      "kind": "large_number",
+      "context": "е права на момент спорного использования ( п. 59, 110 ППВС № 10 ). В отзыве отдельным подпунктом разбери",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1483",
+      "kind": "large_number",
+      "context": "есходстве и неоднородности ссылайтесь на п. 6 ст. 1483 ГК РФ в контексте довода истца о сходстве. Как опи",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "1484",
+      "kind": "large_number",
+      "context": "ть; описательность знака Нет использования по ст. 1484 ГК Завышение; нет оборота; п. 4 ст. 1515 ГК (ред.",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1515",
+      "kind": "large_number",
+      "context": "я по ст. 1484 ГК Завышение; нет оборота; п. 4 ст. 1515 ГК (ред. 2026) Фото / дизайн Нет связи файла с ист",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1301",
+      "kind": "large_number",
+      "context": "ванный процент снижения и не умножайте лимиты ст. 1301 / 1515 на число страниц без правового анализа. Ст",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

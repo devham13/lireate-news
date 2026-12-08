@@ -1,0 +1,34 @@
+{
+  "headline_lines": [
+    "Отзыв на иск",
+    "о нарушении ИС: ст.",
+    "131 АПК и возражения"
+  ],
+  "highlight": "ст. 131 АПК",
+  "sticky_text": "таблица доводов",
+  "sticky_underline": "отзыв",
+  "sticky_color": "yellow",
+  "badge_label": "ИС",
+  "label_chips": [
+    [
+      "АПК",
+      "black"
+    ],
+    [
+      "1252",
+      "white"
+    ],
+    [
+      "ППВС",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "Возражения",
+  "ui_card_rows": [
+    "права истца",
+    "доказательства",
+    "расчёт"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": "АПК · ГПК 149"
+}

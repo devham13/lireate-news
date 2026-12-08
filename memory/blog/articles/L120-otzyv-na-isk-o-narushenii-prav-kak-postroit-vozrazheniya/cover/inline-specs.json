@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "style": "collage-v1",
+  "illustrations": [
+    {
+      "slot": "inline_1",
+      "template": "bad_good",
+      "headline": "Права и полномочия истца",
+      "chips": [
+        {"icon": "doc", "text": "ТЗ"},
+        {"icon": "shield", "text": "цессия"},
+        {"icon": "warning", "text": "дата"}
+      ],
+      "sticky": {"text": "сначала правообладатель", "color": "pink"},
+      "bad": {
+        "header": "BAD — отзыв вслепую",
+        "lines": [
+          "Шаблон из поиска",
+          "Спор с копированием до ТЗ",
+          "Игнор претензии п. 5.1"
+        ]
+      },
+      "good": {
+        "header": "GOOD — блок в отзыве",
+        "lines": [
+          "Свидетельство и цессия",
+          "Дата права vs публикация",
+          "МКТУ и однородность"
+        ]
+      },
+      "side_checklist": ["доверенность", "п. 59", "п. 110"],
+      "conclusion": {
+        "box_lines": ["право", "момент"],
+        "highlight_word": "право",
+        "chip": "до фактов"
+      },
+      "alt": "Проверка свидетельства на ТЗ, цессии и даты права истца перед отзывом на иск",
+      "figcaption": "Сначала право на объект, потом факт использования на вашей стороне."
+    },
+    {
+      "slot": "inline_2",
+      "template": "process",
+      "headline": "Факты и хронология в отзыве",
+      "chips": [
+        {"icon": "calendar", "text": "даты"},
+        {"icon": "doc", "text": "CMS"},
+        {"icon": "layers", "text": "лицензия"}
+      ],
+      "sticky": {"text": "бить по датам иска", "color": "pink"},
+      "steps": [
+        {"title": "Иск", "subtitle": "выписка доводов", "chip": "таблица", "variant": "lines"},
+        {"title": "Факты", "subtitle": "кто и когда", "chip": "CMS", "variant": "icon"},
+        {"title": "Ответ", "subtitle": "довод → приложение", "chip": "отзыв", "variant": "lines"}
+      ],
+      "conclusion": {
+        "box_lines": ["хронология", "лицензия"],
+        "highlight_word": "хронология",
+        "chip": "без признания"
+      },
+      "alt": "Хронология размещения контента, претензии и удаления для блока фактов в отзыве",
+      "figcaption": "Таймлайн в отзыве должен бить по датам из иска истца."
+    },
+    {
+      "slot": "inline_3",
+      "template": "checklist",
+      "headline": "Доказательства истца",
+      "chips": [
+        {"icon": "shield", "text": "бремя"},
+        {"icon": "doc", "text": "п. 55"},
+        {"icon": "warning", "text": "скрин"}
+      ],
+      "sticky": {"text": "URL и время на скрине", "color": "yellow"},
+      "checklist_title": "Матрица по приложениям",
+      "checklist_rows": [
+        {"text": "Цель каждого листа иска", "icon": "doc"},
+        {"text": "П. 55 ППВС — URL, время", "icon": "globe"},
+        {"text": "Контрдоказательство ответчика", "icon": "shield"},
+        {"text": "Ходатайство об экспертизе", "icon": "layers"},
+        {"text": "Ст. 65 АПК / ст. 56 ГПК", "icon": "warning"}
+      ],
+      "conclusion": {
+        "box_lines": ["скрин", "осмотр"],
+        "highlight_word": "скрин",
+        "chip": "не общими словами"
+      },
+      "alt": "Таблица доказательств истца, возражений ответчика и контрдокументов по п. 55 ППВС",
+      "figcaption": "Скрин без URL и времени оспорьте по п. 55 ППВС № 10, а не общими словами."
+    }
+  ]
+}

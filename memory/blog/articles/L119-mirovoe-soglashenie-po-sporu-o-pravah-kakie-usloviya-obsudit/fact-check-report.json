@@ -1,0 +1,80 @@
+{
+  "article": "memory/blog/articles/L119-mirovoe-soglashenie-po-sporu-o-pravah-kakie-usloviya-obsudit/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 10,
+  "verified_facts_count": 1,
+  "unverified_facts_count": 9,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "гайде L116 , защита без мирового - в L74 . 08.12.2026; не юрконсультация и не обещание утверждения. TL;",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "140",
+      "kind": "large_number",
+      "context": "йдёте чек-лист переговоров под утверждение по ст. 140 АПК РФ или ст. 153.9 ГПК РФ . Маршрут суда - в гай",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "141",
+      "kind": "large_number",
+      "context": "тверждает текст и не подменяет ваши условия ( ст. 141 АПК , ч. 2 ст. 39 ГПК ). Вилка компенсации в перег",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1301",
+      "kind": "large_number",
+      "context": "). Вилка компенсации в переговорах - ориентир ст. 1301 (произведения) и п. 4 ст. 1515 (товарный знак); р",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1515",
+      "kind": "large_number",
+      "context": "рах - ориентир ст. 1301 (произведения) и п. 4 ст. 1515 (товарный знак); расчёт истца - L92 . Отдельный в",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1252",
+      "kind": "large_number",
+      "context": "елие по патенту. Способы защиты перечислены в ст. 1252 ГК РФ ; в мировом вы соглашаетесь, какие требовани",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000",
+      "kind": "large_number",
+      "context": "часть после снятия карточек с МП. Ориентир: вилка 10 000-10 000 000 ₽ по ст. 1301 (произведения) и п. 4 ст",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000 000",
+      "kind": "large_number",
+      "context": "осле снятия карточек с МП. Ориентир: вилка 10 000-10 000 000 ₽ по ст. 1301 (произведения) и п. 4 ст. 1515 (ТЗ)",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "142",
+      "kind": "large_number",
+      "context": "полнение ведёт к принудительному взысканию по ст. 142 АПК РФ через исполнительный лист; в СОЮ аналог - с",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "4109",
+      "kind": "large_number",
+      "context": "т. 62 АПК ). Без него утверждение отменяли (ВАС № 4109/00 ). Проверьте доверенность: есть ли формулировк",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}
