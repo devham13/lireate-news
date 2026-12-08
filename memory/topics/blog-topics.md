@@ -2778,7 +2778,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L119 — Мировое соглашение по спору о правах: какие условия обсудить
 
-- **status:** new
+- **status:** written
 - **cluster_id:** A100
 - **priority:** P1
 - **site:** lireate
