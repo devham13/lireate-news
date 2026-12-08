@@ -1,6 +1,70 @@
 {
   "site_base": "https://example.com",
-  "total_articles": 121,
-  "opportunities_found": 0,
-  "suggestions": []
+  "total_articles": 124,
+  "opportunities_found": 9,
+  "suggestions": [
+    {
+      "source": "L20-registraciya-mobilnogo-prilozheniya-v-rospatente",
+      "target": "L102-reestr-programm-dlya-evm-rospatenta-kak-nayti-zapis-i-proverit-svidetelstvo",
+      "keyword": "реестр программ для эвм роспатента",
+      "context": "ме, на сайте</td>  </tr>  <tr>  <td><b>Реестр</b></td>  <td>Реестр программ для ЭВМ Роспатента</td>  <td>Реестр товарных знаков</td>  </tr>  <tr>  <td><b>",
+      "link_replacement": "<a href=\"/reestr-programm-dlya-evm-rospatenta-kak-nayti-zapis-i-proverit-svidetelstvo/\">Реестр программ для ЭВМ Роспатента</a>"
+    },
+    {
+      "source": "L20-registraciya-mobilnogo-prilozheniya-v-rospatente",
+      "target": "L64-nejming-i-logotip-soglasovanie",
+      "keyword": "комбинированное обозначение",
+      "context": "товарного знака</b>, если вы подали заявку на словесное или комбинированное обозначение. Загружаемый софт обычно попадает в <b>класс 9</b> МКТУ; ра",
+      "link_replacement": "<a href=\"/nejming-i-logotip-soglasovanie/\">комбинированное обозначение</a>"
+    },
+    {
+      "source": "L114-kak-podgotovitsya-k-trebovaniyu-o-domene-cherez-sud",
+      "target": "L06-kak-opredelit-klass-mktu",
+      "keyword": "классы мкту",
+      "context": "и данные регистратора.</li> <li>Соберите свидетельство ТЗ, классы МКТУ и доказательства использования бренда до спорной даты.</li>",
+      "link_replacement": "<a href=\"/kak-opredelit-klass-mktu/\">классы МКТУ</a>"
+    },
+    {
+      "source": "L119-mirovoe-soglashenie-po-sporu-o-pravah-kakie-usloviya-obsudit",
+      "target": "L06-kak-opredelit-klass-mktu",
+      "keyword": "классы мкту",
+      "context": "<tbody>  <tr>  <td>Объект ИС</td>  <td>Номер регистрации, классы МКТУ, URL, SKU, период эпизодов</td>  <td>Писать \"товарный знак\"",
+      "link_replacement": "<a href=\"/kak-opredelit-klass-mktu/\">классы МКТУ</a>"
+    },
+    {
+      "source": "L120-otzyv-na-isk-o-narushenii-prav-kak-postroit-vozrazheniya",
+      "target": "L06-kak-opredelit-klass-mktu",
+      "keyword": "классы мкту",
+      "context": "и и приложения к иску.</li> <li>Для товарного знака сверьте классы МКТУ и однородность товара - при несходстве и неоднородности ссы",
+      "link_replacement": "<a href=\"/kak-opredelit-klass-mktu/\">классы МКТУ</a>"
+    },
+    {
+      "source": "L107-proverka-torgovogo-znaka-zaregistrirovannogo-v-kazahstane-ili-po-mezhdunarodnoy-zayavke",
+      "target": "L06-kak-opredelit-klass-mktu",
+      "keyword": "классы мкту",
+      "context": "с маркетплейса: нужны номер регистрации, правообладатель и классы МКТУ.</p>  <table>  <thead>  <tr>  <th>Поле в реестре</th>  <th>",
+      "link_replacement": "<a href=\"/kak-opredelit-klass-mktu/\">классы МКТУ</a>"
+    },
+    {
+      "source": "L08-vozrazhenie-protiv-registracii-tovarnogo-znaka-sroki-poryadok",
+      "target": "L21-osparivanie-tovarnogo-znaka-v-rospatente",
+      "keyword": "возражение против регистрации товарного знака",
+      "context": "ckquote>  <p>В выдаче смешивают обращение на экспертизе, <b>возражение против регистрации товарного знака</b> и ответ заявителя на отказ по <b>своей</b> заявке (<a h",
+      "link_replacement": "<a href=\"/osparivanie-tovarnogo-znaka-v-rospatente/\">возражение против регистрации товарного знака</a>"
+    },
+    {
+      "source": "L24-sajt-klon-zashchita-brenda-v-internete",
+      "target": "L114-kak-podgotovitsya-k-trebovaniyu-o-domene-cherez-sud",
+      "keyword": "претензия администратору домена",
+      "context": "рутом: зарегистрированный товарный знак, фиксация смешения, претензия администратору домена или хостингу и при необходимости арбитраж по <a href=\"https",
+      "link_replacement": "<a href=\"/kak-podgotovitsya-k-trebovaniyu-o-domene-cherez-sud/\">претензия администратору домена</a>"
+    },
+    {
+      "source": "L08-vozrazhenie-protiv-registracii-tovarnogo-znaka-sroki-poryadok",
+      "target": "L53-vozrazhenie-v-pps-na-pravovuyu-ohranu-tz",
+      "keyword": "возражение против регистрации товарного знака",
+      "context": "ckquote>  <p>В выдаче смешивают обращение на экспертизе, <b>возражение против регистрации товарного знака</b> и ответ заявителя на отказ по <b>своей</b> заявке (<a h",
+      "link_replacement": "<a href=\"/vozrazhenie-v-pps-na-pravovuyu-ohranu-tz/\">возражение против регистрации товарного знака</a>"
+    }
+  ]
 }
