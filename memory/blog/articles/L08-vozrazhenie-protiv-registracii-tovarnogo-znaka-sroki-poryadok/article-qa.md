@@ -1,7 +1,8 @@
 # QA: L08 vozrazhenie-protiv-registracii-tovarnogo-znaka-sroki-poryadok
 
-date: 2026-10-20
+date: 2026-12-07
 score_total: 90/100
+seo_refresh: Вебмастер — title/description/H1 под «как подать возражение на регистрацию товарного знака»; пошаговый ППС, блок поверенного, перелинковка L28/L71/L21; lireate_seo_url без изменений
 core_eeat_lite: 17/20
 link_verify: pass
 utility_gate: pass

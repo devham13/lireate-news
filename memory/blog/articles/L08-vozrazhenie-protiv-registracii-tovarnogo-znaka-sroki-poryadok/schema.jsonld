@@ -9,13 +9,13 @@
     {
       "@type": "BlogPosting",
       "@id": "#article-l08",
-      "headline": "Как подать возражение против регистрации чужого товарного знака: сроки и порядок",
-      "description": "Обращение по ст. 1493 до регистрации и возражение в ППС по ст. 1512–1513: 14 000 руб., 5 лет, доказательства сходства и заседание коллегии.",
+      "headline": "Как подать возражение на регистрацию товарного знака: порядок и сроки",
+      "description": "Как подать возражение против регистрации товарного знака: сроки по ст. 1512–1513, ППС, пошлина 14 000 ₽, документы и пошаговый порядок подачи в Роспатент.",
       "datePublished": "2026-10-20",
-      "dateModified": "2026-10-20",
+      "dateModified": "2026-12-07",
       "inLanguage": "ru",
-      "url": "/vozrazhenie-protiv-registracii-tovarnogo-znaka-sroki-poryadok",
-      "image": "/template/images/blog/l08_vozrazhenie_protiv_registracii_tovarnogo_znaka_sroki_poryadok_cover.png",
+      "url": "/vozrazhenie_protiv_registracii_tovarnogo_znaka",
+      "image": "/template/images/blog/vozrazhenie_protiv_registracii_tovarnogo_znaka.jpg",
       "author": { "@id": "#lireate-organization" },
       "publisher": { "@id": "#lireate-organization" }
     },
@@ -77,6 +77,22 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Нет: достаточно письменных доводов. Можно ВКС по ходатайству. Отзыв правообладателя изучите до заседания."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Куда именно подавать возражение против регистрации товарного знака?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "В Палату по патентным спорам Роспатента почтой, через приёмную или электронно с УКЭП по Правилам № 644/261."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что будет после подачи возражения?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Регистрация документа, проверка пошлины, заседание коллегии ППС, отзыв правообладателя и решение об отмене или сохранении охраны знака."
           }
         }
       ]
