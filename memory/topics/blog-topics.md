@@ -2752,7 +2752,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L118 — Скриншоты в интеллектуальном споре: как оценить доказательства
 
-- **status:** new
+- **status:** written
 - **cluster_id:** A96
 - **priority:** P1
 - **site:** lireate
