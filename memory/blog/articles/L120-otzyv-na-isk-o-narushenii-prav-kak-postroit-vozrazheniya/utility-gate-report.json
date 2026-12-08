@@ -1,0 +1,23 @@
+{
+  "policy_id": "utility_only_v1",
+  "overall": "PASS",
+  "reports": [
+    {
+      "gate": "article",
+      "article_dir": "memory/blog/articles/L120-otzyv-na-isk-o-narushenii-prav-kak-postroit-vozrazheniya",
+      "status": "PASS",
+      "metrics": {
+        "numbered_list_items": 7,
+        "h2_sections": 5,
+        "faq_h3": 7,
+        "tables": 2,
+        "blockquotes": 2,
+        "ul_lists": 1,
+        "action_markers": 12,
+        "water_hits": []
+      },
+      "errors": [],
+      "warnings": []
+    }
+  ]
+}
