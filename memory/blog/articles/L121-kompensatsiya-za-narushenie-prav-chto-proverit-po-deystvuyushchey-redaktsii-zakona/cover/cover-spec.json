@@ -1,0 +1,32 @@
+{
+  "headline_lines": [
+    "Компенсация: проверка редакции зако…"
+  ],
+  "highlight": "редакции",
+  "sticky_text": "чек-лист пределов",
+  "sticky_underline": "пределов",
+  "sticky_color": "yellow",
+  "badge_label": "ИС",
+  "label_chips": [
+    [
+      "214-ФЗ",
+      "black"
+    ],
+    [
+      "ст. 1252.1",
+      "white"
+    ],
+    [
+      "10 млн",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "Проверка",
+  "ui_card_rows": [
+    "дата эпизода",
+    "спецнорма",
+    "способ расчёта"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": "04.01.2026 · 1252.1"
+}
