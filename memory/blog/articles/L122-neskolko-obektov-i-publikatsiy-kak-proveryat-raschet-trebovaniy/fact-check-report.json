@@ -1,0 +1,143 @@
+{
+  "article": "memory/blog/articles/L122-neskolko-obektov-i-publikatsiy-kak-proveryat-raschet-trebovaniy/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 19,
+  "verified_facts_count": 4,
+  "unverified_facts_count": 15,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "до оплаты или согласования позиции в суде. 09.12.2026; не юрконсультация; исход спора не обещаем. TL;DR",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2025",
+      "kind": "date_or_year",
+      "context": "/26 ), самостоятельные фото - несколько ( С01-656/2025 ). Фото и знак - разные строки ( ст. 1301 , ст. 1",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2023",
+      "kind": "date_or_year",
+      "context": "овара - разные объекты ( С01-656/2025 , А07-26290/2023 ), хотя цель продажи одна. В деле А05-2845/2024 (",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2024",
+      "kind": "date_or_year",
+      "context": "0/2023 ), хотя цель продажи одна. В деле А05-2845/2024 (по обзору) три фото и семь дизайнов без доказанн",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2026 года",
+      "kind": "date_or_year",
+      "context": "верхняя вилка твёрдой компенсации после изменений 2026 года - подробности в статье о проверке редакции закона",
+      "verified": true,
+      "reason": "Numerical value '2026' matched in fact-bank context"
+    },
+    {
+      "fact": "2021",
+      "kind": "date_or_year",
+      "context": "ти одного аудиовизуального произведения: С01-1155/2021 - один факт использования. Несколько ОИС одним де",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2020",
+      "kind": "date_or_year",
+      "context": "льзования. Несколько ОИС одним действием: С01-720/2020 - расчёт за каждый объект с общими правилами сниж",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1270",
+      "kind": "large_number",
+      "context": "объекты (произведения, знаки), способы ( п. 2 ст. 1270 , п. 3 ст. 1484 ) и эпизоды (объект + способ + UR",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1484",
+      "kind": "large_number",
+      "context": "дения, знаки), способы ( п. 2 ст. 1270 , п. 3 ст. 1484 ) и эпизоды (объект + способ + URL + период). Сер",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1301",
+      "kind": "large_number",
+      "context": "С01-656/2025 ). Фото и знак - разные строки ( ст. 1301 , ст. 1515 ). Сумму на эпизод сверяйте в статье о",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1515",
+      "kind": "large_number",
+      "context": "5 ). Фото и знак - разные строки ( ст. 1301 , ст. 1515 ). Сумму на эпизод сверяйте в статье о расчёте ко",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1259",
+      "kind": "large_number",
+      "context": "аняемое произведение. Отделите произведение ( ст. 1259 ) от товарного знака ; в одной карточке часто оба",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "12244",
+      "kind": "large_number",
+      "context": "сло JPEG: общая съёмка может дать серию (дело А71-12244/2025 по обзору: десятки кадров сведены к восьми с",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "26290",
+      "kind": "large_number",
+      "context": "ного товара - разные объекты ( С01-656/2025 , А07-26290/2023 ), хотя цель продажи одна. В деле А05-2845/2",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2845",
+      "kind": "large_number",
+      "context": "-26290/2023 ), хотя цель продажи одна. В деле А05-2845/2024 (по обзору) три фото и семь дизайнов без док",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1252",
+      "kind": "large_number",
+      "context": "оведения до всеобщего сведения в сети. П. 1.1 ст. 1252 : один объект, один способ - база эпизода. Учтите",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "13313",
+      "kind": "large_number",
+      "context": "й карточке: минимум две ветки расчёта. В деле А11-13313/2024 (по обзору) суд признал два нарушения с разд",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10984",
+      "kind": "large_number",
+      "context": "Серия в карточке одного товара: 14АП-250/26 ( А66-10984/2025 ) - 22 изображения в листинге и RICH как одн",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1155",
+      "kind": "large_number",
+      "context": ". Части одного аудиовизуального произведения: С01-1155/2021 - один факт использования. Несколько ОИС одн",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}
