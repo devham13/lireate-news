@@ -51,5 +51,15 @@
   },
   "cover_family": "lireate_collage_v1",
   "cover_style": "collage-v1",
-  "cover_scene_hint": "схема маршрутов, претензия, жалоба маркетплейсу, суд"
+  "cover_scene_hint": "схема маршрутов, претензия, жалоба маркетплейсу, суд",
+  "cover_headline": "Жалоба MP ≠ иск: претензия, Роспатент и суд",
+  "cover_highlight": "иск",
+  "cover_sticky": "каналы не смешать",
+  "cover_ui_title": "Маршрут защиты ИС",
+  "cover_ui_rows": [
+    "Цель и вид нарушения",
+    "Жалоба площадке",
+    "Претензия и иск"
+  ],
+  "cover_renderer": "html_chromium"
 }
