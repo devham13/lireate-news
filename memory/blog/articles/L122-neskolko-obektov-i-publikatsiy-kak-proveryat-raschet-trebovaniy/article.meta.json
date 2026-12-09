@@ -55,15 +55,24 @@
   "cover_style": "collage-v1",
   "cover_scene_hint": "карточка маркетплейса, несколько фото, таблица эпизодов",
   "cover_headline": "Несколько объектов: проверка расчёта требований",
-  "cover_highlight": "объект → эпизод",
+  "cover_highlight": "объект",
   "cover_left_memo": "ППВС 56/65",
   "cover_stage_background": "#ffffff",
   "cover_sticky": "таблица верификации",
   "cover_sticky_underline": "карточка МП",
   "cover_label_chips": [
-    ["1301", "black"],
-    ["1515", "white"],
-    ["1252", "pink"]
+    [
+      "1301",
+      "black"
+    ],
+    [
+      "1515",
+      "white"
+    ],
+    [
+      "1252",
+      "pink"
+    ]
   ],
   "cover_ui_title": "Матрица расчёта",
   "cover_ui_rows": [
