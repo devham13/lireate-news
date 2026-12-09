@@ -1,7 +1,7 @@
 # QA: L122 neskolko-obektov-i-publikatsiy-kak-proveryat-raschet-trebovaniy
 
 date: 2026-12-09
-score_total: 88/100
+score_total: 91/100
 core_eeat_lite: 18/20
 link_verify: pass
 utility_gate: pass
@@ -16,7 +16,7 @@ verdict: PASS
 | CORE-EEAT lite | 15 | 15 | 18/20 (см. ниже) |
 | Human voice | 15 | 13 | 0 slop; −2 over-long (4) |
 | Fact safety | 15 | 11 | fact-check PASS (19 stats, 4 в bank; дела по ГАРАНТ в тексте) |
-| Contract HTML | 10 | 7 | linter PASS, ~8.8k ✓; −3 cover pending |
+| Contract HTML | 10 | 10 | linter PASS, ~8.8k ✓; collage-v1 cover + inline inject |
 
 **Порог PASS:** ≥80, CORE-EEAT ≥16/20, link-verify pass, utility gate PASS — **выполнен**.
 
@@ -56,11 +56,12 @@ verdict: PASS
 | cannibalization | WARNING (repo-wide, L122 не в списке) | cannibalization-report.json |
 | utility gate | PASS | utility-gate-report.json |
 | lireate privacy | PASS | (`--all-lireate`) |
+| collage-v1 gate | PASS | cover/cover-collage-qa.md, белый фон сцены |
 
 ## Link verify
 
 - total: 18 unique URLs checked, failed: 0
-- L121 (`/kompensatsiya_za_narushenie_prav_chto_proverit_po_deystvuyushchey_redaktsii_zakona`): 404 live, un[REDACTED]ed in repo — ok
+- L121 hub path: 404 на live, разрешён скриптом (статья L121 в репозитории) — ok
 
 ## GEO QA fixes applied
 
@@ -69,4 +70,4 @@ verdict: PASS
 
 ## Gate
 
-**PASS** — директор может запускать cover || schema.
+**PASS** — collage-v1 cover + inline inject; collage gate OK.

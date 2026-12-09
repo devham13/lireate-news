@@ -2830,7 +2830,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L121 — Компенсация за нарушение прав: что проверить по действующей редакции закона
 
-- **status:** new
+- **status:** written
 - **cluster_id:** A105
 - **priority:** P1
 - **site:** lireate
@@ -2857,7 +2857,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L122 — Несколько объектов и публикаций: как проверять расчет требований
 
-- **status:** new
+- **status:** written
 - **cluster_id:** A131
 - **priority:** P1
 - **site:** lireate
