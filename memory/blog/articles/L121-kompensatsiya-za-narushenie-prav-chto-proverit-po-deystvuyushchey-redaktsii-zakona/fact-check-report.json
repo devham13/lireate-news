@@ -1,0 +1,150 @@
+{
+  "article": "memory/blog/articles/L121-kompensatsiya-za-narushenie-prav-chto-proverit-po-deystvuyushchey-redaktsii-zakona/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 20,
+  "verified_facts_count": 5,
+  "unverified_facts_count": 15,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "акая редакция ГК и какой потолок по делу. С 04.01.2026 после ФЗ № 214-ФЗ действует ст. 1252.1 и новые пре",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2026 года",
+      "kind": "date_or_year",
+      "context": "максимум и способ, который выбрал истец. Реформа 2026 года не отменила спецнормы, а перестроила общий каркас",
+      "verified": true,
+      "reason": "Numerical value '2026' matched in fact-bank context"
+    },
+    {
+      "fact": "2023 года",
+      "kind": "date_or_year",
+      "context": "ыше минимума (п. 61 ППВС) Потолок 5 млн из статьи 2023 года для эпизода 2026 Двукратная цена контрафакта Коли",
+      "verified": true,
+      "reason": "Numerical value '2023' matched in fact-bank context"
+    },
+    {
+      "fact": "2024",
+      "kind": "date_or_year",
+      "context": "тся ли ст. 1252.1 к нарушению, которое началось в 2024 году? Если использование как единый длящийся эпизо",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1252",
+      "kind": "large_number",
+      "context": "В претензии указали пять миллионов и старую ст. 1252, а нарушение висит на сайте с прошлого года - нея",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1301",
+      "kind": "large_number",
+      "context": "214-ФЗ действует ст. 1252.1 и новые пределы в ст. 1301, 1515, 1406.1. Ниже - как проверить компенсацию з",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1515",
+      "kind": "large_number",
+      "context": "действует ст. 1252.1 и новые пределы в ст. 1301, 1515, 1406.1. Ниже - как проверить компенсацию за нару",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1406",
+      "kind": "large_number",
+      "context": "вует ст. 1252.1 и новые пределы в ст. 1301, 1515, 1406.1. Ниже - как проверить компенсацию за нарушение",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1311",
+      "kind": "large_number",
+      "context": "те требование со спецстатьёй (1301, 1515, 1406.1, 1311, 1537) и общими правилами 1252.1; расчёт листов -",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1537",
+      "kind": "large_number",
+      "context": "бование со спецстатьёй (1301, 1515, 1406.1, 1311, 1537) и общими правилами 1252.1; расчёт листов - в ста",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1 10 000",
+      "kind": "large_number",
+      "context": "26 Произведение (фото, текст, дизайн) ст. 1301 п. 1 10 000 - 5 000 000 ₽ 10 000 - 10 000 000 ₽ Смежные права",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "5 000 000",
+      "kind": "large_number",
+      "context": "ение (фото, текст, дизайн) ст. 1301 п. 1 10 000 - 5 000 000 ₽ 10 000 - 10 000 000 ₽ Смежные права ст. 1311 до",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000",
+      "kind": "large_number",
+      "context": "текст, дизайн) ст. 1301 п. 1 10 000 - 5 000 000 ₽ 10 000 - 10 000 000 ₽ Смежные права ст. 1311 до 5 000 00",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000 000",
+      "kind": "large_number",
+      "context": "зайн) ст. 1301 п. 1 10 000 - 5 000 000 ₽ 10 000 - 10 000 000 ₽ Смежные права ст. 1311 до 5 000 000 ₽ до 10 000",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "50 000",
+      "kind": "large_number",
+      "context": "бретение, ПМ, ПО) ст. 1406.1 10 000 - 5 000 000 ₽ 50 000 - 10 000 000 ₽ Товарный знак ст. 1515 п. 4 10 000",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "4 10 000",
+      "kind": "large_number",
+      "context": "₽ 50 000 - 10 000 000 ₽ Товарный знак ст. 1515 п. 4 10 000 - 5 000 000 ₽ 10 000 - 10 000 000 ₽ НМПТ / геогра",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1537 10 000",
+      "kind": "large_number",
+      "context": "- 10 000 000 ₽ НМПТ / географическое указание ст. 1537 10 000 - 5 000 000 ₽ потолок 5 000 000 ₽ сохранён У ст.",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2701",
+      "kind": "large_number",
+      "context": "ра; проверьте примечание о перечне Минпромторга № 2701. Делайте: сверьте подпункт спецстатьи с таблицей.",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2023",
+      "kind": "large_number",
+      "context": "ыше минимума (п. 61 ППВС) Потолок 5 млн из статьи 2023 года для эпизода 2026 Двукратная цена контрафакта",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "500",
+      "kind": "large_number",
+      "context": "пределы подтверждены. Обязательно ли снижение до 500 тысяч по п. 7 ст. 1252.1? Нет: суд может установит",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    }
+  ]
+}
