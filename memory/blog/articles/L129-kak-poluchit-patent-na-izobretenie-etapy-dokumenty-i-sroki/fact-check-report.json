@@ -1,0 +1,220 @@
+{
+  "article": "memory/blog/articles/L129-kak-poluchit-patent-na-izobretenie-etapy-dokumenty-i-sroki/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 30,
+  "verified_facts_count": 8,
+  "unverified_facts_count": 22,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "йство по ст. 1386 - три года с даты подачи. 10.12.2026; не юрконсультация, патент не гарантирован. TL;DR",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2025",
+      "kind": "date_or_year",
+      "context": "а на rospatent.gov.ru (ред. ПП РФ № 1459 от 23.09.2025). Ниже - без льгот; льготные колонки - в полной т",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2 месяцев",
+      "kind": "metric_or_duration",
+      "context": "₽ (п. 1.1, 1.8, 1.17). Формальная экспертиза - до 2 месяцев, по существу - до 24 месяцев после ходатайства; в",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "24 месяцев",
+      "kind": "metric_or_duration",
+      "context": "льная экспертиза - до 2 месяцев, по существу - до 24 месяцев после ходатайства; весь маршрут по регламенту гос",
+      "verified": true,
+      "reason": "Numerical value '24' matched in fact-bank context"
+    },
+    {
+      "fact": "12 месяцев",
+      "kind": "metric_or_duration",
+      "context": "ашего раскрытия заявку ещё можно подать в течение 12 месяцев (п. 3), если докажете дату. Для устройства проще",
+      "verified": true,
+      "reason": "Numerical value '12' matched in fact-bank context"
+    },
+    {
+      "fact": "3 лет",
+      "kind": "metric_or_duration",
+      "context": "Ходатайство о сущ. экспертизе ст. 1386 В течение 3 лет с даты подачи Подать ходатайство и оплатить п. 1.",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "6 месяцев",
+      "kind": "metric_or_duration",
+      "context": "е о патентоспособности Ст. 1387 (кратко) Ответ за 6 месяцев Доводы и уточнённая формула; при отказе - см. отд",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "34 мес",
+      "kind": "metric_or_duration",
+      "context": "тдельный гайд Выдача патента Регламент В пределах 34 мес. услуги Оплатить п. 1.17, получить электронный па",
+      "verified": true,
+      "reason": "Numerical value '34' matched in fact-bank context"
+    },
+    {
+      "fact": "60 дней",
+      "kind": "metric_or_duration",
+      "context": "тент прекратится. Делайте: ставьте напоминания за 60 дней до дедлайна по ходатайству (3 года) и по ответу н",
+      "verified": true,
+      "reason": "Numerical value '60' matched in fact-bank context"
+    },
+    {
+      "fact": "20 лет",
+      "kind": "metric_or_duration",
+      "context": "ака (п. 2.x) с изобретением. Поддерживайте патент 20 лет и спланируйте следующий шаг Патент действует 20 л",
+      "verified": true,
+      "reason": "Numerical value '20' matched in fact-bank context"
+    },
+    {
+      "fact": "10 лет",
+      "kind": "metric_or_duration",
+      "context": "я модель - устройство с критериями ст. 1351, срок 10 лет, другие пошлины и заявка по ст. 1376. Подробный м",
+      "verified": true,
+      "reason": "Numerical value '10' matched in fact-bank context"
+    },
+    {
+      "fact": "1375",
+      "kind": "large_number",
+      "context": "я технического решения в Роспатенте: пакет по ст. 1375, пошлины 1.1, 1.8 и 1.17, формальная и существенн",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1386",
+      "kind": "large_number",
+      "context": "вите календарь и не пропустите ходатайство по ст. 1386 - три года с даты подачи. 10.12.2026; не юрконсул",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1350",
+      "kind": "large_number",
+      "context": "ля специалиста и применимо в промышленности ( ст. 1350 ). Минимальные госпошлины без льгот: 4 000 + 14 0",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "4 000",
+      "kind": "large_number",
+      "context": "и ( ст. 1350 ). Минимальные госпошлины без льгот: 4 000 + 14 000 + 10 000 = 28 000 ₽ (п. 1.1, 1.8, 1.17).",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "14 000",
+      "kind": "large_number",
+      "context": "1350 ). Минимальные госпошлины без льгот: 4 000 + 14 000 + 10 000 = 28 000 ₽ (п. 1.1, 1.8, 1.17). Формальн",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000",
+      "kind": "large_number",
+      "context": "инимальные госпошлины без льгот: 4 000 + 14 000 + 10 000 = 28 000 ₽ (п. 1.1, 1.8, 1.17). Формальная экспер",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "28 000",
+      "kind": "large_number",
+      "context": "е госпошлины без льгот: 4 000 + 14 000 + 10 000 = 28 000 ₽ (п. 1.1, 1.8, 1.17). Формальная экспертиза - до",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1384",
+      "kind": "large_number",
+      "context": "375 → оплата п. 1.1 → формальная экспертиза ( ст. 1384 ) → публикация сведений → ходатайство + п. 1.8 →",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1387",
+      "kind": "large_number",
+      "context": "отчёт поиска Уведомление о патентоспособности Ст. 1387 (кратко) Ответ за 6 месяцев Доводы и уточнённая ф",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1 000",
+      "kind": "large_number",
+      "context": "е после формальной экспертизы (досрочно - п. 1.5, 1 000 ₽). Подайте ходатайство о проверке по существу и",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "3 000",
+      "kind": "large_number",
+      "context": "ходимости закажите бумажный экземпляр (п. 1.18.1, 3 000 ₽). Планируйте ежегодное поддержание с 6-го года",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1459",
+      "kind": "large_number",
+      "context": "тавки - таблица на rospatent.gov.ru (ред. ПП РФ № 1459 от 23.09.2025). Ниже - без льгот; льготные колонки",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1 4 000",
+      "kind": "large_number",
+      "context": "ма Когда платить Подача + формальная экспертиза 1.1 4 000 ₽ + 1 000 ₽ за пункт формулы сверх 10 До формальн",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "5 1 000",
+      "kind": "large_number",
+      "context": "рмальной экспертизы Досрочная публикация заявки 1.5 1 000 ₽ По ходатайству Экспертиза по существу 1.8 14 00",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "8 14 000",
+      "kind": "large_number",
+      "context": "5 1 000 ₽ По ходатайству Экспертиза по существу 1.8 14 000 ₽ + 10 000 ₽ за 2-й и след. независимые пункты С",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "17 10 000",
+      "kind": "large_number",
+      "context": "в пределах 3 лет Выдача и годы 1-5 поддержания 1.17 10 000 ₽ После решения о выдаче Поддержание с 6-го года",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1363",
+      "kind": "large_number",
+      "context": "й шаг Патент действует 20 лет с даты подачи ( ст. 1363 ); годы 1-5 в п. 1.17, далее п. 1.20.1. Сохраните",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1351",
+      "kind": "large_number",
+      "context": "ет; полезная модель - устройство с критериями ст. 1351, срок 10 лет, другие пошлины и заявка по ст. 1376",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1376",
+      "kind": "large_number",
+      "context": "1351, срок 10 лет, другие пошлины и заявка по ст. 1376. Подробный маршрут для устройства - в материале о",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

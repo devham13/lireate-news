@@ -1,0 +1,33 @@
+{
+  "headline_lines": [
+    "Патент: 28 000",
+    "₽ маршрут Роспатент"
+  ],
+  "highlight": "28 000 ₽",
+  "sticky_text": "ходатайство 3 года",
+  "sticky_underline": "3 года",
+  "sticky_color": "yellow",
+  "badge_label": "ПАТЕНТ",
+  "label_chips": [
+    [
+      "ст. 1375",
+      "black"
+    ],
+    [
+      "ФИПС",
+      "white"
+    ],
+    [
+      "28 000 ₽",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "Заявка в Роспатент",
+  "ui_card_rows": [
+    "ст. 1350 и формула",
+    "формальная и сущ. экспертиза",
+    "пошлины 1.1, 1.8, 1.17"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": ""
+}

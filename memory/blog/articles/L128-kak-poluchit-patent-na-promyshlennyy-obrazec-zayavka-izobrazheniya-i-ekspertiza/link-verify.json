@@ -1,0 +1,167 @@
+{
+  "source": "memory/blog/articles/L128-kak-poluchit-patent-na-promyshlennyy-obrazec-zayavka-izobrazheniya-i-ekspertiza/article.html",
+  "total_links": 17,
+  "failed_count": 6,
+  "privacy_policy_violations": [],
+  "verdict": "fail",
+  "links": [
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/c9215606f5a79df1a88066c357347f4a8d61f7c0/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://rospatent.gov.ru/ru/activities/dues/table",
+      "status": null,
+      "ok": false,
+      "method": "GET",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/promyshlennyy-obrazec-ili-tovarnyy-znak-dizayn-tovara",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/promyshlennyy-obrazec-ili-tovarnyy-znak-dizayn-tovara"
+    },
+    {
+      "url": "/promyshlennyy_obrazets_kak_ocenivayut_narushenie_patenta",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/promyshlennyy_obrazets_kak_ocenivayut_narushenie_patenta"
+    },
+    {
+      "url": "/patentovanie_promyishlennogo_obrazca",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/patentovanie_promyishlennogo_obrazca"
+    },
+    {
+      "url": "https://searchplatform.rospatent.gov.ru/patents",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/01dd6760f9a5cba6c8224dbc6feb1fd2cd111b55/",
+      "status": 200,
+      "ok": true,
+      "method": "GET",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_192300/12b65c25606650edc23c7dce7235e543d29d21de/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_192300/099e3f092ff9ca82cb3ca744e777e4fa6f8cc200/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://fips.ru/documents/npa-rf/prikazy-rospatenta/prik-rosp-165-14122020.php",
+      "status": 403,
+      "ok": false,
+      "method": "GET",
+      "error": "HTTP Error 403: Forbidden",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/cf7310627a2e17cfc36aebabaa740f61b91d93bd/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.fips.ru/to-applicants/industrial-designs/",
+      "status": 403,
+      "ok": false,
+      "method": "GET",
+      "error": "HTTP Error 403: Forbidden",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://new.fips.ru/faq/index.php?SECTION_ID=106",
+      "status": 403,
+      "ok": false,
+      "method": "GET",
+      "error": "HTTP Error 403: Forbidden",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/patent_prom_obr",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/patent_prom_obr"
+    },
+    {
+      "url": "https://www.fips.ru/documents/guidelines/rucov-po.pdf",
+      "status": 403,
+      "ok": false,
+      "method": "GET",
+      "error": "HTTP Error 403: Forbidden",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/9e7ee220e4fac9a5158bb4406a5cb4e224e5122e/",
+      "status": null,
+      "ok": false,
+      "method": "GET",
+      "error": "<urlopen error _ssl.c:983: The handshake operation timed out>",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/zashchita_dizayna_upakovki_marketpleysy",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/zashchita_dizayna_upakovki_marketpleysy"
+    }
+  ]
+}

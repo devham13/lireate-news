@@ -1,0 +1,158 @@
+{
+  "source": "memory/blog/articles/L129-kak-poluchit-patent-na-izobretenie-etapy-dokumenty-i-sroki/article.html",
+  "total_links": 16,
+  "failed_count": 6,
+  "privacy_policy_violations": [],
+  "verdict": "fail",
+  "links": [
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/4b30fa7ca4e5733597a1bc9b2b12351cc5c430e6/",
+      "status": 200,
+      "ok": true,
+      "method": "GET",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/sposobyi_zaschityi_izobreteniya_patent_nou_xau_ili_publikaciya_sravnenie_i_chek_list",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/sposobyi_zaschityi_izobreteniya_patent_nou_xau_ili_publikaciya_sravnenie_i_chek_list"
+    },
+    {
+      "url": "/otkazali_v_vyidache_patenta_chto_delat_dalshe_sroki_pps_i_povtornaya_zayavka",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/otkazali_v_vyidache_patenta_chto_delat_dalshe_sroki_pps_i_povtornaya_zayavka"
+    },
+    {
+      "url": "/patent",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/patent"
+    },
+    {
+      "url": "/patent_na_poleznuyu_model_rospatent",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/patent_na_poleznuyu_model_rospatent"
+    },
+    {
+      "url": "/patentnyy_poisk_kak_provesti_samomu_i_kogda_nuzhno_patentnoe_issledovanie",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/patentnyy_poisk_kak_provesti_samomu_i_kogda_nuzhno_patentnoe_issledovanie"
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/93ea6530323541376adffb79abc2eac259070502/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://rospatent.gov.ru/ru/stateservices/gosudarstvennaya-registraciya-izobreteniya-i-vydacha-patenta-na-izobretenie-ego-dublikata",
+      "status": null,
+      "ok": false,
+      "method": "GET",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/0eb97095674d7fa1053c8a4456aaf6d35c8f1240/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/2ea7c0702823314f4e4d04bd1e8db5ccf4b695f6/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://rospatent.gov.ru/ru/activities/dues/table",
+      "status": null,
+      "ok": false,
+      "method": "GET",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www1.fips.ru/podacha-zayavki/kalkulyator-poshlin/",
+      "status": 403,
+      "ok": false,
+      "method": "GET",
+      "error": "HTTP Error 403: Forbidden",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/9e7ee220e4fac9a5158bb4406a5cb4e224e5122e/",
+      "status": null,
+      "ok": false,
+      "method": "GET",
+      "error": "<urlopen error _ssl.c:983: The handshake operation timed out>",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/",
+      "status": 200,
+      "ok": true,
+      "method": "GET",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_201372/",
+      "status": null,
+      "ok": false,
+      "method": "GET",
+      "error": "<urlopen error _ssl.c:983: The handshake operation timed out>",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.fips.ru/podacha-zayavki/for-user-of-electronic-services.php",
+      "status": 403,
+      "ok": false,
+      "method": "GET",
+      "error": "HTTP Error 403: Forbidden",
+      "kind": "external",
+      "skipped": false
+    }
+  ]
+}

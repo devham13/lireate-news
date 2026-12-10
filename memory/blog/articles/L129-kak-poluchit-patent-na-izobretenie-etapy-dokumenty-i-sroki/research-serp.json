@@ -1,0 +1,109 @@
+{
+  "agent": "excalibur-blog",
+  "date_context": {
+    "timezone": "Europe/Moscow",
+    "today_iso": "2026-12-10",
+    "today_ru": "10.12.2026",
+    "year": 2026,
+    "month": 12,
+    "month_name_ru": "декабрь",
+    "weekday_ru": "четверг",
+    "freshness_window": {
+      "prefer_sources_after": "2026-09-11",
+      "note": "Предпочитай источники не старше ~90 дней; версии продуктов — актуальные на today_iso."
+    },
+    "research_disclaimer": "Все даты, версии и статистика в статье должны быть проверены на 2026-12-10 (2026 год)."
+  },
+  "topic": {
+    "topic_id": "L129",
+    "priority": "P1",
+    "slug": "kak-poluchit-patent-na-izobretenie-etapy-dokumenty-i-sroki",
+    "h1": "Как получить патент на изобретение: этапы, документы и сроки",
+    "primary_query": "как получить патент на изобретение",
+    "secondary_queries": [
+      "патент на изобретение",
+      "заявка на изобретение в роспатент",
+      "документы для патента на изобретение",
+      "экспертиза заявки на изобретение",
+      "сколько стоит патент на изобретение"
+    ],
+    "search_intent": "how_to",
+    "article_mode": "B"
+  },
+  "searches": [
+    {
+      "query_id": "primary_fresh",
+      "query": "как получить патент на изобретение 2026",
+      "purpose": "актуальный SERP по главному запросу",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-10"
+    },
+    {
+      "query_id": "primary_recent",
+      "query": "как получить патент на изобретение декабрь 2026",
+      "purpose": "свежее за текущий месяц",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-10"
+    },
+    {
+      "query_id": "news_angle",
+      "query": "как получить патент на изобретение новости 2026",
+      "purpose": "новости и обновления",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-10"
+    },
+    {
+      "query_id": "secondary_1",
+      "query": "патент на изобретение 2026",
+      "purpose": "вторичный запрос: патент на изобретение",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-10"
+    },
+    {
+      "query_id": "secondary_2",
+      "query": "заявка на изобретение в роспатент 2026",
+      "purpose": "вторичный запрос: заявка на изобретение в роспатент",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-10"
+    },
+    {
+      "query_id": "secondary_3",
+      "query": "документы для патента на изобретение 2026",
+      "purpose": "вторичный запрос: документы для патента на изобретение",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-10"
+    },
+    {
+      "query_id": "secondary_4",
+      "query": "экспертиза заявки на изобретение 2026",
+      "purpose": "вторичный запрос: экспертиза заявки на изобретение",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-10"
+    },
+    {
+      "query_id": "secondary_5",
+      "query": "сколько стоит патент на изобретение 2026",
+      "purpose": "вторичный запрос: сколько стоит патент на изобретение",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-10"
+    },
+    {
+      "query_id": "h1_fresh",
+      "query": "Как получить патент на изобретение: этапы, документы и сроки 2026",
+      "purpose": "SERP по H1",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-10"
+    }
+  ],
+  "errors": [],
+  "unique_urls": []
+}
