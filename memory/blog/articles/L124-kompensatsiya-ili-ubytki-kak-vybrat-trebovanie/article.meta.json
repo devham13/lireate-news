@@ -52,9 +52,25 @@
   "cover_family": "lireate_collage_v1",
   "cover_style": "collage-v1",
   "cover_scene_hint": "весы компенсации и убытков, документы доказательств, таблица способов",
-  "cover_headline": "Убытки или компенсация: одно требование",
-  "cover_highlight": "выбор",
+  "cover_headline": "Компенсация или убытки: как выбрать требование",
+  "cover_highlight": "требование",
   "cover_sticky": "п. 59 ППВС: альтернатива",
+  "cover_sticky_underline": "альтернатива",
+  "cover_label_chips": [
+    [
+      "ППВС 10",
+      "black"
+    ],
+    [
+      "убытки",
+      "white"
+    ],
+    [
+      "компенсация",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
   "cover_ui_title": "Денежная защита ИС",
   "cover_ui_rows": [
     "Объект и спецнорма",
