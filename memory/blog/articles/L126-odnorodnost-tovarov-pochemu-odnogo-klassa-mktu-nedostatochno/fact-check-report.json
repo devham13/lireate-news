@@ -1,0 +1,73 @@
+{
+  "article": "memory/blog/articles/L126-odnorodnost-tovarov-pochemu-odnogo-klassa-mktu-nedostatochno/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 9,
+  "verified_facts_count": 3,
+  "unverified_facts_count": 6,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "названия и соберёте таблицу доказательств. 10.12.2026; не индивидуальная юридическая консультация. TL;D",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2019",
+      "kind": "date_or_year",
+      "context": "тв, как товар попадает к клиенту - в деле СИП-102/2019 неоценка однородности стала основанием отмены реше",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2026 года",
+      "kind": "date_or_year",
+      "context": "ые акты сверены по открытым источникам на декабрь 2026 года; объёмы поискового спроса в текст не включались.",
+      "verified": true,
+      "reason": "Numerical value '2026' matched in fact-bank context"
+    },
+    {
+      "fact": "4373",
+      "kind": "large_number",
+      "context": "ть; разные классы не спасают автоматически ( 11АП-4373/24 ). Запрет использования при вероятности смешен",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1484",
+      "kind": "large_number",
+      "context": "использования при вероятности смешения - п. 3 ст. 1484 ГК РФ вместе с оценкой сходства знаков ( п. 162 ПП",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "162",
+      "kind": "large_number",
+      "context": "1484 ГК РФ вместе с оценкой сходства знаков ( п. 162 ПП ВС № 10 ). МКТУ - это международный справочник:",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2979",
+      "kind": "large_number",
+      "context": "луга из разных классов могут быть однородными ВАС 2979/06 Достаточно перечня в свидетельстве Нужны факти",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "482",
+      "kind": "large_number",
+      "context": "СИП ). Назначение и потребители По п. 45 Правил № 482 учитывают род и вид товара, назначение, свойства,",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1483",
+      "kind": "large_number",
+      "context": "ой строки МКТУ. Путаница с регистрацией: п. 6 ст. 1483 ГК РФ (отказ при подаче) и п. 3 ст. 1484 (запрет и",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    }
+  ]
+}
