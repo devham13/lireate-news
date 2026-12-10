@@ -1,0 +1,18 @@
+{
+  "verdict": "pass",
+  "total_slop_hits": 0,
+  "slop_hits": [],
+  "total_over_long_sentences": 1,
+  "over_long_sentences": [
+    {
+      "sentence": "1472 ) Нет Только возмещение убытков Фирменное наименование, коммерческое обозначение Да Нет Суды отказывают в компенсации без спецнормы Селекционное достижение, топология ИМС Да Нет Уточняйте главу объекта в ГК Сделайте: для товарного знака сверьте реестр на Роспатенте ; для ноу-хау - режим секретности и договоры NDA",
+      "word_count": 42
+    }
+  ],
+  "readability": {
+    "score": 46.7,
+    "level": "Standard (Intellectual editorial/expert text)",
+    "avg_sentence_len": 8.9,
+    "avg_syllables_per_word": 2.5
+  }
+}

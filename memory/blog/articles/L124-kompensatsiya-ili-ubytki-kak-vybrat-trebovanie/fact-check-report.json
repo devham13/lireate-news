@@ -1,0 +1,87 @@
+{
+  "article": "memory/blog/articles/L124-kompensatsiya-ili-ubytki-kak-vybrat-trebovanie/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 11,
+  "verified_facts_count": 2,
+  "unverified_facts_count": 9,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "рый выбирает одно имущественное требование. 10.12.2026; не индивидуальная юридическая консультация. TL;D",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2026 года",
+      "kind": "date_or_year",
+      "context": "214-ФЗ сверены по открытым источникам на декабрь 2026 года; объёмы поискового спроса в текст не включались.",
+      "verified": true,
+      "reason": "Numerical value '2026' matched in fact-bank context"
+    },
+    {
+      "fact": "1252",
+      "kind": "large_number",
+      "context": "Быстрый инсайт: Денежная защита по п. 1 пп. 3 ст. 1252 ГК РФ - это убытки (ст. 15 ГК) или компенсация там",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1250",
+      "kind": "large_number",
+      "context": "ётом существа права и последствий нарушения ( ст. 1250 ГК РФ ). Ниже - не калькулятор по ст. 1301 и не ма",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1301",
+      "kind": "large_number",
+      "context": "( ст. 1250 ГК РФ ). Ниже - не калькулятор по ст. 1301 и не маршрут \"куда подать\" (это расчёт компенсации",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1515",
+      "kind": "large_number",
+      "context": "К Спецнорма (пример) Товарный знак Да Да п. 4 ст. 1515 (10 000-10 000 000 ₽ и 2× способы) Авторское, сме",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000",
+      "kind": "large_number",
+      "context": "норма (пример) Товарный знак Да Да п. 4 ст. 1515 (10 000-10 000 000 ₽ и 2× способы) Авторское, смежные пра",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000 000",
+      "kind": "large_number",
+      "context": "пример) Товарный знак Да Да п. 4 ст. 1515 (10 000-10 000 000 ₽ и 2× способы) Авторское, смежные права Да Да ст",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1311",
+      "kind": "large_number",
+      "context": "бы) Авторское, смежные права Да Да ст. 1301 , ст. 1311 Патент, программа для ЭВМ Да Да ст. 1406.1 Ноу-хау",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1406",
+      "kind": "large_number",
+      "context": "01 , ст. 1311 Патент, программа для ЭВМ Да Да ст. 1406.1 Ноу-хау Да ( ст. 1472 ) Нет Только возмещение у",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1472",
+      "kind": "large_number",
+      "context": "ограмма для ЭВМ Да Да ст. 1406.1 Ноу-хау Да ( ст. 1472 ) Нет Только возмещение убытков Фирменное наимено",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

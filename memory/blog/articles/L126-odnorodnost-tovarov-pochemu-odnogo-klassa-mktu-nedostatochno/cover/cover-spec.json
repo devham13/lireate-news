@@ -1,0 +1,33 @@
+{
+  "headline_lines": [
+    "п. 45: класс",
+    "МКТУ не решает однородность"
+  ],
+  "highlight": "п. 45",
+  "sticky_text": "факт, не номер класса",
+  "sticky_underline": "класса",
+  "sticky_color": "yellow",
+  "badge_label": "ИС",
+  "label_chips": [
+    [
+      "п. 45",
+      "black"
+    ],
+    [
+      "МКТУ",
+      "white"
+    ],
+    [
+      "однородность",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "Однородность в споре",
+  "ui_card_rows": [
+    "Свидетельство vs витрина",
+    "Каналы и потребители",
+    "Матрица п. 45"
+  ],
+  "stage_background": "#0b1020",
+  "left_memo": ""
+}
