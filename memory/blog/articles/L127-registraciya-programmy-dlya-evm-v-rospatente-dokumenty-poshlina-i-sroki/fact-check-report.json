@@ -1,0 +1,59 @@
+{
+  "article": "memory/blog/articles/L127-registraciya-programmy-dlya-evm-v-rospatente-dokumenty-poshlina-i-sroki/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 7,
+  "verified_facts_count": 3,
+  "unverified_facts_count": 4,
+  "facts": [
+    {
+      "fact": "5 000 рублей",
+      "kind": "price_or_currency",
+      "context": "ст. 333.30 НК РФ пошлина за рассмотрение заявки - 5 000 рублей . Реквизиты и памятка - на странице госуслуги; пл",
+      "verified": true,
+      "reason": "Numerical value '5000' matched in fact-bank context"
+    },
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "те заявку с горизонтом до 62 рабочих дней . 10.12.2026; не индивидуальная юридическая консультация. TL;D",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "5 000",
+      "kind": "large_number",
+      "context": "роцедура: заявка с депозитом и рефератом, пошлина 5 000 ₽ , формальная проверка без оценки уникальности к",
+      "verified": true,
+      "reason": "Numerical value '5000' matched in fact-bank context"
+    },
+    {
+      "fact": "1262",
+      "kind": "large_number",
+      "context": "вы сверите правообладателя, соберёте пакет по ст. 1262 ГК РФ и подадите заявку с горизонтом до 62 рабочих",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "900",
+      "kind": "large_number",
+      "context": "депозит (полный текст или фрагменты), реферат до 900 знаков, согласия. Пошлина - 5 000 ₽ по п. 1 ст. 33",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1261",
+      "kind": "large_number",
+      "context": "ается программой для ЭВМ Программа для ЭВМ по ст. 1261 ГК РФ - команды и данные в файле, которые машина м",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "3 000",
+      "kind": "large_number",
+      "context": "сение изменений в реестр (правообладатель, автор) 3 000 ₽ ( п. 2 ст. 333.30 ) После регистрации, при смен",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

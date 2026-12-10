@@ -1,0 +1,109 @@
+{
+  "agent": "excalibur-blog",
+  "date_context": {
+    "timezone": "Europe/Moscow",
+    "today_iso": "2026-12-10",
+    "today_ru": "10.12.2026",
+    "year": 2026,
+    "month": 12,
+    "month_name_ru": "декабрь",
+    "weekday_ru": "четверг",
+    "freshness_window": {
+      "prefer_sources_after": "2026-09-11",
+      "note": "Предпочитай источники не старше ~90 дней; версии продуктов — актуальные на today_iso."
+    },
+    "research_disclaimer": "Все даты, версии и статистика в статье должны быть проверены на 2026-12-10 (2026 год)."
+  },
+  "topic": {
+    "topic_id": "L128",
+    "priority": "P1",
+    "slug": "kak-poluchit-patent-na-promyshlennyy-obrazec-zayavka-izobrazheniya-i-ekspertiza",
+    "h1": "Как получить патент на промышленный образец: заявка, изображения и экспертиза",
+    "primary_query": "патент на промышленный образец",
+    "secondary_queries": [
+      "патентование дизайна",
+      "как запатентовать дизайн",
+      "заявка на промышленный образец",
+      "изображения промышленного образца",
+      "пошлина за промышленный образец"
+    ],
+    "search_intent": "how_to",
+    "article_mode": "B"
+  },
+  "searches": [
+    {
+      "query_id": "primary_fresh",
+      "query": "патент на промышленный образец 2026",
+      "purpose": "актуальный SERP по главному запросу",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-10"
+    },
+    {
+      "query_id": "primary_recent",
+      "query": "патент на промышленный образец декабрь 2026",
+      "purpose": "свежее за текущий месяц",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-10"
+    },
+    {
+      "query_id": "news_angle",
+      "query": "патент на промышленный образец новости 2026",
+      "purpose": "новости и обновления",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-10"
+    },
+    {
+      "query_id": "secondary_1",
+      "query": "патентование дизайна 2026",
+      "purpose": "вторичный запрос: патентование дизайна",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-10"
+    },
+    {
+      "query_id": "secondary_2",
+      "query": "как запатентовать дизайн 2026",
+      "purpose": "вторичный запрос: как запатентовать дизайн",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-10"
+    },
+    {
+      "query_id": "secondary_3",
+      "query": "заявка на промышленный образец 2026",
+      "purpose": "вторичный запрос: заявка на промышленный образец",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-10"
+    },
+    {
+      "query_id": "secondary_4",
+      "query": "изображения промышленного образца 2026",
+      "purpose": "вторичный запрос: изображения промышленного образца",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-10"
+    },
+    {
+      "query_id": "secondary_5",
+      "query": "пошлина за промышленный образец 2026",
+      "purpose": "вторичный запрос: пошлина за промышленный образец",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-10"
+    },
+    {
+      "query_id": "h1_fresh",
+      "query": "Как получить патент на промышленный образец: заявка, изображения и экспертиза 2026",
+      "purpose": "SERP по H1",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-10"
+    }
+  ],
+  "errors": [],
+  "unique_urls": []
+}

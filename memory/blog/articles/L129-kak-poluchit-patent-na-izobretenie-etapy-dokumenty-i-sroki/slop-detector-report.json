@@ -1,0 +1,13 @@
+{
+  "verdict": "pass",
+  "total_slop_hits": 0,
+  "slop_hits": [],
+  "total_over_long_sentences": 0,
+  "over_long_sentences": [],
+  "readability": {
+    "score": 53.6,
+    "level": "Standard (Intellectual editorial/expert text)",
+    "avg_sentence_len": 6.5,
+    "avg_syllables_per_word": 2.4
+  }
+}

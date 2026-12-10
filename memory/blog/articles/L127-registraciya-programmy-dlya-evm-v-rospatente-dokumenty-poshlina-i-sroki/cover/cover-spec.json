@@ -1,0 +1,33 @@
+{
+  "headline_lines": [
+    "Регистрация программы для",
+    "ЭВМ в Роспатенте"
+  ],
+  "highlight": "программы",
+  "sticky_text": "62 раб. дня",
+  "sticky_underline": "дня",
+  "sticky_color": "yellow",
+  "badge_label": "ИС",
+  "label_chips": [
+    [
+      "1262",
+      "black"
+    ],
+    [
+      "ФИПС",
+      "white"
+    ],
+    [
+      "5 000 ₽",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "Заявка в Роспатент",
+  "ui_card_rows": [
+    "депозит и реферат",
+    "пошлина 5 000 ₽",
+    "свидетельство"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": ""
+}

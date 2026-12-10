@@ -1,0 +1,178 @@
+{
+  "article": "memory/blog/articles/L128-kak-poluchit-patent-na-promyshlennyy-obrazec-zayavka-izobrazheniya-i-ekspertiza/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 24,
+  "verified_facts_count": 6,
+  "unverified_facts_count": 18,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "ние с товарным знаком - в отдельном гайде . 10.12.2026; не юрконсультация. TL;DR / Быстрый инсайт: ПО -",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2025",
+      "kind": "date_or_year",
+      "context": "це Роспатента Пункты 1.3 и 1.10 из таблицы (03.10.2025) платят одновременно ; 1.17 - после решения о выд",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2027",
+      "kind": "date_or_year",
+      "context": "ены по открытым источникам на 10.12.2026; с 01.01.2027 запланированы изменения к ст. 1352 (296-ФЗ) - уточ",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2015",
+      "kind": "date_or_year",
+      "context": "о предела 25 лет для заявок, поданных после 01.01.2015 ( ст. 1363 ). Поставьте напоминания об оплате про",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "25 лет",
+      "kind": "metric_or_duration",
+      "context": "соберёте пакет для ФИПС и поймёте срок охраны до 25 лет. Сравнение с товарным знаком - в отдельном гайде",
+      "verified": true,
+      "reason": "Numerical value '25' matched in fact-bank context"
+    },
+    {
+      "fact": "5 лет",
+      "kind": "metric_or_duration",
+      "context": "выдачи - 1.17 ( 10 000 ₽ за 1-5-й год). Охрана - 5 лет с подачи заявки, продления до 25 лет . Раскрытие",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "12 месяцев",
+      "kind": "metric_or_duration",
+      "context": "до 25 лет . Раскрытие до заявки может уложиться в 12 месяцев льготы, если докажете даты. Здесь только регистра",
+      "verified": true,
+      "reason": "Numerical value '12' matched in fact-bank context"
+    },
+    {
+      "fact": "2 месяцев",
+      "kind": "metric_or_duration",
+      "context": "ществу Формальная экспертиза (комплектность) - до 2 месяцев ; по существу (новизна, оригинальность) - до 12 м",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "20 месяцев",
+      "kind": "metric_or_duration",
+      "context": "ев после неё ( приказ № 165 ). Предел госуслуги - 20 месяцев 2 недели ( п. 12 ). Этап Что проверяют Срок (макс",
+      "verified": true,
+      "reason": "Numerical value '20' matched in fact-bank context"
+    },
+    {
+      "fact": "1352 12 месяцев",
+      "kind": "metric_or_duration",
+      "context": "По существу Новизна, оригинальность, запреты ст. 1352 12 месяцев Уточнить описание без новых существенных признако",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1352",
+      "kind": "large_number",
+      "context": "патента на промышленный образец : проверка по ст. 1352 , изображения, две экспертизы и пошлины по таблиц",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2 000",
+      "kind": "large_number",
+      "context": "в) и описание; при подаче уплачивают 1.3 + 1.10 ( 2 000 + 3 000 ₽ за один образец), после выдачи - 1.17 (",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "3 000",
+      "kind": "large_number",
+      "context": "сание; при подаче уплачивают 1.3 + 1.10 ( 2 000 + 3 000 ₽ за один образец), после выдачи - 1.17 ( 10 000",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000",
+      "kind": "large_number",
+      "context": "+ 3 000 ₽ за один образец), после выдачи - 1.17 ( 10 000 ₽ за 1-5-й год). Охрана - 5 лет с подачи заявки,",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1354",
+      "kind": "large_number",
+      "context": "ы быть видны все существенные признаки ( п. 3 ст. 1354 ). Какие ракурсы включать, регламентирует п. 32 Т",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "695",
+      "kind": "large_number",
+      "context": "емые части Пунктир или штриховка по Требованиям № 695 Оставить стандартную ручку или резьбу как \"свой\" д",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1377",
+      "kind": "large_number",
+      "context": "ти чертёж или конфекционная карта, описание ( ст. 1377 ). В одной заявке - один ПО или группа образцов с",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1352 12",
+      "kind": "large_number",
+      "context": "По существу Новизна, оригинальность, запреты ст. 1352 12 месяцев Уточнить описание без новых существенных п",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1 000",
+      "kind": "large_number",
+      "context": "ата за группу 1.3 С подачей / формальная 2 000 ₽ +1 000 ₽ за каждый образец свыше 1 1.10 Одновременно с 1",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "3 3 000",
+      "kind": "large_number",
+      "context": "₽ за каждый образец свыше 1 1.10 Одновременно с 1.3 3 000 ₽ +2 500 ₽ за каждый образец группы свыше 1 1.17",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2 500",
+      "kind": "large_number",
+      "context": "образец свыше 1 1.10 Одновременно с 1.3 3 000 ₽ +2 500 ₽ за каждый образец группы свыше 1 1.17 После реш",
+      "verified": true,
+      "reason": "Numerical value '2500' matched in fact-bank context"
+    },
+    {
+      "fact": "15 000",
+      "kind": "large_number",
+      "context": "отрите таблицу для группы Один образец без льгот: 15 000 ₽ госпошлин (2 000 + 3 000 + 10 000). Льготы - пр",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1363",
+      "kind": "large_number",
+      "context": "подачи заявки, продления по 5 лет до 25 лет ( ст. 1363 ). Занесите даты в календарь; при копировании фор",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "165",
+      "kind": "large_number",
+      "context": "товерность данных: нормы ГК РФ, приказы № 695 и № 165 и пошлины сверены по открытым источникам на 10.12.",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

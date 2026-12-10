@@ -1,0 +1,33 @@
+{
+  "headline_lines": [
+    "Патент на промобразец:",
+    "заявка и изображения"
+  ],
+  "highlight": "изображения",
+  "sticky_text": "7 видов",
+  "sticky_underline": "видов",
+  "sticky_color": "yellow",
+  "badge_label": "ПАТЕНТ",
+  "label_chips": [
+    [
+      "ФИПС",
+      "white"
+    ],
+    [
+      "1.3+1.10",
+      "black"
+    ],
+    [
+      "25 лет",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "Маршрут заявки",
+  "ui_card_rows": [
+    "ст. 1352",
+    "экспертизы",
+    "пошлины"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": ""
+}

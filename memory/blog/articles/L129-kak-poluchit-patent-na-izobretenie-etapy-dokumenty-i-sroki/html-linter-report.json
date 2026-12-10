@@ -1,0 +1,9 @@
+{
+  "file": "article.html",
+  "verdict": "fail",
+  "total_errors": 2,
+  "errors": [
+    "Forbidden internal editorial marker: «MCP недоступен»",
+    "Forbidden internal editorial marker: служебная оговорка про Вордстат/недоступность инструмента"
+  ]
+}
