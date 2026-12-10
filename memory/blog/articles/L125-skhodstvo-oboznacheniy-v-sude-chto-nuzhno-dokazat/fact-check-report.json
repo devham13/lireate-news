@@ -1,0 +1,59 @@
+{
+  "article": "memory/blog/articles/L125-skhodstvo-oboznacheniy-v-sude-chto-nuzhno-dokazat/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 7,
+  "verified_facts_count": 2,
+  "unverified_facts_count": 5,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "енты и опросы без подмены вывода экспертом. 10.12.2026; не индивидуальная юридическая консультация. TL;D",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2015",
+      "kind": "date_or_year",
+      "context": "2 и п. 37 обзора судебной практики ВС РФ от 23.09.2015 : оценка идёт с позиции среднего потребителя ваше",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2019",
+      "kind": "date_or_year",
+      "context": "ормы ч. 4 ГК РФ, Правила № 482, ПП ВС РФ от 23.04.2019 № 10 и обзор 2015 сверены по открытым источникам",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2026 года",
+      "kind": "date_or_year",
+      "context": "ор 2015 сверены по открытым источникам на декабрь 2026 года; объёмы поискового спроса в текст не включались.",
+      "verified": true,
+      "reason": "Numerical value '2026' matched in fact-bank context"
+    },
+    {
+      "fact": "1484",
+      "kind": "large_number",
+      "context": "ванием, а в письме звучит \"смешение\". По п. 3 ст. 1484 ГК РФ суд оценивает сходство товарных знаков до ст",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "162",
+      "kind": "large_number",
+      "context": "те есть вероятность смешения ( п. 3 ст. 1484 , п. 162 ПП ВС № 10 ). Суд сравнивает знаки \"целиком\", учит",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "482",
+      "kind": "large_number",
+      "context": "если детали отличаются? Это логика п. 41 Правил № 482 и п. 37 обзора судебной практики ВС РФ от 23.09.20",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}
