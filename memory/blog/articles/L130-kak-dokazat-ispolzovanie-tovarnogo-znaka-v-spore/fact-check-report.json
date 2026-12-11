@@ -1,0 +1,115 @@
+{
+  "article": "memory/blog/articles/L130-kak-dokazat-ispolzovanie-tovarnogo-znaka-v-spore/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 15,
+  "verified_facts_count": 4,
+  "unverified_facts_count": 11,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "и отличие рекламы от мнимого использования. 11.12.2026; не юрконсультация, исход не обещаем. TL;DR / Быс",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2020",
+      "kind": "date_or_year",
+      "context": "Практика СИП: склад без продажи наружу ( СИП-735/2020 ) и знак только на техдокументации ( СИП-153/2023",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2023",
+      "kind": "date_or_year",
+      "context": "2020 ) и знак только на техдокументации ( СИП-153/2023 ) слабее, чем цепочка к покупателю. Делайте: плат",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2019 года",
+      "kind": "date_or_year",
+      "context": "речня. Не делайте: ограничиваться одним договором 2019 года, если исковое окно заканчивается в 2025 году без",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2025",
+      "kind": "date_or_year",
+      "context": "ором 2019 года, если исковое окно заканчивается в 2025 году без актов за 2023-2025. Добавьте рекламу, сай",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2016",
+      "kind": "date_or_year",
+      "context": "ый, но реальный объём не равен мнимости ( СИП-662/2016 ). Доказательства только по части перечня ведут к",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2022",
+      "kind": "date_or_year",
+      "context": "П-23/20 ); сильный пакет - совокупность ( СИП-748/2022 ). Делайте: честно отметьте в таблице пустые квар",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2026 года",
+      "kind": "date_or_year",
+      "context": "роса уточнялись по данным Яндекс Вордстат на июнь 2026 года. Частые вопросы Кто доказывает использование това",
+      "verified": true,
+      "reason": "Numerical value '2026' matched in fact-bank context"
+    },
+    {
+      "fact": "1486",
+      "kind": "large_number",
+      "context": "ь использование обязан правообладатель ( п. 3 ст. 1486 ГК РФ ). Ниже - матрица по позициям, первичка обор",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1484",
+      "kind": "large_number",
+      "context": "показать фактическое применение знака по п. 2 ст. 1484 в отношении каждой оспариваемой позиции свидетельс",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "166",
+      "kind": "large_number",
+      "context": "ода до дня предложения истца ( п. 1 ст. 1486 , п. 166 ППВС № 10 ). Сильнее всего цепочка: договор с поку",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1487",
+      "kind": "large_number",
+      "context": "менения знака и новой заявки . Перепродажа по ст. 1487 не заменяет доказательство вашего использования. Д",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "167",
+      "kind": "large_number",
+      "context": "стоятельств, не зависящих от правообладателя ( п. 167 ППВС № 10 ). Составьте оглавление тома: пояснитель",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1489",
+      "kind": "large_number",
+      "context": "ит партнёр, приложите лицензионный договор по ст. 1489 ГК РФ или документы контроля за действиями дистриб",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2019",
+      "kind": "large_number",
+      "context": "речня. Не делайте: ограничиваться одним договором 2019 года, если исковое окно заканчивается в 2025 году",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

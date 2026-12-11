@@ -1,0 +1,33 @@
+{
+  "headline_lines": [
+    "Доказать использование",
+    "ТЗ в споре"
+  ],
+  "highlight": "ТЗ",
+  "sticky_text": "три года до письма",
+  "sticky_underline": "три года",
+  "sticky_color": "yellow",
+  "badge_label": "ТЗ",
+  "label_chips": [
+    [
+      "УПД",
+      "black"
+    ],
+    [
+      "СИП",
+      "white"
+    ],
+    [
+      "п. 166",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "Пакет доказательств",
+  "ui_card_rows": [
+    "позиции свидетельства",
+    "первичка оборота",
+    "реклама + сделки"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": ""
+}
