@@ -1,0 +1,122 @@
+{
+  "article": "memory/blog/articles/L131-zloupotreblenie-pravom-na-tovarnyy-znak-chto-dokazyvat/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 16,
+  "verified_facts_count": 3,
+  "unverified_facts_count": 13,
+  "facts": [
+    {
+      "fact": "2023",
+      "kind": "date_or_year",
+      "context": "нужны факты по ст. 10 ГК РФ и Обзору ВС от 15.11.2023 . Ниже - как доказать злоупотребление правом на т",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "ный блок в отзыве на иск о нарушении прав . 11.12.2026; не индивидуальная юридическая консультация. TL;D",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2019",
+      "kind": "date_or_year",
+      "context": "приобретении оценивают на момент заявки ( С01-481/2019 ). Параллельно - ваша линия: вывеска, домен, МП,",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2021",
+      "kind": "date_or_year",
+      "context": "кая \"случайность\" совпадения - по логике СИП-1228/2021 . Учитывайте п. 169 ППВС № 10 (поведение до и пос",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2024",
+      "kind": "date_or_year",
+      "context": "в иске при доказанном злоупотреблении - А17-4923/2024 (сверьте акт). Стадия и срок отзыва. Требования п",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1486",
+      "kind": "large_number",
+      "context": "атенте и не ветка трёх лет неиспользования по ст. 1486 ГК РФ . Исключительное право на товарный знак даёт",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1484",
+      "kind": "large_number",
+      "context": "ь сходные обозначения на однородных товарах ( ст. 1484 ГК РФ ). Злоупотребление правом - когда монополия",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1512",
+      "kind": "large_number",
+      "context": "при выводе суда - возражение по подп. 6 п. 2 ст. 1512 (отдельная процедура в Роспатенте) Соберите истор",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "169",
+      "kind": "large_number",
+      "context": "публикация бюллетеня Момент для оценки цели по п. 169 ППВС № 10 Претензия → иск Компенсация по ст. 1515",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "1515",
+      "kind": "large_number",
+      "context": "169 ППВС № 10 Претензия → иск Компенсация по ст. 1515 Письмо и иск с расчётом Стадия спора, п. 5.1 ст. 1",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1252",
+      "kind": "large_number",
+      "context": "Письмо и иск с расчётом Стадия спора, п. 5.1 ст. 1252 Проверьте осведомлённость правообладателя о вашем",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1228",
+      "kind": "large_number",
+      "context": ", низкая \"случайность\" совпадения - по логике СИП-1228/2021 . Учитывайте п. 169 ППВС № 10 (поведение до",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1059",
+      "kind": "large_number",
+      "context": "е: не опирайтесь на слабый пакет - риск как в А84-1059/2023 . Сведите совокупность доказательств в матри",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "4923",
+      "kind": "large_number",
+      "context": "тказа в иске при доказанном злоупотреблении - А17-4923/2024 (сверьте акт). Стадия и срок отзыва. Требова",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1513",
+      "kind": "large_number",
+      "context": "раллельные ветки 1486 или возражения в ППС по ст. 1513 . После судебного акта о злоупотреблении при прио",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1285",
+      "kind": "large_number",
+      "context": "нтированный отказ\" - слабый пакет отклоняют ( С01-1285/2024 ). Упакуйте хронологию перед заседанием Собе",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

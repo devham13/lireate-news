@@ -1,0 +1,129 @@
+{
+  "article": "memory/blog/articles/L132-chuzhoy-tovarnyy-znak-v-reklame-i-na-vyveske-riski-spora/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 17,
+  "verified_facts_count": 3,
+  "unverified_facts_count": 14,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "етолога и ответчика по письму; кластер A24, 11.12.2026. Нормы сверены по открытым источникам, это не инд",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2025",
+      "kind": "date_or_year",
+      "context": "ильные элементы ( п. 162 ППВС № 10 ). В А46-19815/2025 смешения не нашли из-за уточнений на вывеске - кей",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2019",
+      "kind": "date_or_year",
+      "context": "кте ключи сами по себе не всегда 1484 ( ФАС 21.10.2019 ), но возможна ЗоК ( п. 172 ППВС № 10 ), дело С01",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2020",
+      "kind": "date_or_year",
+      "context": "о возможна ЗоК ( п. 172 ППВС № 10 ), дело С01-768/2020 - без смешения в креативе. Сделайте: разведите ГК",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2016",
+      "kind": "date_or_year",
+      "context": "у и ЗоК. Не делайте: опираться только на С01-1146/2016 про вывеску с оригиналом - демонтаж всё равно треб",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2 ч",
+      "kind": "metric_or_duration",
+      "context": "екорректное сравнение и порочение репутации (п. 1-2 ч. 2 ст. 5). В Директе ключи сами по себе не всегда",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "30 дней",
+      "kind": "metric_or_duration",
+      "context": "ии товарного знака ; в арбитраже для денег обычно 30 дней после претензии ( ч. 5 ст. 4 АПК ). Общий каркас",
+      "verified": true,
+      "reason": "Numerical value '30' matched in fact-bank context"
+    },
+    {
+      "fact": "1484",
+      "kind": "large_number",
+      "context": "услуг или как описание чужого товара. По п. 2 ст. 1484 ГК РФ к использованию относятся объявления, вывеск",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1487",
+      "kind": "large_number",
+      "context": "во и смешение ( п. 3 ст. 1484 ), исчерпание ( ст. 1487 ), добросовестность рекламы ( ст. 5 ФЗ \"О рекламе",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "172",
+      "kind": "large_number",
+      "context": "аме\" ) и ключи в контексте ( разъяснение ФАС , п. 172 ППВС № 10 ). Сначала соберите материалы, затем выб",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "157",
+      "kind": "large_number",
+      "context": "индивидуализации не всегда считаются знаком ( п. 157 ППВС № 10 , СИП СП-21/24 ). Сделайте: на каждый но",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "162",
+      "kind": "large_number",
+      "context": "логотипа Сделайте: сравните сильные элементы ( п. 162 ППВС № 10 ). В А46-19815/2025 смешения не нашли из",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "19815",
+      "kind": "large_number",
+      "context": "ните сильные элементы ( п. 162 ППВС № 10 ). В А46-19815/2025 смешения не нашли из-за уточнений на вывеске",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1146",
+      "kind": "large_number",
+      "context": "екламу и ЗоК. Не делайте: опираться только на С01-1146/2016 про вывеску с оригиналом - демонтаж всё равн",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1515",
+      "kind": "large_number",
+      "context": ", однородность, нет согласия, демонтаж ( п. 3 ст. 1515 ), компенсация 10 000-10 000 000 ₽ ( п. 4 ст. 151",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000",
+      "kind": "large_number",
+      "context": "согласия, демонтаж ( п. 3 ст. 1515 ), компенсация 10 000-10 000 000 ₽ ( п. 4 ст. 1515 ). Ответчик: п. 157,",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000 000",
+      "kind": "large_number",
+      "context": "я, демонтаж ( п. 3 ст. 1515 ), компенсация 10 000-10 000 000 ₽ ( п. 4 ст. 1515 ). Ответчик: п. 157, 1487, нет",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}
