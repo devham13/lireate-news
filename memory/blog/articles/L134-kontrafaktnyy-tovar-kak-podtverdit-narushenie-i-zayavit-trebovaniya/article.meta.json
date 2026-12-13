@@ -51,12 +51,21 @@
   "cover_style": "collage-v1",
   "cover_scene_hint": "таблица обозначение-товары-доказательства, упаковка, чек",
   "cover_headline": "Контрафакт: доказать и потребовать",
-  "cover_highlight": "контрольная закупка",
+  "cover_highlight": "доказать",
   "cover_sticky": "видео + чек + вещдок",
   "cover_label_chips": [
-    ["1515", "black"],
-    ["вещдок", "white"],
-    ["иск", "pink"]
+    [
+      "1515",
+      "black"
+    ],
+    [
+      "вещдок",
+      "white"
+    ],
+    [
+      "иск",
+      "pink"
+    ]
   ],
   "cover_ui_title": "Доказательства контрафакта",
   "cover_ui_rows": [
