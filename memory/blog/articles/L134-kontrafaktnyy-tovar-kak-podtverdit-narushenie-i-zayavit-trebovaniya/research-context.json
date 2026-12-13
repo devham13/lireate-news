@@ -1,0 +1,86 @@
+{
+  "agent": "excalibur-blog",
+  "step": "research_start",
+  "date_context": {
+    "timezone": "Europe/Moscow",
+    "today_iso": "2026-12-13",
+    "today_ru": "13.12.2026",
+    "year": 2026,
+    "month": 12,
+    "month_name_ru": "декабрь",
+    "weekday_ru": "воскресенье",
+    "freshness_window": {
+      "prefer_sources_after": "2026-09-14",
+      "note": "Предпочитай источники не старше ~90 дней; версии продуктов — актуальные на today_iso."
+    },
+    "research_disclaimer": "Все даты, версии и статистика в статье должны быть проверены на 2026-12-13 (2026 год)."
+  },
+  "topic": {
+    "topic_id": "L134",
+    "priority": "P2",
+    "slug": "kontrafaktnyy-tovar-kak-podtverdit-narushenie-i-zayavit-trebovaniya",
+    "h1": "Контрафактный товар: как подтвердить нарушение и заявить требования",
+    "primary_query": "контрафактный товар судебная защита",
+    "secondary_queries": [
+      "как доказать контрафакт",
+      "контрольная закупка контрафакта",
+      "уничтожение контрафактных товаров суд",
+      "изъятие контрафактного товара"
+    ],
+    "search_intent": "how_to",
+    "article_mode": "B"
+  },
+  "utility_gate": {
+    "gate": "topic",
+    "topic_id": "L134",
+    "status": "PASS",
+    "search_intent": "how_to",
+    "article_mode": "B",
+    "errors": [],
+    "warnings": []
+  },
+  "search_queries": [
+    {
+      "id": "primary_fresh",
+      "query": "контрафактный товар судебная защита 2026",
+      "purpose": "актуальный SERP по главному запросу"
+    },
+    {
+      "id": "primary_recent",
+      "query": "контрафактный товар судебная защита декабрь 2026",
+      "purpose": "свежее за текущий месяц"
+    },
+    {
+      "id": "news_angle",
+      "query": "контрафактный товар судебная защита новости 2026",
+      "purpose": "новости и обновления"
+    },
+    {
+      "id": "secondary_1",
+      "query": "как доказать контрафакт 2026",
+      "purpose": "вторичный запрос: как доказать контрафакт"
+    },
+    {
+      "id": "secondary_2",
+      "query": "контрольная закупка контрафакта 2026",
+      "purpose": "вторичный запрос: контрольная закупка контрафакта"
+    },
+    {
+      "id": "secondary_3",
+      "query": "уничтожение контрафактных товаров суд 2026",
+      "purpose": "вторичный запрос: уничтожение контрафактных товаров суд"
+    },
+    {
+      "id": "secondary_4",
+      "query": "изъятие контрафактного товара 2026",
+      "purpose": "вторичный запрос: изъятие контрафактного товара"
+    },
+    {
+      "id": "h1_fresh",
+      "query": "Контрафактный товар: как подтвердить нарушение и заявить требования 2026",
+      "purpose": "SERP по H1"
+    }
+  ],
+  "output_dir": "memory/blog/articles/L134-kontrafaktnyy-tovar-kak-podtverdit-narushenie-i-zayavit-trebovaniya",
+  "next_step": "Прочитай research-serp.json, дополни web research, напиши research-notes.md"
+}

@@ -1,0 +1,100 @@
+{
+  "agent": "excalibur-blog",
+  "date_context": {
+    "timezone": "Europe/Moscow",
+    "today_iso": "2026-12-13",
+    "today_ru": "13.12.2026",
+    "year": 2026,
+    "month": 12,
+    "month_name_ru": "декабрь",
+    "weekday_ru": "воскресенье",
+    "freshness_window": {
+      "prefer_sources_after": "2026-09-14",
+      "note": "Предпочитай источники не старше ~90 дней; версии продуктов — актуальные на today_iso."
+    },
+    "research_disclaimer": "Все даты, версии и статистика в статье должны быть проверены на 2026-12-13 (2026 год)."
+  },
+  "topic": {
+    "topic_id": "L135",
+    "priority": "P2",
+    "slug": "izobretenie-ili-poleznaya-model-chto-vybrat-dlya-patentovaniya-izdeliya",
+    "h1": "Изобретение или полезная модель: что выбрать для патентования изделия",
+    "primary_query": "как выбрать изобретение или полезную модель",
+    "secondary_queries": [
+      "отличие полезной модели от изобретения",
+      "что лучше патентовать",
+      "полезная модель устройство",
+      "срок действия патента на полезную модель"
+    ],
+    "search_intent": "how_to",
+    "article_mode": "B"
+  },
+  "searches": [
+    {
+      "query_id": "primary_fresh",
+      "query": "как выбрать изобретение или полезную модель 2026",
+      "purpose": "актуальный SERP по главному запросу",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-13"
+    },
+    {
+      "query_id": "primary_recent",
+      "query": "как выбрать изобретение или полезную модель декабрь 2026",
+      "purpose": "свежее за текущий месяц",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-13"
+    },
+    {
+      "query_id": "news_angle",
+      "query": "как выбрать изобретение или полезную модель новости 2026",
+      "purpose": "новости и обновления",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-13"
+    },
+    {
+      "query_id": "secondary_1",
+      "query": "отличие полезной модели от изобретения 2026",
+      "purpose": "вторичный запрос: отличие полезной модели от изобретения",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-13"
+    },
+    {
+      "query_id": "secondary_2",
+      "query": "что лучше патентовать 2026",
+      "purpose": "вторичный запрос: что лучше патентовать",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-13"
+    },
+    {
+      "query_id": "secondary_3",
+      "query": "полезная модель устройство 2026",
+      "purpose": "вторичный запрос: полезная модель устройство",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-13"
+    },
+    {
+      "query_id": "secondary_4",
+      "query": "срок действия патента на полезную модель 2026",
+      "purpose": "вторичный запрос: срок действия патента на полезную модель",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-13"
+    },
+    {
+      "query_id": "h1_fresh",
+      "query": "Изобретение или полезная модель: что выбрать для патентования изделия 2026",
+      "purpose": "SERP по H1",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-13"
+    }
+  ],
+  "errors": [],
+  "unique_urls": []
+}

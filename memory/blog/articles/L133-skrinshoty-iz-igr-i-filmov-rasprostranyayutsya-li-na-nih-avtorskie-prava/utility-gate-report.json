@@ -1,0 +1,25 @@
+{
+  "policy_id": "utility_only_v1",
+  "overall": "PASS",
+  "reports": [
+    {
+      "gate": "article",
+      "article_dir": "memory/blog/articles/L133-skrinshoty-iz-igr-i-filmov-rasprostranyayutsya-li-na-nih-avtorskie-prava",
+      "status": "PASS",
+      "metrics": {
+        "numbered_list_items": 7,
+        "h2_sections": 5,
+        "faq_h3": 7,
+        "tables": 1,
+        "blockquotes": 3,
+        "ul_lists": 0,
+        "action_markers": 11,
+        "water_hits": []
+      },
+      "errors": [],
+      "warnings": [
+        "meta_ab.title_seo не содержит ключевые слова из primary_query: ['как', 'понять', 'игры']"
+      ]
+    }
+  ]
+}
