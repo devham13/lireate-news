@@ -3154,7 +3154,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L133 — Скриншоты из игр и фильмов: распространяются ли на них авторские права
 
-- **status:** new
+- **status:** written
 - **cluster_id:** A156
 - **priority:** P2
 - **site:** lireate
