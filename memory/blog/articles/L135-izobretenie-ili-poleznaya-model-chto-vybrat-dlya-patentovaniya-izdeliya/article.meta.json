@@ -48,14 +48,23 @@
   "cover_scene_hint": "сравнительная таблица изобретение/полезная модель, 20 и 10 лет",
   "cover_family": "lireate_collage_v1",
   "cover_style": "collage-v1",
-  "cover_headline": "Изобретение или ПМ: что выбрать",
-  "cover_highlight": "28 000 vs 15 000 ₽",
+  "cover_headline": "Изобретение или ПМ: 28 000 vs 15 000 ₽",
+  "cover_highlight": "15 000 ₽",
   "cover_sticky": "20 / 10 лет",
   "cover_sticky_underline": "10 лет",
   "cover_label_chips": [
-    ["ст. 1350", "black"],
-    ["ст. 1351", "white"],
-    ["28 000 ₽", "pink"]
+    [
+      "ст. 1350",
+      "black"
+    ],
+    [
+      "ст. 1351",
+      "white"
+    ],
+    [
+      "28 000 ₽",
+      "pink"
+    ]
   ],
   "cover_stage_background": "#ffffff",
   "cover_ui_title": "Выбор объекта патента",
