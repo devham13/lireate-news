@@ -3181,7 +3181,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L134 — Контрафактный товар: как подтвердить нарушение и заявить требования
 
-- **status:** new
+- **status:** written
 - **cluster_id:** A25
 - **priority:** P2
 - **site:** lireate
@@ -3208,7 +3208,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L135 — Изобретение или полезная модель: что выбрать для патентования изделия
 
-- **status:** new
+- **status:** written
 - **cluster_id:** A145
 - **priority:** P2
 - **site:** lireate
