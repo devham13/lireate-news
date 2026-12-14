@@ -1,0 +1,63 @@
+{
+  "topic_id": "L136",
+  "slug": "skopirovali-tekst-sayta-dokazatelstva-i-varianty-zashchity",
+  "h1": "Скопировали текст сайта: доказательства и варианты защиты",
+  "title": "Скопировали текст сайта: доказательства и варианты защиты",
+  "seo_title": "Скопировали текст сайта: доказательства и защита",
+  "description": "Как проверить охраноспособность текста, подтвердить права и зафиксировать копирование. Что нужно для претензии и обращения в суд.",
+  "keywords": [
+    "украли текст с сайта что делать",
+    "копирование текста с сайта авторские права",
+    "защита текстов сайта в суде",
+    "компенсация за копирование текста",
+    "плагиат текста судебная практика",
+    "ст 1259 произведение",
+    "ст 1301 компенсация",
+    "доказательства копирования текста"
+  ],
+  "primary_query": "украли текст с сайта что делать",
+  "secondary_queries": [
+    "копирование текста с сайта авторские права",
+    "защита текстов сайта в суде",
+    "компенсация за копирование текста"
+  ],
+  "char_count": 10679,
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 8,
+  "lireate_category_name": "Авторское право",
+  "cluster_id": "A33",
+  "target_service": "zashchita_avtorskih_prav",
+  "canonical_path": "/skopirovali_tekst_sayta_dokazatelstva_i_variantyi_zaschityi",
+  "lireate_seo_url": "skopirovali_tekst_sayta_dokazatelstva_i_variantyi_zaschityi",
+  "news_list_url": "/news?num=2&category=8",
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_headline": "Текст сайта: ст. 1301",
+  "cover_highlight": "ст. 1301",
+  "cover_sticky": "претензия",
+  "cover_sticky_underline": "претензия",
+  "cover_label_chips": [
+    [
+      "ст. 1259",
+      "black"
+    ],
+    [
+      "сравнение",
+      "white"
+    ],
+    [
+      "фиксация",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_ui_title": "Доказательства текста",
+  "cover_ui_rows": [
+    "охраноспособность",
+    "цепочка прав",
+    "сопоставление"
+  ],
+  "cover_renderer": "html_chromium",
+  "cover_scene_hint": "сопоставление исходника и чужой страницы"
+}

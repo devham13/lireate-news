@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "style": "collage-v1",
+  "illustrations": [
+    {
+      "slot": "inline_1",
+      "template": "bad_good",
+      "headline": "Охраняемый текст vs факты",
+      "chips": [{"icon": "doc", "text": "ст. 1259"}, {"icon": "warning", "text": "шаблон"}, {"icon": "layers", "text": "гайд"}],
+      "sticky": {"text": "редакция", "color": "yellow"},
+      "bad": {"header": "BAD — только тема", "lines": ["Заголовок как объект", "Таблица характеристик бренда", "Новость без формулировок"]},
+      "good": {"header": "GOOD — формулировки", "lines": ["Абзацы с авторским выбором", "Структура и примеры", "Уникальные обороты в SEO-блоке"]},
+      "side_checklist": ["факты", "творчество", "договор"],
+      "conclusion": {"box_lines": ["объект", "редакция"], "highlight_word": "редакция", "chip": "ст. 1259"},
+      "alt": "Сравнение неохраняемых фактов и охраняемой редакции текста на сайте",
+      "figcaption": "Сначала отделите факты и шаблон от спорных абзацев, которые писали вы или подрядчик."
+    },
+    {
+      "slot": "inline_2",
+      "template": "process",
+      "headline": "Цепочка прав на текст",
+      "chips": [{"icon": "doc", "text": "договор"}, {"icon": "shield", "text": "акт"}, {"icon": "globe", "text": "CMS"}],
+      "sticky": {"text": "кто истец", "color": "pink"},
+      "steps": [
+        {"title": "Автор", "subtitle": "создание текста", "chip": "ст. 1257", "variant": "lines"},
+        {"title": "Отчуждение", "subtitle": "ст. 1234 или лицензия", "chip": "письменно", "variant": "icon"},
+        {"title": "Публикация", "subtitle": "ваш домен раньше", "chip": "ревизии", "variant": "lines"},
+        {"title": "Спор", "subtitle": "правообладатель в иске", "chip": "п. 98", "variant": "toggles"}
+      ],
+      "conclusion": {"box_lines": ["истец", "договор"], "highlight_word": "договор", "chip": "ст. 1234"},
+      "alt": "Схема перехода исключительного права на текст сайта от автора к заказчику",
+      "figcaption": "Без договора с копирайтером истец может оказаться не тем, кто подаёт иск."
+    },
+    {
+      "slot": "inline_3",
+      "template": "checklist",
+      "headline": "Пакет для претензии",
+      "chips": [{"icon": "warning", "text": "URL"}, {"icon": "doc", "text": "ст. 1301"}, {"icon": "shield", "text": "30 дней"}],
+      "sticky": {"text": "сравнение", "color": "pink"},
+      "checklist_title": "Документы",
+      "checklist_rows": [
+        {"text": "Таблица совпадений абзацев", "icon": "doc"},
+        {"text": "Скриншоты с адресом и датой", "icon": "globe"},
+        {"text": "Договор и черновики", "icon": "layers"},
+        {"text": "Расчёт компенсации на эпизод", "icon": "shield"},
+        {"text": "Претензия по п. 5.1 ст. 1252", "icon": "warning"}
+      ],
+      "conclusion": {"box_lines": ["претензия", "расчёт"], "highlight_word": "расчёт", "chip": "ст. 1301"},
+      "alt": "Чек-лист документов для претензии при копировании текста с сайта",
+      "figcaption": "Претензия с наглядным сопоставлением часто сокращает спор до удаления и суммы."
+    }
+  ]
+}
