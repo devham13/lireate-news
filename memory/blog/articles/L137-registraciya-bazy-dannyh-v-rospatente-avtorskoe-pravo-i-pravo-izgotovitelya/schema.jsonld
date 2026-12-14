@@ -1,0 +1,79 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#lireate-organization",
+      "name": "Лирейт"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "#article-l137",
+      "headline": "Регистрация базы данных в Роспатенте: авторское право и право изготовителя",
+      "description": "Как зарегистрировать базу данных, чем авторское право на базу отличается от права изготовителя и какие материалы приложить к заявке.",
+      "datePublished": "2026-12-14", // pragma: allowlist secret
+      "dateModified": "2026-12-14", // pragma: allowlist secret
+      "inLanguage": "ru",
+      "url": "/registraciya_bazyi_dannyix_v_rospatente_avtorskoe_pravo_i_pravo_izgotovitelya",
+      "image": "/template/images/blog/l137_registraciya_bazy_dannyh_v_rospatente_avtorskoe_pravo_i_pravo_izgotovitelya_cover.png",
+      "author": {
+        "@id": "#lireate-organization"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "#howto-l137",
+      "name": "Регистрация базы данных в Роспатенте: авторское право и право изготовителя",
+      "description": "Как зарегистрировать базу данных, чем авторское право на базу отличается от права изготовителя и какие материалы приложить к заявке.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": "Разделите режимы",
+          "text": "Ст. 1260 — систематизация; ст. 1334 — содержание у изготовителя без обязательной регистрации."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Подготовьте депозит",
+          "text": "Зафиксируйте версию базы и реферат до 900 знаков по ст. 1262."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Уплатите пошлину",
+          "text": "5 000 ₽ по п. 1 ст. 333.30 НК РФ, как при регистрации программы для ЭВМ."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Подайте заявку",
+          "text": "Через ФИПС или Госуслуги; срок услуги до 62 рабочих дней."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Используйте свидетельство",
+          "text": "Запись в реестре презюмируется достоверной; споры об извлечении — по ст. 1311 отдельно."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "#faq-l137",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Как зарегистрировать базу данных?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Заявление, депозит, реферат, пошлина 5 000 ₽ и формальная проверка в Роспатенте."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что охраняется в базе данных?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Подбор и расположение (ст. 1260) и содержание у изготовителя при затратах или ≥10 000 элементов (ст. 1334)."
+          }
+        }
+      ]
+    }
+  ]
+}
