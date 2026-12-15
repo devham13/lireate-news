@@ -1,0 +1,32 @@
+{
+  "headline_lines": [
+    "Копия упаковки: 4 основания"
+  ],
+  "highlight": "4 основания",
+  "sticky_text": "смешение",
+  "sticky_underline": "смешение",
+  "sticky_color": "yellow",
+  "badge_label": "©",
+  "label_chips": [
+    [
+      "© макет",
+      "black"
+    ],
+    [
+      "ПО",
+      "white"
+    ],
+    [
+      "ТЗ",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "Выбор защиты",
+  "ui_card_rows": [
+    "форма тары",
+    "этикетка",
+    "знак"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": ""
+}

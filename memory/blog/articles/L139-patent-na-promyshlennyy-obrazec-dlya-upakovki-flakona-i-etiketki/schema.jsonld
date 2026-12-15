@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#lireate-organization",
+      "name": "Лирейт"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "#article-l139",
+      "headline": "Патент на промышленный образец для упаковки, флакона и этикетки",
+      "description": "Как защитить дизайн упаковки, флакона или крышки патентом на промышленный образец и чем это отличается от авторского права и товарного знака.",
+      "datePublished": "2026-12-15", // pragma: allowlist secret
+      "dateModified": "2026-12-15", // pragma: allowlist secret
+      "inLanguage": "ru",
+      "url": "/patent_na_promyishlennyiy_obrazec_dlya_upakovki_flakona_i_etiketki",
+      "image": "/template/images/blog/l139_patent_upakovka_cover.png",
+      "author": { "@id": "#lireate-organization" }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "#howto-l139",
+      "name": "Патент на промышленный образец для упаковки, флакона и этикетки",
+      "description": "Как защитить дизайн упаковки, флакона или крышки патентом на промышленный образец и чем это отличается от авторского права и товарного знака.",
+      "step": [
+        { "@type": "HowToStep", "name": "Определить объект", "text": "Выделите существенные признаки внешнего вида тары или этикетки по ст. 1352." },
+        { "@type": "HowToStep", "name": "Подготовить изображения", "text": "До семи видов с отображением всех существенных признаков." },
+        { "@type": "HowToStep", "name": "Оплатить пошлины", "text": "Пункты 1.3 и 1.10 при подаче, 1.17 после выдачи." },
+        { "@type": "HowToStep", "name": "Сверить стратегию", "text": "Сравните с авторским правом и товарным знаком." }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "#faq-l139",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Можно ли запатентовать упаковку?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Да, если внешний вид изделия нов и оригинален и показан на изображениях заявки." }
+        },
+        {
+          "@type": "Question",
+          "name": "Как запатентовать дизайн флакона?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Подготовьте изображения, проверьте аналоги и подайте заявку в ФИПС с пошлинами 1.3 и 1.10." }
+        }
+      ]
+    }
+  ]
+}
