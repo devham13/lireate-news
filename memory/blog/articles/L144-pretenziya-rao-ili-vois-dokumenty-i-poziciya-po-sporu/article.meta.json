@@ -1,0 +1,63 @@
+{
+  "topic_id": "L144",
+  "slug": "pretenziya-rao-ili-vois-dokumenty-i-poziciya-po-sporu",
+  "h1": "Претензия РАО или ВОИС: документы и позиция по спору",
+  "title": "Претензия РАО или ВОИС: документы и позиция по спору",
+  "seo_title": "Претензия РАО или ВОИС: документы и позиция",
+  "description": "Что проверить в требованиях за публичное исполнение музыки. Записи, полномочия заявителя, репертуар и документы, важные для позиции по делу.",
+  "keywords": [
+    "претензия рао воис что делать",
+    "публичное исполнение музыки",
+    "иск рао",
+    "иск воис",
+    "ст 1243",
+    "ст 1244",
+    "коллективное управление"
+  ],
+  "primary_query": "претензия рао воис что делать",
+  "secondary_queries": [
+    "иск рао",
+    "иск воис",
+    "музыка в кафе авторские права претензия",
+    "ответ на претензию рао"
+  ],
+  "char_count": 8191,
+  "article_mode": "B",
+  "cluster_id": "A42",
+  "site": "lireate",
+  "lireate_category_id": 8,
+  "lireate_category_name": "Авторское право",
+  "target_service": "zashchita_avtorskih_prav",
+  "canonical_path": "/pretenziya_rao_ili_vois_dokumentyi_i_poziciya_po_sporu",
+  "lireate_seo_url": "pretenziya_rao_ili_vois_dokumentyi_i_poziciya_po_sporu",
+  "news_list_url": "/news?num=2&category=8",
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_headline": "Претензия РАО и ВОИС: чек-лист",
+  "cover_highlight": "чек-лист",
+  "cover_sticky": "ст. 1243",
+  "cover_sticky_underline": "1243",
+  "cover_label_chips": [
+    [
+      "1243",
+      "black"
+    ],
+    [
+      "1244",
+      "white"
+    ],
+    [
+      "1252",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_ui_title": "Ответ на претензию",
+  "cover_ui_rows": [
+    "аккредит.",
+    "договор",
+    "ответ"
+  ],
+  "cover_renderer": "html_chromium",
+  "cover_scene_hint": "претензия за музыку в торговом зале, договор с РАО"
+}

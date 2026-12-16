@@ -3392,3 +3392,78 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **faq_hints:** Сколько стоит патент на изобретение?; Как посчитать ежегодную плату?; Есть ли льготы?; Что если не платить поддержание?
 - **internal_links:** L129, L135, oplata-patentnyh-poshlin, patent
 - **cover_scene_hint:** таблица этап — пошлина — срок, 28 000 ₽
+
+## L142 — Использование видео и музыки: какие права проверять в споре
+
+- **status:** written
+- **cluster_id:** A41
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 8
+- **lireate_category_name:** Авторское право
+- **slug:** ispolzovanie-video-i-muzyki-kakie-prava-proveryat-v-spore
+- **h1:** Использование видео и музыки: какие права проверять в споре
+- **title:** Использование видео и музыки: какие права проверять в споре
+- **seo_title:** Использование видео и музыки: права в споре
+- **description:** Как связаны права на видеоролик, музыку, исполнение и запись. Что проверить в лицензиях и требованиях правообладателей при спорной публикации.
+- **lireate_seo_url:** ispolzovanie_video_i_muzyiki_kakie_prava_proveryat_v_spore
+- **primary_query:** нарушение прав на видео и музыку
+- **secondary_queries:** использование чужого видео без разрешения; нарушение смежных прав; музыка в рекламе претензия; претензия за музыку в видео
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** Кластер A41: состав прав в ролике, лицензии и смежные права; не дублировать L92 и L89
+- **target_service:** zashchita_avtorskih_prav
+- **h2_outline:** Состав объектов; Автор исполнитель изготовитель; Условия лицензий; Фиксация; Расчёт и возражения
+- **faq_hints:** Какие документы нужны?; Какие факты меняют позицию?; Когда смотреть практику?
+- **internal_links:** L89, L92, L17, L55, L133, L35
+- **cover_scene_hint:** ролик — музыка — лицензия сток
+
+## L143 — Регистрация авторского права: нужна ли она и как подтвердить авторство
+
+- **status:** written
+- **cluster_id:** A154
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 8
+- **lireate_category_name:** Авторское право
+- **slug:** registraciya-avtorskogo-prava-nuzhna-li-i-kak-podtverdit-avtorstvo
+- **h1:** Регистрация авторского права: нужна ли она и как подтвердить авторство
+- **title:** Регистрация авторского права: нужна ли она и как подтвердить авторство
+- **seo_title:** Регистрация авторского права: нужна ли она
+- **description:** Почему авторское право возникает без регистрации, какие способы фиксации авторства работают и когда полезно депонирование.
+- **lireate_seo_url:** registraciya_avtorskogo_prava_nuzhna_li_ona_i_kak_podtverdit_avtorstvo
+- **primary_query:** регистрация авторского права
+- **secondary_queries:** как зарегистрировать авторские права; депонирование произведения; как подтвердить авторство; авторское право без регистрации
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** Кластер A154: ст. 1259 vs 1262; фиксация даты; не дублировать L89 и L137
+- **target_service:** zashchita_avtorskih_prav
+- **h2_outline:** Возникновение без регистрации; ПО и БД по 1262; Фиксация даты; Депонирование; Доказательства в споре
+- **faq_hints:** Нужно ли регистрировать?; Как зарегистрировать?; Как подтвердить авторство?
+- **internal_links:** L89, L137, L88, zashchita_avtorskih_prav
+- **cover_scene_hint:** таблица способов фиксации авторства
+
+## L144 — Претензия РАО или ВОИС: документы и позиция по спору
+
+- **status:** written
+- **cluster_id:** A42
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 8
+- **lireate_category_name:** Авторское право
+- **slug:** pretenziya-rao-ili-vois-dokumenty-i-poziciya-po-sporu
+- **h1:** Претензия РАО или ВОИС: документы и позиция по спору
+- **title:** Претензия РАО или ВОИС: документы и позиция по спору
+- **seo_title:** Претензия РАО или ВОИС: документы и позиция
+- **description:** Что проверить в требованиях за публичное исполнение музыки. Записи, полномочия заявителя, репертуар и документы, важные для позиции по делу.
+- **lireate_seo_url:** pretenziya_rao_ili_vois_dokumentyi_i_poziciya_po_sporu
+- **primary_query:** претензия рао воис что делать
+- **secondary_queries:** иск рао; иск воис; музыка в кафе авторские права претензия; публичное исполнение музыки компенсация; ответ на претензию рао
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** Кластер A42: коллективное управление ст. 1242–1244; не выдумывать ставки; связка с L142
+- **target_service:** zashchita_avtorskih_prav
+- **h2_outline:** Полномочия заявителя; Объекты и способ; Фиксация; Лицензии; Ответ и суд
+- **faq_hints:** Какие документы нужны?; Какие факты меняют позицию?; Когда смотреть практику?
+- **internal_links:** L35, L142, L92, kak_zashchitit_intellektualnye_prava_v_sude
+- **cover_scene_hint:** кафе — аккредитация — договор РАО

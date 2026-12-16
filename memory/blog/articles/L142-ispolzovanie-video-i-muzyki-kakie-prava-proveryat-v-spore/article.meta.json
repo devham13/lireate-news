@@ -1,0 +1,64 @@
+{
+  "topic_id": "L142",
+  "slug": "ispolzovanie-video-i-muzyki-kakie-prava-proveryat-v-spore",
+  "h1": "Использование видео и музыки: какие права проверять в споре",
+  "title": "Использование видео и музыки: какие права проверять в споре",
+  "seo_title": "Использование видео и музыки: права в споре",
+  "description": "Как связаны права на видеоролик, музыку, исполнение и запись. Что проверить в лицензиях и требованиях правообладателей при спорной публикации.",
+  "keywords": [
+    "нарушение прав на видео и музыку",
+    "использование чужого видео без разрешения",
+    "нарушение смежных прав",
+    "музыка в рекламе претензия",
+    "лицензия на музыку судебный спор",
+    "ст 1270",
+    "ст 1311",
+    "ст 1324"
+  ],
+  "primary_query": "нарушение прав на видео и музыку",
+  "secondary_queries": [
+    "использование чужого видео без разрешения",
+    "нарушение смежных прав",
+    "музыка в рекламе претензия",
+    "претензия за музыку в видео"
+  ],
+  "char_count": 8406,
+  "article_mode": "B",
+  "cluster_id": "A41",
+  "site": "lireate",
+  "lireate_category_id": 8,
+  "lireate_category_name": "Авторское право",
+  "target_service": "zashchita_avtorskih_prav",
+  "canonical_path": "/ispolzovanie_video_i_muzyiki_kakie_prava_proveryat_v_spore",
+  "lireate_seo_url": "ispolzovanie_video_i_muzyiki_kakie_prava_proveryat_v_spore",
+  "news_list_url": "/news?num=2&category=8",
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_headline": "Права в ролике: 4 объекта",
+  "cover_highlight": "4 объекта",
+  "cover_sticky": "ст. 1270",
+  "cover_sticky_underline": "1270",
+  "cover_label_chips": [
+    [
+      "1270",
+      "black"
+    ],
+    [
+      "1314",
+      "white"
+    ],
+    [
+      "1301",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_ui_title": "Проверка ролика",
+  "cover_ui_rows": [
+    "видеоряд",
+    "трек",
+    "лицензия"
+  ],
+  "cover_renderer": "html_chromium",
+  "cover_scene_hint": "сопоставление исходника и публикации, лицензия стока"
+}
