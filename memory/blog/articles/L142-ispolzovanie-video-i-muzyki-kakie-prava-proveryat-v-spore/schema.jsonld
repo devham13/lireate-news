@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#lireate-organization",
+      "name": "Лирейт"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "#article-l142",
+      "headline": "Использование видео и музыки: какие права проверять в споре",
+      "description": "Как связаны права на видеоролик, музыку, исполнение и запись. Что проверить в лицензиях и требованиях правообладателей при спорной публикации.",
+      "datePublished": "2026-12-16", // pragma: allowlist secret
+      "dateModified": "2026-12-16", // pragma: allowlist secret
+      "inLanguage": "ru",
+      "url": "/ispolzovanie_video_i_muzyiki_kakie_prava_proveryat_v_spore",
+      "image": "/template/images/blog/l142_video_muzyka_cover.png",
+      "author": { "@id": "#lireate-organization" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "#faq-l142",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Какие документы нужны для оценки спора о видео и музыке?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Исходники монтажа, лицензии стоков, договоры с авторами, скриншоты публикаций и претензия с расчётом." }
+        },
+        {
+          "@type": "Question",
+          "name": "Чем отличаются права на произведение и на фонограмму?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Авторское право на музыку и смежные права на исполнение и фонограмму проверяют и лицензируют отдельно." }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#lireate-organization",
+      "name": "Лирейт"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "#article-l143",
+      "headline": "Регистрация авторского права: нужна ли она и как подтвердить авторство",
+      "description": "Почему авторское право возникает без регистрации, какие способы фиксации авторства работают и когда полезно депонирование.",
+      "datePublished": "2026-12-16", // pragma: allowlist secret
+      "dateModified": "2026-12-16", // pragma: allowlist secret
+      "inLanguage": "ru",
+      "url": "/registraciya_avtorskogo_prava_nuzhna_li_ona_i_kak_podtverdit_avtorstvo",
+      "image": "/template/images/blog/l143_registraciya_avtorshih_prav_cover.png",
+      "author": { "@id": "#lireate-organization" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "#faq-l143",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Нужно ли регистрировать авторское право?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Нет для обычного произведения по ст. 1259 ГК РФ; добровольная регистрация в Роспатенте — для программ и баз данных по ст. 1262." }
+        },
+        {
+          "@type": "Question",
+          "name": "Как подтвердить авторство?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Исходники, договоры, история версий, депонирование или нотариальная фиксация; в суде действует презумпция ст. 1257." }
+        }
+      ]
+    }
+  ]
+}
