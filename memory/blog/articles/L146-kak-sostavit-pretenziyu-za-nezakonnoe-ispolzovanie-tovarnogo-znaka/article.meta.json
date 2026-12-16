@@ -40,5 +40,31 @@
   },
   "cover_family": "lireate_collage_v1",
   "cover_style": "collage-v1",
+  "cover_headline": "Претензия по ТЗ: пять блоков",
+  "cover_highlight": "пять блоков",
+  "cover_sticky": "ст. 1252",
+  "cover_sticky_underline": "1252",
+  "cover_label_chips": [
+    [
+      "1252",
+      "black"
+    ],
+    [
+      "1484",
+      "white"
+    ],
+    [
+      "1515",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_ui_title": "Досудебка правообладателя",
+  "cover_ui_rows": [
+    "право",
+    "факты",
+    "доказательства"
+  ],
+  "cover_renderer": "html_chromium",
   "cover_scene_hint": "свидетельство ТЗ — скрин нарушения — структура претензии"
 }
