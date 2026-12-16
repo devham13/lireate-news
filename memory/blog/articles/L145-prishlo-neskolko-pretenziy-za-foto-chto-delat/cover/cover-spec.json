@@ -1,0 +1,33 @@
+{
+  "headline_lines": [
+    "Несколько претензий",
+    "за фото: матрица"
+  ],
+  "highlight": "матрица",
+  "sticky_text": "ст. 1252",
+  "sticky_underline": "1252",
+  "sticky_color": "yellow",
+  "badge_label": "©",
+  "label_chips": [
+    [
+      "1252",
+      "black"
+    ],
+    [
+      "1301",
+      "white"
+    ],
+    [
+      "1270",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "Учёт претензий",
+  "ui_card_rows": [
+    "объекты",
+    "дубликаты",
+    "ответ"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": ""
+}

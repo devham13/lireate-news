@@ -1,0 +1,133 @@
+{
+  "source": "memory/blog/articles/L145-prishlo-neskolko-pretenziy-za-foto-chto-delat/article.html",
+  "total_links": 13,
+  "failed_count": 0,
+  "privacy_policy_violations": [],
+  "verdict": "pass",
+  "links": [
+    {
+      "url": "https://base.garant.ru/10164072/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/pretenziya_za_foto_iz_interneta_chto_proverit_do_oplatyi",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/pretenziya_za_foto_iz_interneta_chto_proverit_do_oplatyi"
+    },
+    {
+      "url": "https://base.garant.ru/10164072/33baf11fff1f64e732fcb2ef0678c18a/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/30b5dcf84a37025180fb190af31a4d052ae27ec3/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/ukrali_fotografii_kak_zafiksirovat_narushenie_i_zashchitit_prava",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/ukrali_fotografii_kak_zafiksirovat_narushenie_i_zashchitit_prava"
+    },
+    {
+      "url": "/kak_zafiksirovat_narushenie_intellektualnyh_prav_v_internete",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/kak_zafiksirovat_narushenie_intellektualnyh_prav_v_internete"
+    },
+    {
+      "url": "https://base.garant.ru/406779949/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/kak_obosnovat_snizhenie_kompensatsii_za_narushenie_prav",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/kak_obosnovat_snizhenie_kompensatsii_za_narushenie_prav"
+    },
+    {
+      "url": "/poluchili_pretenziyu_ot_pravoobladatelya_chto_proverit",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/poluchili_pretenziyu_ot_pravoobladatelya_chto_proverit"
+    },
+    {
+      "url": "/zashchita_avtorskih_prav",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/zashchita_avtorskih_prav"
+    },
+    {
+      "url": "/contacts",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/contacts"
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "http://kremlin.ru/acts/bank/52125",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    }
+  ]
+}
