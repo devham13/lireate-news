@@ -1,0 +1,45 @@
+{
+  "article": "memory/blog/articles/L150-prishla-pretenziya-za-foto-iz-kataloga-proizvoditelya-chto-delat/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 5,
+  "verified_facts_count": 2,
+  "unverified_facts_count": 3,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "ензии за фото , несколько претензий сразу . 17.12.2026. TL;DR / Быстрый инсайт: Сначала установите, кто",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "30 дней",
+      "kind": "metric_or_duration",
+      "context": "Компенсация по ст. 1301 ; срок ответа для юрлиц — 30 дней ( п. 5.1 ст. 1252 ). Восстановите цепочку получен",
+      "verified": true,
+      "reason": "Numerical value '30' matched in fact-bank context"
+    },
+    {
+      "fact": "1270",
+      "kind": "large_number",
+      "context": "го права на доведение до всеобщего сведения ( ст. 1270 ). Компенсация по ст. 1301 ; срок ответа для юрли",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1301",
+      "kind": "large_number",
+      "context": "еобщего сведения ( ст. 1270 ). Компенсация по ст. 1301 ; срок ответа для юрлиц — 30 дней ( п. 5.1 ст. 12",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1252",
+      "kind": "large_number",
+      "context": "01 ; срок ответа для юрлиц — 30 дней ( п. 5.1 ст. 1252 ). Восстановите цепочку получения материалов Отку",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

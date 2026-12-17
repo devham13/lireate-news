@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#lireate-organization",
+      "name": "Лирейт"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "#article-l150",
+      "headline": "Пришла претензия за фото из каталога производителя: что делать?",
+      "description": "Разбираем цепочку получения материалов, договоры поставки и способы использования. Что подготовить для оценки ситуации юристом.",
+      "datePublished": "2026-12-17", // pragma: allowlist secret
+      "dateModified": "2026-12-17", // pragma: allowlist secret
+      "inLanguage": "ru",
+      "url": "/prishla_pretenziya_za_foto_iz_kataloga_proizvoditelya_chto_delat",
+      "image": "/template/images/blog/l150_prishla_pretenziya_za_foto_iz_kataloga_proizvoditelya_chto_delat_cover.png",
+      "author": {
+        "@id": "#lireate-organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "#faq-l150",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Нужно ли разрешение производителя?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, если нет лицензии в договоре."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что в договоре поставки?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Права на контент и сублицензию для сайта."
+          }
+        }
+      ]
+    }
+  ]
+}

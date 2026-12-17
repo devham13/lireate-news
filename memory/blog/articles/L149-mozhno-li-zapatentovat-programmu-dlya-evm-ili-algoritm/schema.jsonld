@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#lireate-organization",
+      "name": "Лирейт"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "#article-l149",
+      "headline": "Можно ли запатентовать программу для ЭВМ или алгоритм",
+      "description": "Почему программы как таковые не патентуются, когда алгоритм можно защитить патентом на изобретение-способ и как сочетать охрану.",
+      "datePublished": "2026-12-17", // pragma: allowlist secret
+      "dateModified": "2026-12-17", // pragma: allowlist secret
+      "inLanguage": "ru",
+      "url": "/mozhno_li_zapatentovat_programmu_dlya_evm_ili_algoritm",
+      "image": "/template/images/blog/l149_mozhno_li_zapatentovat_programmu_dlya_evm_ili_algoritm_cover.png",
+      "author": {
+        "@id": "#lireate-organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "#faq-l149",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Можно ли запатентовать программу?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет как таковую по ст. 1350."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли запатентовать алгоритм?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, если это техническое изобретение-способ."
+          }
+        }
+      ]
+    }
+  ]
+}

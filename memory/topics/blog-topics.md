@@ -3520,7 +3520,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L147 — Патент на графический интерфейс как промышленный образец
 
-- **status:** new
+- **status:** written
 - **cluster_id:** A150
 - **priority:** P2
 - **site:** lireate
@@ -3545,7 +3545,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L148 — Персонажи и принты на товарах: как возникают судебные споры
 
-- **status:** new
+- **status:** written
 - **cluster_id:** A43
 - **priority:** P2
 - **site:** lireate
@@ -3570,7 +3570,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L149 — Можно ли запатентовать программу для ЭВМ или алгоритм
 
-- **status:** new
+- **status:** written
 - **cluster_id:** A160
 - **priority:** P2
 - **site:** lireate
@@ -3582,7 +3582,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **seo_title:** Можно ли запатентовать программу для ЭВМ или алгоритм
 - **description:** Почему программы как таковые не патентуются, когда алгоритм можно защитить патентом на изобретение-способ и как сочетать охрану.
 - **lireate_seo_url:** mozhno_li_zapatentovat_programmu_dlya_evm_ili_algoritm
-- **primary_query:** патент на программу для эвм
+- **primary_query:** как выбрать охрану программы для эвм патент или регистрация
 - **secondary_queries:** патент на алгоритм; патентование программного обеспечения; программа для эвм авторское право или патент
 - **search_intent:** how_to
 - **article_mode:** B
@@ -3595,7 +3595,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L150 — Пришла претензия за фото из каталога производителя: что делать?
 
-- **status:** new
+- **status:** written
 - **cluster_id:** FOTO
 - **priority:** P1
 - **site:** lireate
@@ -3607,7 +3607,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **seo_title:** Претензия за фото из каталога производителя
 - **description:** Разбираем цепочку получения материалов, договоры поставки и способы использования. Что подготовить для оценки ситуации юристом.
 - **lireate_seo_url:** prishla_pretenziya_za_foto_iz_kataloga_proizvoditelya_chto_delat
-- **primary_query:** пришла претензия за фото из каталога производителя что делать
+- **primary_query:** как действовать если пришла претензия за фото из каталога производителя
 - **secondary_queries:** нужно ли запросить у производителя разрешение на фото
 - **search_intent:** how_to
 - **article_mode:** B
@@ -3620,7 +3620,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L151 — Можно ли использовать товарный знак по письму-согласию без лицензии?
 
-- **status:** new
+- **status:** written
 - **cluster_id:** C20
 - **priority:** P1
 - **site:** lireate
@@ -3632,7 +3632,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **seo_title:** Товарный знак по письму-согласию без лицензии
 - **description:** Цель письма-согласия, объём разрешения, условия лицензионного договора и когда нужна регистрация предоставления права в Роспатенте.
 - **lireate_seo_url:** mozhno_li_ispolzovat_tovarnyy_znak_po_pismu_soglasiyu_bez_licenzii
-- **primary_query:** согласие на использование товарного знака без лицензионного договора
+- **primary_query:** как использовать товарный знак по письму-согласию без лицензии
 - **secondary_queries:** использование товарного знака без лицензионного договора; согласие правообладателя на использование товарного знака
 - **search_intent:** how_to
 - **article_mode:** B

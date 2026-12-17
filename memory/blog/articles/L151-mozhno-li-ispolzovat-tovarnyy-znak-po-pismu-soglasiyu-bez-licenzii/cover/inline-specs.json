@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "style": "collage-v1",
+  "illustrations": [
+    {
+      "slot": "inline_1",
+      "template": "bad_good",
+      "headline": "Письмо vs договор",
+      "chips": [
+        {
+          "icon": "doc",
+          "text": "1489"
+        },
+        {
+          "icon": "layers",
+          "text": "лицензия"
+        },
+        {
+          "icon": "globe",
+          "text": "МКТУ"
+        }
+      ],
+      "sticky": {
+        "text": "1489",
+        "color": "pink"
+      },
+      "bad": {
+        "header": "BAD — устное ОК",
+        "lines": [
+          "Нет срока",
+          "Нет способов",
+          "Смена владельца"
+        ]
+      },
+      "good": {
+        "header": "GOOD — лицензия",
+        "lines": [
+          "МКТУ",
+          "Территория",
+          "1488"
+        ]
+      },
+      "side_checklist": [
+        "срок",
+        "способ",
+        "реестр"
+      ],
+      "conclusion": {
+        "box_lines": [
+          "объём",
+          "1489"
+        ],
+        "highlight_word": "объём",
+        "chip": "ТЗ"
+      },
+      "alt": "Ошибка: письмо без объёма; правильно: лицензия по ст. 1489 и регистрация при 1488",
+      "figcaption": "Сверьте, на какие способы использования выдано согласие."
+    },
+    {
+      "slot": "inline_2",
+      "template": "process",
+      "headline": "Проверка разрешения",
+      "chips": [
+        {
+          "icon": "doc",
+          "text": "1484"
+        },
+        {
+          "icon": "warning",
+          "text": "1488"
+        },
+        {
+          "icon": "shield",
+          "text": "1232"
+        }
+      ],
+      "sticky": {
+        "text": "реестр",
+        "color": "yellow"
+      },
+      "steps": [
+        {
+          "title": "Цель",
+          "subtitle": "письма",
+          "chip": "согласие",
+          "variant": "lines"
+        },
+        {
+          "title": "Объём",
+          "subtitle": "каналы",
+          "chip": "1484",
+          "variant": "icon"
+        },
+        {
+          "title": "Запись",
+          "subtitle": "Роспатент",
+          "chip": "1488",
+          "variant": "toggles"
+        }
+      ],
+      "conclusion": {
+        "box_lines": [
+          "объём",
+          "реестр"
+        ],
+        "highlight_word": "реестр",
+        "chip": "1489"
+      },
+      "alt": "Цепочка: цель письма, способы по ст. 1484 и регистрация по ст. 1488",
+      "figcaption": "Исключительная лицензия требует регистрации."
+    },
+    {
+      "slot": "inline_3",
+      "template": "checklist",
+      "headline": "Досье по ТЗ",
+      "chips": [
+        {
+          "icon": "doc",
+          "text": "ЕГРЮЛ"
+        },
+        {
+          "icon": "globe",
+          "text": "сайт"
+        },
+        {
+          "icon": "shield",
+          "text": "1489"
+        }
+      ],
+      "sticky": {
+        "text": "чеклист",
+        "color": "pink"
+      },
+      "checklist_title": "Проверить",
+      "checklist_rows": [
+        {
+          "text": "Подписант и доверенность",
+          "icon": "doc"
+        },
+        {
+          "text": "Номер свидетельства",
+          "icon": "layers"
+        },
+        {
+          "text": "Классы товаров",
+          "icon": "globe"
+        },
+        {
+          "text": "Срок действия",
+          "icon": "shield"
+        },
+        {
+          "text": "Форма лицензии",
+          "icon": "warning"
+        }
+      ],
+      "conclusion": {
+        "box_lines": [
+          "досье",
+          "1489"
+        ],
+        "highlight_word": "досье",
+        "chip": "лицензия"
+      },
+      "alt": "Чеклист использования товарного знака по письму-согласию",
+      "figcaption": "При долгой сделке оформите лицензионный договор, а не одно письмо."
+    }
+  ]
+}

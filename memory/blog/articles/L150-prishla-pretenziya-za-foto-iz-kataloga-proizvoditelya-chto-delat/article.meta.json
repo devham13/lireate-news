@@ -1,0 +1,58 @@
+{
+  "topic_id": "L150",
+  "slug": "prishla-pretenziya-za-foto-iz-kataloga-proizvoditelya-chto-delat",
+  "h1": "Пришла претензия за фото из каталога производителя: что делать?",
+  "title": "Пришла претензия за фото из каталога производителя: что делать",
+  "seo_title": "Претензия за фото из каталога производителя",
+  "description": "Разбираем цепочку получения материалов, договоры поставки и способы использования. Что подготовить для оценки ситуации юристом.",
+  "primary_query": "как действовать если пришла претензия за фото из каталога производителя",
+  "article_mode": "B",
+  "cluster_id": "FOTO",
+  "site": "lireate",
+  "lireate_category_id": 8,
+  "lireate_category_name": "Авторское право",
+  "target_service": "zashchita_avtorskih_prav",
+  "lireate_seo_url": "prishla_pretenziya_za_foto_iz_kataloga_proizvoditelya_chto_delat",
+  "canonical_path": "/prishla_pretenziya_za_foto_iz_kataloga_proizvoditelya_chto_delat",
+  "news_list_url": "/news?num=2&category=8",
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_headline": "Фото из каталога: претензия",
+  "cover_highlight": "каталог",
+  "cover_sticky": "ст. 1270",
+  "cover_sticky_underline": "1270",
+  "cover_label_chips": [
+    [
+      "1270",
+      "black"
+    ],
+    [
+      "1301",
+      "white"
+    ],
+    [
+      "договор",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_ui_title": "Цепочка фото",
+  "cover_ui_rows": [
+    "каталог",
+    "сайт",
+    "ответ"
+  ],
+  "cover_renderer": "html_chromium",
+  "char_count": 9168,
+  "keywords": [
+    "как действовать если пришла претензия за фото из каталога производителя"
+  ],
+  "meta_ab": {
+    "title_seo": "Претензия за фото из каталога производителя",
+    "title_ctr": "📷 Фото поставщика на сайте: претензия и договор",
+    "title_aeo": "Пришла претензия за фото из каталога производителя: что делать?",
+    "description_seo": "Цепочка каталога, договор поставки, способ по ст. 1270 и срок ответа 30 дней.",
+    "description_ctr": "Дилеру: запросите права у завода, проверьте URL и не признавайте долг сразу.",
+    "description_aeo": "Каталог не равен лицензии на сайт; соберите переписку и договор с производителем."
+  }
+}

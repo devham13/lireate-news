@@ -1,0 +1,80 @@
+{
+  "agent": "excalibur-blog",
+  "step": "research_start",
+  "date_context": {
+    "timezone": "Europe/Moscow",
+    "today_iso": "2026-12-17",
+    "today_ru": "17.12.2026",
+    "year": 2026,
+    "month": 12,
+    "month_name_ru": "декабрь",
+    "weekday_ru": "четверг",
+    "freshness_window": {
+      "prefer_sources_after": "2026-09-18",
+      "note": "Предпочитай источники не старше ~90 дней; версии продуктов — актуальные на today_iso."
+    },
+    "research_disclaimer": "Все даты, версии и статистика в статье должны быть проверены на 2026-12-17 (2026 год)."
+  },
+  "topic": {
+    "topic_id": "L149",
+    "priority": "P2",
+    "slug": "mozhno-li-zapatentovat-programmu-dlya-evm-ili-algoritm",
+    "h1": "Можно ли запатентовать программу для ЭВМ или алгоритм",
+    "primary_query": "как выбрать охрану программы для эвм патент или регистрация",
+    "secondary_queries": [
+      "патент на алгоритм",
+      "патентование программного обеспечения",
+      "программа для эвм авторское право или патент"
+    ],
+    "search_intent": "how_to",
+    "article_mode": "B"
+  },
+  "utility_gate": {
+    "gate": "topic",
+    "topic_id": "L149",
+    "status": "PASS",
+    "search_intent": "how_to",
+    "article_mode": "B",
+    "errors": [],
+    "warnings": []
+  },
+  "search_queries": [
+    {
+      "id": "primary_fresh",
+      "query": "как выбрать охрану программы для эвм патент или регистрация 2026",
+      "purpose": "актуальный SERP по главному запросу"
+    },
+    {
+      "id": "primary_recent",
+      "query": "как выбрать охрану программы для эвм патент или регистрация декабрь 2026",
+      "purpose": "свежее за текущий месяц"
+    },
+    {
+      "id": "news_angle",
+      "query": "как выбрать охрану программы для эвм патент или регистрация новости 2026",
+      "purpose": "новости и обновления"
+    },
+    {
+      "id": "secondary_1",
+      "query": "патент на алгоритм 2026",
+      "purpose": "вторичный запрос: патент на алгоритм"
+    },
+    {
+      "id": "secondary_2",
+      "query": "патентование программного обеспечения 2026",
+      "purpose": "вторичный запрос: патентование программного обеспечения"
+    },
+    {
+      "id": "secondary_3",
+      "query": "программа для эвм авторское право или патент 2026",
+      "purpose": "вторичный запрос: программа для эвм авторское право или патент"
+    },
+    {
+      "id": "h1_fresh",
+      "query": "Можно ли запатентовать программу для ЭВМ или алгоритм 2026",
+      "purpose": "SERP по H1"
+    }
+  ],
+  "output_dir": "memory/blog/articles/L149-mozhno-li-zapatentovat-programmu-dlya-evm-ili-algoritm",
+  "next_step": "Прочитай research-serp.json, дополни web research, напиши research-notes.md"
+}

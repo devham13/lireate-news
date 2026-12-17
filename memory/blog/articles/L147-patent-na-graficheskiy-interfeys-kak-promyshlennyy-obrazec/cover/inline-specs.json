@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "style": "collage-v1",
+  "illustrations": [
+    {
+      "slot": "inline_1",
+      "template": "bad_good",
+      "headline": "GUI vs только код",
+      "chips": [
+        {
+          "icon": "doc",
+          "text": "1352"
+        },
+        {
+          "icon": "layers",
+          "text": "GUI"
+        },
+        {
+          "icon": "globe",
+          "text": "рендер"
+        }
+      ],
+      "sticky": {
+        "text": "1352",
+        "color": "pink"
+      },
+      "bad": {
+        "header": "BAD — только депозит ПО",
+        "lines": [
+          "Код без визуала",
+          "Нет изображений",
+          "Нет ст. 1352"
+        ]
+      },
+      "good": {
+        "header": "GOOD — промобразец",
+        "lines": [
+          "Рендеры экранов",
+          "Описание GUI",
+          "Пошлины 1.3"
+        ]
+      },
+      "side_checklist": [
+        "рендер",
+        "описание",
+        "пошлина"
+      ],
+      "conclusion": {
+        "box_lines": [
+          "GUI",
+          "пошлина"
+        ],
+        "highlight_word": "GUI",
+        "chip": "ст. 1352"
+      },
+      "alt": "Ошибка: регистрация ПО без патента на интерфейс; правильно: промышленный образец GUI по ст. 1352",
+      "figcaption": "Сначала отделите визуал экранов от кода и подготовьте изображения для заявки."
+    },
+    {
+      "slot": "inline_2",
+      "template": "process",
+      "headline": "Маршрут заявки GUI",
+      "chips": [
+        {
+          "icon": "doc",
+          "text": "1.3"
+        },
+        {
+          "icon": "warning",
+          "text": "1.10"
+        },
+        {
+          "icon": "shield",
+          "text": "1.17"
+        }
+      ],
+      "sticky": {
+        "text": "ФИПС",
+        "color": "yellow"
+      },
+      "steps": [
+        {
+          "title": "Подача",
+          "subtitle": "1.3 + 1.10",
+          "chip": "2000",
+          "variant": "lines"
+        },
+        {
+          "title": "Экспертиза",
+          "subtitle": "форм + сущ",
+          "chip": "GUI",
+          "variant": "icon"
+        },
+        {
+          "title": "Выдача",
+          "subtitle": "1.17",
+          "chip": "10000",
+          "variant": "toggles"
+        }
+      ],
+      "conclusion": {
+        "box_lines": [
+          "экспертиза",
+          "пошлина"
+        ],
+        "highlight_word": "пошлина",
+        "chip": "таблица"
+      },
+      "alt": "Цепочка: пошлины 1.3 и 1.10 при подаче, экспертиза и 1.17 после выдачи патента на GUI",
+      "figcaption": "Уплатите 1.3 и 1.10 одновременно, затем следите за уведомлениями экспертизы."
+    },
+    {
+      "slot": "inline_3",
+      "template": "checklist",
+      "headline": "Пакет для заявки",
+      "chips": [
+        {
+          "icon": "doc",
+          "text": "1262"
+        },
+        {
+          "icon": "globe",
+          "text": "1261"
+        },
+        {
+          "icon": "shield",
+          "text": "1352"
+        }
+      ],
+      "sticky": {
+        "text": "чеклист",
+        "color": "pink"
+      },
+      "checklist_title": "До подачи",
+      "checklist_rows": [
+        {
+          "text": "Рендеры без чужих знаков",
+          "icon": "doc"
+        },
+        {
+          "text": "Договор с дизайнером",
+          "icon": "layers"
+        },
+        {
+          "text": "Сравнение с рынком",
+          "icon": "globe"
+        },
+        {
+          "text": "Пошлины по таблице",
+          "icon": "shield"
+        },
+        {
+          "text": "Решение о 1262",
+          "icon": "warning"
+        }
+      ],
+      "conclusion": {
+        "box_lines": [
+          "пакет",
+          "1262"
+        ],
+        "highlight_word": "пакет",
+        "chip": "GUI"
+      },
+      "alt": "Чеклист патента на графический интерфейс: рендеры, договор, пошлины и регистрация ПО по ст. 1262 при необходимости",
+      "figcaption": "Сверьте, нужна ли параллельная регистрация программы по ст. 1262."
+    }
+  ]
+}

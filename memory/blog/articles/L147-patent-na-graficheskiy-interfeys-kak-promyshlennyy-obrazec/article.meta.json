@@ -1,0 +1,58 @@
+{
+  "topic_id": "L147",
+  "slug": "patent-na-graficheskiy-interfeys-kak-promyshlennyy-obrazec",
+  "h1": "Патент на графический интерфейс как промышленный образец",
+  "title": "Патент на графический интерфейс как промышленный образец",
+  "seo_title": "Патент на графический интерфейс как промобразец",
+  "description": "Можно ли запатентовать интерфейс приложения или сайта как промышленный образец, какие изображения нужны и чем это отличается от регистрации ПО для ЭВМ.",
+  "primary_query": "промышленный образец графический интерфейс",
+  "article_mode": "B",
+  "cluster_id": "A150",
+  "site": "lireate",
+  "lireate_category_id": 20,
+  "lireate_category_name": "Патенты",
+  "target_service": "patent_prom_obr",
+  "lireate_seo_url": "patent_na_graficheskiy_interfeys_kak_promyshlennyy_obrazec",
+  "canonical_path": "/patent_na_graficheskiy_interfeys_kak_promyshlennyy_obrazec",
+  "news_list_url": "/news?num=2&category=20",
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_headline": "Патент на GUI: промобразец",
+  "cover_highlight": "GUI",
+  "cover_sticky": "ст. 1352",
+  "cover_sticky_underline": "1352",
+  "cover_label_chips": [
+    [
+      "1352",
+      "black"
+    ],
+    [
+      "1262",
+      "white"
+    ],
+    [
+      "1261",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_ui_title": "Экраны в заявке",
+  "cover_ui_rows": [
+    "рендеры",
+    "пошлины",
+    "ПО vs ПО"
+  ],
+  "cover_renderer": "html_chromium",
+  "char_count": 9241,
+  "keywords": [
+    "промышленный образец графический интерфейс"
+  ],
+  "meta_ab": {
+    "title_seo": "Патент на GUI как промышленный образец",
+    "title_ctr": "🖥️ Интерфейс приложения: патент по ст. 1352",
+    "title_aeo": "Можно ли запатентовать графический интерфейс как промышленный образец?",
+    "description_seo": "Изображения экранов, пошлины 1.3+1.10 и 1.17, отличие от регистрации ПО по ст. 1262.",
+    "description_ctr": "Дизайн экранов — в ФИПС; код — отдельно. Рендеры, экспертиза и таблица пошлин.",
+    "description_aeo": "Промышленный образец защищает визуал GUI; программа регистрируется по ст. 1262 без охраны вёрстки."
+  }
+}
