@@ -1,0 +1,68 @@
+{
+  "agent": "excalibur-blog",
+  "step": "research_start",
+  "date_context": {
+    "timezone": "Europe/Moscow",
+    "today_iso": "2026-12-17",
+    "today_ru": "17.12.2026",
+    "year": 2026,
+    "month": 12,
+    "month_name_ru": "декабрь",
+    "weekday_ru": "четверг",
+    "freshness_window": {
+      "prefer_sources_after": "2026-09-18",
+      "note": "Предпочитай источники не старше ~90 дней; версии продуктов — актуальные на today_iso."
+    },
+    "research_disclaimer": "Все даты, версии и статистика в статье должны быть проверены на 2026-12-17 (2026 год)."
+  },
+  "topic": {
+    "topic_id": "L150",
+    "priority": "P1",
+    "slug": "prishla-pretenziya-za-foto-iz-kataloga-proizvoditelya-chto-delat",
+    "h1": "Пришла претензия за фото из каталога производителя: что делать?",
+    "primary_query": "как действовать если пришла претензия за фото из каталога производителя",
+    "secondary_queries": [
+      "нужно ли запросить у производителя разрешение на фото"
+    ],
+    "search_intent": "how_to",
+    "article_mode": "B"
+  },
+  "utility_gate": {
+    "gate": "topic",
+    "topic_id": "L150",
+    "status": "PASS",
+    "search_intent": "how_to",
+    "article_mode": "B",
+    "errors": [],
+    "warnings": []
+  },
+  "search_queries": [
+    {
+      "id": "primary_fresh",
+      "query": "как действовать если пришла претензия за фото из каталога производителя 2026",
+      "purpose": "актуальный SERP по главному запросу"
+    },
+    {
+      "id": "primary_recent",
+      "query": "как действовать если пришла претензия за фото из каталога производителя декабрь 2026",
+      "purpose": "свежее за текущий месяц"
+    },
+    {
+      "id": "news_angle",
+      "query": "как действовать если пришла претензия за фото из каталога производителя новости 2026",
+      "purpose": "новости и обновления"
+    },
+    {
+      "id": "secondary_1",
+      "query": "нужно ли запросить у производителя разрешение на фото 2026",
+      "purpose": "вторичный запрос: нужно ли запросить у производителя разрешение на фото"
+    },
+    {
+      "id": "h1_fresh",
+      "query": "Пришла претензия за фото из каталога производителя: что делать? 2026",
+      "purpose": "SERP по H1"
+    }
+  ],
+  "output_dir": "memory/blog/articles/L150-prishla-pretenziya-za-foto-iz-kataloga-proizvoditelya-chto-delat",
+  "next_step": "Прочитай research-serp.json, дополни web research, напиши research-notes.md"
+}

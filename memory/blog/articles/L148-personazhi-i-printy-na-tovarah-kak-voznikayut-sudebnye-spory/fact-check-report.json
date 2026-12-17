@@ -1,0 +1,38 @@
+{
+  "article": "memory/blog/articles/L148-personazhi-i-printy-na-tovarah-kak-voznikayut-sudebnye-spory/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 4,
+  "verified_facts_count": 1,
+  "unverified_facts_count": 3,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "в чек-листе про персонажа и товарный знак . 17.12.2026. TL;DR / Быстрый инсайт: В персонажи на товарах а",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "1259",
+      "kind": "large_number",
+      "context": "я: съёмное изображение героя — произведение ( ст. 1259 ), а бренд на бирке — отдельный пласт. Претензия",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1301",
+      "kind": "large_number",
+      "context": "раздельно; компенсация по фото и графике — по ст. 1301 в рамках ст. 1252.1 . Сначала таблица «объект — до",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1252",
+      "kind": "large_number",
+      "context": "ация по фото и графике — по ст. 1301 в рамках ст. 1252.1 . Сначала таблица «объект — доказательство — ли",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

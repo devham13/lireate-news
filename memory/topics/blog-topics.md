@@ -3517,3 +3517,128 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **faq_hints:** 
 - **internal_links:** L78, L27, L74, pretenziya_po_tovarnomu_znaku
 - **cover_scene_hint:** свидетельство ТЗ — скрин нарушения — структура претензии
+
+## L147 — Патент на графический интерфейс как промышленный образец
+
+- **status:** written
+- **cluster_id:** A150
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патенты
+- **slug:** patent-na-graficheskiy-interfeys-kak-promyshlennyy-obrazec
+- **h1:** Патент на графический интерфейс как промышленный образец
+- **title:** Патент на графический интерфейс как промышленный образец
+- **seo_title:** Патент на графический интерфейс как промобразец
+- **description:** Можно ли запатентовать интерфейс приложения или сайта как промышленный образец, какие изображения нужны и чем это отличается от регистрации ПО для ЭВМ.
+- **lireate_seo_url:** patent_na_graficheskiy_interfeys_kak_promyshlennyy_obrazec
+- **primary_query:** промышленный образец графический интерфейс
+- **secondary_queries:** патент на интерфейс приложения; промышленный образец интерфейс; внешний вид приложения патент; охрана дизайна интерфейса
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** Кластер A150: GUI как ПО ст. 1352; перелинковка со старой статьёй о внешнем виде приложения, не дублировать
+- **target_service:** patent_prom_obr
+- **h2_outline:** Интерфейс как внешний вид изделия; Изображения экранов; Отличие от ПО и ©; Экспертиза; Пошлины
+- **faq_hints:** Можно ли запатентовать интерфейс?; Чем патент на интерфейс отличается от регистрации программы?
+- **internal_links:** L127, L26, patent_prom_obr, registraciya_programm_evm
+- **cover_scene_hint:** экраны UI — заявка ФИПС — сравнение с регистрацией ПО
+
+## L148 — Персонажи и принты на товарах: как возникают судебные споры
+
+- **status:** written
+- **cluster_id:** A43
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 8
+- **lireate_category_name:** Авторское право
+- **slug:** personazhi-i-printy-na-tovarah-kak-voznikayut-sudebnye-spory
+- **h1:** Персонажи и принты на товарах: как возникают судебные споры
+- **title:** Персонажи и принты на товарах: как возникают судебные споры
+- **seo_title:** Персонажи и принты на товарах: судебные споры
+- **description:** Как проверить права на изображение персонажа на товаре. Какие документы нужны продавцу при требованиях об авторских правах и бренде.
+- **lireate_seo_url:** personazhi_i_printy_na_tovarah_kak_voznikayut_sudebnye_spory
+- **primary_query:** нарушение авторских прав на персонажей
+- **secondary_queries:** персонажи на товарах авторские права; претензия за принт на футболке; нарушение прав на мультгероя; мерч без разрешения
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** Кластер A43: споры продавца мерча; не дублировать L61 (регистрация ТЗ с персонажем)
+- **target_service:** zashchita_avtorskih_prav
+- **h2_outline:** Какие объекты заявлены; Правообладатель и лицензии; Изображение на товаре; Число объектов и расчёт; Защита и переговоры
+- **faq_hints:** Какие документы нужны?; Какие факты меняют позицию?; Когда смотреть практику?
+- **internal_links:** L61, L92, L93, zashchita_avtorskih_prav
+- **cover_scene_hint:** принт на футболке — лицензия — несколько требований
+
+## L149 — Можно ли запатентовать программу для ЭВМ или алгоритм
+
+- **status:** written
+- **cluster_id:** A160
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патенты
+- **slug:** mozhno-li-zapatentovat-programmu-dlya-evm-ili-algoritm
+- **h1:** Можно ли запатентовать программу для ЭВМ или алгоритм
+- **title:** Можно ли запатентовать программу для ЭВМ или алгоритм
+- **seo_title:** Можно ли запатентовать программу для ЭВМ или алгоритм
+- **description:** Почему программы как таковые не патентуются, когда алгоритм можно защитить патентом на изобретение-способ и как сочетать охрану.
+- **lireate_seo_url:** mozhno_li_zapatentovat_programmu_dlya_evm_ili_algoritm
+- **primary_query:** как выбрать охрану программы для эвм патент или регистрация
+- **secondary_queries:** патент на алгоритм; патентование программного обеспечения; программа для эвм авторское право или патент
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** Кластер A160: ст. 1350 vs 1261/1262; не дублировать L127 (регистрация ПО)
+- **target_service:** registraciya_programm_evm
+- **h2_outline:** Программы не изобретения; Изобретение-способ с программой; Регистрация в Роспатенте; Выбор стратегии
+- **faq_hints:** Можно ли запатентовать программу?; Можно ли запатентовать алгоритм?
+- **internal_links:** L127, L115, L05, registraciya_programm_evm, patent
+- **cover_scene_hint:** схема выбора охраны — ст. 1350 — свидетельство на ПО
+
+## L150 — Пришла претензия за фото из каталога производителя: что делать?
+
+- **status:** written
+- **cluster_id:** FOTO
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 8
+- **lireate_category_name:** Авторское право
+- **slug:** prishla-pretenziya-za-foto-iz-kataloga-proizvoditelya-chto-delat
+- **h1:** Пришла претензия за фото из каталога производителя: что делать?
+- **title:** Пришла претензия за фото из каталога производителя: что делать
+- **seo_title:** Претензия за фото из каталога производителя
+- **description:** Разбираем цепочку получения материалов, договоры поставки и способы использования. Что подготовить для оценки ситуации юристом.
+- **lireate_seo_url:** prishla_pretenziya_za_foto_iz_kataloga_proizvoditelya_chto_delat
+- **primary_query:** как действовать если пришла претензия за фото из каталога производителя
+- **secondary_queries:** нужно ли запросить у производителя разрешение на фото
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** Таблица 100 тем B042; уточнение сценария фото поставщика; не дублировать L86/L145 целиком
+- **target_service:** zashchita_avtorskih_prav
+- **h2_outline:** Цепочка материалов; Договоры; Способы использования; Юридическая помощь
+- **faq_hints:** Нужно ли запросить у производителя разрешение на фото?; Что проверить в договоре поставки?
+- **internal_links:** L145, L86, L94, zashchita_avtorskih_prav
+- **cover_scene_hint:** каталог производителя — договор — претензия за снимок
+
+## L151 — Можно ли использовать товарный знак по письму-согласию без лицензии?
+
+- **status:** written
+- **cluster_id:** C20
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** mozhno-li-ispolzovat-tovarnyy-znak-po-pismu-soglasiyu-bez-licenzii
+- **h1:** Можно ли использовать товарный знак по письму-согласию без лицензии?
+- **title:** Можно ли использовать товарный знак по письму-согласию без лицензии
+- **seo_title:** Товарный знак по письму-согласию без лицензии
+- **description:** Цель письма-согласия, объём разрешения, условия лицензионного договора и когда нужна регистрация предоставления права в Роспатенте.
+- **lireate_seo_url:** mozhno_li_ispolzovat_tovarnyy_znak_po_pismu_soglasiyu_bez_licenzii
+- **primary_query:** как использовать товарный знак по письму-согласию без лицензии
+- **secondary_queries:** использование товарного знака без лицензионного договора; согласие правообладателя на использование товарного знака
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** Таблица 30 тем B12 (замена B08 из‑за дубля с L27); письмо vs лицензия ст. 1489, 1235
+- **target_service:** licenziya_na_tovarnyy_znak
+- **h2_outline:** Цель документа; Объём разрешения; Условия лицензии; Регистрационные действия
+- **faq_hints:** Достаточно ли письма без договора?; Нужна ли регистрация в Роспатенте?
+- **internal_links:** L07, L46, L19, licenziya_na_tovarnyy_znak
+- **cover_scene_hint:** письмо-согласие — лицензионный договор — запись в реестре

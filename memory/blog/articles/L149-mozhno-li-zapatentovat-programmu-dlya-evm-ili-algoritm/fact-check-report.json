@@ -1,0 +1,45 @@
+{
+  "article": "memory/blog/articles/L149-mozhno-li-zapatentovat-programmu-dlya-evm-ili-algoritm/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 5,
+  "verified_facts_count": 2,
+  "unverified_facts_count": 3,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "; изобретения — сравнение способов защиты . 17.12.2026. TL;DR / Быстрый инсайт: Патентование программног",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "1261",
+      "kind": "large_number",
+      "context": "для эвм смешивает три режима: код как объект ст. 1261 , запрет патентовать «программы как таковые» по с",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1350",
+      "kind": "large_number",
+      "context": "запрет патентовать «программы как таковые» по ст. 1350 и патент на способ с техническим результатом. Ниже",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1262",
+      "kind": "large_number",
+      "context": "ние-способ с техническим эффектом. Депозит по ст. 1262 — 5 000 ₽ по таблице . Поймите, почему программы",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "5 000",
+      "kind": "large_number",
+      "context": "соб с техническим эффектом. Депозит по ст. 1262 — 5 000 ₽ по таблице . Поймите, почему программы не являю",
+      "verified": true,
+      "reason": "Numerical value '5000' matched in fact-bank context"
+    }
+  ]
+}

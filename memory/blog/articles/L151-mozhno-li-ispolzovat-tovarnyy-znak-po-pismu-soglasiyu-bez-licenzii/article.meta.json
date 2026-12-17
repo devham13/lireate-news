@@ -1,0 +1,58 @@
+{
+  "topic_id": "L151",
+  "slug": "mozhno-li-ispolzovat-tovarnyy-znak-po-pismu-soglasiyu-bez-licenzii",
+  "h1": "Можно ли использовать товарный знак по письму-согласию без лицензии?",
+  "title": "Можно ли использовать товарный знак по письму-согласию без лицензии",
+  "seo_title": "Товарный знак по письму-согласию без лицензии",
+  "description": "Цель письма-согласия, объём разрешения, условия лицензионного договора и когда нужна регистрация предоставления права в Роспатенте.",
+  "primary_query": "как использовать товарный знак по письму-согласию без лицензии",
+  "article_mode": "B",
+  "cluster_id": "C20",
+  "site": "lireate",
+  "lireate_category_id": 9,
+  "lireate_category_name": "Товарный знак",
+  "target_service": "licenziya_na_tovarnyy_znak",
+  "lireate_seo_url": "mozhno_li_ispolzovat_tovarnyy_znak_po_pismu_soglasiyu_bez_licenzii",
+  "canonical_path": "/mozhno_li_ispolzovat_tovarnyy_znak_po_pismu_soglasiyu_bez_licenzii",
+  "news_list_url": "/news?num=2&category=9",
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_headline": "Письмо-согласие vs лицензия",
+  "cover_highlight": "согласие",
+  "cover_sticky": "ст. 1489",
+  "cover_sticky_underline": "1489",
+  "cover_label_chips": [
+    [
+      "1489",
+      "black"
+    ],
+    [
+      "1232",
+      "white"
+    ],
+    [
+      "Роспатент",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_ui_title": "Документ",
+  "cover_ui_rows": [
+    "объём",
+    "срок",
+    "реестр"
+  ],
+  "cover_renderer": "html_chromium",
+  "char_count": 9054,
+  "keywords": [
+    "как использовать товарный знак по письму-согласию без лицензии"
+  ],
+  "meta_ab": {
+    "title_seo": "Товарный знак по письму-согласию без лицензии",
+    "title_ctr": "✉️ Письмо vs лицензия на ТЗ: ст. 1489",
+    "title_aeo": "Можно ли использовать товарный знак по письму-согласию без лицензии?",
+    "description_seo": "Цель письма, объём разрешения, договор по ст. 1489 и регистрация в Роспатенте.",
+    "description_ctr": "Согласие на один кейс не заменяет лицензию дилеру. Проверьте МКТУ и срок.",
+    "description_aeo": "Письмо-согласие и лицензионный договор решают разные задачи; уточните способы использования."
+  }
+}

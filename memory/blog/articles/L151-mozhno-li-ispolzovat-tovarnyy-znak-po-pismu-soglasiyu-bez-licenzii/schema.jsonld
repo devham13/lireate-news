@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#lireate-organization",
+      "name": "Лирейт"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "#article-l151",
+      "headline": "Можно ли использовать товарный знак по письму-согласию без лицензии?",
+      "description": "Цель письма-согласия, объём разрешения, условия лицензионного договора и когда нужна регистрация предоставления права в Роспатенте.",
+      "datePublished": "2026-12-17", // pragma: allowlist secret
+      "dateModified": "2026-12-17", // pragma: allowlist secret
+      "inLanguage": "ru",
+      "url": "/mozhno_li_ispolzovat_tovarnyy_znak_po_pismu_soglasiyu_bez_licenzii",
+      "image": "/template/images/blog/l151_mozhno_li_ispolzovat_tovarnyy_znak_po_pismu_soglasiyu_bez_licenzii_cover.png",
+      "author": {
+        "@id": "#lireate-organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "#faq-l151",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Достаточно ли письма?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Не всегда для долгосрочного использования."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Нужна ли регистрация?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Для исключительной лицензии — да."
+          }
+        }
+      ]
+    }
+  ]
+}

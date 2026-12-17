@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#lireate-organization",
+      "name": "Лирейт"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "#article-l147",
+      "headline": "Патент на графический интерфейс как промышленный образец",
+      "description": "Можно ли запатентовать интерфейс приложения или сайта как промышленный образец, какие изображения нужны и чем это отличается от регистрации ПО для ЭВМ.",
+      "datePublished": "2026-12-17", // pragma: allowlist secret
+      "dateModified": "2026-12-17", // pragma: allowlist secret
+      "inLanguage": "ru",
+      "url": "/patent_na_graficheskiy_interfeys_kak_promyshlennyy_obrazec",
+      "image": "/template/images/blog/l147_patent_na_graficheskiy_interfeys_kak_promyshlennyy_obrazec_cover.png",
+      "author": {
+        "@id": "#lireate-organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "#faq-l147",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Можно ли запатентовать интерфейс?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, оформив GUI как промышленный образец по ст. 1352."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чем патент отличается от регистрации программы?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Патент — визуал; регистрация ПО — депозит кода по ст. 1262."
+          }
+        }
+      ]
+    }
+  ]
+}

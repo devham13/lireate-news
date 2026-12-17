@@ -1,0 +1,86 @@
+{
+  "agent": "excalibur-blog",
+  "step": "research_start",
+  "date_context": {
+    "timezone": "Europe/Moscow",
+    "today_iso": "2026-12-17",
+    "today_ru": "17.12.2026",
+    "year": 2026,
+    "month": 12,
+    "month_name_ru": "декабрь",
+    "weekday_ru": "четверг",
+    "freshness_window": {
+      "prefer_sources_after": "2026-09-18",
+      "note": "Предпочитай источники не старше ~90 дней; версии продуктов — актуальные на today_iso."
+    },
+    "research_disclaimer": "Все даты, версии и статистика в статье должны быть проверены на 2026-12-17 (2026 год)."
+  },
+  "topic": {
+    "topic_id": "L147",
+    "priority": "P2",
+    "slug": "patent-na-graficheskiy-interfeys-kak-promyshlennyy-obrazec",
+    "h1": "Патент на графический интерфейс как промышленный образец",
+    "primary_query": "промышленный образец графический интерфейс",
+    "secondary_queries": [
+      "патент на интерфейс приложения",
+      "промышленный образец интерфейс",
+      "внешний вид приложения патент",
+      "охрана дизайна интерфейса"
+    ],
+    "search_intent": "how_to",
+    "article_mode": "B"
+  },
+  "utility_gate": {
+    "gate": "topic",
+    "topic_id": "L147",
+    "status": "PASS",
+    "search_intent": "how_to",
+    "article_mode": "B",
+    "errors": [],
+    "warnings": []
+  },
+  "search_queries": [
+    {
+      "id": "primary_fresh",
+      "query": "промышленный образец графический интерфейс 2026",
+      "purpose": "актуальный SERP по главному запросу"
+    },
+    {
+      "id": "primary_recent",
+      "query": "промышленный образец графический интерфейс декабрь 2026",
+      "purpose": "свежее за текущий месяц"
+    },
+    {
+      "id": "news_angle",
+      "query": "промышленный образец графический интерфейс новости 2026",
+      "purpose": "новости и обновления"
+    },
+    {
+      "id": "secondary_1",
+      "query": "патент на интерфейс приложения 2026",
+      "purpose": "вторичный запрос: патент на интерфейс приложения"
+    },
+    {
+      "id": "secondary_2",
+      "query": "промышленный образец интерфейс 2026",
+      "purpose": "вторичный запрос: промышленный образец интерфейс"
+    },
+    {
+      "id": "secondary_3",
+      "query": "внешний вид приложения патент 2026",
+      "purpose": "вторичный запрос: внешний вид приложения патент"
+    },
+    {
+      "id": "secondary_4",
+      "query": "охрана дизайна интерфейса 2026",
+      "purpose": "вторичный запрос: охрана дизайна интерфейса"
+    },
+    {
+      "id": "h1_fresh",
+      "query": "Патент на графический интерфейс как промышленный образец 2026",
+      "purpose": "SERP по H1"
+    }
+  ],
+  "output_dir": "memory/blog/articles/L147-patent-na-graficheskiy-interfeys-kak-promyshlennyy-obrazec",
+  "next_step": "Прочитай research-serp.json, дополни web research, напиши research-notes.md"
+}

@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "style": "collage-v1",
+  "illustrations": [
+    {
+      "slot": "inline_1",
+      "template": "bad_good",
+      "headline": "Код vs патент",
+      "chips": [
+        {
+          "icon": "doc",
+          "text": "1350"
+        },
+        {
+          "icon": "layers",
+          "text": "1262"
+        },
+        {
+          "icon": "globe",
+          "text": "1261"
+        }
+      ],
+      "sticky": {
+        "text": "1350",
+        "color": "pink"
+      },
+      "bad": {
+        "header": "BAD — патент на код",
+        "lines": [
+          "Ст. 1350 запрет",
+          "Нет ТР",
+          "Отказ"
+        ]
+      },
+      "good": {
+        "header": "GOOD — стек",
+        "lines": [
+          "© на код",
+          "1262 депозит",
+          "Способ в патенте"
+        ]
+      },
+      "side_checklist": [
+        "©",
+        "1262",
+        "способ"
+      ],
+      "conclusion": {
+        "box_lines": [
+          "стратегия",
+          "1350"
+        ],
+        "highlight_word": "стратегия",
+        "chip": "ст. 1261"
+      },
+      "alt": "Ошибка: патентовать программу как таковую; правильно: ©, ст. 1262 и патент на технический способ",
+      "figcaption": "Отделите код от патентуемого способа с техническим эффектом."
+    },
+    {
+      "slot": "inline_2",
+      "template": "process",
+      "headline": "Выбор охраны",
+      "chips": [
+        {
+          "icon": "doc",
+          "text": "1262"
+        },
+        {
+          "icon": "warning",
+          "text": "5000"
+        },
+        {
+          "icon": "shield",
+          "text": "патент"
+        }
+      ],
+      "sticky": {
+        "text": "5000",
+        "color": "yellow"
+      },
+      "steps": [
+        {
+          "title": "Карта",
+          "subtitle": "компоненты",
+          "chip": "ПО",
+          "variant": "lines"
+        },
+        {
+          "title": "1262",
+          "subtitle": "депозит",
+          "chip": "5000",
+          "variant": "icon"
+        },
+        {
+          "title": "Патент",
+          "subtitle": "способ",
+          "chip": "1350",
+          "variant": "toggles"
+        }
+      ],
+      "conclusion": {
+        "box_lines": [
+          "депозит",
+          "способ"
+        ],
+        "highlight_word": "способ",
+        "chip": "1262"
+      },
+      "alt": "Схема: регистрация по ст. 1262 за 5000 рублей и отдельный патент на способ",
+      "figcaption": "Сверьте бюджет на 1262 и патентный поиск."
+    },
+    {
+      "slot": "inline_3",
+      "template": "checklist",
+      "headline": "Стратегия продукта",
+      "chips": [
+        {
+          "icon": "doc",
+          "text": "договор"
+        },
+        {
+          "icon": "globe",
+          "text": "OSS"
+        },
+        {
+          "icon": "shield",
+          "text": "NDA"
+        }
+      ],
+      "sticky": {
+        "text": "workflow",
+        "color": "pink"
+      },
+      "checklist_title": "Шаги",
+      "checklist_rows": [
+        {
+          "text": "Права на код у заказчика",
+          "icon": "doc"
+        },
+        {
+          "text": "Проверка open source",
+          "icon": "layers"
+        },
+        {
+          "text": "Технический эффект способа",
+          "icon": "globe"
+        },
+        {
+          "text": "Депозит 1262",
+          "icon": "shield"
+        },
+        {
+          "text": "Патентный поиск",
+          "icon": "warning"
+        }
+      ],
+      "conclusion": {
+        "box_lines": [
+          "стек",
+          "1261"
+        ],
+        "highlight_word": "стек",
+        "chip": "1350"
+      },
+      "alt": "Чеклист выбора охраны программы для ЭВМ и алгоритма",
+      "figcaption": "Зафиксируйте инструмент на каждый компонент продукта."
+    }
+  ]
+}
