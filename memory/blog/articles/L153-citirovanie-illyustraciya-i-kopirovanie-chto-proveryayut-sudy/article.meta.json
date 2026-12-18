@@ -1,0 +1,58 @@
+{
+  "topic_id": "L153",
+  "slug": "citirovanie-illyustraciya-i-kopirovanie-chto-proveryayut-sudy",
+  "h1": "Цитирование, иллюстрация и копирование: что проверяют суды",
+  "title": "Цитирование, иллюстрация и копирование: что проверяют суды",
+  "seo_title": "Цитирование и копирование: что смотрят суды",
+  "description": "Суды сверяют объём фрагмента, цель цитирования, источник и отличие от полного копирования фото и текста по ст. 1274 и 1270 ГК РФ.",
+  "primary_query": "цитирование фотографий судебная практика",
+  "article_mode": "B",
+  "cluster_id": "FOTO",
+  "site": "lireate",
+  "lireate_category_id": 8,
+  "lireate_category_name": "Авторское право",
+  "target_service": "zashchita_avtorskih_prav",
+  "lireate_seo_url": "citirovanie_illyustraciya_i_kopirovanie_chto_proveryayut_sudyi",
+  "canonical_path": "/citirovanie_illyustraciya_i_kopirovanie_chto_proveryayut_sudyi",
+  "news_list_url": "/news?num=2&category=8",
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_headline": "Цитирование vs копирование",
+  "cover_highlight": "Цитирование",
+  "cover_sticky": "ст. 1274",
+  "cover_sticky_underline": "1274",
+  "cover_label_chips": [
+    [
+      "1274",
+      "black"
+    ],
+    [
+      "1270",
+      "white"
+    ],
+    [
+      "объём",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_ui_title": "Суд проверяет",
+  "cover_ui_rows": [
+    "объём",
+    "цель",
+    "источник"
+  ],
+  "cover_renderer": "html_chromium",
+  "keywords": [
+    "цитирование фотографий судебная практика"
+  ],
+  "char_count": 8638,
+  "meta_ab": {
+    "title_seo": "Цитирование и копирование: что смотрят суды",
+    "title_ctr": "Цитирование и копирование: что смотрят суды",
+    "title_aeo": "Цитирование, иллюстрация и копирование: что проверяют суды",
+    "description_seo": "Суды сверяют объём фрагмента, цель цитирования, источник и отличие от полного копирования фото и текста по ст. 1274 и 1270 ГК РФ.",
+    "description_ctr": "Суды сверяют объём фрагмента, цель цитирования, источник и отличие от полного копирования фото и текста по ст. 1274 и 1270 ГК РФ.",
+    "description_aeo": "Суды сверяют объём фрагмента, цель цитирования, источник и отличие от полного копирования фото и текста по ст. 1274 и 1270 ГК РФ."
+  }
+}

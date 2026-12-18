@@ -1,0 +1,32 @@
+{
+  "headline_lines": [
+    "Креатив и претензия"
+  ],
+  "highlight": "претензия",
+  "sticky_text": "договор",
+  "sticky_underline": "договор",
+  "sticky_color": "yellow",
+  "badge_label": "©",
+  "label_chips": [
+    [
+      "клиент",
+      "black"
+    ],
+    [
+      "права",
+      "white"
+    ],
+    [
+      "креатив",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "Роли сторон",
+  "ui_card_rows": [
+    "ТЗ",
+    "лицензии",
+    "ответ"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": ""
+}

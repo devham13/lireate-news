@@ -1,0 +1,32 @@
+{
+  "headline_lines": [
+    "Чужой знак на карточке"
+  ],
+  "highlight": "карточке",
+  "sticky_text": "ст. 1484",
+  "sticky_underline": "1484",
+  "sticky_color": "yellow",
+  "badge_label": "ТЗ",
+  "label_chips": [
+    [
+      "1484",
+      "black"
+    ],
+    [
+      "1487",
+      "white"
+    ],
+    [
+      "карточка",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "Риски ТЗ",
+  "ui_card_rows": [
+    "описание",
+    "лого",
+    "связь"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": ""
+}

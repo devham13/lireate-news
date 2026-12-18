@@ -1,0 +1,58 @@
+{
+  "topic_id": "L155",
+  "slug": "klientu-prishla-pretenziya-za-reklamnyi-kreativ-chto-delat-agentstvu",
+  "h1": "Клиенту пришла претензия за рекламный креатив: что делать агентству?",
+  "title": "Претензия за рекламный креатив: агентству",
+  "seo_title": "Претензия за рекламный креатив: что делать агентству",
+  "description": "Письмо правообладателя клиенту за баннер или ролик: роли агентства и заказчика, права на элементы, договор и помощь юриста.",
+  "primary_query": "претензия за рекламный креатив агентство",
+  "article_mode": "B",
+  "cluster_id": "REK",
+  "site": "lireate",
+  "lireate_category_id": 8,
+  "lireate_category_name": "Авторское право",
+  "target_service": "zashchita_avtorskih_prav",
+  "lireate_seo_url": "klientu_prishla_pretenziya_za_reklamnyiy_kreativ_chto_delat_agentstvu",
+  "canonical_path": "/klientu_prishla_pretenziya_za_reklamnyiy_kreativ_chto_delat_agentstvu",
+  "news_list_url": "/news?num=2&category=8",
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_headline": "Креатив и претензия",
+  "cover_highlight": "претензия",
+  "cover_sticky": "договор",
+  "cover_sticky_underline": "договор",
+  "cover_label_chips": [
+    [
+      "клиент",
+      "black"
+    ],
+    [
+      "права",
+      "white"
+    ],
+    [
+      "креатив",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_ui_title": "Роли сторон",
+  "cover_ui_rows": [
+    "ТЗ",
+    "лицензии",
+    "ответ"
+  ],
+  "cover_renderer": "html_chromium",
+  "keywords": [
+    "претензия за рекламный креатив агентство"
+  ],
+  "char_count": 8638,
+  "meta_ab": {
+    "title_seo": "Претензия за рекламный креатив: что делать агентству",
+    "title_ctr": "Претензия за рекламный креатив: что делать агентству",
+    "title_aeo": "Клиенту пришла претензия за рекламный креатив: что делать агентству?",
+    "description_seo": "Письмо правообладателя клиенту за баннер или ролик: роли агентства и заказчика, права на элементы, договор и помощь юриста.",
+    "description_ctr": "Письмо правообладателя клиенту за баннер или ролик: роли агентства и заказчика, права на элементы, договор и помощь юриста.",
+    "description_aeo": "Письмо правообладателя клиенту за баннер или ролик: роли агентства и заказчика, права на элементы, договор и помощь юриста."
+  }
+}

@@ -3642,3 +3642,128 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **faq_hints:** Достаточно ли письма без договора?; Нужна ли регистрация в Роспатенте?
 - **internal_links:** L07, L46, L19, licenziya_na_tovarnyy_znak
 - **cover_scene_hint:** письмо-согласие — лицензионный договор — запись в реестре
+
+## L152 — Удалили спорное фото: какие вопросы остаются в споре
+
+- **status:** written
+- **cluster_id:** FOTO
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 8
+- **lireate_category_name:** Авторское право
+- **slug:** udalili-spornoe-foto-kakie-voprosy-ostayutsya-v-spore
+- **h1:** Удалили спорное фото: какие вопросы остаются в споре
+- **title:** Удалили спорное фото: какие вопросы остаются в споре
+- **seo_title:** Удалили фото после претензии: что остаётся в споре
+- **description:** Сняли кадр с сайта после письма правообладателя: прошлое использование, компенсация, срок ответа и переговоры без признания долга.
+- **lireate_seo_url:** udalili_spornoe_foto_kakie_voprosyi_ostayutsya_v_spore
+- **primary_query:** удалил фото после претензии нужно ли платить
+- **secondary_queries:** достаточно ли удаления фото; компенсация после снятия снимка
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** A47; фото снято, спор о прошлом и сумме
+- **target_service:** zashchita_avtorskih_prav
+- **h2_outline:** Зафиксированное прошлое использование; Текущие требования заявителя; Удаление и прекращение нарушения; Проверка прав и расчета; Переговоры и соглашение
+- **faq_hints:** Нужно ли платить после удаления?; Достаточно ли удаления?; Можно ли договориться без суда?
+- **internal_links:** pretenziya_za_foto, snizhenie_kompensatsii, zashchita_avtorskih_prav
+- **cover_scene_hint:** архив URL — снятие — расчёт компенсации
+
+## L153 — Цитирование, иллюстрация и копирование: что проверяют суды
+
+- **status:** written
+- **cluster_id:** FOTO
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 8
+- **lireate_category_name:** Авторское право
+- **slug:** citirovanie-illyustraciya-i-kopirovanie-chto-proveryayut-sudy
+- **h1:** Цитирование, иллюстрация и копирование: что проверяют суды
+- **title:** Цитирование, иллюстрация и копирование: что проверяют суды
+- **seo_title:** Цитирование и копирование: что смотрят суды
+- **description:** Суды сверяют объём фрагмента, цель цитирования, источник и отличие от полного копирования фото и текста по ст. 1274 и 1270 ГК РФ.
+- **lireate_seo_url:** citirovanie_illyustraciya_i_kopirovanie_chto_proveryayut_sudyi
+- **primary_query:** цитирование фотографий судебная практика
+- **secondary_queries:** иллюстрация статьи чужим фото; отличие цитирования от копирования
+- **search_intent:** learn
+- **article_mode:** B
+- **angle:** A48; ст. 1274 vs коммерческое использование
+- **target_service:** zashchita_avtorskih_prav
+- **h2_outline:** Цитирование в смысле ст. 1274; Иллюстрация и допустимый объём; Связь фрагмента с текстом; Копирование без основания; Судебная оценка
+- **faq_hints:** Можно ли целиком фото в обзор?; Указание автора; Цитирование vs иллюстрация
+- **internal_links:** pretenziya_za_foto, skrinshoty_igr_i_filmov
+- **cover_scene_hint:** фрагмент — источник — рекламная карточка
+
+## L154 — Патентоспособность изобретения
+
+- **status:** written
+- **cluster_id:** PAT
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** patentosposobnost-izobreteniya
+- **h1:** Патентоспособность изобретения: новизна, изобретательский уровень и промышленная применимость
+- **title:** Патентоспособность изобретения: три условия охраны
+- **seo_title:** Патентоспособность изобретения: три условия
+- **description:** Новизна, изобретательский уровень и промышленная применимость по ст. 1350 ГК РФ: как Роспатент и суд проверяют заявку и формулу.
+- **lireate_seo_url:** patentosposobnost_izobreteniya
+- **primary_query:** патентоспособность изобретения условия
+- **secondary_queries:** уровень техники; изобретательский уровень проверка
+- **search_intent:** learn
+- **article_mode:** B
+- **angle:** три критерия ст. 1350 до подачи
+- **target_service:** patent
+- **h2_outline:** Объект и ст. 1350; Новизна; Изобретательский уровень; Промышленная применимость; Исключения; Проверка до заявки
+- **faq_hints:** Три условия; Уровень техники; Льгота 12 месяцев
+- **internal_links:** patentnyy_poisk, otkaz_v_patente, patent
+- **cover_scene_hint:** поиск — формула — три критерия
+
+## L155 — Клиенту пришла претензия за рекламный креатив: что делать агентству?
+
+- **status:** written
+- **cluster_id:** REK
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 8
+- **lireate_category_name:** Авторское право
+- **slug:** klientu-prishla-pretenziya-za-reklamnyi-kreativ-chto-delat-agentstvu
+- **h1:** Клиенту пришла претензия за рекламный креатив: что делать агентству?
+- **title:** Претензия за рекламный креатив: агентству
+- **seo_title:** Претензия за рекламный креатив: что делать агентству
+- **description:** Письмо правообладателя клиенту за баннер или ролик: роли агентства и заказчика, права на элементы, договор и помощь юриста.
+- **lireate_seo_url:** klientu_prishla_pretenziya_za_reklamnyiy_kreativ_chto_delat_agentstvu
+- **primary_query:** претензия за рекламный креатив агентство
+- **secondary_queries:** кто отвечает агентство или клиент; лицензии на сток в креативе
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** роли подрядчика и рекламодателя
+- **target_service:** zashchita_avtorskih_prav
+- **h2_outline:** Агентство и клиент; Права на элементы; Договор и ТЗ; Юридическая помощь
+- **faq_hints:** Отвечает ли агентство?; Что в договоре?
+- **internal_links:** ispolzovanie_video_i_muzyiki, contacts
+- **cover_scene_hint:** креатив — лицензии — претензия клиенту
+
+## L156 — Можно ли использовать чужой товарный знак на сайте и в карточке товара?
+
+- **status:** written
+- **cluster_id:** C20
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** mozhno-li-ispolzovat-chuzhoy-tovarnyy-znak-na-sayte-i-v-kartochke-tovara
+- **h1:** Можно ли использовать чужой товарный знак на сайте и в карточке товара?
+- **title:** Чужой товарный знак на сайте и в карточке товара
+- **seo_title:** Чужой товарный знак на сайте и в карточке
+- **description:** Упоминание бренда в названии и описании, логотип на фото и риск смешения: ст. 1484 и 1487 ГК РФ и добросовестная информация о товаре.
+- **lireate_seo_url:** mozhno_li_ispolzovat_chuzhoy_tovarnyiy_znak_na_sayte_i_v_kartochke_tovara
+- **primary_query:** можно ли использовать чужой товарный знак на сайте
+- **secondary_queries:** совместимость бренд в описании; логотип на фото товара
+- **search_intent:** learn
+- **article_mode:** B
+- **angle:** карточка МП и сайт; смешение и 1487
+- **target_service:** spory_po_ispolzovaniju_tovarnogo_znaka
+- **h2_outline:** Описание товара; Оформление карточки; Логотипы; Впечатление о связи компаний
+- **faq_hints:** Совместим с брендом; Логотип на превью; Когда спор
+- **internal_links:** spory_po_ispolzovaniju_tovarnogo_znaka, chuzhoy_brend_v_kartochke
+- **cover_scene_hint:** карточка — логотип — совместимость
