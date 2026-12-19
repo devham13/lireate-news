@@ -3845,7 +3845,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L160 — Пришёл иск за картинку на упаковке товара
 
-- **status:** new
+- **status:** written
 - **cluster_id:** DESIGN
 - **priority:** P1
 - **site:** lireate
