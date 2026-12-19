@@ -3819,7 +3819,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L159 — Реестр российского ПО Минцифры и регистрация в Роспатенте
 
-- **status:** new
+- **status:** written
 - **cluster_id:** PO
 - **priority:** P1
 - **site:** lireate

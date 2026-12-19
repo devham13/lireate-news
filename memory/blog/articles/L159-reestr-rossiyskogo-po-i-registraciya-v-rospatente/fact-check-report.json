@@ -1,0 +1,101 @@
+{
+  "article": "memory/blog/articles/L159-reestr-rossiyskogo-po-i-registraciya-v-rospatente/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 13,
+  "verified_facts_count": 5,
+  "unverified_facts_count": 8,
+  "facts": [
+    {
+      "fact": "10 р.",
+      "kind": "price_or_currency",
+      "context": "До 62 рабочих дней Экспертиза до 15 + решение до 10 р.д. Портал подачи ФИПС / поисковая платформа Роспат",
+      "verified": true,
+      "reason": "Numerical value '10' matched in fact-bank context"
+    },
+    {
+      "fact": "62 р.",
+      "kind": "price_or_currency",
+      "context": "и сделка\" → договоры → заявка Роспатент (5 000 ₽, 62 р.д.) → сверка в реестре ФИПС Цель \"НДС / закупки\" →",
+      "verified": true,
+      "reason": "Numerical value '62' matched in fact-bank context"
+    },
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "з смешения fips.ru и reestr.digital.gov.ru. 19.12.2026; не индивидуальная юридическая консультация. TL;D",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "15 минут",
+      "kind": "metric_or_duration",
+      "context": ", общая база - цепочка прав Выберите процедуру за 15 минут: чеклист цели Ваш приоритет Начните с Отложите Сп",
+      "verified": true,
+      "reason": "Numerical value '15' matched in fact-bank context"
+    },
+    {
+      "fact": "5 000",
+      "kind": "large_number",
+      "context": "охожими названиями сбивают с толку: зачем платить 5 000 ₽ в одном ведомстве, если в другом заявление без",
+      "verified": true,
+      "reason": "Numerical value '5000' matched in fact-bank context"
+    },
+    {
+      "fact": "1236",
+      "kind": "large_number",
+      "context": "eestr.digital.gov.ru (оператор реестра по ПП РФ № 1236 ) - реестр российского программного обеспечения .",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1261",
+      "kind": "large_number",
+      "context": "ского программного обеспечения . Программа по ст. 1261 ГК РФ охраняется как литературное произведение; ис",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1262",
+      "kind": "large_number",
+      "context": "при создании. Госрегистрация в Роспатенте по ст. 1262 добровольна, пошлина 5 000 ₽ ( п. 1 ст. 333.30 НК",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "149",
+      "kind": "large_number",
+      "context": "Свидетельство не даёт само по себе льготу по ст. 149 НК РФ и не заменяет номер записи для закупок по ПП",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1875",
+      "kind": "large_number",
+      "context": "и не заменяет номер записи для закупок по ПП РФ № 1875 . На searchplatform.rospatent.gov.ru ищут номер с",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "900",
+      "kind": "large_number",
+      "context": "зит - фрагменты или полный текст кода, реферат до 900 знаков, заявление и согласия авторов. Экспертиза ф",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "941",
+      "kind": "large_number",
+      "context": "явку - 5 000 ₽ ( п. 1 ст. 333.30 НК РФ ). ПП РФ № 941 с тарифами на патенты и товарные знаки к регистрац",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "146",
+      "kind": "large_number",
+      "context": "даёт льготу Номер записи для ст. 149 НК РФ и поз. 146 ПП 1875 Подробная подача в Роспатент - в гайде по",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}
