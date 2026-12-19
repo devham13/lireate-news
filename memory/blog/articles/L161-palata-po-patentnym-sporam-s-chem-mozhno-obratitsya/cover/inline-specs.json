@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "style": "collage-v1",
+  "illustrations": [
+    {
+      "slot": "inline_1",
+      "template": "bad_good",
+      "headline": "ППС или суд",
+      "chips": [{"icon": "doc", "text": "1248"}, {"icon": "shield", "text": "ППС"}, {"icon": "warning", "text": "суд"}],
+      "sticky": {"text": "компетенция", "color": "pink"},
+      "bad": {"header": "BAD", "lines": ["Иск вместо возражения", "ППС при контрафакте", "Путаница 1486"]},
+      "good": {"header": "GOOD", "lines": ["ППС: запись в реестре", "Суд: нарушение прав", "1486: неиспользование"]},
+      "side_checklist": ["реестр", "нарушение", "ТЗ"],
+      "conclusion": {"box_lines": ["палата", "суд"], "highlight_word": "палата", "chip": "1248"},
+      "alt": "Сравнение: палата по патентным спорам против суда при споре о регистрации и при нарушении прав",
+      "figcaption": "ППС не заменяет иск о компенсации."
+    },
+    {
+      "slot": "inline_2",
+      "template": "process",
+      "headline": "Вид обращения",
+      "chips": [{"icon": "doc", "text": "644"}, {"icon": "clock", "text": "срок"}, {"icon": "shield", "text": "Роспатент"}],
+      "sticky": {"text": "возражение или заявление", "color": "yellow"},
+      "steps": [
+        {"title": "Решение", "subtitle": "оспорить отказ", "chip": "ППС", "variant": "toggles"},
+        {"title": "Охрана", "subtitle": "чужой патент/ТЗ", "chip": "1.27", "variant": "lines"},
+        {"title": "Подача", "subtitle": "коллегия ФИПС", "chip": "₽", "variant": "icon"}
+      ],
+      "conclusion": {"box_lines": ["коллегия", "решение"], "highlight_word": "коллегия", "chip": "ППС"},
+      "alt": "Цепочка: возражение на решение Роспатента, возражение против охраны или заявление в палату по патентным спорам",
+      "figcaption": "Сроки зависят от основания и объекта."
+    },
+    {
+      "slot": "inline_3",
+      "template": "checklist",
+      "headline": "Пакет в ППС",
+      "chips": [{"icon": "doc", "text": "пошлина"}, {"icon": "layers", "text": "доводы"}, {"icon": "shield", "text": "доверенность"}],
+      "sticky": {"text": "14 000 ₽ ТЗ", "color": "pink"},
+      "checklist_title": "Перед подачей",
+      "checklist_rows": [
+        {"text": "Копия решения Роспатента", "icon": "doc"},
+        {"text": "Пошлина 2.28 / 1.27", "icon": "shield"},
+        {"text": "Доводы и приложения", "icon": "layers"},
+        {"text": "Доверенность представителя", "icon": "doc"},
+        {"text": "Перевод при иностр. патенте", "icon": "warning"}
+      ],
+      "conclusion": {"box_lines": ["возражение", "коллегия"], "highlight_word": "возражение", "chip": "Роспатент"},
+      "alt": "Чек-лист документов к возражению в палату по патентным спорам: пошлина, доводы, доверенность",
+      "figcaption": "Сверьте номер объекта в реестре ФИПС."
+    }
+  ]
+}

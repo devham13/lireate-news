@@ -3767,3 +3767,127 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **faq_hints:** Совместим с брендом; Логотип на превью; Когда спор
 - **internal_links:** spory_po_ispolzovaniju_tovarnogo_znaka, chuzhoy_brend_v_kartochke
 - **cover_scene_hint:** карточка — логотип — совместимость
+## L157 — Что можно запатентовать как полезную модель, а что нет
+
+- **status:** new
+- **cluster_id:** PAT
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** chto-mozhno-zapatentovat-kak-poleznuyu-model
+- **h1:** Что можно запатентовать как полезную модель, а что нет
+- **title:** Что можно запатентовать как полезную модель, а что нет
+- **seo_title:** Что можно запатентовать как полезную модель
+- **description:** Почему полезной моделью охраняется только устройство, какие решения не признаются полезными моделями и как не получить отказ.
+- **lireate_seo_url:** chto_mozhno_zapatentovat_kak_poleznuyu_model
+- **primary_query:** как понять, что можно запатентовать как полезную модель
+- **search_intent:** how_to
+- **secondary_queries:** полезная модель устройство; что не является полезной моделью; патент на полезную модель требования; новизна полезной модели
+- **article_mode:** B
+- **angle:** полезная модель vs изобретение, ст. 1351
+- **target_service:** patent
+- **h2_outline:** Полезная модель — устройство; Новизна и применимость; Что не охраняется; Примеры; Когда изобретение
+- **faq_hints:** Что можно запатентовать; Способ как ПМ; Изобретательский уровень для ПМ
+- **internal_links:** patentosposobnost_izobreteniya, patent, patent_na_poleznuyu_model
+- **cover_scene_hint:** устройство — формула — отказ способа
+
+## L158 — Когда маркетплейс становится участником спора о правах
+
+- **status:** written
+- **cluster_id:** MP
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** kogda-marketpleys-stanovitsya-uchastnikom-spora-o-pravah
+- **h1:** Когда маркетплейс становится участником спора о правах
+- **title:** Когда маркетплейс становится участником спора о правах
+- **seo_title:** Когда маркетплейс становится участником спора
+- **description:** Как исследуют роль площадки, содержание уведомления и действия после жалобы. Какие доказательства нужны для выбора ответчика по спору.
+- **lireate_seo_url:** kogda_marketpleys_stanovitsya_uchastnikom_sporya_o_pravah
+- **primary_query:** как оценить ответственность маркетплейса за нарушение интеллектуальных прав
+- **secondary_queries:** маркетплейс информационный посредник; статья 1253 1 гк рф маркетплейс; иск к wildberries за авторские права; иск к ozon нарушение товарного знака
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** ст. 1253.1, надлежащий ответчик
+- **target_service:** zashchita_ip_na_marketpleysah
+- **h2_outline:** Роль площадки; Данные о продавце; Уведомление; Реакция; Ответственность
+- **faq_hints:** Документы для оценки; Факты меняющие позицию; Судебная практика
+- **internal_links:** L01, L03, narushenie_tovarnogo_znaka_na_marketpleyse
+- **cover_scene_hint:** жалоба — посредник — ответчик
+
+## L159 — Реестр российского ПО Минцифры и регистрация в Роспатенте
+
+- **status:** new
+- **cluster_id:** PO
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 21
+- **lireate_category_name:** Программы для ЭВМ
+- **slug:** reestr-rossiyskogo-po-i-registraciya-v-rospatente
+- **h1:** Реестр российского ПО Минцифры и регистрация программы в Роспатенте: в чём разница
+- **title:** Реестр российского ПО и регистрация в Роспатенте
+- **seo_title:** Реестр российского ПО и регистрация в Роспатенте
+- **description:** Чем свидетельство Роспатента на программу для ЭВМ отличается от включения в реестр российского программного обеспечения и когда нужно каждое.
+- **lireate_seo_url:** reestr_rossiyskogo_po_i_registraciya_v_rospatente
+- **primary_query:** как выбрать между реестром отечественного по и регистрацией в Роспатенте
+- **search_intent:** how_to
+- **secondary_queries:** включение в реестр российского программного обеспечения; свидетельство роспатента на программу
+- **article_mode:** B
+- **angle:** два реестра, разные цели
+- **target_service:** registraciya_programm_evm
+- **h2_outline:** Роспатент; Реестр Минцифры; Различия; Когда оба
+- **faq_hints:** Чем отличается реестр от регистрации
+- **internal_links:** reestr_programm_evm, registraciya_programm_evm
+- **cover_scene_hint:** свидетельство — реестр — закупки
+
+## L160 — Пришёл иск за картинку на упаковке товара
+
+- **status:** new
+- **cluster_id:** DESIGN
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 8
+- **lireate_category_name:** Авторское право
+- **slug:** prishel-isk-za-kartinku-na-upakovke-tovara
+- **h1:** Пришёл иск за картинку на упаковке товара: как защититься?
+- **title:** Пришёл иск за картинку на упаковке товара: как защититься
+- **seo_title:** Иск за картинку на упаковке: как защититься
+- **description:** Пришёл иск за картинку на упаковке: происхождение упаковки, роль продавца, документы поставки. Что подготовить для оценки ситуации юристом.
+- **lireate_seo_url:** prishel_isk_za_kartinku_na_upakovke_tovara_kak_zashchititsya
+- **primary_query:** пришел иск за картинку на упаковке товара как защититься
+- **secondary_queries:** какие документы на упаковку запросить у поставщика
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** ответчик, цепочка поставки
+- **target_service:** zashchita_prav_na_dizayn
+- **h2_outline:** Происхождение упаковки; Роль продавца; Документы; Юридическая помощь
+- **faq_hints:** Документы у поставщика; Кто печатал изображение
+- **internal_links:** zashchita_prav_na_dizayn
+- **cover_scene_hint:** упаковка — договор — иск
+
+## L161 — Палата по патентным спорам: с чем можно обратиться?
+
+- **status:** new
+- **cluster_id:** PPS
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** palata-po-patentnym-sporam-s-chem-mozhno-obratitsya
+- **h1:** Палата по патентным спорам: с чем можно обратиться?
+- **title:** Палата по патентным спорам: с чем можно обратиться
+- **seo_title:** Палата по патентным спорам: с чем обратиться
+- **description:** Компетенция ППС, вид обращения и материалы. Какие документы нужны и когда обращаться за помощью специалиста.
+- **lireate_seo_url:** palata_po_patentnym_sporam_s_chem_mozhno_obratitsya
+- **primary_query:** как обратиться в палату по патентным спорам и с чем
+- **search_intent:** how_to
+- **secondary_queries:** возражение в палату по патентным спорам; представительство в палате по патентным спорам
+- **article_mode:** B
+- **angle:** компетенция ППС по ТЗ и патентам
+- **target_service:** palata_po_patentnym_sporam
+- **h2_outline:** Компетенция; Вид обращения; Материалы; Рассмотрение
+- **faq_hints:** Сроки; Пошлины; После решения ППС
+- **internal_links:** vozrazhenie_v_pps, palata_po_patentnym_sporam
+- **cover_scene_hint:** возражение — пошлина — решение
