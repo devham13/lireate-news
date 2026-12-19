@@ -3769,7 +3769,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **cover_scene_hint:** карточка — логотип — совместимость
 ## L157 — Что можно запатентовать как полезную модель, а что нет
 
-- **status:** new
+- **status:** written
 - **cluster_id:** PAT
 - **priority:** P1
 - **site:** lireate
@@ -3819,7 +3819,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L159 — Реестр российского ПО Минцифры и регистрация в Роспатенте
 
-- **status:** new
+- **status:** written
 - **cluster_id:** PO
 - **priority:** P1
 - **site:** lireate
@@ -3844,7 +3844,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L160 — Пришёл иск за картинку на упаковке товара
 
-- **status:** new
+- **status:** written
 - **cluster_id:** DESIGN
 - **priority:** P1
 - **site:** lireate
