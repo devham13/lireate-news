@@ -1,0 +1,86 @@
+{
+  "agent": "excalibur-blog",
+  "step": "research_start",
+  "date_context": {
+    "timezone": "Europe/Moscow",
+    "today_iso": "2026-12-19",
+    "today_ru": "19.12.2026",
+    "year": 2026,
+    "month": 12,
+    "month_name_ru": "декабрь",
+    "weekday_ru": "суббота",
+    "freshness_window": {
+      "prefer_sources_after": "2026-09-20",
+      "note": "Предпочитай источники не старше ~90 дней; версии продуктов — актуальные на today_iso."
+    },
+    "research_disclaimer": "Все даты, версии и статистика в статье должны быть проверены на 2026-12-19 (2026 год)."
+  },
+  "topic": {
+    "topic_id": "L158",
+    "priority": "P1",
+    "slug": "kogda-marketpleys-stanovitsya-uchastnikom-spora-o-pravah",
+    "h1": "Когда маркетплейс становится участником спора о правах",
+    "primary_query": "как оценить ответственность маркетплейса за нарушение интеллектуальных прав",
+    "secondary_queries": [
+      "маркетплейс информационный посредник",
+      "статья 1253 1 гк рф маркетплейс",
+      "иск к wildberries за авторские права",
+      "иск к ozon нарушение товарного знака"
+    ],
+    "search_intent": "how_to",
+    "article_mode": "B"
+  },
+  "utility_gate": {
+    "gate": "topic",
+    "topic_id": "L158",
+    "status": "PASS",
+    "search_intent": "how_to",
+    "article_mode": "B",
+    "errors": [],
+    "warnings": []
+  },
+  "search_queries": [
+    {
+      "id": "primary_fresh",
+      "query": "как оценить ответственность маркетплейса за нарушение интеллектуальных прав 2026",
+      "purpose": "актуальный SERP по главному запросу"
+    },
+    {
+      "id": "primary_recent",
+      "query": "как оценить ответственность маркетплейса за нарушение интеллектуальных прав декабрь 2026",
+      "purpose": "свежее за текущий месяц"
+    },
+    {
+      "id": "news_angle",
+      "query": "как оценить ответственность маркетплейса за нарушение интеллектуальных прав новости 2026",
+      "purpose": "новости и обновления"
+    },
+    {
+      "id": "secondary_1",
+      "query": "маркетплейс информационный посредник 2026",
+      "purpose": "вторичный запрос: маркетплейс информационный посредник"
+    },
+    {
+      "id": "secondary_2",
+      "query": "статья 1253 1 гк рф маркетплейс 2026",
+      "purpose": "вторичный запрос: статья 1253 1 гк рф маркетплейс"
+    },
+    {
+      "id": "secondary_3",
+      "query": "иск к wildberries за авторские права 2026",
+      "purpose": "вторичный запрос: иск к wildberries за авторские права"
+    },
+    {
+      "id": "secondary_4",
+      "query": "иск к ozon нарушение товарного знака 2026",
+      "purpose": "вторичный запрос: иск к ozon нарушение товарного знака"
+    },
+    {
+      "id": "h1_fresh",
+      "query": "Когда маркетплейс становится участником спора о правах 2026",
+      "purpose": "SERP по H1"
+    }
+  ],
+  "output_dir": "memory/blog/articles/L158-kogda-marketpleys-stanovitsya-uchastnikom-spora-o-pravah",
+  "next_step": "Прочитай research-serp.json, дополни web research, напиши research-notes.md"
+}

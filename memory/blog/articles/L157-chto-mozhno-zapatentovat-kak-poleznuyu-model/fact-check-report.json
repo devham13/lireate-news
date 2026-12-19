@@ -1,0 +1,52 @@
+{
+  "article": "memory/blog/articles/L157-chto-mozhno-zapatentovat-kak-poleznuyu-model/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 6,
+  "verified_facts_count": 1,
+  "unverified_facts_count": 5,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "явки на полезную модель , патентный поиск . 19.12.2026. TL;DR / Быстрый инсайт: Полезная модель - это па",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2000",
+      "kind": "date_or_year",
+      "context": "гистрация заявки на полезную модель (подп. 1.2) - 2000 ₽ плюс 1000 ₽ за каждый пункт формулы свыше десят",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1351",
+      "kind": "large_number",
+      "context": "у , при новизне и промышленной применимости ( ст. 1351 ГК РФ ). Это не \"патент на идею\" и не защита назва",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1350",
+      "kind": "large_number",
+      "context": "чений для изобретений: объекты из п. 5 и п. 6 ст. 1350 ГК РФ не становятся полезными моделями, если заявк",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1000",
+      "kind": "large_number",
+      "context": "явки на полезную модель (подп. 1.2) - 2000 ₽ плюс 1000 ₽ за каждый пункт формулы свыше десяти; экспертиз",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "3000",
+      "kind": "large_number",
+      "context": "выше десяти; экспертиза по существу (подп. 1.9) - 3000 ₽ по таблице Роспатента на основании ПП РФ № 941",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "headline_lines": [
+    "Иск за",
+    "картинку на упаковке"
+  ],
+  "highlight": "упаковке",
+  "sticky_text": "ст. 1250",
+  "sticky_underline": "1250",
+  "sticky_color": "yellow",
+  "badge_label": "©",
+  "label_chips": [
+    [
+      "1250",
+      "black"
+    ],
+    [
+      "1252.1",
+      "white"
+    ],
+    [
+      "УПД",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "Цепочка упаковки",
+  "ui_card_rows": [
+    "поставщик",
+    "типография",
+    "отзыв"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": ""
+}
