@@ -3795,7 +3795,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L158 — Когда маркетплейс становится участником спора о правах
 
-- **status:** new
+- **status:** written
 - **cluster_id:** MP
 - **priority:** P1
 - **site:** lireate
