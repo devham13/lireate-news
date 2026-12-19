@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "style": "collage-v1",
+  "illustrations": [
+    {
+      "slot": "inline_1",
+      "template": "bad_good",
+      "headline": "Свидетельство или патент",
+      "chips": [
+        {
+          "icon": "doc",
+          "text": "1262"
+        },
+        {
+          "icon": "shield",
+          "text": "ФИПС"
+        },
+        {
+          "icon": "warning",
+          "text": "идея"
+        }
+      ],
+      "sticky": {
+        "text": "форма кода",
+        "color": "pink"
+      },
+      "bad": {
+        "header": "BAD",
+        "lines": [
+          "Ждать патент на UI",
+          "Путать с реестром Минцифры",
+          "Без договора с автором"
+        ]
+      },
+      "good": {
+        "header": "GOOD",
+        "lines": [
+          "Депозит кода 1262",
+          "Сверка в реестре ФИПС",
+          "Права у заказчика"
+        ]
+      },
+      "side_checklist": [
+        "код",
+        "права",
+        "реферат"
+      ],
+      "conclusion": {
+        "box_lines": [
+          "свидетельство",
+          "запись"
+        ],
+        "highlight_word": "свидетельство",
+        "chip": "1262"
+      },
+      "alt": "Ошибка: ждать патент на идею; правильно: депонировать код и получить свидетельство по ст. 1262",
+      "figcaption": "Свидетельство подтверждает запись, а не монополию на функции."
+    },
+    {
+      "slot": "inline_2",
+      "template": "process",
+      "headline": "Реестр Минцифры",
+      "chips": [
+        {
+          "icon": "doc",
+          "text": "149-ФЗ"
+        },
+        {
+          "icon": "clock",
+          "text": "45 дн."
+        },
+        {
+          "icon": "shield",
+          "text": "УКЭП"
+        }
+      ],
+      "sticky": {
+        "text": "reestr.digital",
+        "color": "yellow"
+      },
+      "steps": [
+        {
+          "title": "Права",
+          "subtitle": "договоры с кодом",
+          "chip": "ГК",
+          "variant": "toggles"
+        },
+        {
+          "title": "Заявка",
+          "subtitle": "электронно УКЭП",
+          "chip": "ПО",
+          "variant": "lines"
+        },
+        {
+          "title": "Запись",
+          "subtitle": "статус в реестре",
+          "chip": "✓",
+          "variant": "icon"
+        }
+      ],
+      "conclusion": {
+        "box_lines": [
+          "заявка",
+          "включение"
+        ],
+        "highlight_word": "включение",
+        "chip": "Минцифры"
+      },
+      "alt": "Цепочка: права на код, заявка с УКЭП на reestr.digital.gov.ru, решение до 45 рабочих дней",
+      "figcaption": "Сначала права, потом портал реестра."
+    },
+    {
+      "slot": "inline_3",
+      "template": "checklist",
+      "headline": "Выбор процедуры",
+      "chips": [
+        {
+          "icon": "doc",
+          "text": "тендер"
+        },
+        {
+          "icon": "layers",
+          "text": "спор"
+        },
+        {
+          "icon": "shield",
+          "text": "оба"
+        }
+      ],
+      "sticky": {
+        "text": "5 000 ₽",
+        "color": "pink"
+      },
+      "checklist_title": "Перед стартом",
+      "checklist_rows": [
+        {
+          "text": "Нужен ли реестр Минцифры по договору",
+          "icon": "doc"
+        },
+        {
+          "text": "Нужно ли свидетельство для сделки",
+          "icon": "shield"
+        },
+        {
+          "text": "Цепочка прав на код закрыта",
+          "icon": "layers"
+        },
+        {
+          "text": "Расчёт иностранных выплат",
+          "icon": "warning"
+        },
+        {
+          "text": "Календарь 45 и 62 рабочих дней",
+          "icon": "clock"
+        }
+      ],
+      "conclusion": {
+        "box_lines": [
+          "Роспатент",
+          "реестр"
+        ],
+        "highlight_word": "реестр",
+        "chip": "выбор"
+      },
+      "alt": "Чек-лист: когда подавать в Роспатент, когда в реестр Минцифры, когда обе процедуры",
+      "figcaption": "Сначала цель, потом ведомство."
+    }
+  ]
+}
