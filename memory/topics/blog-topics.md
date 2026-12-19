@@ -3869,7 +3869,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L161 — Палата по патентным спорам: с чем можно обратиться?
 
-- **status:** new
+- **status:** written
 - **cluster_id:** PPS
 - **priority:** P1
 - **site:** lireate
