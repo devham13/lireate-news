@@ -3767,10 +3767,9 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **faq_hints:** Совместим с брендом; Логотип на превью; Когда спор
 - **internal_links:** spory_po_ispolzovaniju_tovarnogo_znaka, chuzhoy_brend_v_kartochke
 - **cover_scene_hint:** карточка — логотип — совместимость
-
 ## L157 — Что можно запатентовать как полезную модель, а что нет
 
-- **status:** written
+- **status:** new
 - **cluster_id:** PAT
 - **priority:** P1
 - **site:** lireate
@@ -3845,7 +3844,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L160 — Пришёл иск за картинку на упаковке товара
 
-- **status:** written
+- **status:** new
 - **cluster_id:** DESIGN
 - **priority:** P1
 - **site:** lireate
