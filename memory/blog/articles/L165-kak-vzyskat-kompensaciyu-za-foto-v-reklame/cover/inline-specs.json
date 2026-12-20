@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "style": "collage-v1",
+  "illustrations": [
+    {
+      "slot": "inline_1",
+      "template": "bad_good",
+      "headline": "Скрин рекламы",
+      "chips": [
+        {
+          "icon": "doc",
+          "text": "erid"
+        },
+        {
+          "icon": "clock",
+          "text": "URL"
+        },
+        {
+          "icon": "warning",
+          "text": "кроп"
+        }
+      ],
+      "sticky": {
+        "text": "до снятия",
+        "color": "pink"
+      },
+      "bad": {
+        "header": "BAD",
+        "lines": [
+          "Кроп фото",
+          "Без метки Реклама",
+          "После претензии"
+        ]
+      },
+      "good": {
+        "header": "GOOD",
+        "lines": [
+          "Полный кадр",
+          "Рекламодатель",
+          "Дата/время"
+        ]
+      },
+      "side_checklist": [
+        "1270",
+        "1301",
+        "55"
+      ],
+      "conclusion": {
+        "box_lines": [
+          "размещение",
+          "доказано"
+        ],
+        "highlight_word": "размещение",
+        "chip": "ППВС"
+      },
+      "alt": "Сравнение: кроп фото без меток рекламы и полный скрин объявления с erid",
+      "figcaption": "Пометка Реклама и erid помогают связать креатив с кампанией."
+    },
+    {
+      "slot": "inline_2",
+      "template": "process",
+      "headline": "До иска",
+      "chips": [
+        {
+          "icon": "doc",
+          "text": "права"
+        },
+        {
+          "icon": "shield",
+          "text": "претензия"
+        },
+        {
+          "icon": "layers",
+          "text": "1301"
+        }
+      ],
+      "sticky": {
+        "text": "один эпизод",
+        "color": "yellow"
+      },
+      "steps": [
+        {
+          "title": "Фиксация",
+          "subtitle": "все площадки",
+          "chip": "скрин",
+          "variant": "toggles"
+        },
+        {
+          "title": "Расчёт",
+          "subtitle": "3 способа",
+          "chip": "₽",
+          "variant": "lines"
+        },
+        {
+          "title": "Претензия",
+          "subtitle": "1252",
+          "chip": "30д",
+          "variant": "icon"
+        }
+      ],
+      "conclusion": {
+        "box_lines": [
+          "компенсация",
+          "суд"
+        ],
+        "highlight_word": "компенсация",
+        "chip": "ГК"
+      },
+      "alt": "Цепочка: фиксация рекламы, претензия и выбор способа компенсации по ст. 1301",
+      "figcaption": "Сумму выше минимума обоснуйте по п. 61 ППВС № 10."
+    },
+    {
+      "slot": "inline_3",
+      "template": "checklist",
+      "headline": "Пакет юристу",
+      "chips": [
+        {
+          "icon": "doc",
+          "text": "EXIF"
+        },
+        {
+          "icon": "layers",
+          "text": "лицензия"
+        },
+        {
+          "icon": "shield",
+          "text": "ответчик"
+        }
+      ],
+      "sticky": {
+        "text": "ст. 1301",
+        "color": "pink"
+      },
+      "checklist_title": "В томе",
+      "checklist_rows": [
+        {
+          "text": "Скрины объявлений",
+          "icon": "doc"
+        },
+        {
+          "text": "Исходник и авторство",
+          "icon": "layers"
+        },
+        {
+          "text": "Претензия и ответ",
+          "icon": "shield"
+        },
+        {
+          "text": "Расчёт компенсации",
+          "icon": "doc"
+        }
+      ],
+      "conclusion": {
+        "box_lines": [
+          "реклама",
+          "иск"
+        ],
+        "highlight_word": "иск",
+        "chip": "1301"
+      },
+      "alt": "Чек-лист пакета для взыскания компенсации за фото в рекламном объявлении",
+      "figcaption": "Отличайте согласие на использование знака и письмо для регистрации."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "article": "memory/blog/articles/L165-kak-vzyskat-kompensaciyu-za-foto-v-reklame/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 4,
+  "verified_facts_count": 1,
+  "unverified_facts_count": 3,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "роверите лицензии и соберёте пакет под иск. 20.12.2026. TL;DR / Быстрый инсайт: Рекламное размещение - д",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "1301",
+      "kind": "large_number",
+      "context": "омпенсацию за использование фото в рекламе по ст. 1301 ГК РФ и что сохранить до претензии. Вы зафиксирует",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1270",
+      "kind": "large_number",
+      "context": "доведение до сведения в коммерческих целях ( ст. 1270 ). Компенсацию по ст. 1301 выбирают при доказанно",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1252",
+      "kind": "large_number",
+      "context": "ьте претензию с копиями скринов и расчётом по ст. 1252 . При отказе передайте юристу том: фиксация, прав",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

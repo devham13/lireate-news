@@ -1,0 +1,66 @@
+{
+  "source": "memory/blog/articles/L165-kak-vzyskat-kompensaciyu-za-foto-v-reklame/article.html",
+  "total_links": 6,
+  "failed_count": 0,
+  "privacy_policy_violations": [],
+  "verdict": "pass",
+  "links": [
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/56c348faa5c8c8b66ebb93f651b5cff722ca7481/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_323470/c01923bc1d0db60508e82c505d7d29b544e91443/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/kompensatsiya_za_narushenie_avtorskih_prav_kak_podgotovit_raschet",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/kompensatsiya_za_narushenie_avtorskih_prav_kak_podgotovit_raschet"
+    },
+    {
+      "url": "/ukrali_fotografii_kak_zafiksirovat_narushenie_i_zashchitit_prava",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/ukrali_fotografii_kak_zafiksirovat_narushenie_i_zashchitit_prava"
+    },
+    {
+      "url": "/skrinshoty_v_intellektualnom_spore_kak_otsenit_dokazatelstva",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/skrinshoty_v_intellektualnom_spore_kak_otsenit_dokazatelstva"
+    }
+  ]
+}

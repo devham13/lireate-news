@@ -1,0 +1,18 @@
+{
+  "verdict": "pass",
+  "total_slop_hits": 0,
+  "slop_hits": [],
+  "total_over_long_sentences": 1,
+  "over_long_sentences": [
+    {
+      "sentence": "Привяжите артикул SKU и продавца к каждому доказательству Данные Что доказывает Артикул / nmId Единая карточка vs оффер ответчика ИНН продавца Кто отвечает за реализацию Период скринов Начало и конец нарушения Делайте: в каждом файле повторяйте SKU и ИНН",
+      "word_count": 38
+    }
+  ],
+  "readability": {
+    "score": 46.4,
+    "level": "Standard (Intellectual editorial/expert text)",
+    "avg_sentence_len": 11.5,
+    "avg_syllables_per_word": 2.4
+  }
+}

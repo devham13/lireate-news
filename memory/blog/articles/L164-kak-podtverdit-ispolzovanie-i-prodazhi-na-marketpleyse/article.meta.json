@@ -1,0 +1,50 @@
+{
+  "topic_id": "L164",
+  "slug": "kak-podtverdit-ispolzovanie-i-prodazhi-na-marketpleyse",
+  "h1": "Как подтвердить использование и продажи на маркетплейсе",
+  "title": "Как подтвердить использование и продажи на маркетплейсе",
+  "seo_title": "Доказательства продаж на маркетплейсе в суде",
+  "description": "Какие данные о карточке, заказе и оплате используют в интеллектуальном споре. Как оценить ограничения скриншотов и сторонних отчетов о продажах.",
+  "primary_query": "доказательства продаж на маркетплейсе в суде",
+  "secondary_queries": [
+    "скриншот карточки товара доказательство",
+    "контрольная закупка на ozon"
+  ],
+  "keywords": [
+    "доказательства продаж маркетплейс",
+    "период нарушения",
+    "ст 1515",
+    "п 55 ппвс"
+  ],
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 15,
+  "lireate_category_name": "Бизнес",
+  "cluster_id": "A59",
+  "target_service": "zashchita_avtorskih_prav",
+  "lireate_seo_url": "sud_marketpleys_dokazatelstva_prodazh",
+  "canonical_path": "/sud_marketpleys_dokazatelstva_prodazh",
+  "news_list_url": "/news?num=2&category=15",
+  "meta_ab": {
+    "title_seo": "Доказательства продаж на маркетплейсе в суде: чек и объём",
+    "title_ctr": "МП в суде: карточка, чек и расчёт продаж ⚖️",
+    "title_aeo": "Какими данными маркетплейса доказать объём продаж в суде?",
+    "description_seo": "Какие данные о карточке, заказе и оплате используют в интеллектуальном споре. Как оценить ограничения скриншотов и сторонних отчетов о продажах.",
+    "description_ctr": "Три слоя доказывания: витрина, закупка, отчёты и истребование по ст. 66 АПК.",
+    "description_aeo": "Разведите размещение в карточке и реализацию контрафакта; приложите расчёт по п. 61 ППВС № 10."
+  },
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "чек - артикул - отчет продаж",
+  "cover_headline": "Доказательства продаж на МП",
+  "cover_highlight": "продаж",
+  "cover_sticky": "п. 55",
+  "cover_ui_title": "Три слоя",
+  "cover_ui_rows": [
+    "карточка",
+    "закупка",
+    "объём"
+  ],
+  "cover_renderer": "html_chromium",
+  "char_count": 8793
+}

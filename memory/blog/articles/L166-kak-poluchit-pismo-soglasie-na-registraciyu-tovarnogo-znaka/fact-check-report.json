@@ -1,0 +1,38 @@
+{
+  "article": "memory/blog/articles/L166-kak-poluchit-pismo-soglasie-na-registraciyu-tovarnogo-znaka/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 4,
+  "verified_facts_count": 2,
+  "unverified_facts_count": 2,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "ликта → договорённость → подача подлинника. 20.12.2026. TL;DR / Быстрый инсайт: Письмо-согласие даёт пра",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "1483",
+      "kind": "large_number",
+      "context": "гласие на регистрацию товарного знака по п. 6 ст. 1483 ГК РФ : кто выдаёт, что написать в перечне МКТУ и",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "1500",
+      "kind": "large_number",
+      "context": "линник в Роспатент → при отказе возражение по ст. 1500. Подайте подлинник и проверьте сроки Иностранный",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "482",
+      "kind": "large_number",
+      "context": "/GEO). Достоверность данных: ст. 1483 и Правила № 482 сверены на декабрь 2026. Контроль: перечитайте таб",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

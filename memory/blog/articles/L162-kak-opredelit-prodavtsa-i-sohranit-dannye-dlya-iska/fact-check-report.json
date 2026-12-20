@@ -1,0 +1,52 @@
+{
+  "article": "memory/blog/articles/L162-kak-opredelit-prodavtsa-i-sohranit-dannye-dlya-iska/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 6,
+  "verified_facts_count": 3,
+  "unverified_facts_count": 3,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "ь → чек/ЕГРЮЛ → запрос площадке → ответчик. 20.12.2026; не юридическая консультация. TL;DR / Быстрый инс",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2025",
+      "kind": "date_or_year",
+      "context": "сании и продавца оффера - в СИП по делу А41-28385/2025 ответчиком признан продавец, чьи данные видны на с",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2026 года",
+      "kind": "date_or_year",
+      "context": "и ГПК сверены с открытыми источниками на декабрь 2026 года; показатели Вордстата не применялись из-за недост",
+      "verified": true,
+      "reason": "Numerical value '2026' matched in fact-bank context"
+    },
+    {
+      "fact": "1252",
+      "kind": "large_number",
+      "context": "изиты и выбрать надлежащего ответчика по п. 4 ст. 1252 ГК РФ . Вы пройдёте маршрут карточка → профиль → ч",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "28385",
+      "kind": "large_number",
+      "context": "в описании и продавца оффера - в СИП по делу А41-28385/2025 ответчиком признан продавец, чьи данные видн",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1253",
+      "kind": "large_number",
+      "context": "ю только с маркетплейса, игнорируя селлера по ст. 1253.1 . Материал проверен: эксперт Елена Ковалева (Гл",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

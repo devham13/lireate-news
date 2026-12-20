@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "style": "collage-v1",
+  "illustrations": [
+    {
+      "slot": "inline_1",
+      "template": "bad_good",
+      "headline": "Отсчёт срока",
+      "chips": [
+        {
+          "icon": "doc",
+          "text": "1281"
+        },
+        {
+          "icon": "clock",
+          "text": "1 янв"
+        },
+        {
+          "icon": "warning",
+          "text": "дата"
+        }
+      ],
+      "sticky": {
+        "text": "не день смерти",
+        "color": "pink"
+      },
+      "bad": {
+        "header": "BAD",
+        "lines": [
+          "Со дня смерти",
+          "Дата файла в сети",
+          "Без 231-ФЗ"
+        ]
+      },
+      "good": {
+        "header": "GOOD",
+        "lines": [
+          "1 января + 70",
+          "Биография",
+          "Таблица веток"
+        ]
+      },
+      "side_checklist": [
+        "смерть",
+        "ОД",
+        "перевод"
+      ],
+      "conclusion": {
+        "box_lines": [
+          "срок",
+          "1282"
+        ],
+        "highlight_word": "срок",
+        "chip": "ГК"
+      },
+      "alt": "Сравнение ошибок и правильного расчёта 70 лет с 1 января после смерти автора",
+      "figcaption": "Пример: апрель 1984 → отсчёт с 01.01.1985."
+    },
+    {
+      "slot": "inline_2",
+      "template": "process",
+      "headline": "Особые ветки",
+      "chips": [
+        {
+          "icon": "doc",
+          "text": "аноним"
+        },
+        {
+          "icon": "shield",
+          "text": "ВОВ"
+        },
+        {
+          "icon": "layers",
+          "text": "231-ФЗ"
+        }
+      ],
+      "sticky": {
+        "text": "последний соавтор",
+        "color": "yellow"
+      },
+      "steps": [
+        {
+          "title": "Аноним",
+          "subtitle": "дата обнародования",
+          "chip": "п.2",
+          "variant": "toggles"
+        },
+        {
+          "title": "Соавторы",
+          "subtitle": "переживший",
+          "chip": "1258",
+          "variant": "lines"
+        },
+        {
+          "title": "ВОВ",
+          "subtitle": "+4 года",
+          "chip": "п.5",
+          "variant": "icon"
+        }
+      ],
+      "conclusion": {
+        "box_lines": [
+          "ветка",
+          "год"
+        ],
+        "highlight_word": "ветка",
+        "chip": "1281"
+      },
+      "alt": "Цепочка: аноним, посмертное обнародование, реабилитация и ВОВ плюс четыре года",
+      "figcaption": "Советские юрлица - отдельная проверка по 231-ФЗ."
+    },
+    {
+      "slot": "inline_3",
+      "template": "checklist",
+      "headline": "ОД: можно / нельзя",
+      "chips": [
+        {
+          "icon": "doc",
+          "text": "имя"
+        },
+        {
+          "icon": "shield",
+          "text": "1267"
+        },
+        {
+          "icon": "warning",
+          "text": "1260"
+        }
+      ],
+      "sticky": {
+        "text": "без искажений",
+        "color": "pink"
+      },
+      "checklist_title": "Перед публикацией",
+      "checklist_rows": [
+        {
+          "text": "Указать автора",
+          "icon": "doc"
+        },
+        {
+          "text": "Не искажать текст",
+          "icon": "shield"
+        },
+        {
+          "text": "Проверить перевод",
+          "icon": "layers"
+        },
+        {
+          "text": "Источник файла",
+          "icon": "warning"
+        }
+      ],
+      "conclusion": {
+        "box_lines": [
+          "общественное",
+          "достояние"
+        ],
+        "highlight_word": "общественное",
+        "chip": "1282"
+      },
+      "alt": "Чек-лист: что можно и нельзя после перехода произведения в общественное достояние",
+      "figcaption": "Чужая верстка и скан не становятся свободными автоматически."
+    }
+  ]
+}

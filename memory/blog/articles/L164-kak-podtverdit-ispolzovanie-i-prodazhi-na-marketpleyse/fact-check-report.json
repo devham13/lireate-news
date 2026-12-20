@@ -1,0 +1,31 @@
+{
+  "article": "memory/blog/articles/L164-kak-podtverdit-ispolzovanie-i-prodazhi-na-marketpleyse/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 3,
+  "verified_facts_count": 1,
+  "unverified_facts_count": 2,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "ведёте предложение, закупку и объём продаж. 20.12.2026. TL;DR / Быстрый инсайт: Три слоя: (1) карточка -",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "1515",
+      "kind": "large_number",
+      "context": "итрину с реализацией по п. 55, 61 ППВС № 10 и ст. 1515 ГК РФ . Вы разведёте предложение, закупку и объём",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1484",
+      "kind": "large_number",
+      "context": "криншоты в споре . Использование в карточке ( ст. 1484 ) и контрафактная единица товара - разные вопросы",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

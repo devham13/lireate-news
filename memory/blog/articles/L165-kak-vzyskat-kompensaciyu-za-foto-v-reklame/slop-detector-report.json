@@ -1,0 +1,18 @@
+{
+  "verdict": "pass",
+  "total_slop_hits": 0,
+  "slop_hits": [],
+  "total_over_long_sentences": 1,
+  "over_long_sentences": [
+    {
+      "sentence": "Тип Что снять Таргет в ленте Кадр с пометкой, ссылка/ID, рекламодатель, дата Баннер на сайте URL страницы, контекст, CTA Интеграция у блогера Пост, erid, канал, рекламодатель в тексте Делайте: фиксируйте до обращения к рекламодателю",
+      "word_count": 35
+    }
+  ],
+  "readability": {
+    "score": 43.5,
+    "level": "Hard (Academic / specialized / complex structures)",
+    "avg_sentence_len": 10.6,
+    "avg_syllables_per_word": 2.5
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "article": "memory/blog/articles/L163-srok-deystviya-avtorskogo-prava-obshchestvennoe-dostoyanie/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 15,
+  "verified_facts_count": 1,
+  "unverified_facts_count": 14,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "нормы и поймёте, что остаётся запрещённым. 20.12.2026; не консультация. TL;DR / Быстрый инсайт: Исключи",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "1984",
+      "kind": "date_or_year",
+      "context": "варя, а не со дня смерти. Пример: смерть в апреле 1984 → 70 лет считают с 01.01.1985 → охрана до 31.12.2",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1985",
+      "kind": "date_or_year",
+      "context": "ер: смерть в апреле 1984 → 70 лет считают с 01.01.1985 → охрана до 31.12.2054. Если автор жив - срок не",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2054",
+      "kind": "date_or_year",
+      "context": "4 → 70 лет считают с 01.01.1985 → охрана до 31.12.2054. Если автор жив - срок не истёк: нужна лицензия и",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1993",
+      "kind": "date_or_year",
+      "context": "ое, реабилитация, ВОВ+4). Проверьте переход 01.01.1993 и советские юрлица по 231-ФЗ; спорные фонды - к юр",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2008",
+      "kind": "date_or_year",
+      "context": "й каталог без проверки возобновления прав с 01.01.2008 по разъяснениям к 231-ФЗ. Материал проверен: экспе",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "70 лет",
+      "kind": "metric_or_duration",
+      "context": "тельное право обычно действует всю жизнь автора и 70 лет , считая с 1 января года после смерти ( п. 1 ст.",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1281",
+      "kind": "large_number",
+      "context": "как узнать срок действия авторского права по ст. 1281 ГК РФ и когда произведение переходит в общественно",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1282",
+      "kind": "large_number",
+      "context": "ведение переходит в общественное достояние по ст. 1282 . Вы выберете ветку расчёта, проверите переходные",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1259",
+      "kind": "large_number",
+      "context": "ст. 1281 ). Регистрация не обязательна ( п. 4 ст. 1259 ). В общественном достоянии объект можно использо",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1260",
+      "kind": "large_number",
+      "context": "2 ). Перевод и чужой скан - отдельные права ( ст. 1260 ). Кто автор - см. подтверждение авторства . Един",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1258",
+      "kind": "large_number",
+      "context": "ез ветки 231-ФЗ ст. 6 . Учтите соавторство по ст. 1258 и 1281 Соавторы - совместный творческий труд ( ст.",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1267",
+      "kind": "large_number",
+      "context": "я и неприкосновенность охраняются бессрочно ( ст. 1267 , ст. 1266 ). В ОД нельзя выдавать за своё и иска",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1266",
+      "kind": "large_number",
+      "context": "сновенность охраняются бессрочно ( ст. 1267 , ст. 1266 ). В ОД нельзя выдавать за своё и искажать текст",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1268",
+      "kind": "large_number",
+      "context": "важны смерть автора или дата обнародования по ст. 1268, а не появление копии на чужом сайте. Контроль: п",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

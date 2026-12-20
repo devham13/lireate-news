@@ -1,0 +1,65 @@
+{
+  "topic_id": "L162",
+  "slug": "kak-opredelit-prodavtsa-i-sohranit-dannye-dlya-iska",
+  "h1": "Как определить продавца и сохранить данные для иска",
+  "title": "Как определить продавца и сохранить данные для иска",
+  "seo_title": "Как определить продавца и сохранить данные для иска",
+  "description": "Где искать сведения о продавце спорного товара и как связать их с карточкой, заказом и платежом. Что делать при смене названия магазина.",
+  "primary_query": "как узнать продавца для иска на маркетплейсе",
+  "secondary_queries": [
+    "найти ответчика wildberries",
+    "данные продавца ozon для суда",
+    "инн продавца маркетплейс для претензии"
+  ],
+  "keywords": [
+    "как узнать продавца для иска на маркетплейсе",
+    "инн продавца wildberries",
+    "надлежащий ответчик маркетплейс",
+    "истребование доказательств маркетплейс"
+  ],
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 15,
+  "lireate_category_name": "Бизнес",
+  "cluster_id": "A58",
+  "target_service": "zashchita_avtorskih_prav",
+  "lireate_seo_url": "kak_opredelit_prodavtsa_i_sohranit_dannye_dlya_iska",
+  "canonical_path": "/kak_opredelit_prodavtsa_i_sohranit_dannye_dlya_iska",
+  "news_list_url": "/news?num=2&category=15",
+  "meta_ab": {
+    "title_seo": "Как узнать продавца для иска на маркетплейсе: ИНН и чек",
+    "title_ctr": "Продавец на WB/Ozon для иска: найдите ИНН до претензии 📋",
+    "title_aeo": "Как определить продавца на маркетплейсе для иска по ИС?",
+    "description_seo": "Где искать сведения о продавце спорного товара и как связать их с карточкой, заказом и платежом. Что делать при смене названия магазина.",
+    "description_ctr": "Карточка → профиль → ЕГРЮЛ: чек-лист реквизитов и ответчик без путаницы с маркетплейсом.",
+    "description_aeo": "Сохраните URL, артикул и блок i в профиле, сверьте чек и ЕГРЮЛ, при отказе МП используйте ст. 57 ГПК."
+  },
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "карточка - ИНН продавца - иск",
+  "cover_headline": "Продавец на МП: данные для иска",
+  "cover_highlight": "данные",
+  "cover_sticky": "ст. 1252",
+  "cover_ui_title": "Идентификация селлера",
+  "cover_ui_rows": [
+    "карточка",
+    "ЕГРЮЛ",
+    "ИНН"
+  ],
+  "cover_label_chips": [
+    [
+      "ИНН",
+      "black"
+    ],
+    [
+      "артикул",
+      "white"
+    ],
+    [
+      "иск",
+      "pink"
+    ]
+  ],
+  "cover_renderer": "html_chromium",
+  "char_count": 8596
+}

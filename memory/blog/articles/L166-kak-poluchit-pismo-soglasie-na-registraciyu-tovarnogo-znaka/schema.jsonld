@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#lireate-organization",
+      "name": "Лирейт"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "#article-l166",
+      "headline": "Как получить письмо-согласие на регистрацию товарного знака?",
+      "description": "Как получить письмо-согласие на регистрацию товарного знака: кто выдает, содержание, перечень товаров. Какие документы нужны.",
+      "datePublished": "2026-12-20", // pragma: allowlist secret
+      "dateModified": "2026-12-20", // pragma: allowlist secret
+      "inLanguage": "ru",
+      "url": "/kak_poluchit_pismo_soglasie_na_registraciyu_tovarnogo_znaka",
+      "image": "/template/images/blog/l166_kak_poluchit_pismo_soglasie_na_registraciyu_tovarnogo_znaka_cover.png",
+      "author": {
+        "@id": "#lireate-organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "#faq-l166",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Нужно ли нотариальное согласие?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Для самого письма - нет, достаточно подписи уполномоченного лица; доверенность представителя должна прямо разрешать выдачу согласия на регистрацию."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли сузить перечень товаров?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да; в письме-согласии можно перечислить меньше позиций, чем в заявке - регистрация будет только в согласованных пределах."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Кто выдает письмо-согласие?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Правообладатель старшего товарного знака (или уполномоченный представитель), не Роспатент."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чем отличается от письма на использование знака?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Регистрация - абз. 5 п. 6 ст. 1483; использование в обороте - иной правовой режим, см. материал о письме-согласии без лицензии."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли отозвать согласие?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "По ГК правообладатель не вправе отозвать выданное согласие; в договорённостях фиксируйте безотзывность явно."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Заменит ли согласие возражение против отказа?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Это инструмент до регистрации при противопоставлении; если отказ уже вынесен по иным основаниям, смотрите ответ на отказ по ст. 1500 отдельно."
+          }
+        }
+      ]
+    }
+  ]
+}

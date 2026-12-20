@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "style": "collage-v1",
+  "illustrations": [
+    {
+      "slot": "inline_1",
+      "template": "bad_good",
+      "headline": "Реквизиты с карточки",
+      "chips": [
+        {
+          "icon": "doc",
+          "text": "ИНН"
+        },
+        {
+          "icon": "shield",
+          "text": "ОГРН"
+        },
+        {
+          "icon": "warning",
+          "text": "витрина"
+        }
+      ],
+      "sticky": {
+        "text": "не бренд магазина",
+        "color": "pink"
+      },
+      "bad": {
+        "header": "BAD",
+        "lines": [
+          "Иск по нику",
+          "Без артикула",
+          "Только логотип"
+        ]
+      },
+      "good": {
+        "header": "GOOD",
+        "lines": [
+          "URL + артикул",
+          "Профиль i",
+          "ЕГРЮЛ PDF"
+        ]
+      },
+      "side_checklist": [
+        "дата",
+        "скрин",
+        "ИНН"
+      ],
+      "conclusion": {
+        "box_lines": [
+          "продавец",
+          "иск"
+        ],
+        "highlight_word": "продавец",
+        "chip": "1252"
+      },
+      "alt": "Сравнение ошибок и правильной фиксации реквизитов продавца на маркетплейсе",
+      "figcaption": "Ответчик - селлер оффера, не название на упаковке."
+    },
+    {
+      "slot": "inline_2",
+      "template": "process",
+      "headline": "Чек и реестр",
+      "chips": [
+        {
+          "icon": "doc",
+          "text": "чек"
+        },
+        {
+          "icon": "clock",
+          "text": "ФНС"
+        },
+        {
+          "icon": "shield",
+          "text": "адрес"
+        }
+      ],
+      "sticky": {
+        "text": "поставщик в чеке",
+        "color": "yellow"
+      },
+      "steps": [
+        {
+          "title": "Чек",
+          "subtitle": "ИНН поставщика",
+          "chip": "₽",
+          "variant": "toggles"
+        },
+        {
+          "title": "ЕГРЮЛ",
+          "subtitle": "адрес в иске",
+          "chip": "PDF",
+          "variant": "lines"
+        },
+        {
+          "title": "Сверка",
+          "subtitle": "витрина = чек",
+          "chip": "✓",
+          "variant": "icon"
+        }
+      ],
+      "conclusion": {
+        "box_lines": [
+          "реквизиты",
+          "суд"
+        ],
+        "highlight_word": "реквизиты",
+        "chip": "ЗоЗПП"
+      },
+      "alt": "Цепочка: чек маркетплейса, ИНН поставщика и выписка ЕГРЮЛ для идентификации продавца",
+      "figcaption": "Выписка даёт полное имя и адрес регистрации."
+    },
+    {
+      "slot": "inline_3",
+      "template": "checklist",
+      "headline": "Запрос и ГПК",
+      "chips": [
+        {
+          "icon": "doc",
+          "text": "57 ГПК"
+        },
+        {
+          "icon": "layers",
+          "text": "МП"
+        },
+        {
+          "icon": "shield",
+          "text": "отказ"
+        }
+      ],
+      "sticky": {
+        "text": "ходатайство",
+        "color": "pink"
+      },
+      "checklist_title": "Перед судом",
+      "checklist_rows": [
+        {
+          "text": "Запрос в поддержку МП",
+          "icon": "doc"
+        },
+        {
+          "text": "Скрины отказа",
+          "icon": "warning"
+        },
+        {
+          "text": "Конкретное доказательство",
+          "icon": "layers"
+        },
+        {
+          "text": "Почему не получили сами",
+          "icon": "shield"
+        }
+      ],
+      "conclusion": {
+        "box_lines": [
+          "истребование",
+          "адрес"
+        ],
+        "highlight_word": "истребование",
+        "chip": "57"
+      },
+      "alt": "Чек-лист запроса к маркетплейсу и ходатайства об истребовании реквизитов продавца",
+      "figcaption": "Практика 2025: суды обязывают агрегатор раскрыть адрес ИП."
+    }
+  ]
+}

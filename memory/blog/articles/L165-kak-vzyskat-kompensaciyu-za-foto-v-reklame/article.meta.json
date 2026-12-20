@@ -1,0 +1,49 @@
+{
+  "topic_id": "L165",
+  "slug": "kak-vzyskat-kompensaciyu-za-foto-v-reklame",
+  "h1": "Как взыскать компенсацию за использование моих фото в рекламе?",
+  "title": "Как взыскать компенсацию за использование моих фото в рекламе",
+  "seo_title": "Компенсация за фото в рекламе: как взыскать",
+  "description": "Как взыскать компенсацию за фото в рекламе: размещения, права, объем доказательств. Что подготовить для оценки ситуации юристом.",
+  "primary_query": "как взыскать компенсацию за использование моих фото в рекламе",
+  "secondary_queries": [
+    "как подтвердить размещение фотографии в рекламном объявлении"
+  ],
+  "keywords": [
+    "компенсация за фото в рекламе",
+    "ст 1301",
+    "erid",
+    "таргет"
+  ],
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 8,
+  "lireate_category_name": "Авторское право",
+  "cluster_id": "B045",
+  "target_service": "zashchita_avtorskih_prav",
+  "lireate_seo_url": "kak_vzyskat_kompensaciyu_za_foto_v_reklame",
+  "canonical_path": "/kak_vzyskat_kompensaciyu_za_foto_v_reklame",
+  "news_list_url": "/news?num=2&category=8",
+  "meta_ab": {
+    "title_seo": "Как взыскать компенсацию за фото в рекламе: ст. 1301",
+    "title_ctr": "Фото в баннере без согласия: компенсация и скрины 📸",
+    "title_aeo": "Как взыскать компенсацию, если моё фото в рекламе?",
+    "description_seo": "Как взыскать компенсацию за фото в рекламе: размещения, права, объем доказательств. Что подготовить для оценки ситуации юристом.",
+    "description_ctr": "Таргет, erid, претензия и пакет под иск до снятия объявления.",
+    "description_aeo": "Зафиксируйте объявление с URL и временем, проверьте лицензии, выберите способ по ст. 1301."
+  },
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "баннер - EXIF - компенсация",
+  "cover_headline": "Фото в рекламе: компенсация",
+  "cover_highlight": "компенсация",
+  "cover_sticky": "1301",
+  "cover_ui_title": "Рекламный креатив",
+  "cover_ui_rows": [
+    "erid",
+    "скрин",
+    "претензия"
+  ],
+  "cover_renderer": "html_chromium",
+  "char_count": 8511
+}

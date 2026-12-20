@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "style": "collage-v1",
+  "illustrations": [
+    {
+      "slot": "inline_1",
+      "template": "bad_good",
+      "headline": "Карточка vs продажи",
+      "chips": [
+        {
+          "icon": "doc",
+          "text": "URL"
+        },
+        {
+          "icon": "clock",
+          "text": "период"
+        },
+        {
+          "icon": "warning",
+          "text": "счётчик"
+        }
+      ],
+      "sticky": {
+        "text": "не путать слои",
+        "color": "pink"
+      },
+      "bad": {
+        "header": "BAD",
+        "lines": [
+          "Один скрин",
+          "Заказ=выкуп",
+          "Без SKU"
+        ]
+      },
+      "good": {
+        "header": "GOOD",
+        "lines": [
+          "История карточки",
+          "ИНН+артикул",
+          "Дата/время"
+        ]
+      },
+      "side_checklist": [
+        "1484",
+        "1515",
+        "55"
+      ],
+      "conclusion": {
+        "box_lines": [
+          "предложение",
+          "реализация"
+        ],
+        "highlight_word": "реализация",
+        "chip": "ППВС"
+      },
+      "alt": "Сравнение: один скрин счётчика и полный пакет карточки с URL и продавцом",
+      "figcaption": "Галерея не заменяет маркировку на товаре."
+    },
+    {
+      "slot": "inline_2",
+      "template": "process",
+      "headline": "Закупка",
+      "chips": [
+        {
+          "icon": "doc",
+          "text": "чек"
+        },
+        {
+          "icon": "shield",
+          "text": "видео"
+        },
+        {
+          "icon": "layers",
+          "text": "маркировка"
+        }
+      ],
+      "sticky": {
+        "text": "контрольная",
+        "color": "yellow"
+      },
+      "steps": [
+        {
+          "title": "Заказ",
+          "subtitle": "тот же SKU",
+          "chip": "МП",
+          "variant": "toggles"
+        },
+        {
+          "title": "Чек",
+          "subtitle": "ФНС",
+          "chip": "₽",
+          "variant": "lines"
+        },
+        {
+          "title": "Товар",
+          "subtitle": "знак на упаковке",
+          "chip": "✓",
+          "variant": "icon"
+        }
+      ],
+      "conclusion": {
+        "box_lines": [
+          "факт",
+          "продажи"
+        ],
+        "highlight_word": "факт",
+        "chip": "1515"
+      },
+      "alt": "Цепочка контрольной закупки на маркетплейсе: заказ, чек и сверка маркировки на товаре",
+      "figcaption": "Одна закупка - один доказанный эпизод отгрузки."
+    },
+    {
+      "slot": "inline_3",
+      "template": "checklist",
+      "headline": "Истребование",
+      "chips": [
+        {
+          "icon": "doc",
+          "text": "66 АПК"
+        },
+        {
+          "icon": "layers",
+          "text": "отчёт"
+        },
+        {
+          "icon": "shield",
+          "text": "расчёт"
+        }
+      ],
+      "sticky": {
+        "text": "п. 61 ППВС",
+        "color": "pink"
+      },
+      "checklist_title": "В ходатайстве",
+      "checklist_rows": [
+        {
+          "text": "Конкретный реестр продаж",
+          "icon": "doc"
+        },
+        {
+          "text": "Период нарушения",
+          "icon": "clock"
+        },
+        {
+          "text": "Отказ МП",
+          "icon": "warning"
+        },
+        {
+          "text": "Расчёт количества × цена",
+          "icon": "layers"
+        }
+      ],
+      "conclusion": {
+        "box_lines": [
+          "истребование",
+          "объём"
+        ],
+        "highlight_word": "объём",
+        "chip": "АПК"
+      },
+      "alt": "Чек-лист ходатайства об истребовании отчётов продаж у оператора маркетплейса",
+      "figcaption": "С01-153/2022: необоснованный отказ в истребовании отменяют."
+    }
+  ]
+}

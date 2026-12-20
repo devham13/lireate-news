@@ -1,0 +1,49 @@
+{
+  "topic_id": "L166",
+  "slug": "kak-poluchit-pismo-soglasie-na-registraciyu-tovarnogo-znaka",
+  "h1": "Как получить письмо-согласие на регистрацию товарного знака?",
+  "title": "Как получить письмо-согласие на регистрацию товарного знака",
+  "seo_title": "Письмо-согласие на регистрацию товарного знака",
+  "description": "Как получить письмо-согласие на регистрацию товарного знака: кто выдает, содержание, перечень товаров. Какие документы нужны.",
+  "primary_query": "письмо согласие на регистрацию товарного знака",
+  "secondary_queries": [
+    "согласие правообладателя на регистрацию товарного знака"
+  ],
+  "keywords": [
+    "письмо согласие товарный знак",
+    "п 6 ст 1483",
+    "МКТУ",
+    "п 46 правил"
+  ],
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 9,
+  "lireate_category_name": "Товарный знак",
+  "cluster_id": "B22",
+  "target_service": "registraciya_tovarnogo_znaka",
+  "lireate_seo_url": "kak_poluchit_pismo_soglasie_na_registraciyu_tovarnogo_znaka",
+  "canonical_path": "/kak_poluchit_pismo_soglasie_na_registraciyu_tovarnogo_znaka",
+  "news_list_url": "/news?num=2&category=9",
+  "meta_ab": {
+    "title_seo": "Письмо-согласие на регистрацию товарного знака: п. 6 ст. 1483",
+    "title_ctr": "Сходный ТЗ: как получить письмо-согласие у старшего знака ✍️",
+    "title_aeo": "Как получить письмо-согласие правообладателя на регистрацию ТЗ?",
+    "description_seo": "Как получить письмо-согласие на регистрацию товарного знака: кто выдает, содержание, перечень товаров. Какие документы нужны.",
+    "description_ctr": "Подлинник, перечень МКТУ, безотзывность и когда согласие не снимает отказ.",
+    "description_aeo": "Найдите старший знак, согласуйте п. 46 Правил и подайте подлинник на экспертизу."
+  },
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "письмо-согласие - МКТУ - заявка",
+  "cover_headline": "Письмо-согласие на регистрацию ТЗ",
+  "cover_highlight": "согласие",
+  "cover_sticky": "1483",
+  "cover_ui_title": "Переговоры и подача",
+  "cover_ui_rows": [
+    "старший ТЗ",
+    "МКТУ",
+    "подлинник"
+  ],
+  "cover_renderer": "html_chromium",
+  "char_count": 8827
+}
