@@ -8,17 +8,13 @@
     },
     {
       "@type": "BlogPosting",
-      "@id": "/kak_poluchit_pismo_soglasie_na_registraciyu_tovarnogo_znaka#article",
+      "@id": "#article-l166",
       "headline": "Как получить письмо-согласие на регистрацию товарного знака?",
       "description": "Как получить письмо-согласие на регистрацию товарного знака: кто выдает, содержание, перечень товаров. Какие документы нужны.",
       "datePublished": "2026-12-20", // pragma: allowlist secret
       "dateModified": "2026-12-20", // pragma: allowlist secret
       "inLanguage": "ru",
       "url": "/kak_poluchit_pismo_soglasie_na_registraciyu_tovarnogo_znaka",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "/kak_poluchit_pismo_soglasie_na_registraciyu_tovarnogo_znaka"
-      },
       "image": "/template/images/blog/kak_poluchit_pismo_soglasie_na_registraciyu_tovarnogo_znaka.jpg",
       "author": {
         "@id": "#lireate-organization"
@@ -26,7 +22,7 @@
     },
     {
       "@type": "HowTo",
-      "@id": "/kak_poluchit_pismo_soglasie_na_registraciyu_tovarnogo_znaka#howto",
+      "@id": "#howto-l166",
       "name": "Как получить письмо-согласие на регистрацию товарного знака?",
       "description": "Как получить письмо-согласие на регистрацию товарного знака: кто выдает, содержание, перечень товаров. Какие документы нужны.",
       "step": [
@@ -69,7 +65,7 @@
     },
     {
       "@type": "FAQPage",
-      "@id": "/kak_poluchit_pismo_soglasie_na_registraciyu_tovarnogo_znaka#faq",
+      "@id": "#faq-l166",
       "mainEntity": [
         {
           "@type": "Question",

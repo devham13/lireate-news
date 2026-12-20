@@ -1,0 +1,32 @@
+{
+  "headline_lines": [
+    "Письмо-согласие: подлинник в заявку"
+  ],
+  "highlight": "подлинник",
+  "sticky_text": "п. 46",
+  "sticky_underline": "46",
+  "sticky_color": "yellow",
+  "badge_label": "ТЗ",
+  "label_chips": [
+    [
+      "1483",
+      "black"
+    ],
+    [
+      "МКТУ",
+      "white"
+    ],
+    [
+      "Роспатент",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "Согласие",
+  "ui_card_rows": [
+    "стороны",
+    "перечень",
+    "подпись"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": ""
+}

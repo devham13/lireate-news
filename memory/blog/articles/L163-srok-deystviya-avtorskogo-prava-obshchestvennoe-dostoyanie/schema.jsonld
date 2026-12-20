@@ -8,17 +8,13 @@
     },
     {
       "@type": "BlogPosting",
-      "@id": "/srok_deystviya_avtorskogo_prava#article",
+      "@id": "#article-l163",
       "headline": "Срок действия авторского права: сколько охраняется произведение и когда переходит в общественное достояние",
       "description": "Сколько лет действует исключительное право, как считать срок при нескольких авторах и после смерти автора, и что можно использовать свободно.",
       "datePublished": "2026-12-20", // pragma: allowlist secret
       "dateModified": "2026-12-20", // pragma: allowlist secret
       "inLanguage": "ru",
       "url": "/srok_deystviya_avtorskogo_prava",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "/srok_deystviya_avtorskogo_prava"
-      },
       "image": "/template/images/blog/srok_deystviya_avtorskogo_prava.jpg",
       "author": {
         "@id": "#lireate-organization"
@@ -26,7 +22,7 @@
     },
     {
       "@type": "HowTo",
-      "@id": "/srok_deystviya_avtorskogo_prava#howto",
+      "@id": "#howto-l163",
       "name": "Пошаговый алгоритм: как узнать срок действия авторского права перед публикацией",
       "description": "Сколько лет действует исключительное право, как считать срок при нескольких авторах и после смерти автора, и что можно использовать свободно.",
       "step": [
@@ -74,7 +70,7 @@
     },
     {
       "@type": "FAQPage",
-      "@id": "/srok_deystviya_avtorskogo_prava#faq",
+      "@id": "#faq-l163",
       "mainEntity": [
         {
           "@type": "Question",

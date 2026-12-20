@@ -1,0 +1,112 @@
+{
+  "source": "memory/blog/articles/L166-kak-poluchit-pismo-soglasie-na-registraciyu-tovarnogo-znaka/article.html",
+  "total_links": 11,
+  "failed_count": 0,
+  "privacy_policy_violations": [],
+  "verdict": "pass",
+  "links": [
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/2e83c7a3d54808ca80d8f0b2a034caa0f7122b57/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.wipo.int/wipolex/ru/text/581326",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/mozhno_li_ispolzovat_tovarnyy_znak_po_pismu_soglasiyu_bez_licenzii",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/mozhno_li_ispolzovat_tovarnyy_znak_po_pismu_soglasiyu_bez_licenzii"
+    },
+    {
+      "url": "https://searchplatform.rospatent.gov.ru/trademarks",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://palatapp.ru/teoriya-i-praktika/metodicheskie-rekomendaczii/metodicheskie-rekomendaczii-po-povodu-pisem-soglasiya.html",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_345486/1710b132e9618348b4b2313dcc3441eefdad8f89/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.wipo.int/wipolex/ru/text/581240",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/struktura_mktu_kak_opredelit_klass_dlya_tovara_i_uslugi",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/struktura_mktu_kak_opredelit_klass_dlya_tovara_i_uslugi"
+    },
+    {
+      "url": "https://patent-family.ru/journal/tz/pismo-soglasie-na-registraciyu-tovarnogo-znaka/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/otnositelnyie_osnovaniya_otkaza_v_registracii_tz_otvet_ekspertize",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/otnositelnyie_osnovaniya_otkaza_v_registracii_tz_otvet_ekspertize"
+    },
+    {
+      "url": "/registraciya_tovarnogo_znaka",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/registraciya_tovarnogo_znaka"
+    }
+  ]
+}

@@ -3894,7 +3894,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L162 — Как определить продавца и сохранить данные для иска
 
-- **status:** new
+- **status:** written
 - **cluster_id:** A58
 - **priority:** P1
 - **site:** lireate
@@ -3919,7 +3919,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L163 — Срок действия авторского права: сколько охраняется произведение и когда переходит в общественное достояние
 
-- **status:** new
+- **status:** written
 - **cluster_id:** A155
 - **priority:** P1
 - **site:** lireate
@@ -3944,7 +3944,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L164 — Как подтвердить использование и продажи на маркетплейсе
 
-- **status:** new
+- **status:** written
 - **cluster_id:** A59
 - **priority:** P1
 - **site:** lireate
@@ -3969,7 +3969,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L165 — Как взыскать компенсацию за использование моих фото в рекламе?
 
-- **status:** new
+- **status:** written
 - **cluster_id:** B045
 - **priority:** P1
 - **site:** lireate
@@ -3994,7 +3994,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L166 — Как получить письмо-согласие на регистрацию товарного знака?
 
-- **status:** new
+- **status:** written
 - **cluster_id:** B22
 - **priority:** P1
 - **site:** lireate
