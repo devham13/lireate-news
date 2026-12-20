@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "style": "collage-v1",
+  "illustrations": [
+    {
+      "slot": "inline_1",
+      "template": "bad_good",
+      "headline": "70 лет: как считать",
+      "chips": [{"icon": "doc", "text": "1281"}, {"icon": "calendar", "text": "1 января"}, {"icon": "clock", "text": "70 лет"}],
+      "sticky": {"text": "с 1 января", "color": "pink"},
+      "bad": {"header": "BAD", "lines": ["70 лет с даты смерти", "Год создания вместо смерти", "Public domain без ГК РФ"]},
+      "good": {"header": "GOOD", "lines": ["Смерть → 1 января года +1", "70 полных календарных лет", "Ветка ст. 1281 по таблице"]},
+      "side_checklist": ["дата смерти", "1 января", "последний год"],
+      "conclusion": {"box_lines": ["общественное", "достояние"], "highlight_word": "достояние", "chip": "1282"},
+      "alt": "Сравнение ошибок и правильного расчёта 70 лет исключительного права по ст. 1281 ГК РФ",
+      "figcaption": "Отсчёт всегда с 1 января года после смерти автора."
+    },
+    {
+      "slot": "inline_2",
+      "template": "process",
+      "headline": "Соавторы и срок",
+      "chips": [{"icon": "doc", "text": "1258"}, {"icon": "layers", "text": "соавторы"}, {"icon": "calendar", "text": "последний"}],
+      "sticky": {"text": "последний", "color": "yellow"},
+      "steps": [
+        {"title": "Список", "subtitle": "титул, договор", "chip": "1258", "variant": "lines"},
+        {"title": "Даты", "subtitle": "смерть каждого", "chip": "био", "variant": "toggles"},
+        {"title": "Срок", "subtitle": "1 янв. после последнего", "chip": "1281", "variant": "icon"}
+      ],
+      "conclusion": {"box_lines": ["соавтор", "жив"], "highlight_word": "жив", "chip": "1258"},
+      "alt": "Цепочка проверки соавторства и расчёта срока по дате смерти последнего соавтора",
+      "figcaption": "Пока жив хотя бы один соавтор — право на всё произведение действует."
+    },
+    {
+      "slot": "inline_3",
+      "template": "checklist",
+      "headline": "Ветки 1281",
+      "chips": [{"icon": "doc", "text": "аноним"}, {"icon": "warning", "text": "ВОВ"}, {"icon": "shield", "text": "231"}],
+      "sticky": {"text": "особый случай", "color": "pink"},
+      "checklist_title": "До вывода ОД",
+      "checklist_rows": [
+        {"text": "Аноним: 70 лет", "icon": "doc"},
+        {"text": "Посмертное п. 3", "icon": "layers"},
+        {"text": "Реабилитация", "icon": "shield"},
+        {"text": "ВОВ +4 года", "icon": "warning"}
+      ],
+      "conclusion": {"box_lines": ["ОД", "ок"], "highlight_word": "ОД", "chip": "1282"},
+      "alt": "Чек-лист особых веток ст. 1281",
+      "figcaption": "Имя автора и чужой перевод остаются."
+    }
+  ]
+}

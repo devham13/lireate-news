@@ -1,0 +1,59 @@
+{
+  "article": "memory/blog/articles/L166-kak-poluchit-pismo-soglasie-na-registraciyu-tovarnogo-znaka/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 7,
+  "verified_facts_count": 3,
+  "unverified_facts_count": 4,
+  "facts": [
+    {
+      "fact": "2023",
+      "kind": "date_or_year",
+      "context": "тождестве знаков судебная практика (дело СИП-363/2023, обзор ) показывает слабость одного только письма",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "мендации сверены с открытыми источниками на 20.12.2026; статистика поискового спроса уточняется по Яндек",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "1483",
+      "kind": "large_number",
+      "context": "знак сходным с чужим товарным знаком по п. 6 ст. 1483 ГК РФ , и без документа от старшего правообладател",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "1489",
+      "kind": "large_number",
+      "context": "ать чужой знак на товарах - второе регулирует ст. 1489 и лицензионный договор . Не делайте: считать, что",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "190",
+      "kind": "large_number",
+      "context": "Классы подбирают по гайду по МКТУ ; по разд. 7 № 190 список в согласии может быть уже заявки - регистра",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1500",
+      "kind": "large_number",
+      "context": "шения: при новом отказе оцените возражение по ст. 1500 или смену стратегии. Если переговоры и сверка рекв",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "482",
+      "kind": "large_number",
+      "context": "GEO). Достоверность данных: нормы ГК РФ, Правил № 482 и методические рекомендации сверены с открытыми ис",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "article": "memory/blog/articles/L163-srok-deystviya-avtorskogo-prava-obshchestvennoe-dostoyanie/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 21,
+  "verified_facts_count": 2,
+  "unverified_facts_count": 19,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "ок действия авторского права до публикации. 20.12.2026; не юруслуга. TL;DR / Быстрый инсайт: Обычно искл",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "1984",
+      "kind": "date_or_year",
+      "context": "т от 1 января года после смерти . Смерть в апреле 1984 - отсчёт с 01.01.1985; 70-й год заканчивается 31.",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1985",
+      "kind": "date_or_year",
+      "context": "ле смерти . Смерть в апреле 1984 - отсчёт с 01.01.1985; 70-й год заканчивается 31.12.2054. Не считайте \"",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2054",
+      "kind": "date_or_year",
+      "context": "отсчёт с 01.01.1985; 70-й год заканчивается 31.12.2054. Не считайте \"70 лет с даты на могиле\" без сдвига",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1956",
+      "kind": "date_or_year",
+      "context": "3 ст. 1281; реабилитация - от года реабилитации (1956 → до 31.12.2025 в методике ВНИИДАД); ВОВ - +4 год",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2025",
+      "kind": "date_or_year",
+      "context": "билитация - от года реабилитации (1956 → до 31.12.2025 в методике ВНИИДАД); ВОВ - +4 года . Советский фон",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "1993",
+      "kind": "date_or_year",
+      "context": "В - +4 года . Советский фонд: ст. 6 231-ФЗ (01.01.1993, юрлица); спорные кейсы в коммерции - с юристом.",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2008",
+      "kind": "date_or_year",
+      "context": "ом общественном достоянии и возобновлении с 01.01.2008 - осторожность в коммерции. Посчитайте последний",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1920",
+      "kind": "date_or_year",
+      "context": "прав Лирейт. Дата на странице СМИ \"опубликовано в 1920-х\" не заменяет биографию: для анонимных листовок",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "70 лет",
+      "kind": "metric_or_duration",
+      "context": "т, а на диске нет значка ©. Частый обман: \"прошло 70 лет - значит можно всё\". На деле считают исключительн",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "100 лет",
+      "kind": "metric_or_duration",
+      "context": "ли не указывать автора, если произведению больше 100 лет? Нет: в общественном достоянии имя указывают, иск",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1281",
+      "kind": "large_number",
+      "context": "всё\". На деле считают исключительное право по ст. 1281 ГК РФ , а после его конца работа уходит в обществе",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1282",
+      "kind": "large_number",
+      "context": "онца работа уходит в общественное достояние ( ст. 1282 ) с обязанностью указать автора. Ниже пошагово: к",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1259",
+      "kind": "large_number",
+      "context": "(п. 1 ст. 1281 ). Регистрация не нужна ( п. 4 ст. 1259 ). В общественном достоянии можно пользоваться пр",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1267",
+      "kind": "large_number",
+      "context": "ьное право и бессрочные личные права на имя ( ст. 1267 ): пока срок не истёк, нужна лицензия у правообла",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1258",
+      "kind": "large_number",
+      "context": "й труд, а не просто два имени в колонтитуле ( ст. 1258 ). Срок для такого произведения истекает через 70",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1268",
+      "kind": "large_number",
+      "context": "ним - 70 лет с 1 января после обнародования ( ст. 1268 ); раскрыли личность - счёт от смерти. Посмертное",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "6 231",
+      "kind": "large_number",
+      "context": "ике ВНИИДАД); ВОВ - +4 года . Советский фонд: ст. 6 231-ФЗ (01.01.1993, юрлица); спорные кейсы в коммерци",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1266",
+      "kind": "large_number",
+      "context": "роизведения охраняются бессрочно ( ст. 1267 , ст. 1266 ). Общественное достояние - это свобода использов",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1260",
+      "kind": "large_number",
+      "context": "ревод или вёрстка - самостоятельные объекты ( ст. 1260 ); срок общественного достояния оригинала не сним",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "100",
+      "kind": "large_number",
+      "context": "ли не указывать автора, если произведению больше 100 лет? Нет: в общественном достоянии имя указывают,",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

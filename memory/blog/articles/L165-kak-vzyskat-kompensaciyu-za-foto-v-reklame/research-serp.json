@@ -1,0 +1,73 @@
+{
+  "agent": "excalibur-blog",
+  "date_context": {
+    "timezone": "Europe/Moscow",
+    "today_iso": "2026-12-20",
+    "today_ru": "20.12.2026",
+    "year": 2026,
+    "month": 12,
+    "month_name_ru": "декабрь",
+    "weekday_ru": "воскресенье",
+    "freshness_window": {
+      "prefer_sources_after": "2026-09-21",
+      "note": "Предпочитай источники не старше ~90 дней; версии продуктов — актуальные на today_iso."
+    },
+    "research_disclaimer": "Все даты, версии и статистика в статье должны быть проверены на 2026-12-20 (2026 год)."
+  },
+  "topic": {
+    "topic_id": "L165",
+    "priority": "P1",
+    "slug": "kak-vzyskat-kompensaciyu-za-foto-v-reklame",
+    "h1": "Как взыскать компенсацию за использование моих фото в рекламе?",
+    "primary_query": "как взыскать компенсацию за использование моих фото в рекламе",
+    "secondary_queries": [
+      "как подтвердить размещение фотографии в рекламном объявлении"
+    ],
+    "search_intent": "how_to",
+    "article_mode": "B"
+  },
+  "searches": [
+    {
+      "query_id": "primary_fresh",
+      "query": "как взыскать компенсацию за использование моих фото в рекламе 2026",
+      "purpose": "актуальный SERP по главному запросу",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-20"
+    },
+    {
+      "query_id": "primary_recent",
+      "query": "как взыскать компенсацию за использование моих фото в рекламе декабрь 2026",
+      "purpose": "свежее за текущий месяц",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-20"
+    },
+    {
+      "query_id": "news_angle",
+      "query": "как взыскать компенсацию за использование моих фото в рекламе новости 2026",
+      "purpose": "новости и обновления",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-20"
+    },
+    {
+      "query_id": "secondary_1",
+      "query": "как подтвердить размещение фотографии в рекламном объявлении 2026",
+      "purpose": "вторичный запрос: как подтвердить размещение фотографии в рекламном объявлении",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-20"
+    },
+    {
+      "query_id": "h1_fresh",
+      "query": "Как взыскать компенсацию за использование моих фото в рекламе? 2026",
+      "purpose": "SERP по H1",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-20"
+    }
+  ],
+  "errors": [],
+  "unique_urls": []
+}
