@@ -3919,7 +3919,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L163 — Срок действия авторского права: сколько охраняется произведение и когда переходит в общественное достояние
 
-- **status:** new
+- **status:** written
 - **cluster_id:** A155
 - **priority:** P1
 - **site:** lireate
