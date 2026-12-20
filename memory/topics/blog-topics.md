@@ -3967,7 +3967,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **internal_links:** narushenie-tovarnogo-znaka-na-marketpleyse, L117, L118, L134
 - **cover_scene_hint:** чек — артикул — отчет продаж
 
-## L165 — Как взыскать компенсацию за использование моих фото в рекламе?
+## L165 — Как взыскать компенсацию за использование фото в рекламе?
 
 - **status:** written
 - **cluster_id:** B045
@@ -3976,8 +3976,8 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **lireate_category_id:** 8
 - **lireate_category_name:** Авторское право
 - **slug:** kak-vzyskat-kompensaciyu-za-foto-v-reklame
-- **h1:** Как взыскать компенсацию за использование моих фото в рекламе?
-- **title:** Как взыскать компенсацию за использование моих фото в рекламе
+- **h1:** Как взыскать компенсацию за использование фото в рекламе?
+- **title:** Как взыскать компенсацию за использование фото в рекламе
 - **seo_title:** Компенсация за фото в рекламе: как взыскать
 - **description:** Как взыскать компенсацию за фото в рекламе: размещения, права, объем доказательств. Что подготовить для оценки ситуации юристом.
 - **lireate_seo_url:** kak_vzyskat_kompensaciyu_za_foto_v_reklame
