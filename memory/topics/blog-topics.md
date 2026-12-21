@@ -4016,3 +4016,128 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **faq_hints:** Нужно ли нотариальное согласие?; Можно ли сузить перечень товаров?
 - **internal_links:** L151, L06, registraciya_tovarnogo_znaka
 - **cover_scene_hint:** письмо-согласие — МКТУ — заявка
+
+## L167 — Формула изобретения: как описать разработку, чтобы получить широкую охрану
+
+- **status:** new
+- **cluster_id:** A142
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** formula-izobreteniya-kak-opisat-razrabotku-shirokaya-ohrana
+- **h1:** Формула изобретения: как описать разработку, чтобы получить широкую охрану
+- **title:** Формула изобретения: как получить широкую охрану
+- **seo_title:** Формула изобретения: как получить широкую охрану
+- **description:** Зачем нужна формула изобретения, чем независимый пункт отличается от зависимого и какие ошибки в формуле сужают охрану или ведут к отказу.
+- **lireate_seo_url:** formula_izobreteniya_kak_opisat_razrabotku_chtobyi_poluchit_shirokuyu_oxranu
+- **primary_query:** формула изобретения
+- **secondary_queries:** независимый пункт формулы изобретения; зависимый пункт формулы; описание изобретения; требования к формуле изобретения; объем охраны изобретения
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** объём охраны по ст. 1354; независимые и зависимые пункты; типичные ошибки
+- **target_service:** patent
+- **h2_outline:** Что такое формула и объём охраны; Независимые и зависимые пункты; Существенные признаки; Типичные ошибки; Изменение формулы в ходе экспертизы
+- **faq_hints:** Что такое формула изобретения?; Сколько пунктов может быть в формуле?; Можно ли изменить формулу после подачи?
+- **internal_links:** patentosposobnost_izobreteniya, patent
+- **cover_scene_hint:** формула — независимый пункт — охрана
+
+## L168 — Как оспорить патент на промышленный образец
+
+- **status:** new
+- **cluster_id:** A64
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** kak-osporit-patent-na-promyshlennyy-obrazec
+- **h1:** Как оспорить патент на промышленный образец
+- **title:** Как оспорить патент на промышленный образец
+- **seo_title:** Как оспорить патент на промышленный образец
+- **description:** Как искать материалы о ранее известном дизайне и проверять основания оспаривания промышленного образца. Что важно в датах и качестве доказательств.
+- **lireate_seo_url:** kak_osporit_patent_na_promyishlennyiy_obrazec
+- **primary_query:** оспаривание промышленного образца
+- **secondary_queries:** аннулировать промышленный образец; промышленный образец не новый; новизна промышленного образца спор; оригинальность промышленного образца оспаривание
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** возражение по ст. 1398; ранее известный дизайн; сопоставление изображений
+- **target_service:** palata_po_patentnym_sporam
+- **h2_outline:** Основания оспаривания; Ранее опубликованный дизайн; Источники и даты раскрытия; Сопоставление изображений; Порядок возражения
+- **faq_hints:** Какие документы нужны для оценки этой ситуации?; Какие факты могут изменить позицию сторон?; Когда нужно проверить актуальную судебную практику?
+- **internal_links:** osporivanie_patenta_osnovaniya_poryadok_i_dokumentyi, promyshlennyy_obrazets_kak_ocenivayut_narushenie_patenta
+- **cover_scene_hint:** изображения — дата раскрытия — возражение
+
+## L169 — Сколько стоит патент на полезную модель: пошлины и расходы
+
+- **status:** new
+- **cluster_id:** A149
+- **priority:** P3
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** skolko-stoit-patent-na-poleznuyu-model-poshliny-i-rasxody
+- **h1:** Сколько стоит патент на полезную модель: пошлины и расходы
+- **title:** Сколько стоит патент на полезную модель: пошлины и расходы
+- **seo_title:** Патент на полезную модель: пошлины и расходы
+- **description:** Пошлины Роспатента за заявку, экспертизу, регистрацию и поддержание патента на полезную модель, и когда их платить.
+- **lireate_seo_url:** skolko_stoit_patent_na_poleznuyu_model_poshlinyi_i_rasxodyi
+- **primary_query:** патент на полезную модель стоимость
+- **secondary_queries:** пошлина за регистрацию полезной модели; стоимость регистрации полезной модели; пошлины роспатент полезная модель
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** таблица по этапам пп. 1.2, 1.9, 1.17 ПП РФ № 941; поддержание
+- **target_service:** patent
+- **h2_outline:** Пошлина за подачу и формальную экспертизу; Экспертиза по существу; Регистрация и выдача патента; Поддержание; Льготы
+- **faq_hints:** Сколько стоит патент на полезную модель?; Когда платить пошлины?
+- **internal_links:** patent_na_poleznuyu_model_rospatent, chto_mozhno_zapatentovat_kak_poleznuyu_model
+- **cover_scene_hint:** пошлины — этапы — 10 лет
+
+## L170 — Издательство использует иллюстрации не по договору: что делать автору?
+
+- **status:** new
+- **cluster_id:** VIDEO
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 11
+- **lireate_category_name:** Авторское право
+- **slug:** izdatelstvo-illyustracii-ne-po-dogovoru-chto-delat-avtoru
+- **h1:** Издательство использует иллюстрации не по договору: что делать автору?
+- **title:** Иллюстрации не по договору: что делать автору
+- **seo_title:** Иллюстрации не по договору: что делать автору
+- **description:** Договор иллюстратора с издательством: согласованные способы использования, тираж и фактическое издание. Что подготовить для оценки ситуации юристом.
+- **lireate_seo_url:** izdatelstvo_ispolzuet_illyustracii_ne_po_dogovoru_chto_delat_avtoru
+- **primary_query:** издательство использует иллюстрации не по договору что делать автору
+- **secondary_queries:** что проверить в договоре иллюстратора с издательством
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** договор, тираж, способы использования; без обещания исхода
+- **target_service:** zashchita_avtorskih_prav
+- **h2_outline:** Договор; Согласованные способы использования; Фактическое издание; Когда стоит обратиться за юридической помощью
+- **faq_hints:** Что проверить в договоре иллюстратора с издательством?; Как сопоставить разрешённый тираж и фактическое использование?
+- **internal_links:** citirovanie_illyustraciya_i_kopirovanie_chto_proveryayut_sudyi, zashchita_avtorskih_prav
+- **cover_scene_hint:** договор — тираж — издание
+
+## L171 — Название фирмы совпадает с чужим товарным знаком: что делать?
+
+- **status:** written
+- **cluster_id:** C22
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** nazvanie-firmy-sovpadaet-s-chuzhim-tovarnym-znakom
+- **h1:** Название фирмы совпадает с чужим товарным знаком: что делать?
+- **title:** Название фирмы и чужой товарный знак: что делать
+- **seo_title:** Фирма и чужой товарный знак: что делать
+- **description:** Разные объекты права, хронология регистрации и фактическая деятельность. Какие документы собрать и когда обращаться за помощью.
+- **lireate_seo_url:** nazvanie_firmyi_sovpadaet_s_chuzhim_tovarnyim_znakom_chto_delat
+- **primary_query:** товарный знак и фирменное наименование
+- **secondary_queries:** конфликт фирменного наименования и товарного знака; сходство названия компании и знака
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** ст. 1474 и 1484; приоритет и однородность; без кодов тем
+- **target_service:** registraciya_tovarnogo_znaka
+- **h2_outline:** Разные объекты; Хронология; Деятельность сторон; Доказательства
+- **faq_hints:** Чем фирменное наименование отличается от товарного знака?; Можно ли работать под похожим названием?
+- **internal_links:** konflikt_tovarnogo_znaka_i_firmennogo_naimenovaniya_kak_izbezhat_sudebnogo_spora, registraciya_tovarnogo_znaka
+- **cover_scene_hint:** ЕГРЮЛ — реестр ТЗ — однородность
