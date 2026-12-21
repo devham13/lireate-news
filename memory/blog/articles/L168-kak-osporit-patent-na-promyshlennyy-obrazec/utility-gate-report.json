@@ -1,0 +1,26 @@
+{
+  "policy_id": "utility_only_v1",
+  "overall": "PASS",
+  "reports": [
+    {
+      "gate": "article",
+      "article_dir": "memory/blog/articles/L168-kak-osporit-patent-na-promyshlennyy-obrazec",
+      "status": "PASS",
+      "metrics": {
+        "numbered_list_items": 17,
+        "h2_sections": 6,
+        "faq_h3": 3,
+        "tables": 2,
+        "blockquotes": 3,
+        "ul_lists": 0,
+        "action_markers": 15,
+        "water_hits": []
+      },
+      "errors": [],
+      "warnings": [
+        "FAQ h3=3, ожидалось ≥5",
+        "char_count=10734 вне 8500–9500"
+      ]
+    }
+  ]
+}
