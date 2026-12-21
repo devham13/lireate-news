@@ -1,0 +1,24 @@
+{
+  "headline_lines": [
+    "Иллюстрации не",
+    "по договору"
+  ],
+  "highlight": "договору",
+  "sticky_text": "ст. 1288 · тираж",
+  "sticky_underline": "тираж",
+  "sticky_color": "pink",
+  "badge_label": "©",
+  "label_chips": [
+    ["1288", "black"],
+    ["1270", "white"],
+    ["тираж", "pink"]
+  ],
+  "ui_card_title": "Сверка договора",
+  "ui_card_rows": [
+    "способы использования",
+    "лимит тиража",
+    "фактическое издание"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": "договор · тираж · издание"
+}

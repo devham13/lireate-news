@@ -4094,7 +4094,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L170 — Издательство использует иллюстрации не по договору: что делать автору?
 
-- **status:** new
+- **status:** written
 - **cluster_id:** VIDEO
 - **priority:** P1
 - **site:** lireate
@@ -4106,7 +4106,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **seo_title:** Иллюстрации не по договору: что делать автору
 - **description:** Договор иллюстратора с издательством: согласованные способы использования, тираж и фактическое издание. Что подготовить для оценки ситуации юристом.
 - **lireate_seo_url:** izdatelstvo_ispolzuet_illyustracii_ne_po_dogovoru_chto_delat_avtoru
-- **primary_query:** издательство использует иллюстрации не по договору что делать автору
+- **primary_query:** как проверить договор если издательство использует иллюстрации не по договору
 - **secondary_queries:** что проверить в договоре иллюстратора с издательством
 - **search_intent:** how_to
 - **article_mode:** B
