@@ -4019,7 +4019,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L167 — Формула изобретения: как описать разработку, чтобы получить широкую охрану
 
-- **status:** new
+- **status:** written
 - **cluster_id:** A142
 - **priority:** P2
 - **site:** lireate
@@ -4044,7 +4044,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L168 — Как оспорить патент на промышленный образец
 
-- **status:** new
+- **status:** written
 - **cluster_id:** A64
 - **priority:** P2
 - **site:** lireate

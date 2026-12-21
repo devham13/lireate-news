@@ -9,17 +9,17 @@
       "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/d64961e488e2fc6119b55f68178ea9051a94353f/",
       "status": 200,
       "ok": true,
-      "method": "HEAD",
+      "method": "GET",
       "error": null,
       "kind": "external",
       "skipped": false
     },
     {
       "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/c9215606f5a79df1a88066c357347f4a8d61f7c0/",
-      "status": 200,
-      "ok": true,
+      "status": null,
+      "ok": false,
       "method": "GET",
-      "error": null,
+      "error": "<urlopen error _ssl.c:983: The handshake operation timed out>",
       "kind": "external",
       "skipped": false
     },
@@ -77,7 +77,7 @@
       "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/01dd6760f9a5cba6c8224dbc6feb1fd2cd111b55/",
       "status": 200,
       "ok": true,
-      "method": "HEAD",
+      "method": "GET",
       "error": null,
       "kind": "external",
       "skipped": false
@@ -92,11 +92,11 @@
       "skipped": false
     },
     {
-      "url": "https://fips.ru/about/otdelenie-palata-po-patentnym-sporam/pravila-podachi-vozrazheniy-i-zayavleniy-i-ikh-rassmotreniya-v-palate-po-patentnym-sporam.php",
-      "status": 403,
-      "ok": false,
-      "method": "GET",
-      "error": "HTTP Error 403: Forbidden",
+      "url": "https://patent-family.ru/journal/patenty/palata-po-patentnym-sporam/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
       "kind": "external",
       "skipped": false
     },

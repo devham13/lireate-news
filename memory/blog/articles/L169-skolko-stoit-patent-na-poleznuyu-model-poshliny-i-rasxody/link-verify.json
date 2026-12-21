@@ -37,7 +37,7 @@
       "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/9e7ee220e4fac9a5158bb4406a5cb4e224e5122e/",
       "status": 200,
       "ok": true,
-      "method": "GET",
+      "method": "HEAD",
       "error": null,
       "kind": "external",
       "skipped": false
@@ -46,7 +46,7 @@
       "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/0860a4528690b4fcd09e759150c045c205b0eac3/",
       "status": 200,
       "ok": true,
-      "method": "GET",
+      "method": "HEAD",
       "error": null,
       "kind": "external",
       "skipped": false
@@ -93,7 +93,7 @@
       "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/",
       "status": 200,
       "ok": true,
-      "method": "HEAD",
+      "method": "GET",
       "error": null,
       "kind": "external",
       "skipped": false

@@ -33,9 +33,18 @@
   "cover_sticky": "ст. 1288",
   "cover_sticky_underline": "1288",
   "cover_label_chips": [
-    ["1288", "black"],
-    ["1270", "white"],
-    ["тираж", "pink"]
+    [
+      "1288",
+      "black"
+    ],
+    [
+      "1270",
+      "white"
+    ],
+    [
+      "тираж",
+      "pink"
+    ]
   ],
   "cover_stage_background": "#ffffff",
   "cover_ui_title": "Сверка договора",
@@ -47,7 +56,7 @@
   "cover_scene_hint": "договор — тираж — издание",
   "cover_left_memo": "договор · тираж · издание",
   "cover_renderer": "html_chromium",
-  "char_count": 10550,
+  "char_count": 13706,
   "anchor_variants": [
     "иллюстратор издательство договор сверх тиража",
     "права на рисунки в книге способы использования",

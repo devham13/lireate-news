@@ -9,7 +9,7 @@
       "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/01dd6760f9a5cba6c8224dbc6feb1fd2cd111b55/",
       "status": 200,
       "ok": true,
-      "method": "GET",
+      "method": "HEAD",
       "error": null,
       "kind": "external",
       "skipped": false
@@ -45,19 +45,19 @@
     },
     {
       "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/574e802022e9f2f17a7365ee06e6e2192d73516b/",
-      "status": 200,
-      "ok": true,
+      "status": null,
+      "ok": false,
       "method": "GET",
-      "error": null,
+      "error": "The read operation timed out",
       "kind": "external",
       "skipped": false
     },
     {
       "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/4b30fa7ca4e5733597a1bc9b2b12351cc5c430e6/",
-      "status": null,
-      "ok": false,
-      "method": "GET",
-      "error": "<urlopen error _ssl.c:983: The handshake operation timed out>",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
       "kind": "external",
       "skipped": false
     },

@@ -9,7 +9,7 @@
       "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/a68c2e03d7967da86ff598906972cd025196845e/",
       "status": 200,
       "ok": true,
-      "method": "GET",
+      "method": "HEAD",
       "error": null,
       "kind": "external",
       "skipped": false
