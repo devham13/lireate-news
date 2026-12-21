@@ -1,12 +1,13 @@
 {
   "headline_lines": [
-    "Оспорить патент на дизайн: ППС"
+    "Оспорить патент",
+    "на дизайн: ППС"
   ],
   "highlight": "ППС",
   "sticky_text": "ст. 1352",
   "sticky_underline": "1352",
   "sticky_color": "yellow",
-  "badge_label": "ПО",
+  "badge_label": "ПАТЕНТ",
   "label_chips": [
     [
       "1398",

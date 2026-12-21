@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "style": "collage-v1",
+  "illustrations": [
+    {
+      "slot": "inline_1",
+      "template": "process",
+      "headline": "Хронология",
+      "chips": [
+        {"icon": "doc", "text": "ЕГРЮЛ"},
+        {"icon": "clock", "text": "приоритет"},
+        {"icon": "shield", "text": "ТЗ"}
+      ],
+      "sticky": {"text": "даты", "color": "pink"},
+      "steps": [
+        {"title": "Выписка", "subtitle": "ЕГРЮЛ", "chip": "ООО", "variant": "icon"},
+        {"title": "Реестр", "subtitle": "ТЗ", "chip": "ФИПС", "variant": "lines"},
+        {"title": "Вывод", "subtitle": "кто раньше", "chip": "1474", "variant": "toggles"}
+      ],
+      "conclusion": {"box_lines": ["хронология", "право"], "highlight_word": "хронология", "chip": "ЕГРЮЛ"},
+      "alt": "Сверка дат: запись в ЕГРЮЛ, приоритет товарного знака и кто получил право раньше",
+      "figcaption": "Сравните дату регистрации юрлица с датой приоритета чужого знака."
+    },
+    {
+      "slot": "inline_2",
+      "template": "bad_good",
+      "headline": "Однородность",
+      "chips": [
+        {"icon": "layers", "text": "МКТУ"},
+        {"icon": "warning", "text": "ОКВЭД"},
+        {"icon": "globe", "text": "рынок"}
+      ],
+      "sticky": {"text": "1484", "color": "yellow"},
+      "bad": {"header": "BAD", "lines": ["Только имя в ЕГРЮЛ", "Игнор классов", "Нет доказательств"]},
+      "good": {"header": "GOOD", "lines": ["ОКВЭД и продажи", "Сверка МКТУ", "Скриншоты и договоры"]},
+      "side_checklist": ["МКТУ", "однородность", "факты"],
+      "conclusion": {"box_lines": ["однородность", "риск"], "highlight_word": "однородность", "chip": "МКТУ"},
+      "alt": "Ошибка: игнорировать МКТУ; правильно - сверить ОКВЭД, продажи и однородность с перечнем знака",
+      "figcaption": "Однородность оценивают по рынку, а не только по номеру класса."
+    }
+  ]
+}

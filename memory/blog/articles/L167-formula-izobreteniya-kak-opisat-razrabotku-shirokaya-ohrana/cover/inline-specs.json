@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "style": "collage-v1",
+  "illustrations": [
+    {
+      "slot": "inline_1",
+      "template": "process",
+      "headline": "Пункты формулы",
+      "chips": [
+        {"icon": "doc", "text": "1354"},
+        {"icon": "layers", "text": "пункт 1"},
+        {"icon": "shield", "text": "1375"}
+      ],
+      "sticky": {"text": "независимый", "color": "pink"},
+      "steps": [
+        {"title": "Признаки", "subtitle": "из описания", "chip": "существо", "variant": "icon"},
+        {"title": "Пункт 1", "subtitle": "независимый", "chip": "охрана", "variant": "lines"},
+        {"title": "Зависимые", "subtitle": "по п. 1", "chip": "варианты", "variant": "toggles"}
+      ],
+      "conclusion": {"box_lines": ["формула", "охрана"], "highlight_word": "охрана", "chip": "1354"},
+      "alt": "Цепочка: независимый пункт формулы, зависимые пункты и связь с описанием изобретения",
+      "figcaption": "Независимый пункт задаёт охрану; зависимые уточняют варианты без расширения за раскрытие."
+    },
+    {
+      "slot": "inline_2",
+      "template": "checklist",
+      "headline": "Существенные признаки",
+      "chips": [
+        {"icon": "doc", "text": "1354"},
+        {"icon": "warning", "text": "ширина"},
+        {"icon": "layers", "text": "чертежи"}
+      ],
+      "sticky": {"text": "охрана", "color": "yellow"},
+      "checklist_title": "В независимом пункте",
+      "checklist_rows": [
+        {"text": "Признак в описании", "icon": "doc"},
+        {"text": "Связь с чертежом", "icon": "layers"},
+        {"text": "Без маркетинга", "icon": "shield"},
+        {"text": "Обобщение параметров", "icon": "globe"},
+        {"text": "Сверка с аналогами", "icon": "warning"}
+      ],
+      "conclusion": {"box_lines": ["широкая", "охрана"], "highlight_word": "широкая", "chip": "1354"},
+      "alt": "Чек-лист существенных признаков в формуле изобретения для широкой охраны",
+      "figcaption": "Каждый признак в независимом пункте должен быть в описании и на чертежах."
+    }
+  ]
+}

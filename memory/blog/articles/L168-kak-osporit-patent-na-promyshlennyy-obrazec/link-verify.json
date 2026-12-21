@@ -1,0 +1,114 @@
+{
+  "source": "memory/blog/articles/L168-kak-osporit-patent-na-promyshlennyy-obrazec/article.html",
+  "total_links": 11,
+  "failed_count": 1,
+  "privacy_policy_violations": [],
+  "verdict": "fail",
+  "links": [
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/d64961e488e2fc6119b55f68178ea9051a94353f/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/c9215606f5a79df1a88066c357347f4a8d61f7c0/",
+      "status": 200,
+      "ok": true,
+      "method": "GET",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/osparivanie_patenta_osnovaniya_poryadok_i_dokumentyi",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/osparivanie_patenta_osnovaniya_poryadok_i_dokumentyi"
+    },
+    {
+      "url": "/promyshlennyy_obrazets_kak_ocenivayut_narushenie_patenta",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/promyshlennyy_obrazets_kak_ocenivayut_narushenie_patenta"
+    },
+    {
+      "url": "/kak_poluchit_patent_na_promyishlennyiy_obrazec_zayavka_izobrazheniya_i_ekspertiza",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/kak_poluchit_patent_na_promyishlennyiy_obrazec_zayavka_izobrazheniya_i_ekspertiza"
+    },
+    {
+      "url": "/palata_po_patentnym_sporam_s_chem_mozhno_obratitsya",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/palata_po_patentnym_sporam_s_chem_mozhno_obratitsya"
+    },
+    {
+      "url": "/news",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/news"
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/01dd6760f9a5cba6c8224dbc6feb1fd2cd111b55/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://searchplatform.rospatent.gov.ru/patents",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://fips.ru/about/otdelenie-palata-po-patentnym-sporam/pravila-podachi-vozrazheniy-i-zayavleniy-i-ikh-rassmotreniya-v-palate-po-patentnym-sporam.php",
+      "status": 403,
+      "ok": false,
+      "method": "GET",
+      "error": "HTTP Error 403: Forbidden",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/patent",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/patent"
+    }
+  ]
+}

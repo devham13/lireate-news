@@ -1,12 +1,13 @@
 {
   "headline_lines": [
-    "Формула: независимый пункт и охрана"
+    "Формула: независимый",
+    "пункт и охрана"
   ],
   "highlight": "охрана",
   "sticky_text": "ст. 1354",
   "sticky_underline": "1354",
   "sticky_color": "yellow",
-  "badge_label": "Патент",
+  "badge_label": "ПАТЕНТ",
   "label_chips": [
     [
       "1354",

@@ -1,9 +1,9 @@
 {
   "source": "memory/blog/articles/L167-formula-izobreteniya-kak-opisat-razrabotku-shirokaya-ohrana/article.html",
   "total_links": 8,
-  "failed_count": 0,
+  "failed_count": 1,
   "privacy_policy_violations": [],
-  "verdict": "pass",
+  "verdict": "fail",
   "links": [
     {
       "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/01dd6760f9a5cba6c8224dbc6feb1fd2cd111b55/",
@@ -54,10 +54,10 @@
     },
     {
       "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/4b30fa7ca4e5733597a1bc9b2b12351cc5c430e6/",
-      "status": 200,
-      "ok": true,
-      "method": "HEAD",
-      "error": null,
+      "status": null,
+      "ok": false,
+      "method": "GET",
+      "error": "<urlopen error _ssl.c:983: The handshake operation timed out>",
       "kind": "external",
       "skipped": false
     },
