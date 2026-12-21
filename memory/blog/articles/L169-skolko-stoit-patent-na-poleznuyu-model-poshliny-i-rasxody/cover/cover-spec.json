@@ -1,0 +1,33 @@
+{
+  "headline_lines": [
+    "Полезная модель: 15",
+    "000 ₽ минимум"
+  ],
+  "highlight": "15 000 ₽",
+  "sticky_text": "10 лет",
+  "sticky_underline": "10",
+  "sticky_color": "yellow",
+  "badge_label": "ПАТЕНТ",
+  "label_chips": [
+    [
+      "1351",
+      "black"
+    ],
+    [
+      "10 лет",
+      "white"
+    ],
+    [
+      "пошлины",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "Этапы оплаты",
+  "ui_card_rows": [
+    "1.2+1.9",
+    "1.17",
+    "1.20.2"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": ""
+}
