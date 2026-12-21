@@ -1,0 +1,139 @@
+{
+  "source": "memory/blog/articles/L169-skolko-stoit-patent-na-poleznuyu-model-poshliny-i-rasxody/article.html",
+  "total_links": 14,
+  "failed_count": 1,
+  "privacy_policy_violations": [],
+  "verdict": "fail",
+  "links": [
+    {
+      "url": "https://rospatent.gov.ru/ru/activities/dues/table",
+      "status": null,
+      "ok": false,
+      "method": "GET",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_487430/8fc527f897d9582cf7202cbdeb16625354d7fd01/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/patent_na_poleznuyu_model_rospatent",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/patent_na_poleznuyu_model_rospatent"
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/9e7ee220e4fac9a5158bb4406a5cb4e224e5122e/",
+      "status": 200,
+      "ok": true,
+      "method": "GET",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/0860a4528690b4fcd09e759150c045c205b0eac3/",
+      "status": 200,
+      "ok": true,
+      "method": "GET",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/chto_mozhno_zapatentovat_kak_poleznuyu_model",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/chto_mozhno_zapatentovat_kak_poleznuyu_model"
+    },
+    {
+      "url": "/skolko_stoit_patent_na_izobretenie_poshlinyi_rospatenta_po_etapam",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/skolko_stoit_patent_na_izobretenie_poshlinyi_rospatenta_po_etapam"
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/acb8f26752d1e1d48515a26abfc8d77fe06d768d/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.gosuslugi.ru/life/details/gosudarstvennaya_registratsiya_poleznoy_modeli_i_vydacha_patenta_na_poleznuyu_model",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/patent",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/patent"
+    },
+    {
+      "url": "https://t.me/lireate_patent",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://wa.me/79600484957",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://max.ru/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    }
+  ]
+}

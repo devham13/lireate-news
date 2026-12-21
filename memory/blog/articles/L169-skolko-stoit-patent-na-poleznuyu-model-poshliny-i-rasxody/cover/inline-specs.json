@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "style": "collage-v1",
+  "illustrations": [
+    {
+      "slot": "inline_1",
+      "template": "bad_good",
+      "headline": "Пошлины ПМ",
+      "chips": [
+        {"icon": "doc", "text": "1.2"},
+        {"icon": "warning", "text": "срок"},
+        {"icon": "shield", "text": "ФИПС"}
+      ],
+      "sticky": {"text": "2 000 ₽", "color": "yellow"},
+      "bad": {
+        "header": "BAD",
+        "lines": ["Отложить 1.9", "Путать с изобретением", "Копировать старые суммы"]
+      },
+      "good": {
+        "header": "GOOD",
+        "lines": ["1.2 + 1.9 вместе", "Таблица Роспатента", "Номер заявки в платеже"]
+      },
+      "side_checklist": ["1.2", "1.9", "1.17"],
+      "conclusion": {"box_lines": ["15 000 ₽", "этапы"], "highlight_word": "этапы", "chip": "ПМ"},
+      "alt": "Ошибка: ждать решения по существу без оплаты 1.2; правильно: заплатить 1.2 сразу после подачи заявки на полезную модель",
+      "figcaption": "П. 1.2 - старт формальной экспертизы; без квитанции заявка не уйдёт в работу."
+    },
+    {
+      "slot": "inline_2",
+      "template": "process",
+      "headline": "Маршрут 1.2+1.9",
+      "chips": [
+        {"icon": "clock", "text": "вместе"},
+        {"icon": "doc", "text": "5 000"},
+        {"icon": "layers", "text": "ПМ"}
+      ],
+      "sticky": {"text": "существо", "color": "pink"},
+      "steps": [
+        {"title": "Подача", "subtitle": "пакет", "chip": "1376", "variant": "icon"},
+        {"title": "Оплата", "subtitle": "1.2 + 1.9", "chip": "5 000 ₽", "variant": "lines"},
+        {"title": "Формальная", "subtitle": "экспертиза", "chip": "ФИПС", "variant": "toggles"},
+        {"title": "Патент", "subtitle": "п. 1.17", "chip": "10 лет", "variant": "lines"}
+      ],
+      "conclusion": {"box_lines": ["одновременно", "1.9"], "highlight_word": "1.9", "chip": "3 000 ₽"},
+      "alt": "Цепочка: оплата 1.2 и 1.9 одновременно, затем формальная и автоматическая экспертиза по существу полезной модели",
+      "figcaption": "Для полезной модели экспертиза по существу идёт после формальной без отдельного ходатайства, но оплату 1.9 всё равно нужно внести вовремя."
+    },
+    {
+      "slot": "inline_3",
+      "template": "checklist",
+      "headline": "Поддержание 6–10",
+      "chips": [
+        {"icon": "doc", "text": "1.20.2"},
+        {"icon": "clock", "text": "10 лет"},
+        {"icon": "warning", "text": "срок"}
+      ],
+      "sticky": {"text": "календарь", "color": "yellow"},
+      "checklist_title": "Контроль",
+      "checklist_rows": [
+        {"text": "Годы 1–5 в п. 1.17", "icon": "doc"},
+        {"text": "Платежи с 6-го года", "icon": "clock"},
+        {"text": "Квитанции в папке заявки", "icon": "layers"},
+        {"text": "Напоминание за 60 дней", "icon": "shield"},
+        {"text": "Таблица Роспатента", "icon": "globe"}
+      ],
+      "conclusion": {"box_lines": ["1.20.2", "23 000 ₽"], "highlight_word": "1.20.2", "chip": "ПМ"},
+      "alt": "Чек-лист: оплата пошлины 1.17 после решения о выдаче патента на полезную модель",
+      "figcaption": "10 000 ₽ по п. 1.17 покрывает выдачу электронного патента и поддержание за первые пять лет."
+    }
+  ]
+}

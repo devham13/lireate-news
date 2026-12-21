@@ -4069,7 +4069,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L169 — Сколько стоит патент на полезную модель: пошлины и расходы
 
-- **status:** new
+- **status:** written
 - **cluster_id:** A149
 - **priority:** P3
 - **site:** lireate
