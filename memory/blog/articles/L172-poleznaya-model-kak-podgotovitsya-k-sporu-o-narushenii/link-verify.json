@@ -1,9 +1,9 @@
 {
   "source": "memory/blog/articles/L172-poleznaya-model-kak-podgotovitsya-k-sporu-o-narushenii/article.html",
   "total_links": 15,
-  "failed_count": 0,
+  "failed_count": 1,
   "privacy_policy_violations": [],
-  "verdict": "pass",
+  "verdict": "fail",
   "links": [
     {
       "url": "/kak_dokazat_narushenie_patenta_analiz_obekta_i_dokazatelstva",
@@ -19,7 +19,7 @@
       "url": "https://searchplatform.rospatent.gov.ru/patents",
       "status": 200,
       "ok": true,
-      "method": "GET",
+      "method": "HEAD",
       "error": null,
       "kind": "external",
       "skipped": false
@@ -28,13 +28,13 @@
       "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/2ffc1c12af8092a1d40b1948dc25316dc7562b6b/",
       "status": 200,
       "ok": true,
-      "method": "GET",
+      "method": "HEAD",
       "error": null,
       "kind": "external",
       "skipped": false
     },
     {
-      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/0860a4528690b4fcd09e759150c045c205b0eac3/",
       "status": 200,
       "ok": true,
       "method": "HEAD",
@@ -46,7 +46,7 @@
       "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/01dd6760f9a5cba6c8224dbc6feb1fd2cd111b55/",
       "status": 200,
       "ok": true,
-      "method": "GET",
+      "method": "HEAD",
       "error": null,
       "kind": "external",
       "skipped": false
@@ -55,7 +55,7 @@
       "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/d64961e488e2fc6119b55f68178ea9051a94353f/",
       "status": 200,
       "ok": true,
-      "method": "GET",
+      "method": "HEAD",
       "error": null,
       "kind": "external",
       "skipped": false
@@ -94,17 +94,17 @@
       "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/11c74717682795e6ef099015bbcba71081a5b918/",
       "status": 200,
       "ok": true,
-      "method": "HEAD",
+      "method": "GET",
       "error": null,
       "kind": "external",
       "skipped": false
     },
     {
       "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/c7d762de66d8b3c25467600f29df8116978ea344/",
-      "status": 200,
-      "ok": true,
-      "method": "HEAD",
-      "error": null,
+      "status": null,
+      "ok": false,
+      "method": "GET",
+      "error": "<urlopen error _ssl.c:983: The handshake operation timed out>",
       "kind": "external",
       "skipped": false
     },
@@ -112,7 +112,7 @@
       "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/a68c2e03d7967da86ff598906972cd025196845e/",
       "status": 200,
       "ok": true,
-      "method": "HEAD",
+      "method": "GET",
       "error": null,
       "kind": "external",
       "skipped": false
