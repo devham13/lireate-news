@@ -22,12 +22,12 @@
       "pink"
     ]
   ],
-  "ui_card_title": "Маршрут",
+  "ui_card_title": "Спор ПМ",
   "ui_card_rows": [
     "реестр",
-    "документы",
-    "сравнение"
+    "формула",
+    "претензия"
   ],
   "stage_background": "#ffffff",
-  "left_memo": ""
+  "left_memo": "реестр · формула · претензия"
 }

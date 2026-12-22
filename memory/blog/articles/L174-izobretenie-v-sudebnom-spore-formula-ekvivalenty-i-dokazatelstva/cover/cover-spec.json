@@ -21,12 +21,12 @@
       "white"
     ]
   ],
-  "ui_card_title": "Анализ",
+  "ui_card_title": "Спор ИЗ",
   "ui_card_rows": [
-    "пункт",
-    "признаки",
+    "реестр",
+    "формула",
     "эксперт"
   ],
   "stage_background": "#ffffff",
-  "left_memo": ""
+  "left_memo": "реестр · формула · эквивалент"
 }

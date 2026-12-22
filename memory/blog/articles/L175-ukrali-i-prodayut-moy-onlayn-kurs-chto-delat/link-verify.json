@@ -1,6 +1,6 @@
 {
   "source": "memory/blog/articles/L175-ukrali-i-prodayut-moy-onlayn-kurs-chto-delat/article.html",
-  "total_links": 9,
+  "total_links": 14,
   "failed_count": 0,
   "privacy_policy_violations": [],
   "verdict": "pass",
@@ -9,7 +9,7 @@
       "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/be05678dc42ddc67aae5be9ba9beebd367fb9a3f/",
       "status": 200,
       "ok": true,
-      "method": "HEAD",
+      "method": "GET",
       "error": null,
       "kind": "external",
       "skipped": false
@@ -18,7 +18,7 @@
       "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/8729a73d82e444f858aa833f74191fd5de2f508d/",
       "status": 200,
       "ok": true,
-      "method": "HEAD",
+      "method": "GET",
       "error": null,
       "kind": "external",
       "skipped": false
@@ -33,10 +33,29 @@
       "skipped": false
     },
     {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/b131343c6f094841b1ed8c5e6db72a390ea3e11c/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/spor_zakazchika_i_razrabotchika_komu_prinadlezhit_prava_na_kod",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/spor_zakazchika_i_razrabotchika_komu_prinadlezhit_prava_na_kod"
+    },
+    {
       "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/61d6709b930465436b5adb0943843ed28ff5dd8e/",
       "status": 200,
       "ok": true,
-      "method": "GET",
+      "method": "HEAD",
       "error": null,
       "kind": "external",
       "skipped": false
@@ -82,13 +101,43 @@
       "checked_url": "/skopirovali_tekst_sayta_dokazatelstva_i_variantyi_zaschityi"
     },
     {
+      "url": "/skrinshoty_v_intellektualnom_spore_kak_otsenit_dokazatelstva",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/skrinshoty_v_intellektualnom_spore_kak_otsenit_dokazatelstva"
+    },
+    {
       "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/",
       "status": 200,
       "ok": true,
-      "method": "GET",
+      "method": "HEAD",
       "error": null,
       "kind": "external",
       "skipped": false
+    },
+    {
+      "url": "/pretenziya_zhaloba_platforme_ili_isk_kakoy_put_vybrat",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/pretenziya_zhaloba_platforme_ili_isk_kakoy_put_vybrat"
+    },
+    {
+      "url": "/kompensatsiya_ili_ubytki_kak_vybrat_trebovanie",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/kompensatsiya_ili_ubytki_kak_vybrat_trebovanie"
     }
   ]
 }

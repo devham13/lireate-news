@@ -54,12 +54,13 @@
     ]
   ],
   "cover_stage_background": "#ffffff",
-  "cover_ui_title": "Хронология",
+  "cover_left_memo": "заявка · 1495 · реестр",
+  "cover_ui_title": "Приоритет",
   "cover_ui_rows": [
     "дата",
-    "вид",
-    "спор"
+    "1495",
+    "реестр"
   ],
   "cover_renderer": "html_chromium",
-  "char_count": 3319
+  "char_count": 4092
 }

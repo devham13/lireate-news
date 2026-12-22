@@ -1,6 +1,6 @@
 {
   "source": "memory/blog/articles/L173-licenzionnyy-dogovor-na-programmu-dlya-evm/article.html",
-  "total_links": 14,
+  "total_links": 15,
   "failed_count": 0,
   "privacy_policy_violations": [],
   "verdict": "pass",
@@ -33,7 +33,7 @@
       "skipped": false
     },
     {
-      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/fdc59b28ee833cde980c9281e107bcaa6308bf1a/",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_28165/2401c8f5ae279ddb026b3249beb2198a5b59a78f/",
       "status": 200,
       "ok": true,
       "method": "HEAD",
@@ -45,16 +45,7 @@
       "url": "https://www.consultant.ru/document/cons_doc_LAW_487430/8fc527f897d9582cf7202cbdeb16625354d7fd01/",
       "status": 200,
       "ok": true,
-      "method": "HEAD",
-      "error": null,
-      "kind": "external",
-      "skipped": false
-    },
-    {
-      "url": "https://www.consultant.ru/document/cons_doc_LAW_28165/2401c8f5ae279ddb026b3249beb2198a5b59a78f/",
-      "status": 200,
-      "ok": true,
-      "method": "HEAD",
+      "method": "GET",
       "error": null,
       "kind": "external",
       "skipped": false
@@ -63,7 +54,25 @@
       "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/1e55b2c783fea90d228b43b1b447e0c04738a80d/",
       "status": 200,
       "ok": true,
-      "method": "GET",
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/61d6709b930465436b5adb0943843ed28ff5dd8e/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/26479f35ea4ceb422ecc82a4aeb1aab94d70e92f/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
       "error": null,
       "kind": "external",
       "skipped": false

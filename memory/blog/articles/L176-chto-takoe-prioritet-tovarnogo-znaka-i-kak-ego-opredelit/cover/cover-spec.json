@@ -21,12 +21,12 @@
       "pink"
     ]
   ],
-  "ui_card_title": "Хронология",
+  "ui_card_title": "Приоритет",
   "ui_card_rows": [
     "дата",
-    "вид",
-    "спор"
+    "1495",
+    "реестр"
   ],
   "stage_background": "#ffffff",
-  "left_memo": ""
+  "left_memo": "заявка · 1495 · реестр"
 }

@@ -1,6 +1,6 @@
 {
   "source": "memory/blog/articles/L172-poleznaya-model-kak-podgotovitsya-k-sporu-o-narushenii/article.html",
-  "total_links": 14,
+  "total_links": 15,
   "failed_count": 0,
   "privacy_policy_violations": [],
   "verdict": "pass",
@@ -19,7 +19,7 @@
       "url": "https://searchplatform.rospatent.gov.ru/patents",
       "status": 200,
       "ok": true,
-      "method": "HEAD",
+      "method": "GET",
       "error": null,
       "kind": "external",
       "skipped": false
@@ -28,7 +28,7 @@
       "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/2ffc1c12af8092a1d40b1948dc25316dc7562b6b/",
       "status": 200,
       "ok": true,
-      "method": "HEAD",
+      "method": "GET",
       "error": null,
       "kind": "external",
       "skipped": false
@@ -46,7 +46,7 @@
       "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/01dd6760f9a5cba6c8224dbc6feb1fd2cd111b55/",
       "status": 200,
       "ok": true,
-      "method": "HEAD",
+      "method": "GET",
       "error": null,
       "kind": "external",
       "skipped": false
@@ -55,7 +55,7 @@
       "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/d64961e488e2fc6119b55f68178ea9051a94353f/",
       "status": 200,
       "ok": true,
-      "method": "HEAD",
+      "method": "GET",
       "error": null,
       "kind": "external",
       "skipped": false
@@ -110,6 +110,15 @@
     },
     {
       "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/a68c2e03d7967da86ff598906972cd025196845e/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/d50f4dbbc518b4f87061e39183be01ab9aa461dd/",
       "status": 200,
       "ok": true,
       "method": "HEAD",

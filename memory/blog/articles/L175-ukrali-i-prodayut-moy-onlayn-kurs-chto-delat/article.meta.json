@@ -54,12 +54,13 @@
     ]
   ],
   "cover_stage_background": "#ffffff",
-  "cover_ui_title": "Проверка",
+  "cover_left_memo": "уроки · договор · фиксация",
+  "cover_ui_title": "Курс",
   "cover_ui_rows": [
-    "состав",
-    "права",
+    "уроки",
+    "договор",
     "фиксация"
   ],
   "cover_renderer": "html_chromium",
-  "char_count": 3703
+  "char_count": 8331
 }
