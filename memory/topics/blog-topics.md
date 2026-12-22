@@ -4141,3 +4141,108 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **faq_hints:** Чем фирменное наименование отличается от товарного знака?; Можно ли работать под похожим названием?
 - **internal_links:** konflikt_tovarnogo_znaka_i_firmennogo_naimenovaniya_kak_izbezhat_sudebnogo_spora, registraciya_tovarnogo_znaka
 - **cover_scene_hint:** ЕГРЮЛ — реестр ТЗ — однородность
+
+## L172 — Полезная модель: как подготовиться к спору о нарушении
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** poleznaya-model-kak-podgotovitsya-k-sporu-o-narushenii
+- **h1:** Полезная модель: как подготовиться к спору о нарушении
+- **title:** Полезная модель: подготовка к спору о нарушении
+- **seo_title:** Полезная модель: подготовка к спору о нарушении
+- **description:** Какие признаки формулы и характеристики продукции исследуют в споре о полезной модели. Как собрать технические документы и проверить доводы сторон.
+- **lireate_seo_url:** poleznaya_model_kak_podgotovitsya_k_sporu_o_narushenii
+- **primary_query:** нарушение патента на полезную модель
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** patent
+- **h2_outline:** Формула и пределы охраны; Устройство и документация; Сопоставление признаков; Доказательства использования; Оспаривание патента
+- **internal_links:** kak_dokazat_narushenie_patenta_analiz_obekta_i_dokazatelstva, osparivanie_patenta_osnovaniya_poryadok_i_dokumentyi
+- **cover_scene_hint:** формула — устройство — таблица признаков
+
+## L173 — Лицензионный договор на программу для ЭВМ: виды, условия и регистрация
+
+- **status:** written
+- **priority:** P3
+- **site:** lireate
+- **lireate_category_id:** 19
+- **lireate_category_name:** Программа ЭВМ
+- **slug:** licenzionnyy-dogovor-na-programmu-dlya-evm
+- **h1:** Лицензионный договор на программу для ЭВМ: виды, условия и регистрация
+- **title:** Лицензионный договор на программу для ЭВМ
+- **seo_title:** Лицензионный договор на программу для ЭВМ
+- **description:** Какие лицензии бывают на ПО, какие условия обязательны и нужно ли регистрировать договор, если программа зарегистрирована в Роспатенте.
+- **lireate_seo_url:** licenzionnyy_dogovor_na_programmu_dlya_evm
+- **primary_query:** как оформить лицензионный договор на программу для эвм
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** registraciya_programm_evm
+- **h2_outline:** Договор ст 1235 и 1286; Открытая лицензия; Присоединение; Регистрация распоряжения
+- **internal_links:** registraciya_programm_evm, registraciya_programmyi_dlya_evm_v_rospatente_dokumentyi_poshlina_i_sroki
+- **cover_scene_hint:** договор — лицензия — реестр
+
+## L174 — Изобретение в судебном споре: формула, эквиваленты и доказательства
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** izobretenie-v-sudebnom-spore-formula-ekvivalenty-i-dokazatelstva
+- **h1:** Изобретение в судебном споре: формула, эквиваленты и доказательства
+- **title:** Изобретение в споре: формула и доказательства
+- **seo_title:** Изобретение в споре: формула и доказательства
+- **description:** Что исследовать при требованиях о нарушении патента на изобретение. Технические материалы, сравнение признаков и вопросы для специалиста.
+- **lireate_seo_url:** izobretenie_v_sudebnom_spore_formula_ekvivalenty_i_dokazatelstva
+- **primary_query:** как подготовиться к спору о нарушении патента на изобретение
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** patent
+- **h2_outline:** Формула; Признаки решения; Эквивалентность; Испытания; Экспертиза
+- **internal_links:** kak_dokazat_narushenie_patenta_analiz_obekta_i_dokazatelstva, vozrazhenie_protiv_vydachi_patenta_konkurentu
+- **cover_scene_hint:** формула — эквивалент — экспертиза
+
+## L175 — Украли и продают мой онлайн-курс: что делать?
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 11
+- **lireate_category_name:** Авторское право
+- **slug:** ukrali-i-prodayut-moy-onlayn-kurs-chto-delat
+- **h1:** Украли и продают мой онлайн-курс: что делать?
+- **title:** Украли и продают мой онлайн-курс: что делать
+- **seo_title:** Украли и продают мой онлайн-курс: что делать
+- **description:** Разбор состава курса, принадлежности прав и продавцов копий. Что подготовить для оценки ситуации юристом — без обещания исхода спора.
+- **lireate_seo_url:** ukrali_i_prodayut_moy_onlayn_kurs_chto_delat
+- **primary_query:** украли и продают мой онлайн-курс: как действовать
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav
+- **h2_outline:** Состав курса; Принадлежность прав; Продавцы копий; Юридическая помощь
+- **internal_links:** zashchita_avtorskih_prav, kak_zafiksirovat_narushenie_intellektualnyh_prav_v_internete
+- **cover_scene_hint:** курс — копия — продавец
+
+## L176 — Что такое приоритет товарного знака и как его определить?
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** chto-takoe-prioritet-tovarnogo-znaka-i-kak-ego-opredelit
+- **h1:** Что такое приоритет товарного знака и как его определить?
+- **title:** Приоритет товарного знака: как определить
+- **seo_title:** Приоритет товарного знака: как определить
+- **description:** Что такое приоритет товарного знака и как его определить. Даты заявок, виды приоритета, документы. Когда обращаться за помощью.
+- **lireate_seo_url:** chto_takoe_prioritet_tovarnogo_znaka_i_kak_ego_opredelit
+- **primary_query:** приоритет товарного знака
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** registraciya_tovarnogo_znaka
+- **h2_outline:** Даты заявок; Виды приоритета; Документы; Значение в споре
+- **internal_links:** registraciya_tovarnogo_znaka, vozrazhenie_protiv_registracii_chuzhogo_tovarnogo_znaka_sroki_i_poryadok
+- **cover_scene_hint:** заявка — дата — реестр
