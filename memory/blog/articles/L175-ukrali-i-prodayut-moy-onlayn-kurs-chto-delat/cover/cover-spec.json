@@ -1,0 +1,32 @@
+{
+  "headline_lines": [
+    "Копия онлайн-курса: что делать"
+  ],
+  "highlight": "курса",
+  "sticky_text": "1270",
+  "sticky_underline": "1270",
+  "sticky_color": "yellow",
+  "badge_label": "©",
+  "label_chips": [
+    [
+      "курс",
+      "black"
+    ],
+    [
+      "копия",
+      "pink"
+    ],
+    [
+      "права",
+      "white"
+    ]
+  ],
+  "ui_card_title": "Проверка",
+  "ui_card_rows": [
+    "состав",
+    "права",
+    "фиксация"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": ""
+}

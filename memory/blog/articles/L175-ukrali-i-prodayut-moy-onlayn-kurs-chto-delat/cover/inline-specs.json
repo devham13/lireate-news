@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "style": "collage-v1",
+  "illustrations": [
+    {
+      "slot": "inline_1",
+      "template": "checklist",
+      "headline": "Пункты договора",
+      "chips": [
+        {"icon": "doc", "text": "1288"},
+        {"icon": "shield", "text": "1270"},
+        {"icon": "warning", "text": "тираж"}
+      ],
+      "sticky": {"text": "прочитать приложения", "color": "pink"},
+      "checklist_title": "Проверить",
+      "checklist_rows": [
+        {"text": "Предмет и список иллюстраций", "icon": "doc"},
+        {"text": "Способы использования", "icon": "shield"},
+        {"text": "Лимит тиража и допечатка", "icon": "layers"},
+        {"text": "Электронная книга и мерч", "icon": "warning"},
+        {"text": "Территория и срок", "icon": "doc"}
+      ],
+      "conclusion": {"box_lines": ["договор", "акт"], "highlight_word": "договор", "chip": "1288"},
+      "alt": "Чеклист договора иллюстратора с издательством: права, тираж и носители",
+      "figcaption": "Один пропущенный пункт о цифровой версии или допечатке часто объясняет конфликт."
+    },
+    {
+      "slot": "inline_2",
+      "template": "bad_good",
+      "headline": "Тираж и носители",
+      "chips": [
+        {"icon": "doc", "text": "ISBN"},
+        {"icon": "layers", "text": "ebook"},
+        {"icon": "warning", "text": "мерч"}
+      ],
+      "sticky": {"text": "сверить с титулом", "color": "yellow"},
+      "bad": {"header": "BAD", "lines": ["Устная допечатка", "Тираж не в договоре", "Мерч без пункта"]},
+      "good": {"header": "GOOD", "lines": ["Цифра в договоре", "Скрин витрины с датой", "Запрос отчёта издателю"]},
+      "side_checklist": ["бумага", "ebook", "набор"],
+      "conclusion": {"box_lines": ["тираж", "факт"], "highlight_word": "тираж", "chip": "1270"},
+      "alt": "Сравнение лимита тиража по договору и фактического распространения книги",
+      "figcaption": "Тираж и носитель должны читаться из договора, а не из устных договорённостей редактора."
+    },
+    {
+      "slot": "inline_3",
+      "template": "process",
+      "headline": "Факт издания",
+      "chips": [
+        {"icon": "doc", "text": "титул"},
+        {"icon": "clock", "text": "скрин"},
+        {"icon": "shield", "text": "макет"}
+      ],
+      "sticky": {"text": "договор - книга - витрина", "color": "pink"},
+      "steps": [
+        {"title": "Экземпляр", "subtitle": "титул и ISBN", "chip": "ISBN", "variant": "toggles"},
+        {"title": "Скрины", "subtitle": "URL и дата", "chip": "web", "variant": "lines"},
+        {"title": "Сравнение", "subtitle": "макет vs печать", "chip": "акт", "variant": "icon"}
+      ],
+      "conclusion": {"box_lines": ["факты", "юрист"], "highlight_word": "факты", "chip": "1285"},
+      "alt": "Этапы сопоставления договора иллюстраций с фактическим изданием и витринами",
+      "figcaption": "Факт использования виден в экземпляре книги и в цифровых витринах, а не только в договоре."
+    }
+  ]
+}

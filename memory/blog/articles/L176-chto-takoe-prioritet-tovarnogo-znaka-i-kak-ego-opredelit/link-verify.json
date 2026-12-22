@@ -1,0 +1,67 @@
+{
+  "source": "memory/blog/articles/L176-chto-takoe-prioritet-tovarnogo-znaka-i-kak-ego-opredelit/article.html",
+  "total_links": 6,
+  "failed_count": 0,
+  "privacy_policy_violations": [],
+  "verdict": "pass",
+  "links": [
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/",
+      "status": 200,
+      "ok": true,
+      "method": "GET",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://searchplatform.rospatent.gov.ru/trademarks",
+      "status": 200,
+      "ok": true,
+      "method": "GET",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/reshenie_o_registratsii_tovarnogo_znaka_gde_posmotret_i_kak_uznat_status_zayavki",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/reshenie_o_registratsii_tovarnogo_znaka_gde_posmotret_i_kak_uznat_status_zayavki"
+    },
+    {
+      "url": "/nazvanie_firmyi_sovpadaet_s_chuzhim_tovarnyim_znakom_chto_delat",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/nazvanie_firmyi_sovpadaet_s_chuzhim_tovarnyim_znakom_chto_delat"
+    },
+    {
+      "url": "/vozrazhenie_protiv_registracii_chuzhogo_tovarnogo_znaka_sroki_i_poryadok",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/vozrazhenie_protiv_registracii_chuzhogo_tovarnogo_znaka_sroki_i_poryadok"
+    },
+    {
+      "url": "/registraciya_tovarnogo_znaka",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/registraciya_tovarnogo_znaka"
+    }
+  ]
+}

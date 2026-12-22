@@ -1,0 +1,67 @@
+{
+  "topic_id": "L174",
+  "slug": "izobretenie-v-sudebnom-spore-formula-ekvivalenty-i-dokazatelstva",
+  "h1": "Изобретение в судебном споре: формула, эквиваленты и доказательства",
+  "title": "Изобретение в споре: формула и доказательства",
+  "seo_title": "Изобретение в споре: формула и доказательства",
+  "description": "Что исследовать при требованиях о нарушении патента на изобретение. Технические материалы, сравнение признаков и вопросы для специалиста.",
+  "primary_query": "как подготовиться к спору о нарушении патента на изобретение",
+  "secondary_queries": [
+    "нарушение прав на изобретение",
+    "эквивалентные признаки патента",
+    "формула изобретения судебная экспертиза"
+  ],
+  "keywords": [
+    "спор о нарушении патента на изобретение",
+    "нарушение прав на изобретение",
+    "эквивалентные признаки патента",
+    "защита изобретения в суде",
+    "доказательства использования изобретения"
+  ],
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 20,
+  "lireate_category_name": "Патент",
+  "target_service": "patent",
+  "lireate_seo_url": "izobretenie_v_sudebnom_spore_formula_ekvivalenty_i_dokazatelstva",
+  "canonical_path": "/izobretenie_v_sudebnom_spore_formula_ekvivalenty_i_dokazatelstva",
+  "news_list_url": "/news?num=2&category=20",
+  "meta_ab": {
+    "title_seo": "Изобретение в споре: формула и доказательства",
+    "title_ctr": "Патент на изобретение: эквиваленты и экспертиза",
+    "title_aeo": "Изобретение в судебном споре: что исследовать?",
+    "description_seo": "Что исследовать при требованиях о нарушении патента на изобретение. Технические материалы, сравнение признаков и вопросы для специалиста.",
+    "description_ctr": "Claim chart, способ или продукт и вопросы эксперту без обещания исхода.",
+    "description_aeo": "По п. 3 ст. 1358 учитывают каждый признак или эквивалент на дату приоритета; формула из реестра — ядро спора."
+  },
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "формула — эквивалент — экспертиза",
+  "cover_headline": "Изобретение в споре: формула",
+  "cover_highlight": "споре",
+  "cover_sticky": "1358",
+  "cover_sticky_underline": "1358",
+  "cover_label_chips": [
+    [
+      "формула",
+      "black"
+    ],
+    [
+      "эквивалент",
+      "pink"
+    ],
+    [
+      "эксперт",
+      "white"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_ui_title": "Анализ",
+  "cover_ui_rows": [
+    "пункт",
+    "признаки",
+    "эксперт"
+  ],
+  "cover_renderer": "html_chromium",
+  "char_count": 4570
+}

@@ -1,0 +1,24 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#lireate-organization",
+      "name": "Лирейт"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "#article-l173",
+      "headline": "Лицензионный договор на программу для ЭВМ: виды, условия и регистрация",
+      "description": "Какие лицензии бывают на ПО, какие условия обязательны и нужно ли регистрировать договор, если программа зарегистрирована в Роспатенте.",
+      "datePublished": "2026-12-22", // pragma: allowlist secret
+      "dateModified": "2026-12-22", // pragma: allowlist secret
+      "inLanguage": "ru",
+      "url": "/licenzionnyy_dogovor_na_programmu_dlya_evm",
+      "image": "/template/images/blog/l173_licenzionnyy_dogovor_na_programmu_dlya_evm_cover.png",
+      "author": {
+        "@id": "#lireate-organization"
+      }
+    }
+  ]
+}

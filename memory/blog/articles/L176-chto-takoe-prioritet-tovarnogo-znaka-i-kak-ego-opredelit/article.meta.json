@@ -1,0 +1,65 @@
+{
+  "topic_id": "L176",
+  "slug": "chto-takoe-prioritet-tovarnogo-znaka-i-kak-ego-opredelit",
+  "h1": "Что такое приоритет товарного знака и как его определить?",
+  "title": "Приоритет товарного знака: как определить",
+  "seo_title": "Приоритет товарного знака: как определить",
+  "description": "Что такое приоритет товарного знака и как его определить. Даты заявок, виды приоритета, документы. Когда обращаться за помощью.",
+  "primary_query": "приоритет товарного знака",
+  "secondary_queries": [
+    "дата приоритета товарного знака",
+    "конвенционный приоритет товарный знак"
+  ],
+  "keywords": [
+    "приоритет товарного знака",
+    "дата приоритета заявки",
+    "конвенционный приоритет",
+    "сходство и приоритет"
+  ],
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 9,
+  "lireate_category_name": "Товарный знак",
+  "target_service": "registraciya_tovarnogo_znaka",
+  "lireate_seo_url": "chto_takoe_prioritet_tovarnogo_znaka_i_kak_ego_opredelit",
+  "canonical_path": "/chto_takoe_prioritet_tovarnogo_znaka_i_kak_ego_opredelit",
+  "news_list_url": "/news?num=2&category=9",
+  "meta_ab": {
+    "title_seo": "Приоритет товарного знака: как определить",
+    "title_ctr": "Кто раньше подал заявку? Даты и виды приоритета",
+    "title_aeo": "Что такое приоритет товарного знака?",
+    "description_seo": "Что такое приоритет товарного знака и как его определить. Даты заявок, виды приоритета, документы. Когда обращаться за помощью.",
+    "description_ctr": "Карточка в реестре, заявка и конвенционный приоритет — в одной таблице.",
+    "description_aeo": "Приоритет по ст. 1494 задаёт хронологию при сходстве; виды приоритета — в заявке и документах Роспатента."
+  },
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "заявка — дата — реестр",
+  "cover_headline": "Приоритет товарного знака",
+  "cover_highlight": "знака",
+  "cover_sticky": "1494",
+  "cover_sticky_underline": "1494",
+  "cover_label_chips": [
+    [
+      "заявка",
+      "white"
+    ],
+    [
+      "1494",
+      "black"
+    ],
+    [
+      "реестр",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_ui_title": "Хронология",
+  "cover_ui_rows": [
+    "дата",
+    "вид",
+    "спор"
+  ],
+  "cover_renderer": "html_chromium",
+  "char_count": 3319
+}

@@ -1,0 +1,32 @@
+{
+  "headline_lines": [
+    "Изобретение в споре: формула"
+  ],
+  "highlight": "споре",
+  "sticky_text": "1358",
+  "sticky_underline": "1358",
+  "sticky_color": "yellow",
+  "badge_label": "ПАТЕНТ",
+  "label_chips": [
+    [
+      "формула",
+      "black"
+    ],
+    [
+      "эквивалент",
+      "pink"
+    ],
+    [
+      "эксперт",
+      "white"
+    ]
+  ],
+  "ui_card_title": "Анализ",
+  "ui_card_rows": [
+    "пункт",
+    "признаки",
+    "эксперт"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": ""
+}
