@@ -4403,7 +4403,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L184 — Патент на полезную модель: срок действия и как не пропустить продление
 
-- **status:** new
+- **status:** written
 - **priority:** P2
 - **site:** lireate
 - **lireate_category_id:** 10
