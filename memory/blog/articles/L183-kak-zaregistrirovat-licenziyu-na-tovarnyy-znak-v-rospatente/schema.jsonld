@@ -1,0 +1,23 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#lireate-organization",
+      "name": "Лирейт"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "#article-l183",
+      "headline": "Как зарегистрировать лицензию на товарный знак в Роспатенте?",
+      "description": "Как зарегистрировать лицензию на товарный знак в Роспатенте: договор, пошлина, сроки и последствия незарегистрированной лицензии. Пошаговая инструкция для сторон.",
+      "datePublished": "2026-12-23", // pragma: allowlist secret
+      "dateModified": "2026-12-23", // pragma: allowlist secret
+      "inLanguage": "ru",
+      "url": "/kak_zaregistrirovat_licenziyu_na_tovarnyy_znak_v_rospatente",
+      "author": {
+        "@id": "#lireate-organization"
+      }
+    }
+  ]
+}

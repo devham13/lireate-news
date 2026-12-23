@@ -1,0 +1,26 @@
+{
+  "policy_id": "utility_only_v1",
+  "overall": "PASS",
+  "reports": [
+    {
+      "gate": "article",
+      "article_dir": "memory/blog/articles/L180-mozhno-li-uskorit-registraciyu-tovarnogo-znaka-v-rospatente",
+      "status": "PASS",
+      "metrics": {
+        "numbered_list_items": 5,
+        "h2_sections": 5,
+        "faq_h3": 6,
+        "tables": 2,
+        "blockquotes": 2,
+        "ul_lists": 1,
+        "action_markers": 15,
+        "water_hits": []
+      },
+      "errors": [],
+      "warnings": [
+        "meta_ab.title_seo не содержит ключевые слова из primary_query: ['сроки']",
+        "char_count=8098 вне 8500–9500"
+      ]
+    }
+  ]
+}

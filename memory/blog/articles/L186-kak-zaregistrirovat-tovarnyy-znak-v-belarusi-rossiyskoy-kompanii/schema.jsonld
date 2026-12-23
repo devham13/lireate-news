@@ -1,0 +1,23 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#lireate-organization",
+      "name": "Лирейт"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "#article-l186",
+      "headline": "Как зарегистрировать товарный знак в Беларуси российской компании?",
+      "description": "Как зарегистрировать товарный знак в Беларуси российской компании: национальная заявка, ЕАЭС и проверка в реестре. Пошаговый план без путаницы с охраной только в РФ.",
+      "datePublished": "2026-12-23", // pragma: allowlist secret
+      "dateModified": "2026-12-23", // pragma: allowlist secret
+      "inLanguage": "ru",
+      "url": "/kak_zaregistrirovat_tovarnyy_znak_v_belarusi_rossiyskoy_kompanii",
+      "author": {
+        "@id": "#lireate-organization"
+      }
+    }
+  ]
+}

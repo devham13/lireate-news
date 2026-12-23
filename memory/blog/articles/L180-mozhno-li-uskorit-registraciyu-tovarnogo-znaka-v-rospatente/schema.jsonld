@@ -1,0 +1,23 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#lireate-organization",
+      "name": "Лирейт"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "#article-l180",
+      "headline": "Можно ли ускорить регистрацию товарного знака в Роспатенте?",
+      "description": "Можно ли ускорить регистрацию товарного знака в Роспатенте: сроки экспертизы, ускоренные процедуры, что реально сокращает ожидание. Чек-лист для заявителя.",
+      "datePublished": "2026-12-23", // pragma: allowlist secret
+      "dateModified": "2026-12-23", // pragma: allowlist secret,
+      "inLanguage": "ru",
+      "url": "/mozhno_li_uskorit_registraciyu_tovarnogo_znaka_v_rospatente",
+      "author": {
+        "@id": "#lireate-organization"
+      }
+    }
+  ]
+}

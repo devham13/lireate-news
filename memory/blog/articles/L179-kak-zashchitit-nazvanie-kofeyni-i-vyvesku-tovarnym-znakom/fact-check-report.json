@@ -1,0 +1,31 @@
+{
+  "article": "memory/blog/articles/L179-kak-zashchitit-nazvanie-kofeyni-i-vyvesku-tovarnym-znakom/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 3,
+  "verified_facts_count": 2,
+  "unverified_facts_count": 1,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "т владельца точки без обещания регистрации. 23.12.2026; не юрконсультация. Коротко: Для кофейни чаще зая",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "35 000",
+      "kind": "large_number",
+      "context": "овой платформе . Пошлины за один класс - ориентир 35 000 ₽ ( ПП РФ № 941 ). Название улицы или слово «coff",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1483",
+      "kind": "large_number",
+      "context": "coffee» в описательном виде могут попасть под ст. 1483 ГК РФ . Инструкция для владельца кофейни или пекар",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    }
+  ]
+}

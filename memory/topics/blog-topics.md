@@ -4246,3 +4246,223 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **h2_outline:** Даты заявок; Виды приоритета; Документы; Значение в споре
 - **internal_links:** registraciya_tovarnogo_znaka, vozrazhenie_protiv_registracii_chuzhogo_tovarnogo_znaka_sroki_i_poryadok
 - **cover_scene_hint:** заявка — дата — реестр
+
+## L177 — Как зарегистрировать название приложения как товарный знак?
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** kak-zaregistrirovat-nazvanie-prilozheniya-kak-tovarnyy-znak
+- **h1:** Как зарегистрировать название приложения как товарный знак?
+- **title:** Название приложения как товарный знак: как подать
+- **seo_title:** Название приложения как товарный знак: как подать
+- **description:** Как зарегистрировать название мобильного приложения как товарный знак: классы МКТУ, проверка имени и иконки, заявка в Роспатент. Пошагово без дубля страницы услуги.
+- **lireate_seo_url:** kak_zaregistrirovat_nazvanie_prilozheniya_kak_tovarnyy_znak
+- **primary_query:** как зарегистрировать название приложения как товарный знак
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** tovarnyy_znak_dlya_prilozheniya
+- **lireate_service_links:** /tovarnyy_znak_dlya_prilozheniya/, /registraciya_nazvaniya_sayta/, /proverka_nazvaniya_pered_registraciey/, /tovarnyy_znak_dlya_igry/
+- **h2_outline:** Проверка имени; Классы МКТУ для ПО; Заявка; Иконка vs словесный знак
+- **internal_links:** registraciya_programmy_dlya_evm_v_rospatente_dokumenty_poshlina_i_sroki, proverit_nazvanie_na_unikalnost
+- **cover_scene_hint:** приложение — МКТУ — заявка
+
+## L178 — Как зарегистрировать товарный знак на английском языке в России?
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** kak-zaregistrirovat-tovarnyy-znak-na-angliyskom-yazyke-v-rossii
+- **h1:** Как зарегистрировать товарный знак на английском языке в России?
+- **title:** Товарный знак на английском: регистрация в РФ
+- **seo_title:** Товарный знак на английском: регистрация в РФ
+- **description:** Как зарегистрировать товарный знак на английском в России: транслитерация, различительность, проверка в реестре и частые возражения экспертизы. Пошаговый гайд.
+- **lireate_seo_url:** kak_zaregistrirovat_tovarnyy_znak_na_angliyskom_yazyke_v_rossii
+- **primary_query:** как зарегистрировать товарный знак на английском языке
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** tovarnyy_znak_na_angliyskom_yazyke
+- **lireate_service_links:** /tovarnyy_znak_na_angliyskom_yazyke/, /tovarnyy_znak_na_inostrannom_yazyke/, /registraciya_slovesnogo_tovarnogo_znaka/, /proverka_tovarnogo_znaka_na_unikalnost/
+- **h2_outline:** Проверка обозначения; Транслит и сходство; Классы; Ответ на уведомление
+- **internal_links:** registraciya_slovesnogo_tovarnogo_znaka, proverka_nazvaniya_v_rospatente
+- **cover_scene_hint:** латиница — реестр — МКТУ
+
+## L179 — Как защитить название кофейни и вывеску товарным знаком?
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** kak-zashchitit-nazvanie-kofeyni-i-vyvesku-tovarnym-znakom
+- **h1:** Как защитить название кофейни и вывеску товарным знаком?
+- **title:** Название кофейни и вывеска: товарный знак
+- **seo_title:** Название кофейни и вывеска: товарный знак
+- **description:** Как защитить название кофейни или пекарни и вывеску через товарный знак: что заявлять, классы услуг общепита, проверка сходства. Пошаговый чек-лист для точки.
+- **lireate_seo_url:** kak_zashchitit_nazvanie_kofeyni_i_vyvesku_tovarnym_znakom
+- **primary_query:** как зарегистрировать товарный знак для кофейни
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** tovarnyy_znak_dlya_kofeyni_i_pekarni
+- **lireate_service_links:** /tovarnyy_znak_dlya_kofeyni_i_pekarni/, /tovarnyy_znak_dlya_vyveski/, /tovarnyy_znak_dlya_kafe_i_restorana/, /nazvanie_salona_krasoty/
+- **h2_outline:** Проверка названия; Вывеска в заявке; Классы 43; Подача
+- **internal_links:** registraciya_logotipa, proverka_logotipa
+- **cover_scene_hint:** вывеска — чашка — заявка
+
+## L180 — Можно ли ускорить регистрацию товарного знака в Роспатенте?
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** mozhno-li-uskorit-registraciyu-tovarnogo-znaka-v-rospatente
+- **h1:** Можно ли ускорить регистрацию товарного знака в Роспатенте?
+- **title:** Ускоренная регистрация товарного знака: когда возможна
+- **seo_title:** Ускоренная регистрация товарного знака: когда возможна
+- **description:** Можно ли ускорить регистрацию товарного знака в Роспатенте: сроки экспертизы, ускоренные процедуры, что реально сокращает ожидание. Чек-лист для заявителя.
+- **lireate_seo_url:** mozhno_li_uskorit_registraciyu_tovarnogo_znaka_v_rospatente
+- **primary_query:** ускоренная регистрация товарного знака сроки
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** uskorennaya_registraciya_tovarnogo_znaka
+- **lireate_service_links:** /uskorennaya_registraciya_tovarnogo_znaka/, /sroki_registracii_tovarnogo_znaka/, /status_zayavki_na_tovarnyy_znak/, /registraciya_tovarnogo_znaka_v_rospatente/
+- **h2_outline:** Базовые сроки; Ускорение; Статус заявки; Ошибки ожидания
+- **internal_links:** reshenie_o_registratsii_tovarnogo_znaka_gde_posmotret_i_kak_uznat_status_zayavki, podacha_zayavki_na_tovarnyy_znak
+- **cover_scene_hint:** календарь — экспертиза — статус
+
+## L181 — Обращение третьего лица против заявки на товарный знак: что делать заявителю?
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** obrashchenie-tretego-litsa-protiv-zayavki-na-tovarnyy-znak
+- **h1:** Обращение третьего лица против заявки на товарный знак: что делать заявителю?
+- **title:** Обращение третьего лица по заявке на ТЗ: ответ
+- **seo_title:** Обращение третьего лица по заявке на ТЗ: ответ
+- **description:** Обращение третьего лица против вашей заявки на товарный знак: сроки, доводы, ответ в Роспатент и изменение перечня. Пошагово для заявителя без обещания исхода.
+- **lireate_seo_url:** obrashchenie_tretego_litsa_protiv_zayavki_na_tovarnyy_znak
+- **primary_query:** обращение третьего лица заявка товарный знак
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** obrashchenie_tretego_lica_po_zayavke
+- **lireate_service_links:** /obrashchenie_tretego_lica_po_zayavke/, /vozrazhenie_protiv_registracii_tovarnogo_znaka/, /izmeneniya_v_zayavke_na_tovarnyy_znak/, /yurist_po_tovarnym_znakam/
+- **h2_outline:** Уведомление; Сроки ответа; Доводы; Изменение заявки
+- **internal_links:** vozrazhenie_protiv_registracii_chuzhogo_tovarnogo_znaka_sroki_i_poryadok, kak_poluchit_pismo_soglasie_na_registraciyu_tovarnogo_znaka
+- **cover_scene_hint:** обращение — ответ — реестр
+
+## L182 — Как зарегистрировать товарный знак для франшизы до договора концессии?
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** kak-zaregistrirovat-tovarnyy-znak-dlya-franshizy
+- **h1:** Как зарегистрировать товарный знак для франшизы до договора концессии?
+- **title:** Товарный знак для франшизы: регистрация до концессии
+- **seo_title:** Товарный знак для франшизы: регистрация до концессии
+- **description:** Как зарегистрировать товарный знак для франшизы до договора концессии: правообладатель, классы, запись лицензии и типичные ошибки сети. Пошагово.
+- **lireate_seo_url:** kak_zaregistrirovat_tovarnyy_znak_dlya_franshizy
+- **primary_query:** товарный знак для франшизы как зарегистрировать
+- **search_intent:** workflow
+- **article_mode:** B
+- **target_service:** tovarnyy_znak_dlya_franshizy
+- **lireate_service_links:** /tovarnyy_znak_dlya_franshizy/, /dogovor_kommercheskoy_koncessii/, /registraciya_brenda_kak_tovarnogo_znaka/, /licenziya_na_tovarnyy_znak/
+- **h2_outline:** Кто владелец знака; Классы сети; Концессия; Запись в реестре
+- **internal_links:** licenzionnyy_dogovor_na_tovarnyy_znak, registraciya_brenda
+- **cover_scene_hint:** франшиза — знак — договор
+
+## L183 — Как зарегистрировать лицензию на товарный знак в Роспатенте?
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** kak-zaregistrirovat-licenziyu-na-tovarnyy-znak-v-rospatente
+- **h1:** Как зарегистрировать лицензию на товарный знак в Роспатенте?
+- **title:** Лицензия на товарный знак: регистрация в Роспатенте
+- **seo_title:** Лицензия на товарный знак: регистрация в Роспатенте
+- **description:** Как зарегистрировать лицензию на товарный знак в Роспатенте: договор, пошлина, сроки и последствия незарегистрированной лицензии. Инструкция для сторон.
+- **lireate_seo_url:** kak_zaregistrirovat_licenziyu_na_tovarnyy_znak_v_rospatente
+- **primary_query:** регистрация лицензионного договора товарный знак
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** licenzionnyy_dogovor_na_tovarnyy_znak
+- **lireate_service_links:** /licenzionnyy_dogovor_na_tovarnyy_znak/, /licenziya_na_tovarnyy_znak/, /soprovozhdenie_registracii_tovarnogo_znaka/, /patentnyy_poverennyy_po_tovarnym_znakam/
+- **h2_outline:** Условия договора; Пакет документов; Пошлина; Запись в реестре
+- **internal_links:** registraciya_perehoda_prava_na_tovarnyy_znak, prodlenie_tovarnogo_znaka
+- **cover_scene_hint:** лицензия — договор — реестр
+
+## L184 — Патент на полезную модель: срок действия и как не пропустить продление
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 10
+- **lireate_category_name:** Патенты
+- **slug:** patent-na-poleznuyu-model-srok-deystviya-i-prodlenie
+- **h1:** Патент на полезную модель: срок действия и как не пропустить продление?
+- **title:** Патент на полезную модель: срок и продление
+- **seo_title:** Патент на полезную модель: срок и продление
+- **description:** Патент на полезную модель: срок действия, поддержание в силе и пошлины за продление по ГК РФ. Чек-лист дат и платежей, чтобы не потерять исключительное право.
+- **lireate_seo_url:** patent_na_poleznuyu_model_srok_deystviya_i_prodlenie
+- **primary_query:** срок действия патента на полезную модель продление
+- **search_intent:** checklist
+- **article_mode:** B
+- **target_service:** patent_na_poleznuyu_model
+- **lireate_service_links:** /patent_na_poleznuyu_model/, /patent/, /stoimost_patenta_na_izobretenie/, /stoimost_soprovozhdeniya_registracii_tovarnogo_znaka/
+- **h2_outline:** Срок патента; Годовые пошлины; Продление; Последствия пропуска
+- **internal_links:** poleznaya_model_kak_podgotovitsya_k_sporu_o_narushenii, kak_oformit_patent_na_poleznuyu_model_v_rospatente
+- **cover_scene_hint:** патент — календарь — пошлина
+
+## L185 — Как оформить отчуждение товарного знака и запись в реестре Роспатента?
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** kak-oformit-otchuzhdenie-tovarnogo-znaka-i-zapis-v-reestre
+- **h1:** Как оформить отчуждение товарного знака и запись в реестре Роспатента?
+- **title:** Отчуждение товарного знака: запись в реестре
+- **seo_title:** Отчуждение товарного знака: запись в реестре
+- **description:** Как оформить отчуждение товарного знака: договор, пошлина, подача в Роспатент и сроки записи перехода права. Пошагово для продавца и покупателя знака.
+- **lireate_seo_url:** kak_oformit_otchuzhdenie_tovarnogo_znaka_i_zapis_v_reestre
+- **primary_query:** отчуждение товарного знака регистрация перехода права
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** otchuzhdenie_tovarnogo_znaka
+- **lireate_service_links:** /otchuzhdenie_tovarnogo_znaka/, /registraciya_perehoda_prava_na_tovarnyy_znak/, /pereoformlenie_tovarnogo_znaka/, /prodazha_tovarnogo_znaka/
+- **h2_outline:** Договор отчуждения; Пакет в Роспатент; Пошлины; Проверка записи
+- **internal_links:** kupit_tovarnyy_znak, izmeneniya_v_reestre_tovarnyh_znakov
+- **cover_scene_hint:** договор — свидетельство — реестр
+
+## L186 — Как зарегистрировать товарный знак в Беларуси российской компании?
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** kak-zaregistrirovat-tovarnyy-znak-v-belarusi-rossiyskoy-kompanii
+- **h1:** Как зарегистрировать товарный знак в Беларуси российской компании?
+- **title:** Товарный знак в Беларуси для компании из РФ
+- **seo_title:** Товарный знак в Беларуси для компании из РФ
+- **description:** Как зарегистрировать товарный знак в Беларуси российской компании: национальная заявка, ЕАЭС и проверка в реестре. План без путаницы с охраной знака в РФ.
+- **lireate_seo_url:** kak_zaregistrirovat_tovarnyy_znak_v_belarusi_rossiyskoy_kompanii
+- **primary_query:** регистрация товарного знака в Беларуси для российской компании
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** registraciya_tovarnogo_znaka_v_belarusi
+- **lireate_service_links:** /registraciya_tovarnogo_znaka_v_belarusi/, /registraciya_tovarnogo_znaka_v_eaes/, /mezhdunarodnaya_registraciya_tovarnogo_znaka/, /tovarnyy_znak_v_rossii_dlya_inostrannyh_kompaniy/
+- **h2_outline:** Схема защиты; Проверка в РБ; Подача; Связка с знаком в РФ
+- **internal_links:** madridskaya_sistema_poshliny_i_podacha_iz_rossii, proverka_torgovogo_znaka_zaregistrirovannogo_v_kazahstane_ili_po_mezhdunarodnoy_zayavke
+- **cover_scene_hint:** РФ — Беларусь — реестр

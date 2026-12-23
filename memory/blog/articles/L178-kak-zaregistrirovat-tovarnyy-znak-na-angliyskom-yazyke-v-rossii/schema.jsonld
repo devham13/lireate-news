@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#lireate-organization",
+      "name": "Лирейт"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "#article-l178",
+      "headline": "Как зарегистрировать товарный знак на английском языке в России?",
+      "description": "Как зарегистрировать товарный знак на английском в России: транслитерация, различительность, проверка в реестре и типичные возражения экспертизы. Пошаговый гайд.",
+      "datePublished": "2026-12-23", // pragma: allowlist secret
+      "dateModified": "2026-12-23", // pragma: allowlist secret
+      "inLanguage": "ru",
+      "url": "/kak_zaregistrirovat_tovarnyy_znak_na_angliyskom_yazyke_v_rossii",
+      "image": "/template/images/blog/l178_kak_zaregistrirovat_tovarnyy_znak_na_angliyskom_yazyke_v_rossii_cover.png",
+      "author": { "@id": "#lireate-organization" }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "#howto-l178",
+      "name": "Как зарегистрировать товарный знак на английском языке в России?",
+      "description": "Проверка латиницы и транслита, описание с переводом, классы МКТУ, подача заявки и ответ на уведомление.",
+      "step": [
+        {"@type": "HowToStep", "name": "Шаг 1", "text": "Проверьте латиницу и транслит на поисковой платформе Роспатента."},
+        {"@type": "HowToStep", "name": "Шаг 2", "text": "Укажите транслитерацию и перевод в описании обозначения."},
+        {"@type": "HowToStep", "name": "Шаг 3", "text": "Подберите классы МКТУ под реальный ассортимент."},
+        {"@type": "HowToStep", "name": "Шаг 4", "text": "Оплатите пошлины и подайте заявку через online.rospatent.gov.ru."},
+        {"@type": "HowToStep", "name": "Шаг 5", "text": "Ответьте на уведомление экспертизы в срок."}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "#faq-l178",
+      "mainEntity": [
+        {"@type": "Question", "name": "Можно ли зарегистрировать товарный знак только латиницей?", "acceptedAnswer": {"@type": "Answer", "text": "Да, с описанием транслита и перевода при наличии смысла."}},
+        {"@type": "Question", "name": "Защищает ли регистрация латиницы кириллическое написание?", "acceptedAnswer": {"@type": "Answer", "text": "Нет, это разные обозначения."}},
+        {"@type": "Question", "name": "Сколько стоит регистрация на английском?", "acceptedAnswer": {"@type": "Answer", "text": "Ориентир 35 000 ₽ госпошлин за один класс по ПП РФ № 941."}}
+      ]
+    }
+  ]
+}

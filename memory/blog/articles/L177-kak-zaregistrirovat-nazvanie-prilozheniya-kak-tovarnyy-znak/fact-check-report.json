@@ -1,0 +1,108 @@
+{
+  "article": "memory/blog/articles/L177-kak-zaregistrirovat-nazvanie-prilozheniya-kak-tovarnyy-znak/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 14,
+  "verified_facts_count": 3,
+  "unverified_facts_count": 11,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "страция кода программы - отдельная история. 23.12.2026; не юрконсультация. Коротко: Имя приложения охран",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2024",
+      "kind": "date_or_year",
+      "context": "Скидка на электронную подачу ТЗ отменена с осени 2024 - ориентируйтесь на полную таблицу. После выдачи",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1477",
+      "kind": "large_number",
+      "context": ": Имя приложения охраняют как товарный знак ( ст. 1477 ГК РФ ), обычно в 9 классе МКТУ с товаром \"приложе",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "35 000",
+      "kind": "large_number",
+      "context": ".gov.ru с УКЭП; минимум госпошлин за один класс - 35 000 ₽ (пп. 2.1, 2.4, 2.11 ПП РФ № 941 ). Иконку сторо",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1483",
+      "kind": "large_number",
+      "context": "ее ранней датой приоритета - конфликт по п. 6 ст. 1483 ГК РФ - частая причина отказа. Не делайте вывод по",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "90717",
+      "kind": "large_number",
+      "context": "раммного обеспечения, загружаемые\" (базовый номер 90717 в классификаторе). Не делайте ставку только на общ",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1262",
+      "kind": "large_number",
+      "context": "МКТУ-13 → не смешивать с регистрацией кода по ст. 1262 ГК РФ (это другая услуга и 5 000 ₽ ). Подайте заяв",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "5 000",
+      "kind": "large_number",
+      "context": "ацией кода по ст. 1262 ГК РФ (это другая услуга и 5 000 ₽ ). Подайте заявку на словесный знак в Роспатент",
+      "verified": true,
+      "reason": "Numerical value '5000' matched in fact-bank context"
+    },
+    {
+      "fact": "4 000",
+      "kind": "large_number",
+      "context": "ю № 1 к ПП РФ № 941 : при подаче - пп. 2.1 и 2.4 (4 000 + 13 000 ₽ за один класс), после решения о регист",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "13 000",
+      "kind": "large_number",
+      "context": "ПП РФ № 941 : при подаче - пп. 2.1 и 2.4 (4 000 + 13 000 ₽ за один класс), после решения о регистрации - п",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "18 000",
+      "kind": "large_number",
+      "context": "ин класс), после решения о регистрации - п. 2.11 (18 000 ₽); итого ориентир 35 000 ₽ за один класс с элект",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1491",
+      "kind": "large_number",
+      "context": "- с них начинается отсчёт десяти лет охраны ( ст. 1491 ГК РФ ). Отвечайте на уведомления экспертизы в сро",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1024",
+      "kind": "large_number",
+      "context": "оиске Словесный Слово независимо от шрифта Плитка 1024×1024 Изобразительный Графическое решение иконки И",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "941",
+      "kind": "large_number",
+      "context": "е словесное обозначение, оплатите пошлины по ПП № 941 и подайте заявку через online.rospatent с УКЭП. До",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

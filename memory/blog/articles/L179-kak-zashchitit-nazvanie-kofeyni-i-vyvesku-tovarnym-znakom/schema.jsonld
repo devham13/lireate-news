@@ -1,0 +1,23 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#lireate-organization",
+      "name": "Лирейт"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "#article-l179",
+      "headline": "Как защитить название кофейни и вывеску товарным знаком?",
+      "description": "Как защитить название кофейни или пекарни и вывеску через товарный знак: что заявлять, классы услуг общепита, проверка сходства. Пошаговый чек-лист для точки.",
+      "datePublished": "2026-12-23", // pragma: allowlist secret
+      "dateModified": "2026-12-23", // pragma: allowlist secret,
+      "inLanguage": "ru",
+      "url": "/kak_zashchitit_nazvanie_kofeyni_i_vyvesku_tovarnym_znakom",
+      "author": {
+        "@id": "#lireate-organization"
+      }
+    }
+  ]
+}
