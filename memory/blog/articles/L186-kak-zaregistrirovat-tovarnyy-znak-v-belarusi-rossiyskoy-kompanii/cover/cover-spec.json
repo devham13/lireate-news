@@ -1,0 +1,33 @@
+{
+  "headline_lines": [
+    "Товарный знак в",
+    "Беларуси для РФ"
+  ],
+  "highlight": "Беларуси",
+  "sticky_text": "реестр · заявка",
+  "sticky_underline": "заявка",
+  "sticky_color": "yellow",
+  "badge_label": "ТЗ",
+  "label_chips": [
+    [
+      "ТЗ",
+      "black"
+    ],
+    [
+      "шаги",
+      "white"
+    ],
+    [
+      "Роспатент",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "Товарный знак в Беларуси для РФ",
+  "ui_card_rows": [
+    "searchplatform",
+    "online.rospatent",
+    "ГК РФ"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": "поиск · пошлина · запись"
+}

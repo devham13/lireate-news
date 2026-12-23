@@ -4425,7 +4425,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L185 — Как оформить отчуждение товарного знака и запись в реестре Роспатента?
 
-- **status:** new
+- **status:** written
 - **priority:** P2
 - **site:** lireate
 - **lireate_category_id:** 9
@@ -4447,7 +4447,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L186 — Как зарегистрировать товарный знак в Беларуси российской компании?
 
-- **status:** new
+- **status:** written
 - **priority:** P2
 - **site:** lireate
 - **lireate_category_id:** 9
