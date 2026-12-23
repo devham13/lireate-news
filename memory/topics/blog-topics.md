@@ -4359,7 +4359,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L182 — Как зарегистрировать товарный знак для франшизы до договора концессии?
 
-- **status:** new
+- **status:** written
 - **priority:** P2
 - **site:** lireate
 - **lireate_category_id:** 9
@@ -4381,7 +4381,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L183 — Как зарегистрировать лицензию на товарный знак в Роспатенте?
 
-- **status:** new
+- **status:** written
 - **priority:** P2
 - **site:** lireate
 - **lireate_category_id:** 9
