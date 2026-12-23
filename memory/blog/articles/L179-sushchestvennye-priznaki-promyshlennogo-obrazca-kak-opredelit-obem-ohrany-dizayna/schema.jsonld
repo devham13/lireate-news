@@ -1,0 +1,24 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#lireate-organization",
+      "name": "Лирейт"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "#article-l179",
+      "headline": "Существенные признаки промышленного образца: как определить объём охраны дизайна",
+      "description": "Что такое существенные признаки промобразца, как их перечислить в заявке и от чего зависит охрана внешнего вида изделия.",
+      "datePublished": "2026-12-23", // pragma: allowlist secret
+      "dateModified": "2026-12-23", // pragma: allowlist secret
+      "inLanguage": "ru",
+      "url": "/sushchestvennye_priznaki_promyshlennogo_obrazca_kak_opredelit_obem_ohrany_dizayna",
+      "image": "/template/images/blog/l179_sushchestvennye_priznaki_promyshlennogo_obrazca_kak_opredelit_obem_ohrany_dizayna_cover.png",
+      "author": {
+        "@id": "#lireate-organization"
+      }
+    }
+  ]
+}

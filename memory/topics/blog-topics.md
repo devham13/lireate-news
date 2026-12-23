@@ -4246,3 +4246,108 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **h2_outline:** Даты заявок; Виды приоритета; Документы; Значение в споре
 - **internal_links:** registraciya_tovarnogo_znaka, vozrazhenie_protiv_registracii_chuzhogo_tovarnogo_znaka_sroki_i_poryadok
 - **cover_scene_hint:** заявка — дата — реестр
+
+## L177 — Служебное изобретение: кому принадлежит патент и как оформить права
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** sluzhebnoe-izobretenie-komu-prinadlezhit-patent-i-kak-oformit-prava
+- **h1:** Служебное изобретение: кому принадлежит патент и как оформить права
+- **title:** Служебное изобретение: кому принадлежит патент
+- **seo_title:** Служебное изобретение: кому принадлежит патент
+- **description:** Когда изобретение служебное, кто подаёт заявку, какие документы оформить до подачи и как устроено вознаграждение автору.
+- **lireate_seo_url:** sluzhebnoe_izobretenie_komu_prinadlezhit_patent_i_kak_oformit_prava
+- **primary_query:** служебное изобретение
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** patent
+- **h2_outline:** Когда изобретение служебное; Уведомление работодателя; Кто подаёт заявку; Вознаграждение; Документы
+- **internal_links:** patent, sposoby-zashchity-izobreteniya
+- **cover_scene_hint:** уведомление — заявка — вознаграждение
+
+## L178 — Патентная экспертиза в суде: вопросы и материалы
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** patentnaya-ekspertiza-v-sude-voprosy-i-materialy
+- **h1:** Патентная экспертиза в суде: вопросы и материалы
+- **title:** Патентная экспертиза в суде: вопросы и материалы
+- **seo_title:** Патентная экспертиза в суде: вопросы и материалы
+- **description:** Как подготовить образцы и документы для судебной патентной экспертизы, сформулировать вопросы и проверить заключение.
+- **lireate_seo_url:** patentnaya_ekspertiza_v_sude_voprosy_i_materialy
+- **primary_query:** судебная патентная экспертиза
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** patent
+- **h2_outline:** Предмет исследования; Образцы и документы; Вопросы эксперту; Методика; Оценка заключения
+- **internal_links:** kak_dokazat_narushenie_patenta_analiz_obekta_i_dokazatelstva, osparivanie_patenta_osnovaniya_poryadok_i_dokumentyi
+- **cover_scene_hint:** образец — формула — заключение
+
+## L179 — Существенные признаки промышленного образца: как определить объём охраны дизайна
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** sushchestvennye-priznaki-promyshlennogo-obrazca-kak-opredelit-obem-ohrany-dizayna
+- **h1:** Существенные признаки промышленного образца: как определить объём охраны дизайна
+- **title:** Существенные признаки промышленного образца
+- **seo_title:** Существенные признаки промышленного образца
+- **description:** Что такое существенные признаки промобразца, как их перечислить в заявке и от чего зависит охрана внешнего вида изделия.
+- **lireate_seo_url:** sushchestvennye_priznaki_promyshlennogo_obrazca_kak_opredelit_obem_ohrany_dizayna
+- **primary_query:** существенные признаки промышленного образца
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** patent_prom_obr
+- **h2_outline:** Существенные признаки; Перечень; Связь с изображениями; Ошибки
+- **internal_links:** patent_prom_obr, promyshlennyy-obrazec-kak-ocenivayut-narushenie-patenta
+- **cover_scene_hint:** ракурс — перечень — реестр
+
+## L180 — Слили платный курс в Telegram: как защитить свои права?
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 11
+- **lireate_category_name:** Авторское право
+- **slug:** slili-platnyy-kurs-v-telegram-kak-zashchitit-svoi-prava
+- **h1:** Слили платный курс в Telegram: как защитить свои права?
+- **title:** Слили платный курс в Telegram: как защитить права
+- **seo_title:** Слили платный курс в Telegram: как защитить права
+- **description:** Слив платного курса в Telegram: права на материалы, фиксация распространения, данные об аккаунте и пакет для юриста.
+- **lireate_seo_url:** slili_platniy_kurs_v_telegram_kak_zashchitit_svoi_prava
+- **primary_query:** слили платный курс в telegram как защитить свои права
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav
+- **h2_outline:** Материалы и права; Фиксация; Участники; Юридическая помощь
+- **internal_links:** zashchita_avtorskih_prav, kak_zafiksirovat_narushenie_intellektualnyh_prav_v_internete, ukrali_i_prodayut_moy_onlayn_kurs_chto_delat
+- **cover_scene_hint:** канал — фиксация — претензия
+
+## L181 — Какие дела рассматривает Суд по интеллектуальным правам?
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** kakie-dela-rassmatrivaet-sud-po-intellektualnym-pravam
+- **h1:** Какие дела рассматривает Суд по интеллектуальным правам?
+- **title:** Какие дела рассматривает Суд по интеллектуальным правам
+- **seo_title:** Какие дела рассматривает Суд по интеллектуальным правам
+- **description:** Компетенция СИП: виды споров, первая инстанция и кассация, документы. Когда обращаться за помощью по маршруту дела.
+- **lireate_seo_url:** kakie_dela_rassmatrivaet_sud_po_intellektualnym_pravam
+- **primary_query:** суд по интеллектуальным правам
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** yurist_po_intellektualnoy_sobstvennosti
+- **h2_outline:** Вид спора; Стадия; Компетенция; Подготовка материалов
+- **internal_links:** v_kakoy_sud_obrashchatsya_po_intellektualnomu_sporu, kak_obzhalovat_reshenie_rospatenta_v_sude_po_intellektualnym_pravam, registraciya_tovarnogo_znaka
+- **cover_scene_hint:** СИП — стадия — документы
