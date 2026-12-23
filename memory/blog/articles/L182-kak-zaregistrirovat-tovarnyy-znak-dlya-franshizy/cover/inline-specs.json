@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "style": "collage-v1",
+  "illustrations": [
+    {
+      "slot": "inline_1",
+      "template": "bad_good",
+      "headline": "Уведомление об обращении",
+      "chips": [
+        {
+          "icon": "doc",
+          "text": "1483"
+        },
+        {
+          "icon": "shield",
+          "text": "МКТУ"
+        },
+        {
+          "icon": "warning",
+          "text": "срок"
+        }
+      ],
+      "sticky": {
+        "text": "реестр",
+        "color": "pink"
+      },
+      "bad": {
+        "header": "Ошибка",
+        "lines": [
+          "Игнор реестра",
+          "Пропуск срока",
+          "Смешение процедур"
+        ]
+      },
+      "good": {
+        "header": "Порядок",
+        "lines": [
+          "Поиск платформы",
+          "Ответ в срок",
+          "Скрин статуса"
+        ]
+      },
+      "side_checklist": [
+        "шаг1",
+        "шаг2",
+        "шаг3"
+      ],
+      "conclusion": {
+        "box_lines": [
+          "чек",
+          "лист"
+        ],
+        "highlight_word": "чек",
+        "chip": "ПП № 941"
+      },
+      "alt": "Уведомление об обращении",
+      "figcaption": "Уведомление об обращении"
+    },
+    {
+      "slot": "inline_2",
+      "template": "process",
+      "headline": "Разбор доводов",
+      "chips": [
+        {
+          "icon": "doc",
+          "text": "заявка"
+        },
+        {
+          "icon": "layers",
+          "text": "этап"
+        },
+        {
+          "icon": "globe",
+          "text": "онлайн"
+        }
+      ],
+      "sticky": {
+        "text": "workflow",
+        "color": "yellow"
+      },
+      "steps": [
+        {
+          "title": "Проверка",
+          "subtitle": "реестр",
+          "chip": "1",
+          "variant": "icon"
+        },
+        {
+          "title": "Подача",
+          "subtitle": "пошлины",
+          "chip": "2",
+          "variant": "lines"
+        },
+        {
+          "title": "Ответ",
+          "subtitle": "уведомление",
+          "chip": "3",
+          "variant": "toggles"
+        }
+      ],
+      "conclusion": {
+        "box_lines": [
+          "маршрут",
+          "дело"
+        ],
+        "highlight_word": "маршрут",
+        "chip": "online"
+      },
+      "alt": "Разбор доводов",
+      "figcaption": "Разбор доводов"
+    },
+    {
+      "slot": "inline_3",
+      "template": "checklist",
+      "headline": "Ответ или изменение",
+      "chips": [
+        {
+          "icon": "doc",
+          "text": "срок"
+        },
+        {
+          "icon": "clock",
+          "text": "ответ"
+        },
+        {
+          "icon": "shield",
+          "text": "доводы"
+        }
+      ],
+      "sticky": {
+        "text": "контроль",
+        "color": "pink"
+      },
+      "checklist_title": "Перед отправкой",
+      "checklist_rows": [
+        {
+          "text": "Срок ответа зафиксирован?",
+          "icon": "doc"
+        },
+        {
+          "text": "Доводы разобраны по пунктам?",
+          "icon": "layers"
+        },
+        {
+          "text": "Перечень МКТУ актуален?",
+          "icon": "shield"
+        },
+        {
+          "text": "Квитанции пошлин сохранены?",
+          "icon": "warning"
+        },
+        {
+          "text": "Отзыв подписан УКЭП?",
+          "icon": "clock"
+        }
+      ],
+      "conclusion": {
+        "box_lines": [
+          "готово",
+          "отправка"
+        ],
+        "highlight_word": "готово",
+        "chip": "дело"
+      },
+      "alt": "Ответ или изменение",
+      "figcaption": "Ответ или изменение"
+    }
+  ]
+}
