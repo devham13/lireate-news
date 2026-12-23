@@ -1,0 +1,24 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#lireate-organization",
+      "name": "Лирейт"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "#article-l188",
+      "headline": "Патентная экспертиза в суде: вопросы и материалы",
+      "description": "Как подготовить образцы и документы для судебной патентной экспертизы, сформулировать вопросы эксперту и проверить заключение до заседания.",
+      "datePublished": "2026-12-23", // pragma: allowlist secret
+      "dateModified": "2026-12-23", // pragma: allowlist secret
+      "inLanguage": "ru",
+      "url": "/patentnaya_ekspertiza_v_sude_voprosy_i_materialy",
+      "image": "/template/images/blog/l188_patentnaya_ekspertiza_v_sude_voprosy_i_materialy_cover.png",
+      "author": {
+        "@id": "#lireate-organization"
+      }
+    }
+  ]
+}

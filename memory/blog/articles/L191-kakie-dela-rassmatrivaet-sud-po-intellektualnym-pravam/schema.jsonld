@@ -1,0 +1,24 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#lireate-organization",
+      "name": "Лирейт"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "#article-l191",
+      "headline": "Какие дела рассматривает Суд по интеллектуальным правам?",
+      "description": "Компетенция СИП: виды споров, первая инстанция и кассация, документы. Когда обращаться за помощью по маршруту дела и подаче иска.",
+      "datePublished": "2026-12-22", // pragma: allowlist secret
+      "dateModified": "2026-12-22", // pragma: allowlist secret
+      "inLanguage": "ru",
+      "url": "/kakie_dela_rassmatrivaet_sud_po_intellektualnym_pravam",
+      "image": "/template/images/blog/l191_kakie_dela_rassmatrivaet_sud_po_intellektualnym_pravam_cover.png",
+      "author": {
+        "@id": "#lireate-organization"
+      }
+    }
+  ]
+}
