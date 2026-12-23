@@ -107,7 +107,7 @@
       "skipped": false
     },
     {
-      "url": "/kartiny-russkih-hudozhnikov-kommerciya",
+      "url": "/chek_list_kartinyi_russkix_xudozhnikov_v_kommercii_sroki_i_isklyucheniya/",
       "status": 404,
       "ok": true,
       "method": "HEAD",
@@ -115,7 +115,7 @@
       "repo_only_path": true,
       "kind": "internal_relative",
       "skipped": false,
-      "checked_url": "/kartiny-russkih-hudozhnikov-kommerciya"
+      "checked_url": "/chek_list_kartinyi_russkix_xudozhnikov_v_kommercii_sroki_i_isklyucheniya/"
     },
     {
       "url": "/zashchita_avtorskih_prav",
