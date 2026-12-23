@@ -4293,7 +4293,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L179 — Как защитить название кофейни и вывеску товарным знаком?
 
-- **status:** new
+- **status:** written
 - **priority:** P2
 - **site:** lireate
 - **lireate_category_id:** 9

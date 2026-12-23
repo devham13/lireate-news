@@ -1,0 +1,33 @@
+{
+  "headline_lines": [
+    "Кофейня: название",
+    "кофейни и вывеска"
+  ],
+  "highlight": "кофейни",
+  "sticky_text": "реестр · заявка",
+  "sticky_underline": "заявка",
+  "sticky_color": "yellow",
+  "badge_label": "ТЗ",
+  "label_chips": [
+    [
+      "ТЗ",
+      "black"
+    ],
+    [
+      "43",
+      "white"
+    ],
+    [
+      "срок",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "Вывеска и знак",
+  "ui_card_rows": [
+    "searchplatform",
+    "online.rospatent",
+    "ПП № 941"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": "проверка · подача · ответ"
+}
