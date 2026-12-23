@@ -1,0 +1,23 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#lireate-organization",
+      "name": "Лирейт"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "#article-l181",
+      "headline": "Обращение третьего лица против заявки на товарный знак: что делать заявителю?",
+      "description": "Обращение третьего лица против вашей заявки на товарный знак: сроки, доводы, ответ в Роспатент и изменение перечня. Пошагово для заявителя без обещания исхода.",
+      "datePublished": "2026-12-23", // pragma: allowlist secret
+      "dateModified": "2026-12-23", // pragma: allowlist secret,
+      "inLanguage": "ru",
+      "url": "/obrashchenie_tretego_litsa_protiv_zayavki_na_tovarnyy_znak",
+      "author": {
+        "@id": "#lireate-organization"
+      }
+    }
+  ]
+}

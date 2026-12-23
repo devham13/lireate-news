@@ -4315,7 +4315,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L180 — Можно ли ускорить регистрацию товарного знака в Роспатенте?
 
-- **status:** new
+- **status:** written
 - **priority:** P2
 - **site:** lireate
 - **lireate_category_id:** 9
@@ -4337,7 +4337,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L181 — Обращение третьего лица против заявки на товарный знак: что делать заявителю?
 
-- **status:** new
+- **status:** written
 - **priority:** P1
 - **site:** lireate
 - **lireate_category_id:** 9

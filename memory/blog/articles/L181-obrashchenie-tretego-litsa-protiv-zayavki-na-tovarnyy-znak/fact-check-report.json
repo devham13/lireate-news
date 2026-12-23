@@ -1,0 +1,24 @@
+{
+  "article": "memory/blog/articles/L181-obrashchenie-tretego-litsa-protiv-zayavki-na-tovarnyy-znak/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 2,
+  "verified_facts_count": 2,
+  "unverified_facts_count": 0,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "иже - пошаговый разбор без обещания исхода. 23.12.2026; не юрконсультация. Коротко: Обращение третьего л",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "1483",
+      "kind": "large_number",
+      "context": "нт. Типовые темы: сходство обозначений ( п. 6 ст. 1483 ), однородность товаров, известность знака оппоне",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    }
+  ]
+}
