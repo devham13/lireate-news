@@ -1,0 +1,38 @@
+{
+  "article": "memory/blog/articles/L180-mozhno-li-uskorit-registraciyu-tovarnogo-znaka-v-rospatente/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 4,
+  "verified_facts_count": 3,
+  "unverified_facts_count": 1,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "етинг. Ниже - чек-лист без гарантии сроков. 23.12.2026; не юрконсультация. Коротко: Полностью «пропустит",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "30 дней",
+      "kind": "metric_or_duration",
+      "context": "дату подачи. Не делайте ставку на «регистрацию за 30 дней» без ссылки на процедуру. Подробный маршрут подач",
+      "verified": true,
+      "reason": "Numerical value '30' matched in fact-bank context"
+    },
+    {
+      "fact": "941",
+      "kind": "large_number",
+      "context": "ы задаёт регламент Роспатента; пошлины по ПП РФ № 941 не покупают мгновенную регистрацию. Маршрут для за",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1483",
+      "kind": "large_number",
+      "context": "оверность: ПП РФ № 941, материалы Роспатента, ст. 1483 ГК РФ - 23.12.2026. Фиксируйте дату каждого шага в",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    }
+  ]
+}

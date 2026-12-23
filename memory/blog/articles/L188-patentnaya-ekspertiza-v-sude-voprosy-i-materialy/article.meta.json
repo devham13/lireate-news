@@ -1,0 +1,66 @@
+{
+  "topic_id": "L188",
+  "slug": "patentnaya-ekspertiza-v-sude-voprosy-i-materialy",
+  "h1": "Патентная экспертиза в суде: вопросы и материалы",
+  "title": "Патентная экспертиза в суде: вопросы и материалы",
+  "seo_title": "Патентная экспертиза в суде: вопросы и материалы",
+  "description": "Как подготовить образцы и документы для судебной патентной экспертизы, сформулировать вопросы и проверить заключение.",
+  "primary_query": "судебная патентная экспертиза",
+  "secondary_queries": [
+    "патентно техническая экспертиза",
+    "экспертиза нарушения патента",
+    "рецензия на патентную экспертизу"
+  ],
+  "keywords": [
+    "судебная патентная экспертиза",
+    "патентная экспертиза в суде",
+    "вопросы эксперту по патенту"
+  ],
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 20,
+  "lireate_category_name": "Патент",
+  "target_service": "patent",
+  "lireate_seo_url": "patentnaya_ekspertiza_v_sude_voprosy_i_materialy",
+  "canonical_path": "/patentnaya_ekspertiza_v_sude_voprosy_i_materialy",
+  "news_list_url": "/news?num=2&category=20",
+  "meta_ab": {
+    "title_seo": "Патентная экспертиза в суде: вопросы и материалы",
+    "title_ctr": "Патентная экспертиза в суде: вопросы и материалы",
+    "title_aeo": "Патентная экспертиза в суде: вопросы и материалы?",
+    "description_seo": "Как подготовить образцы и документы для судебной патентной экспертизы, сформулировать вопросы и проверить заключение.",
+    "description_ctr": "Как подготовить образцы и документы для судебной патентной экспертизы, сформулировать вопросы и проверить заключение.",
+    "description_aeo": "Как подготовить образцы и документы для судебной патентной экспертизы, сформулировать вопросы и проверить заключение."
+  },
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "образец — формула — заключение",
+  "cover_headline": "Патентная экспертиза в суде",
+  "cover_highlight": "экспертиза",
+  "cover_sticky": "1358",
+  "cover_sticky_underline": "1358",
+  "cover_label_chips": [
+    [
+      "ФИПС",
+      "white"
+    ],
+    [
+      "1358",
+      "black"
+    ],
+    [
+      "документы",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_left_memo": "документы · норма · суд",
+  "cover_ui_title": "L188",
+  "cover_ui_rows": [
+    "документы",
+    "норма",
+    "суд"
+  ],
+  "cover_renderer": "html_chromium",
+  "char_count": 8536
+}

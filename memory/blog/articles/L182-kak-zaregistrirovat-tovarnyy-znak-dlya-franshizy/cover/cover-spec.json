@@ -1,0 +1,33 @@
+{
+  "headline_lines": [
+    "Товарный знак для",
+    "франшизы до концессии"
+  ],
+  "highlight": "франшизы",
+  "sticky_text": "концессия · реестр",
+  "sticky_underline": "реестр",
+  "sticky_color": "yellow",
+  "badge_label": "ТЗ",
+  "label_chips": [
+    [
+      "сеть",
+      "black"
+    ],
+    [
+      "35/43",
+      "white"
+    ],
+    [
+      "лицензия",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "Франшиза и ТЗ",
+  "ui_card_rows": [
+    "searchplatform",
+    "online.rospatent",
+    "ПП № 941"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": "МКТУ · концессия · запись"
+}

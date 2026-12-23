@@ -1,0 +1,64 @@
+{
+  "topic_id": "L190",
+  "slug": "slili-platnyy-kurs-v-telegram-kak-zashchitit-svoi-prava",
+  "h1": "Слили платный курс в Telegram: как защитить свои права?",
+  "title": "Слили платный курс в Telegram: как защитить права",
+  "seo_title": "Слили платный курс в Telegram: как защитить права",
+  "description": "Слив платного курса в Telegram: права на материалы, фиксация распространения, данные об аккаунте и пакет для юриста.",
+  "primary_query": "слили платный курс в telegram как защитить свои права",
+  "secondary_queries": [
+    "как сохранить доказательства распространения в telegram"
+  ],
+  "keywords": [
+    "слили курс telegram",
+    "защита платного курса",
+    "доказательства telegram"
+  ],
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 11,
+  "lireate_category_name": "Авторское право",
+  "target_service": "zashchita_avtorskih_prav",
+  "lireate_seo_url": "slili_platniy_kurs_v_telegram_kak_zashchitit_svoi_prava",
+  "canonical_path": "/slili_platniy_kurs_v_telegram_kak_zashchitit_svoi_prava",
+  "news_list_url": "/news?num=2&category=11",
+  "meta_ab": {
+    "title_seo": "Слили платный курс в Telegram: как защитить права",
+    "title_ctr": "Слили платный курс в Telegram: как защитить права",
+    "title_aeo": "Слили платный курс в Telegram: как защитить свои права?",
+    "description_seo": "Слив платного курса в Telegram: права на материалы, фиксация распространения, данные об аккаунте и пакет для юриста.",
+    "description_ctr": "Слив платного курса в Telegram: права на материалы, фиксация распространения, данные об аккаунте и пакет для юриста.",
+    "description_aeo": "Слив платного курса в Telegram: права на материалы, фиксация распространения, данные об аккаунте и пакет для юриста."
+  },
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "канал — фиксация — претензия",
+  "cover_headline": "Слив курса в Telegram",
+  "cover_highlight": "Telegram",
+  "cover_sticky": "1301",
+  "cover_sticky_underline": "1301",
+  "cover_label_chips": [
+    [
+      "ФИПС",
+      "white"
+    ],
+    [
+      "1301",
+      "black"
+    ],
+    [
+      "документы",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_left_memo": "документы · норма · суд",
+  "cover_ui_title": "L190",
+  "cover_ui_rows": [
+    "документы",
+    "норма",
+    "суд"
+  ],
+  "cover_renderer": "html_chromium",
+  "char_count": 8967
+}

@@ -1,0 +1,61 @@
+{
+  "agent": "excalibur-blog",
+  "step": "research_start",
+  "date_context": {
+    "timezone": "Europe/Moscow",
+    "today_iso": "2026-12-23",
+    "today_ru": "23.12.2026",
+    "year": 2026,
+    "month": 12,
+    "month_name_ru": "декабрь",
+    "weekday_ru": "среда",
+    "freshness_window": {
+      "prefer_sources_after": "2026-09-24",
+      "note": "Предпочитай источники не старше ~90 дней; версии продуктов — актуальные на today_iso."
+    },
+    "research_disclaimer": "Все даты, версии и статистика в статье должны быть проверены на 2026-12-23 (2026 год)."
+  },
+  "topic": {
+    "topic_id": "L186",
+    "priority": "P2",
+    "slug": "kak-zaregistrirovat-tovarnyy-znak-v-belarusi-rossiyskoy-kompanii",
+    "h1": "Как зарегистрировать товарный знак в Беларуси российской компании?",
+    "primary_query": "регистрация товарного знака в Беларуси для российской компании",
+    "secondary_queries": [],
+    "search_intent": "how_to",
+    "article_mode": "B"
+  },
+  "utility_gate": {
+    "gate": "topic",
+    "topic_id": "L186",
+    "status": "PASS",
+    "search_intent": "how_to",
+    "article_mode": "B",
+    "errors": [],
+    "warnings": []
+  },
+  "search_queries": [
+    {
+      "id": "primary_fresh",
+      "query": "регистрация товарного знака в Беларуси для российской компании 2026",
+      "purpose": "актуальный SERP по главному запросу"
+    },
+    {
+      "id": "primary_recent",
+      "query": "регистрация товарного знака в Беларуси для российской компании декабрь 2026",
+      "purpose": "свежее за текущий месяц"
+    },
+    {
+      "id": "news_angle",
+      "query": "регистрация товарного знака в Беларуси для российской компании новости 2026",
+      "purpose": "новости и обновления"
+    },
+    {
+      "id": "h1_fresh",
+      "query": "Как зарегистрировать товарный знак в Беларуси российской компании? 2026",
+      "purpose": "SERP по H1"
+    }
+  ],
+  "output_dir": "memory/blog/articles/L186-kak-zaregistrirovat-tovarnyy-znak-v-belarusi-rossiyskoy-kompanii",
+  "next_step": "Прочитай research-serp.json, дополни web research, напиши research-notes.md"
+}

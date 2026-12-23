@@ -1,0 +1,53 @@
+{
+  "topic_id": "L185",
+  "slug": "kak-oformit-otchuzhdenie-tovarnogo-znaka-i-zapis-v-reestre",
+  "h1": "Как оформить отчуждение товарного знака и запись в реестре Роспатента?",
+  "title": "Отчуждение товарного знака: запись в реестре",
+  "seo_title": "Отчуждение товарного знака: запись в реестре",
+  "description": "Как оформить отчуждение товарного знака: договор, пошлина, подача в Роспатент и сроки записи перехода права. Пошагово для продавца и покупателя знака.",
+  "primary_query": "отчуждение товарного знака регистрация перехода права",
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 9,
+  "lireate_category_name": "Товарный знак",
+  "target_service": "otchuzhdenie_tovarnogo_znaka",
+  "lireate_seo_url": "kak_oformit_otchuzhdenie_tovarnogo_znaka_i_zapis_v_reestre",
+  "canonical_path": "/kak_oformit_otchuzhdenie_tovarnogo_znaka_i_zapis_v_reestre",
+  "news_list_url": "/news?num=2&category=9",
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_headline": "Отчуждение товарного знака",
+  "cover_highlight": "Отчуждение",
+  "cover_sticky": "реестр · заявка",
+  "cover_sticky_underline": "заявка",
+  "cover_label_chips": [
+    [
+      "ТЗ",
+      "black"
+    ],
+    [
+      "шаги",
+      "white"
+    ],
+    [
+      "Роспатент",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_left_memo": "поиск · пошлина · запись",
+  "cover_ui_title": "Отчуждение товарного знака",
+  "cover_ui_rows": [
+    "searchplatform",
+    "online.rospatent",
+    "ГК РФ"
+  ],
+  "cover_renderer": "html_chromium",
+  "char_count": 8578,
+  "meta_ab": {
+    "title_seo": "Отчуждение товарного знака: запись в реестре",
+    "title_ctr": "📝 Продажа товарного знака: договор + запись в реестре - как оформить?",
+    "title_aeo": "Как оформить отчуждение товарного знака и запись в реестре Роспатента?",
+    "description_seo": "Как оформить отчуждение товарного знака: договор, пошлина, подача в Роспатент и сроки записи перехода права. Пошагово для продавца и покупателя знака."
+  }
+}

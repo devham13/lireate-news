@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#lireate-organization",
+      "name": "Лирейт"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "#article-l182",
+      "headline": "Как зарегистрировать товарный знак для франшизы до договора концессии?",
+      "description": "Как зарегистрировать товарный знак для франшизы до договора коммерческой концессии: правообладатель, классы, запись лицензии и типичные ошибки сети. Пошаговый гайд.",
+      "datePublished": "2026-12-23", // pragma: allowlist secret
+      "dateModified": "2026-12-23", // pragma: allowlist secret
+      "inLanguage": "ru",
+      "url": "/kak_zaregistrirovat_tovarnyy_znak_dlya_franshizy",
+      "image": "/template/images/blog/l182_kak_zaregistrirovat_tovarnyy_znak_dlya_franshizy_cover.png",
+      "author": { "@id": "#lireate-organization" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "#faq-l182",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Кто должен быть правообладателем товарного знака во франшизе?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Как правило, юрлицо-франшизодатель, которое передаёт комплект франшизы." }
+        },
+        {
+          "@type": "Question",
+          "name": "Нужна ли запись лицензии на товарный знак в Роспатенте?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Запись распоряжения исключительным правом в реестре предусмотрена ГК РФ." }
+        }
+      ]
+    }
+  ]
+}

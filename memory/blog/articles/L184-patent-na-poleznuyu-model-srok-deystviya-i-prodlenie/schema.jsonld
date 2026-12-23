@@ -1,0 +1,23 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#lireate-organization",
+      "name": "Лирейт"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "#article-l184",
+      "headline": "Патент на полезную модель: срок действия и как не пропустить продление?",
+      "description": "Патент на полезную модель: срок действия, поддержание в силе и пошлины за продление по ГК РФ. Чек-лист дат и платежей, чтобы не потерять исключительное право.",
+      "datePublished": "2026-12-23", // pragma: allowlist secret
+      "dateModified": "2026-12-23", // pragma: allowlist secret
+      "inLanguage": "ru",
+      "url": "/patent_na_poleznuyu_model_srok_deystviya_i_prodlenie",
+      "author": {
+        "@id": "#lireate-organization"
+      }
+    }
+  ]
+}
