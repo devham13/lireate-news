@@ -1,0 +1,59 @@
+{
+  "article": "memory/blog/articles/L178-kak-zaregistrirovat-tovarnyy-znak-na-angliyskom-yazyke-v-rossii/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 7,
+  "verified_facts_count": 2,
+  "unverified_facts_count": 5,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "коммерческую страницу услуги не дублируем. 23.12.2026; не юрконсультация. Коротко: Латиница в заявке до",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "1483",
+      "kind": "large_number",
+      "context": "в заявке допустима - алфавит не перечислен в ст. 1483 ГК РФ . В описании (графа 571) укажите транслитера",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "35 000",
+      "kind": "large_number",
+      "context": "еским вариантам. Пошлины за один класс - ориентир 35 000 ₽ (пп. 2.1, 2.4, 2.11 ПП РФ № 941 ). Кириллическо",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "571",
+      "kind": "large_number",
+      "context": "делайте в описании заявляемого обозначения (графа 571 по материалам госуслуги Роспатента ): вид знака (с",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "4 000",
+      "kind": "large_number",
+      "context": "ние и перечень. Оплатите госпошлины: при подаче - 4 000 + 13 000 ₽ за первый класс (пп. 2.1, 2.4), после",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "13 000",
+      "kind": "large_number",
+      "context": "речень. Оплатите госпошлины: при подаче - 4 000 + 13 000 ₽ за первый класс (пп. 2.1, 2.4), после решения о",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "18 000",
+      "kind": "large_number",
+      "context": "асс (пп. 2.1, 2.4), после решения о регистрации - 18 000 ₽ (п. 2.11). Подайте комплект в электронном виде",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

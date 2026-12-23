@@ -4271,7 +4271,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L178 — Как зарегистрировать товарный знак на английском языке в России?
 
-- **status:** new
+- **status:** written
 - **priority:** P1
 - **site:** lireate
 - **lireate_category_id:** 9

@@ -1,0 +1,61 @@
+{
+  "agent": "excalibur-blog",
+  "step": "research_start",
+  "date_context": {
+    "timezone": "Europe/Moscow",
+    "today_iso": "2026-12-23",
+    "today_ru": "23.12.2026",
+    "year": 2026,
+    "month": 12,
+    "month_name_ru": "декабрь",
+    "weekday_ru": "среда",
+    "freshness_window": {
+      "prefer_sources_after": "2026-09-24",
+      "note": "Предпочитай источники не старше ~90 дней; версии продуктов — актуальные на today_iso."
+    },
+    "research_disclaimer": "Все даты, версии и статистика в статье должны быть проверены на 2026-12-23 (2026 год)."
+  },
+  "topic": {
+    "topic_id": "L178",
+    "priority": "P1",
+    "slug": "kak-zaregistrirovat-tovarnyy-znak-na-angliyskom-yazyke-v-rossii",
+    "h1": "Как зарегистрировать товарный знак на английском языке в России?",
+    "primary_query": "как зарегистрировать товарный знак на английском языке",
+    "secondary_queries": [],
+    "search_intent": "how_to",
+    "article_mode": "B"
+  },
+  "utility_gate": {
+    "gate": "topic",
+    "topic_id": "L178",
+    "status": "PASS",
+    "search_intent": "how_to",
+    "article_mode": "B",
+    "errors": [],
+    "warnings": []
+  },
+  "search_queries": [
+    {
+      "id": "primary_fresh",
+      "query": "как зарегистрировать товарный знак на английском языке 2026",
+      "purpose": "актуальный SERP по главному запросу"
+    },
+    {
+      "id": "primary_recent",
+      "query": "как зарегистрировать товарный знак на английском языке декабрь 2026",
+      "purpose": "свежее за текущий месяц"
+    },
+    {
+      "id": "news_angle",
+      "query": "как зарегистрировать товарный знак на английском языке новости 2026",
+      "purpose": "новости и обновления"
+    },
+    {
+      "id": "h1_fresh",
+      "query": "Как зарегистрировать товарный знак на английском языке в России? 2026",
+      "purpose": "SERP по H1"
+    }
+  ],
+  "output_dir": "memory/blog/articles/L178-kak-zaregistrirovat-tovarnyy-znak-na-angliyskom-yazyke-v-rossii",
+  "next_step": "Прочитай research-serp.json, дополни web research, напиши research-notes.md"
+}

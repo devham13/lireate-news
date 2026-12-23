@@ -1,0 +1,142 @@
+{
+  "source": "memory/blog/articles/L178-kak-zaregistrirovat-tovarnyy-znak-na-angliyskom-yazyke-v-rossii/article.html",
+  "total_links": 14,
+  "failed_count": 1,
+  "privacy_policy_violations": [],
+  "verdict": "fail",
+  "links": [
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/2e83c7a3d54808ca80d8f0b2a034caa0f7122b57/",
+      "status": null,
+      "ok": false,
+      "method": "GET",
+      "error": "<urlopen error _ssl.c:983: The handshake operation timed out>",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://searchplatform.rospatent.gov.ru/trademarks",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_82755/6e4527e9675eb2bea689b9a9c7629a60fff87eef/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/proverka_tovarnogo_znaka_na_unikalnost",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/proverka_tovarnogo_znaka_na_unikalnost"
+    },
+    {
+      "url": "/proverka_nazvaniya_v_rospatente",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/proverka_nazvaniya_v_rospatente"
+    },
+    {
+      "url": "/tovarnyy_znak_na_angliyskom_yazyke",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/tovarnyy_znak_na_angliyskom_yazyke"
+    },
+    {
+      "url": "/kak-opredelit-klass-mktu",
+      "status": 404,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "repo_only_path": true,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/kak-opredelit-klass-mktu"
+    },
+    {
+      "url": "/tovarnyy_znak_na_inostrannom_yazyke",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/tovarnyy_znak_na_inostrannom_yazyke"
+    },
+    {
+      "url": "/registraciya_slovesnogo_tovarnogo_znaka",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/registraciya_slovesnogo_tovarnogo_znaka"
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/96bdfcddfd80f85d846f2320d626273099c363c1/",
+      "status": 200,
+      "ok": true,
+      "method": "GET",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://sudact.ru/law/prikaz-rospatenta-ot-05032003-n-32-o/pravila-sostavleniia-podachi-i-rassmotreniia/glava-i/2/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://online.rospatent.gov.ru/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://t.me/lireate_patent",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://wa.me/79600484957",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    }
+  ]
+}
