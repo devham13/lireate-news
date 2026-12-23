@@ -4249,7 +4249,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L177 — Как зарегистрировать название приложения как товарный знак?
 
-- **status:** new
+- **status:** written
 - **priority:** P1
 - **site:** lireate
 - **lireate_category_id:** 9
