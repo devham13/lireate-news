@@ -1,0 +1,68 @@
+{
+  "topic_id": "L195",
+  "slug": "moyu-elektronnuyu-knigu-prodayut-bez-razresheniya-chto-delat",
+  "h1": "Мою электронную книгу продают без разрешения: что делать?",
+  "title": "Мою электронную книгу продают без разрешения: что делать",
+  "seo_title": "Мою электронную книгу продают без разрешения: что делать",
+  "description": "Книгу продают без согласия: как подтвердить права, зафиксировать карточки магазинов и что передать юристу для оценки требований.",
+  "primary_query": "мою электронную книгу продают без разрешения что делать",
+  "secondary_queries": [
+    "пиратская продажа электронной книги",
+    "жалоба на копию книги в интернет-магазине",
+    "защита авторских прав на книгу"
+  ],
+  "keywords": [
+    "электронную книгу продают без разрешения",
+    "пиратская копия книги",
+    "жалоба правообладателя магазин",
+    "доказательства копирования книги",
+    "претензия продавцу книги"
+  ],
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 17,
+  "lireate_category_name": "Авторское право",
+  "target_service": "zashchita_avtorskih_prav",
+  "lireate_seo_url": "moyu_elektronnuyu_knigu_prodayut_bez_razresheniya_chto_delat",
+  "canonical_path": "/moyu_elektronnuyu_knigu_prodayut_bez_razresheniya_chto_delat",
+  "news_list_url": "/news?num=10&category=17",
+  "meta_ab": {
+    "title_seo": "Мою электронную книгу продают без разрешения: что делать",
+    "title_ctr": "Пиратская книга в магазине? Соберите карточку и права",
+    "title_aeo": "Мою электронную книгу продают без разрешения: что делать автору?",
+    "description_seo": "Книгу продают без согласия: как подтвердить права, зафиксировать карточки магазинов и что передать юристу для оценки требований.",
+    "description_ctr": "Текст, обложка, URL карточки и договор с издательством - в чеклисте до претензии.",
+    "description_aeo": "Фиксация продажи электронной книги, цепочка прав по ст. 1259 и 1270 и оценка требований с юристом."
+  },
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "книга — карточка — претензия",
+  "cover_headline": "Пиратская e-book",
+  "cover_highlight": "книгу",
+  "cover_sticky": "1270",
+  "cover_sticky_underline": "1270",
+  "cover_label_chips": [
+    [
+      "1259",
+      "white"
+    ],
+    [
+      "1270",
+      "black"
+    ],
+    [
+      "карточка",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_left_memo": "текст · URL · права",
+  "cover_ui_title": "E-book",
+  "cover_ui_rows": [
+    "текст",
+    "карточка",
+    "претензия"
+  ],
+  "cover_renderer": "html_chromium",
+  "char_count": 9277
+}
