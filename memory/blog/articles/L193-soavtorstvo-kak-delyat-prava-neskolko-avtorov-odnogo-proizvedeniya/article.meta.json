@@ -1,0 +1,69 @@
+{
+  "topic_id": "L193",
+  "slug": "soavtorstvo-kak-delyat-prava-neskolko-avtorov-odnogo-proizvedeniya",
+  "h1": "Соавторство: как делят права несколько авторов одного произведения",
+  "title": "Соавторство: как делят права авторы",
+  "seo_title": "Соавторство: как делят права авторы",
+  "description": "Когда возникает соавторство, как авторы используют произведение вместе и что делать при споре о доле или согласии.",
+  "primary_query": "соавторство",
+  "secondary_queries": [
+    "как делят права соавторы",
+    "совместное произведение соавторы",
+    "договор между соавторами",
+    "спор соавторов исключительное право"
+  ],
+  "keywords": [
+    "соавторство",
+    "соавторы произведения",
+    "ст 1258",
+    "совместное произведение",
+    "деление доходов соавторов"
+  ],
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 11,
+  "lireate_category_name": "Авторское право",
+  "target_service": "zashchita_avtorskih_prav",
+  "lireate_seo_url": "soavtorstvo_kak_delyat_prava_neskolko_avtorov_odnogo_proizvedeniya",
+  "canonical_path": "/soavtorstvo_kak_delyat_prava_neskolko_avtorov_odnogo_proizvedeniya",
+  "news_list_url": "/news?num=2&category=11",
+  "meta_ab": {
+    "title_seo": "Соавторство: как делят права авторы",
+    "title_ctr": "Несколько авторов одного текста: как делят права и деньги?",
+    "title_aeo": "Соавторство: как делят права несколько авторов одного произведения?",
+    "description_seo": "Когда возникает соавторство, как авторы используют произведение вместе и что делать при споре о доле или согласии.",
+    "description_ctr": "Ст. 1258: неделимое право, согласие на сделки и доли доходов - до публикации.",
+    "description_aeo": "По ст. 1258 ГК РФ соавторы владеют исключительным правом совместно; доходы делятся по соглашению или поровну."
+  },
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "соавторы — согласие — доли",
+  "cover_headline": "Соавторство: права авторов",
+  "cover_highlight": "соавторство",
+  "cover_sticky": "1258",
+  "cover_sticky_underline": "1258",
+  "cover_label_chips": [
+    [
+      "согласие",
+      "white"
+    ],
+    [
+      "1258",
+      "black"
+    ],
+    [
+      "доходы",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_left_memo": "1258 · неделимость · доли",
+  "cover_ui_title": "Соавторство",
+  "cover_ui_rows": [
+    "вклад",
+    "соглашение",
+    "релиз"
+  ],
+  "cover_renderer": "html_chromium",
+  "char_count": 8795
+}
