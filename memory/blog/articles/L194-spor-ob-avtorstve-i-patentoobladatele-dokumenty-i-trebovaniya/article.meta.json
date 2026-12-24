@@ -1,0 +1,69 @@
+{
+  "topic_id": "L194",
+  "slug": "spor-ob-avtorstve-i-patentoobladatele-dokumenty-i-trebovaniya",
+  "h1": "Спор об авторстве и патентообладателе: документы и требования",
+  "title": "Спор об авторстве и патентообладателе: документы",
+  "seo_title": "Спор об авторстве изобретения: требования",
+  "description": "Как различаются вопросы авторства, служебного результата и права на получение патента. Какие документы помогают восстановить историю разработки.",
+  "primary_query": "спор об авторстве изобретения",
+  "secondary_queries": [
+    "спор об авторе патента",
+    "неверно указан автор изобретения",
+    "патентообладатель иск СИП",
+    "документы авторства изобретения"
+  ],
+  "keywords": [
+    "спор об авторстве изобретения",
+    "автор изобретения документы",
+    "патентообладатель спор",
+    "ст 1398 п 5 СИП",
+    "служебное изобретение автор"
+  ],
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 20,
+  "lireate_category_name": "Патент",
+  "target_service": "patent",
+  "lireate_seo_url": "spor_ob_avtorstve_i_patentoobladatele_dokumentyi_i_trebovaniya",
+  "canonical_path": "/spor_ob_avtorstve_i_patentoobladatele_dokumentyi_i_trebovaniya",
+  "news_list_url": "/news?num=2&category=20",
+  "meta_ab": {
+    "title_seo": "Спор об авторстве изобретения: требования",
+    "title_ctr": "Спор об авторе патента: какие документы собрать",
+    "title_aeo": "Спор об авторстве и патентообладателе: требования?",
+    "description_seo": "Как различаются вопросы авторства, служебного результата и права на получение патента. Какие документы помогают восстановить историю разработки.",
+    "description_ctr": "Автор, соавторы, ст. 1370 и п. 5 ст. 1398 - в одной таблице для СИП.",
+    "description_aeo": "Спор об авторстве изобретения: вклад, служебность, реестр ФИПС и маршрут в СИП при неверном патентообладателе."
+  },
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "автор — заявка — СИП",
+  "cover_headline": "Спор об авторстве изобретения и патентообладателе",
+  "cover_highlight": "патентообладателе",
+  "cover_sticky": "ст. 1348 ГК РФ",
+  "cover_sticky_underline": "1348",
+  "cover_label_chips": [
+    [
+      "автор изобретения",
+      "white"
+    ],
+    [
+      "ст. 1370",
+      "black"
+    ],
+    [
+      "СИП первая",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_left_memo": "автор · служебное изобретение · заявка · реестр · СИП",
+  "cover_ui_title": "Автор и патент",
+  "cover_ui_rows": [
+    "трудовой договор",
+    "заявка Роспатент",
+    "иск в СИП"
+  ],
+  "cover_renderer": "html_chromium",
+  "char_count": 9216
+}
