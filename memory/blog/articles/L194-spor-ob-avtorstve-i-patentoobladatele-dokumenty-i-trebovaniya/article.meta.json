@@ -3,7 +3,7 @@
   "slug": "spor-ob-avtorstve-i-patentoobladatele-dokumenty-i-trebovaniya",
   "h1": "Спор об авторстве и патентообладателе: документы и требования",
   "title": "Спор об авторстве и патентообладателе: документы",
-  "seo_title": "Спор об авторстве и патентообладателе: требования",
+  "seo_title": "Спор об авторстве изобретения: требования",
   "description": "Как различаются вопросы авторства, служебного результата и права на получение патента. Какие документы помогают восстановить историю разработки.",
   "primary_query": "спор об авторстве изобретения",
   "secondary_queries": [
@@ -28,7 +28,7 @@
   "canonical_path": "/spor_ob_avtorstve_i_patentoobladatele_dokumentyi_i_trebovaniya",
   "news_list_url": "/news?num=2&category=20",
   "meta_ab": {
-    "title_seo": "Спор об авторстве и патентообладателе: требования",
+    "title_seo": "Спор об авторстве изобретения: требования",
     "title_ctr": "Спор об авторе патента: какие документы собрать",
     "title_aeo": "Спор об авторстве и патентообладателе: требования?",
     "description_seo": "Как различаются вопросы авторства, служебного результата и права на получение патента. Какие документы помогают восстановить историю разработки.",
@@ -38,31 +38,31 @@
   "cover_family": "lireate_collage_v1",
   "cover_style": "collage-v1",
   "cover_scene_hint": "автор — заявка — СИП",
-  "cover_headline": "Спор об авторстве",
-  "cover_highlight": "авторство",
-  "cover_sticky": "1348",
+  "cover_headline": "Спор об авторстве изобретения и патентообладателе",
+  "cover_highlight": "патентообладателе",
+  "cover_sticky": "ст. 1348 ГК РФ",
   "cover_sticky_underline": "1348",
   "cover_label_chips": [
     [
-      "1347",
+      "автор изобретения",
       "white"
     ],
     [
-      "1370",
+      "ст. 1370",
       "black"
     ],
     [
-      "СИП",
+      "СИП первая",
       "pink"
     ]
   ],
   "cover_stage_background": "#ffffff",
-  "cover_left_memo": "автор · ст. 1370 · реестр",
-  "cover_ui_title": "Автор ИЗ",
+  "cover_left_memo": "автор · служебное изобретение · заявка · реестр · СИП",
+  "cover_ui_title": "Автор и патент",
   "cover_ui_rows": [
-    "автор",
-    "заявка",
-    "документы"
+    "трудовой договор",
+    "заявка Роспатент",
+    "иск в СИП"
   ],
   "cover_renderer": "html_chromium",
   "char_count": 9216

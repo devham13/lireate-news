@@ -1,0 +1,24 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#lireate-organization",
+      "name": "Лирейт"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "#article-l195",
+      "headline": "Мою электронную книгу продают без разрешения: что делать?",
+      "description": "Книгу продают без согласия: как подтвердить права, зафиксировать карточки магазинов и что передать юристу для оценки требований.",
+      "datePublished": "2026-12-24", // pragma: allowlist secret
+      "dateModified": "2026-12-24", // pragma: allowlist secret
+      "inLanguage": "ru",
+      "url": "/moyu_elektronnuyu_knigu_prodayut_bez_razresheniya_chto_delat",
+      "image": "/template/images/blog/l195_ebook_piracy_cover.png",
+      "author": {
+        "@id": "#lireate-organization"
+      }
+    }
+  ]
+}

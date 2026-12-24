@@ -1,0 +1,24 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#lireate-organization",
+      "name": "Лирейт"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "#article-l194",
+      "headline": "Спор об авторстве и патентообладателе: документы и требования",
+      "description": "Как различаются вопросы авторства, служебного результата и права на получение патента. Какие документы помогают восстановить историю разработки.",
+      "datePublished": "2026-12-24", // pragma: allowlist secret
+      "dateModified": "2026-12-24", // pragma: allowlist secret
+      "inLanguage": "ru",
+      "url": "/spor_ob_avtorstve_i_patentoobladatele_dokumentyi_i_trebovaniya",
+      "image": "/template/images/blog/l194_spor_avtorstvo_cover.png",
+      "author": {
+        "@id": "#lireate-organization"
+      }
+    }
+  ]
+}

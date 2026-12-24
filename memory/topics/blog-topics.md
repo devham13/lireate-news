@@ -4571,3 +4571,87 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **h2_outline:** Вид спора; Стадия; Компетенция; Подготовка материалов
 - **internal_links:** v_kakoy_sud_obrashchatsya_po_intellektualnomu_sporu, kak_obzhalovat_reshenie_rospatenta_v_sude_po_intellektualnym_pravam, registraciya_tovarnogo_znaka
 - **cover_scene_hint:** СИП — стадия — документы
+
+## L192 — Право преждепользования: какие обстоятельства нужно доказать
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** pravo-prezhdepolzovaniya-kakie-obstoyatelstva-nuzhno-dokazat
+- **h1:** Право преждепользования: какие обстоятельства нужно доказать
+- **title:** Право преждепользования: какие обстоятельства нужно доказать
+- **seo_title:** Право преждепользования: какие обстоятельства нужно доказать
+- **description:** Как установить даты, объем использования и подготовительные действия до приоритета патента. Какие технические и хозяйственные документы сохранять.
+- **lireate_seo_url:** pravo_prezhdepolzovaniya_kakie_obstoyatelstva_nuzhno_dokazat
+- **primary_query:** право преждепользования судебная практика
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** patent
+- **h2_outline:** Хронология до приоритета; Использование и приготовления; Объем; Документы; Доводы в споре
+- **internal_links:** poluchili_pretenziyu_o_narushenii_patenta, kak_dokazat_narushenie_patenta, izobretenie_v_sudebnom_spore
+- **cover_scene_hint:** приоритет — приготовления — документы
+
+## L193 — Соавторство: как делят права несколько авторов одного произведения
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 11
+- **lireate_category_name:** Авторское право
+- **slug:** soavtorstvo-kak-delyat-prava-neskolko-avtorov-odnogo-proizvedeniya
+- **h1:** Соавторство: как делят права несколько авторов одного произведения
+- **title:** Соавторство: как делят права авторы
+- **seo_title:** Соавторство: как делят права авторы
+- **description:** Когда возникает соавторство, как авторы используют произведение вместе, делят доходы и что делать при споре о доле или согласии на передачу прав.
+- **lireate_seo_url:** soavtorstvo_kak_delyat_prava_neskolko_avtorov_odnogo_proizvedeniya
+- **primary_query:** соавторство
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav
+- **h2_outline:** ст. 1258; Неделимое произведение; Использование и доходы; Соглашения
+- **internal_links:** zashchita_avtorskih_prav, kak_dokazat_avtorstvo_i_isklyuchitelnoe_pravo_v_sude
+- **cover_scene_hint:** соавторы — согласие — договор
+
+## L194 — Спор об авторстве и патентообладателе: документы и требования
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** spor-ob-avtorstve-i-patentoobladatele-dokumenty-i-trebovaniya
+- **h1:** Спор об авторстве и патентообладателе: документы и требования
+- **title:** Спор об авторстве и патентообладателе: документы
+- **seo_title:** Спор об авторстве изобретения: требования
+- **description:** Как различаются вопросы авторства, служебного результата и права на получение патента. Какие документы помогают восстановить историю разработки.
+- **lireate_seo_url:** spor_ob_avtorstve_i_patentoobladatele_dokumentyi_i_trebovaniya
+- **primary_query:** спор об авторстве изобретения
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** patent
+- **h2_outline:** Авторский вклад; Служебный результат; Право на патент; Документы; Требования
+- **internal_links:** sluzhebnoe_izobretenie, spor_o_sluzhebnom_proizvedenii, patent
+- **cover_scene_hint:** автор — заявка — СИП
+
+## L195 — Мою электронную книгу продают без разрешения: что делать?
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 17
+- **lireate_category_name:** Авторское право
+- **slug:** moyu-elektronnuyu-knigu-prodayut-bez-razresheniya-chto-delat
+- **h1:** Мою электронную книгу продают без разрешения: что делать?
+- **title:** Мою электронную книгу продают без разрешения: что делать
+- **seo_title:** Мою электронную книгу продают без разрешения: что делать
+- **description:** Книгу продают без согласия: как подтвердить права, зафиксировать карточки магазинов и что передать юристу для оценки требований.
+- **lireate_seo_url:** moyu_elektronnuyu_knigu_prodayut_bez_razresheniya_chto_delat
+- **primary_query:** мою электронную книгу продают без разрешения: что делать
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav
+- **h2_outline:** Охрана книги; Подтверждение прав; Фиксация; Претензия; Юрист
+- **internal_links:** slili_platniy_kurs_v_telegram, ukrali_i_prodayut_moy_onlayn_kurs, zashchita_avtorskih_prav
+- **cover_scene_hint:** книга — магазин — претензия

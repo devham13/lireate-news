@@ -1,0 +1,24 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#lireate-organization",
+      "name": "Лирейт"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "#article-l192",
+      "headline": "Право преждепользования: какие обстоятельства нужно доказать",
+      "description": "Как установить даты, объем использования и подготовительные действия до приоритета патента. Какие технические и хозяйственные документы сохранять.",
+      "datePublished": "2026-12-24", // pragma: allowlist secret
+      "dateModified": "2026-12-24", // pragma: allowlist secret
+      "inLanguage": "ru",
+      "url": "/pravo_prezhdepolzovaniya_kakie_obstoyatelstva_nuzhno_dokazat",
+      "image": "/template/images/blog/l192_pravo_prezhdepolzovaniya_cover.png",
+      "author": {
+        "@id": "#lireate-organization"
+      }
+    }
+  ]
+}
