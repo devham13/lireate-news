@@ -4655,3 +4655,87 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **h2_outline:** Охрана книги; Подтверждение прав; Фиксация; Претензия; Юрист
 - **internal_links:** slili_platniy_kurs_v_telegram, ukrali_i_prodayut_moy_onlayn_kurs, zashchita_avtorskih_prav
 - **cover_scene_hint:** книга — магазин — претензия
+
+## L196 — Международный патент на изобретение: процедура PCT и зарубежное патентование
+
+- **status:** new
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** mezhdunarodnyy-patent-na-izobretenie-pct
+- **h1:** Международный патент на изобретение: процедура PCT и зарубежное патентование
+- **title:** Международный патент на изобретение: процедура PCT
+- **seo_title:** Международный патент на изобретение: процедура PCT
+- **description:** Как подать международную заявку по процедуре PCT, какие сроки для перехода на национальную фазу и как выбрать страны для охраны изобретения.
+- **lireate_seo_url:** mezhdunarodnyy_patent_na_izobretenie_pct
+- **primary_query:** международный патент на изобретение
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** patent
+- **h2_outline:** нет мирового патента; PCT международная фаза; сроки национальной фазы; ЕАПО; страны и расходы
+- **internal_links:** patent, sposoby-zashchity-izobreteniya, spor_ob_avtorstve_i_patentoobladatele
+- **cover_scene_hint:** PCT — сроки — ЕАПО
+
+## L197 — Товарный знак и название компании: как разбирают конфликт
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** tovarnyy-znak-i-nazvanie-kompanii-kak-razbirayut-konflikt
+- **h1:** Товарный знак и название компании: как разбирают конфликт
+- **title:** Товарный знак и название компании: как разбирают конфликт
+- **seo_title:** Товарный знак и название компании: как разбирают конфликт
+- **description:** Как сравнить объем прав, приоритеты и деятельность сторон в споре о названии. Какие документы нужны владельцу знака и компании с похожим наименованием.
+- **lireate_seo_url:** konflikt_tovarnogo_znaka_i_firmennogo_naimenovaniya_kak_izbezhat_sudebnogo_spora
+- **primary_query:** конфликт товарного знака и фирменного наименования
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** spory_po_ispolzovaniju_tovarnogo_znaka
+- **h2_outline:** объекты; хронология; сходство; использование; требования
+- **internal_links:** zashhita_firmennogo_naimenovanija, spory_po_ispolzovaniju_tovarnogo_znaka, chuzhoy_tovarnyy_znak_v_domene
+- **cover_scene_hint:** ЕГРЮЛ — ТЗ — однородность
+
+## L198 — Бренд в названии аккаунта и группы: как подготовить спор
+
+- **status:** new
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 13
+- **lireate_category_name:** Бренд
+- **slug:** brend-v-sotssetyah-nik-gruppa
+- **h1:** Бренд в названии аккаунта и группы: как подготовить спор
+- **title:** Бренд в названии аккаунта и группы: как подготовить спор
+- **seo_title:** Бренд в названии аккаунта и группы: как подготовить спор
+- **description:** Что проверить при использовании бренда в названии сообщества, аккаунта или канала. Как установить владельца и зафиксировать деятельность и контент.
+- **lireate_seo_url:** brend_v_sotssetyah_nik_gruppa
+- **primary_query:** чужой товарный знак в соцсетях
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** spory_po_ispolzovaniju_tovarnogo_znaka
+- **h2_outline:** название аккаунта; права; владелец; платформа; претензия суд
+- **internal_links:** spory_po_ispolzovaniju_tovarnogo_znaka, chuzhoy_tovarnyy_znak_v_domene, upominanie-chuzhogo-brenda-v-reklame
+- **cover_scene_hint:** ник — реестр — фиксация
+
+## L199 — Фотобанк предъявил претензию: как разобраться с лицензией?
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 17
+- **lireate_category_name:** Авторское право
+- **slug:** spor-s-fotobankom
+- **h1:** Фотобанк предъявил претензию: как разобраться с лицензией?
+- **title:** Фотобанк предъявил претензию: как разобраться с лицензией
+- **seo_title:** Фотобанк предъявил претензию: как разобраться с лицензией
+- **description:** Вид лицензии, разрешённое использование и фактическое размещение: что сверить с претензией и какие документы передать юристу для оценки.
+- **lireate_seo_url:** spor_s_fotobankom
+- **primary_query:** фотобанк предъявил претензию: как разобраться с лицензией
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav
+- **h2_outline:** вид лицензии; ограничения; размещение; юрист
+- **internal_links:** zashchita_avtorskih_prav, pretenziya-za-foto-iz-interneta, ukrali_fotografii
+- **cover_scene_hint:** лицензия — лимиты — сайт

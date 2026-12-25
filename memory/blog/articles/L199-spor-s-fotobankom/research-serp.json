@@ -1,0 +1,63 @@
+{
+  "agent": "excalibur-blog",
+  "date_context": {
+    "timezone": "Europe/Moscow",
+    "today_iso": "2026-12-25",
+    "today_ru": "25.12.2026",
+    "year": 2026,
+    "month": 12,
+    "month_name_ru": "декабрь",
+    "weekday_ru": "пятница",
+    "freshness_window": {
+      "prefer_sources_after": "2026-09-26",
+      "note": "Предпочитай источники не старше ~90 дней; версии продуктов — актуальные на today_iso."
+    },
+    "research_disclaimer": "Все даты, версии и статистика в статье должны быть проверены на 2026-12-25 (2026 год)."
+  },
+  "topic": {
+    "topic_id": "L199",
+    "priority": "P1",
+    "slug": "spor-s-fotobankom",
+    "h1": "Фотобанк предъявил претензию: как разобраться с лицензией?",
+    "primary_query": "фотобанк предъявил претензию: как разобраться с лицензией",
+    "secondary_queries": [],
+    "search_intent": "how_to",
+    "article_mode": "B"
+  },
+  "searches": [
+    {
+      "query_id": "primary_fresh",
+      "query": "фотобанк предъявил претензию: как разобраться с лицензией 2026",
+      "purpose": "актуальный SERP по главному запросу",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-25"
+    },
+    {
+      "query_id": "primary_recent",
+      "query": "фотобанк предъявил претензию: как разобраться с лицензией декабрь 2026",
+      "purpose": "свежее за текущий месяц",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-25"
+    },
+    {
+      "query_id": "news_angle",
+      "query": "фотобанк предъявил претензию: как разобраться с лицензией новости 2026",
+      "purpose": "новости и обновления",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-25"
+    },
+    {
+      "query_id": "h1_fresh",
+      "query": "Фотобанк предъявил претензию: как разобраться с лицензией? 2026",
+      "purpose": "SERP по H1",
+      "result_count": 0,
+      "results": [],
+      "searched_at": "2026-12-25"
+    }
+  ],
+  "errors": [],
+  "unique_urls": []
+}
