@@ -1,0 +1,61 @@
+{
+  "topic_id": "L209",
+  "slug": "kak-dokazat-kopirovanie-programmnogo-koda",
+  "h1": "Как доказать копирование программного кода: фиксация, истребование и экспертиза",
+  "title": "Как доказать копирование программного кода в суде",
+  "seo_title": "Как доказать копирование программного кода: экспертиза",
+  "description": "Как доказать копирование программного кода по ст. 1261 и 1301 ГК РФ: фиксация, истребование закрытых исходников, вопросы IT-экспертизе и ошибки истца.",
+  "primary_query": "как доказать копирование программного кода",
+  "secondary_queries": [
+    "копирование исходного кода доказательства в суде",
+    "судебная экспертиза программного кода вопросы",
+    "плагиат программы для эвм ст 1301 гк рф",
+    "истребование исходного кода у ответчика"
+  ],
+  "keywords": [
+    "как доказать копирование программного кода",
+    "экспертиза программного кода",
+    "плагиат исходного кода",
+    "ст. 1261 ГК РФ",
+    "ст. 1301 ГК РФ",
+    "защита программы для ЭВМ"
+  ],
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 19,
+  "lireate_category_name": "Программа ЭВМ",
+  "target_service": "registraciya_programm_evm",
+  "lireate_seo_url": "kak_dokazat_kopirovanie_programmnogo_koda",
+  "canonical_path": "/kak_dokazat_kopirovanie_programmnogo_koda",
+  "news_list_url": "/news?num=2&category=19",
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "исходный код — фиксация — IT-экспертиза",
+  "cover_headline": "Как доказать копирование кода",
+  "cover_highlight": "копирование",
+  "cover_sticky": "IT-экспертиза",
+  "cover_sticky_underline": "IT-экспертиза",
+  "cover_label_chips": [
+    [
+      "1261",
+      "white"
+    ],
+    [
+      "Git",
+      "black"
+    ],
+    [
+      "1301 ГК",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_left_memo": "код · Git · экспертиза",
+  "cover_ui_title": "Споры по коду",
+  "cover_ui_rows": [
+    "фиксация",
+    "истребование",
+    "экспертиза"
+  ],
+  "cover_renderer": "html_chromium"
+}

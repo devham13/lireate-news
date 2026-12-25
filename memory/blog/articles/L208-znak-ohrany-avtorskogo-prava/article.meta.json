@@ -1,0 +1,61 @@
+{
+  "topic_id": "L208",
+  "slug": "znak-ohrany-avtorskogo-prava",
+  "h1": "Знак охраны авторского права ©: что означает и нужно ли его ставить",
+  "title": "Знак охраны авторского права ©: как правильно ставить",
+  "seo_title": "Знак охраны авторского права ©: ст. 1271 ГК РФ и правила",
+  "description": "Знак охраны авторского права © по ст. 1271 ГК РФ: из чего состоит, отличие от ® и ℗, ответственность за удаление по ст. 1300 и правила для сайта и фото.",
+  "primary_query": "знак охраны авторского права",
+  "secondary_queries": [
+    "знак копирайта © как правильно писать",
+    "ст 1271 гк рф знак охраны авторского права",
+    "отличие знака © от ® и ℗",
+    "удаление знака охраны авторского права ст 1300"
+  ],
+  "keywords": [
+    "знак охраны авторского права",
+    "символ копирайта",
+    "ст. 1271 ГК РФ",
+    "ст. 1300 ГК РФ",
+    "ст. 1305 ГК РФ",
+    "как правильно ставить копирайт"
+  ],
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 17,
+  "lireate_category_name": "Авторское право",
+  "target_service": "zashchita_avtorskih_prav",
+  "lireate_seo_url": "znak_ohrany_avtorskogo_prava",
+  "canonical_path": "/znak_ohrany_avtorskogo_prava",
+  "news_list_url": "/news?num=2&category=17",
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "© — правообладатель — год",
+  "cover_headline": "Знак охраны авторского права ©",
+  "cover_highlight": "Знак",
+  "cover_sticky": "1271 ГК",
+  "cover_sticky_underline": "1271 ГК",
+  "cover_label_chips": [
+    [
+      "©",
+      "white"
+    ],
+    [
+      "1271 ГК",
+      "black"
+    ],
+    [
+      "1300 ГК",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_left_memo": "© · имя · год",
+  "cover_ui_title": "Копирайт по ГК РФ",
+  "cover_ui_rows": [
+    "символ ©",
+    "правообладатель",
+    "год публикации"
+  ],
+  "cover_renderer": "html_chromium"
+}

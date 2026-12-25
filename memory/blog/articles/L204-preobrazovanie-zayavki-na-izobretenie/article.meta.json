@@ -1,0 +1,60 @@
+{
+  "topic_id": "L204",
+  "slug": "preobrazovanie-zayavki-na-izobretenie",
+  "h1": "Преобразование заявки на изобретение в полезную модель и обратно: когда это возможно",
+  "title": "Преобразование заявки на изобретение в полезную модель",
+  "seo_title": "Преобразование заявки на изобретение в полезную модель",
+  "description": "Преобразование заявки на изобретение в полезную модель и обратно по ст. 1379 ГК РФ: сроки до публикации, сохранение приоритета, ограничения и пошлины.",
+  "primary_query": "преобразование заявки на изобретение",
+  "secondary_queries": [
+    "преобразование заявки на изобретение в полезную модель",
+    "ст 1379 гк рф преобразование заявки",
+    "преобразование заявки на полезную модель в изобретение",
+    "сохранение приоритета при преобразовании заявки"
+  ],
+  "keywords": [
+    "преобразование заявки на изобретение",
+    "ст. 1379 ГК РФ",
+    "полезная модель преобразование",
+    "патентная экспертиза ФИПС",
+    "сохранение приоритета патент"
+  ],
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 20,
+  "lireate_category_name": "Патент",
+  "target_service": "patent",
+  "lireate_seo_url": "preobrazovanie_zayavki_na_izobretenie",
+  "canonical_path": "/preobrazovanie_zayavki_na_izobretenie",
+  "news_list_url": "/news?num=2&category=20",
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "изобретение — полезная модель — 1379 ГК",
+  "cover_headline": "Преобразование заявки на изобретение",
+  "cover_highlight": "Преобразование",
+  "cover_sticky": "1379 ГК",
+  "cover_sticky_underline": "1379 ГК",
+  "cover_label_chips": [
+    [
+      "1379",
+      "white"
+    ],
+    [
+      "18 мес",
+      "black"
+    ],
+    [
+      "приоритет",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_left_memo": "ФИПС · формула · срок",
+  "cover_ui_title": "Переход заявки",
+  "cover_ui_rows": [
+    "изобретение",
+    "полезная модель",
+    "приоритет"
+  ],
+  "cover_renderer": "html_chromium"
+}
