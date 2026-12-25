@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "style": "collage-v1",
+  "illustrations": [
+    {
+      "slot": "inline_1",
+      "template": "bad_good",
+      "headline": "Ник группы и продажи в ленте",
+      "chips": [
+        {"icon": "doc", "text": "1484"},
+        {"icon": "layers", "text": "ник"},
+        {"icon": "warning", "text": "МКТУ"}
+      ],
+      "sticky": {"text": "однородность", "color": "pink"},
+      "bad": {
+        "header": "Типичная ошибка",
+        "lines": [
+          "Жалоба только на занятый ник",
+          "Нет скринов постов с ценами",
+          "Не сопоставили классы МКТУ"
+        ]
+      },
+      "good": {
+        "header": "Рабочий порядок",
+        "lines": [
+          "URL + название + описание",
+          "Посты с оффером однородных услуг",
+          "Таблица сходства с реестром"
+        ]
+      },
+      "side_checklist": ["URL", "ник", "1484"],
+      "conclusion": {
+        "box_lines": ["название", "контент"],
+        "highlight_word": "название",
+        "chip": "ст. 1484"
+      },
+      "alt": "Сравнение жалобы только на ник группы и пакета с однородными продажами в соцсетях",
+      "figcaption": "Для спора по п. 3 ст. 1484 важны сходство и однородность, а не факт занятого короткого адреса."
+    },
+    {
+      "slot": "inline_2",
+      "template": "process",
+      "headline": "ТЗ, контент и канал жалобы",
+      "chips": [
+        {"icon": "doc", "text": "реестр"},
+        {"icon": "clock", "text": "VK"},
+        {"icon": "shield", "text": "Telegram"}
+      ],
+      "sticky": {"text": "платформа", "color": "yellow"},
+      "steps": [
+        {"title": "Реестр", "subtitle": "выписка и МКТУ", "chip": "1484", "variant": "icon"},
+        {"title": "Объекты", "subtitle": "знак отдельно от авторского", "chip": "1252", "variant": "lines"},
+        {"title": "Жалоба", "subtitle": "dmca или abuse", "chip": "1515", "variant": "toggles"}
+      ],
+      "conclusion": {
+        "box_lines": ["ТЗ", "иск"],
+        "highlight_word": "ТЗ",
+        "chip": "ст. 1515"
+      },
+      "alt": "Этапы проверки товарного знака, разделения оснований и выбора канала жалобы в VK и Telegram",
+      "figcaption": "Словесный знак и скопированный пост — разные основания и разные адреса в Telegram."
+    }
+  ]
+}

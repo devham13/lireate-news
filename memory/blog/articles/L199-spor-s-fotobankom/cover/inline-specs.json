@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "style": "collage-v1",
+  "illustrations": [
+    {
+      "slot": "inline_1",
+      "template": "bad_good",
+      "headline": "Лицензиат vs публикация",
+      "chips": [
+        {"icon": "doc", "text": "1235"},
+        {"icon": "shield", "text": "1270"},
+        {"icon": "layers", "text": "file ID"}
+      ],
+      "sticky": {"text": "имя в чеке = сайт", "color": "pink"},
+      "bad": {
+        "header": "BAD — разрыв",
+        "lines": [
+          "Покупка на личный аккаунт",
+          "Editorial в промо-акции",
+          "Нет сертификата в ответе"
+        ]
+      },
+      "good": {
+        "header": "GOOD — сверка",
+        "lines": [
+          "ООО/ИП совпадает с URL",
+          "Commercial + нужный тариф",
+          "Сертификат приложен к письму"
+        ]
+      },
+      "side_checklist": ["1235", "лицензиат", "оферта"],
+      "conclusion": {
+        "box_lines": ["лицензия", "1235"],
+        "highlight_word": "лицензия",
+        "chip": "ст. 1235 ГК"
+      },
+      "alt": "Сравнение слабой и сильной позиции при претензии фотобанка: лицензиат и тариф",
+      "figcaption": "До оплаты сопоставьте имя лицензиата в кабинете стока с юрлицом, которое публикует спорный URL."
+    },
+    {
+      "slot": "inline_2",
+      "template": "process",
+      "headline": "Объём прав по оферте",
+      "chips": [
+        {"icon": "globe", "text": "1270"},
+        {"icon": "clock", "text": "срок"},
+        {"icon": "doc", "text": "1301"}
+      ],
+      "sticky": {"text": "способ не указан — нет права", "color": "yellow"},
+      "steps": [
+        {"title": "Тариф standard/extended", "subtitle": "п. 1 ст. 1235"},
+        {"title": "Commercial или editorial", "subtitle": "сверка с баннером"},
+        {"title": "Носители и тираж", "subtitle": "ст. 1270"},
+        {"title": "Доплата или 1301", "subtitle": "п. 59 ППВС № 10"}
+      ],
+      "conclusion": {
+        "box_lines": ["использование", "1270"],
+        "highlight_word": "использование",
+        "chip": "ст. 1270"
+      },
+      "alt": "Этапы проверки разрешённого использования фото по лицензии фотобанка",
+      "figcaption": "Сопоставьте пункты оферты с фактическим носителем: веб, рассылка, outdoor, маркетплейс."
+    },
+    {
+      "slot": "inline_3",
+      "template": "checklist",
+      "headline": "Фиксация URL и file ID",
+      "chips": [
+        {"icon": "doc", "text": "1259"},
+        {"icon": "warning", "text": "1301"},
+        {"icon": "layers", "text": "PDF"}
+      ],
+      "sticky": {"text": "свой скрин с адресом", "color": "pink"},
+      "checklist_title": "До удаления",
+      "checklist_rows": [
+        {"text": "Полный URL из претензии", "icon": "globe"},
+        {"text": "Скрин с адресной строкой", "icon": "doc"},
+        {"text": "Hash или file ID на сервере", "icon": "layers"},
+        {"text": "Дата снятия кадра", "icon": "clock"},
+        {"text": "Ответ без признания вины", "icon": "shield"}
+      ],
+      "conclusion": {
+        "box_lines": ["размещение", "1301"],
+        "highlight_word": "размещение",
+        "chip": "п. 55 ППВС 10"
+      },
+      "alt": "Чек-лист фиксации фактического размещения фото при споре с фотобанком",
+      "figcaption": "Сохраните страницы сами, пока идёт переписка, а не только скрин из письма банка."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#lireate-organization",
+      "name": "Лирейт"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "#article-l196",
+      "headline": "Международный патент на изобретение: процедура PCT и зарубежное патентование",
+      "description": "Как подать международную заявку по процедуре PCT, какие сроки для перехода на национальную фазу и как выбрать страны для охраны изобретения.",
+      "datePublished": "2026-12-25", // pragma: allowlist secret
+      "dateModified": "2026-12-25", // pragma: allowlist secret
+      "inLanguage": "ru",
+      "url": "/mezhdunarodnyy_patent_na_izobretenie_pct",
+      "image": "/template/images/blog/l196_pct_international_patent_cover.png",
+      "author": {
+        "@id": "#lireate-organization"
+      }
+    }
+  ]
+}
