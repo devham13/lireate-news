@@ -2,22 +2,57 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
-      "@id": "#lireate-organization",
-      "name": "Лирейт"
-    },
-    {
-      "@type": "BlogPosting",
-      "@id": "#article-l180",
-      "headline": "Можно ли ускорить регистрацию товарного знака в Роспатенте?",
-      "description": "Можно ли ускорить регистрацию товарного знака в Роспатенте: сроки экспертизы, ускоренные процедуры, что реально сокращает ожидание. Чек-лист для заявителя.",
-      "datePublished": "2026-12-23", // pragma: allowlist secret
-      "dateModified": "2026-12-23", // pragma: allowlist secret,
-      "inLanguage": "ru",
-      "url": "/mozhno_li_uskorit_registraciyu_tovarnogo_znaka_v_rospatente",
-      "author": {
-        "@id": "#lireate-organization"
-      }
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Можно ли ускорить регистрацию товарного знака в Роспатенте?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Законно сократить задержки можно за счёт безошибочной подачи и быстрых ответов; сам регламент экспертизы заявитель не переписывает."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Есть ли платная «ускоренная очередь»?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Госпошлины фиксированы по ПП № 941; отдельной пошлины «за скорость» в таблице нет."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Как узнать, на какой стадии заявка?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Карточка на поисковой платформе и личный кабинет online.rospatent."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что сильнее всего затягивает процесс?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Конфликт со сходным знаком и неполные ответы на уведомления."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Когда нужна услуга ускоренного сопровождения?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Когда нет времени вести переписку самостоятельно - но сроки ведомства это не гарантирует."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли подать повторно для ускорения?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Новая заявка даёт новую дату приоритета; это не ускоряет старую."
+          }
+        }
+      ]
     }
   ]
 }

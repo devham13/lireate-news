@@ -2,22 +2,57 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
-      "@id": "#lireate-organization",
-      "name": "Лирейт"
-    },
-    {
-      "@type": "BlogPosting",
-      "@id": "#article-l184",
-      "headline": "Патент на полезную модель: срок действия и как не пропустить продление?",
-      "description": "Патент на полезную модель: срок действия, поддержание в силе и пошлины за продление по ГК РФ. Чек-лист дат и платежей, чтобы не потерять исключительное право.",
-      "datePublished": "2026-12-23", // pragma: allowlist secret
-      "dateModified": "2026-12-23", // pragma: allowlist secret
-      "inLanguage": "ru",
-      "url": "/patent_na_poleznuyu_model_srok_deystviya_i_prodlenie",
-      "author": {
-        "@id": "#lireate-organization"
-      }
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Сколько действует патент на полезную модель?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Десять лет со дня подачи заявки (ст. 1363 ГК РФ)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли продлить патент на полезную модель после 10 лет?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет, максимальный срок для полезной модели ограничен законом; для более длинной охраны оценивают изобретение."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что такое продление на практике?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Это регулярная оплата пошлин за поддержание патента в силе в течение 10 лет."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Где смотреть суммы пошлин?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "В официальной таблице на rospatent.gov.ru на дату платежа."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что будет, если пропустить пошлину?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Патент может прекратить действие; восстановление - только в случаях, предусмотренных правилами."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чем полезная модель отличается от изобретения по сроку?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "У изобретения до 20 лет при условии поддерживающих платежей; у полезной модели 10 лет."
+          }
+        }
+      ]
     }
   ]
 }

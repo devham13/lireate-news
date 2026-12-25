@@ -2,22 +2,57 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
-      "@id": "#lireate-organization",
-      "name": "Лирейт"
-    },
-    {
-      "@type": "BlogPosting",
-      "@id": "#article-l185",
-      "headline": "Как оформить отчуждение товарного знака и запись в реестре Роспатента?",
-      "description": "Как оформить отчуждение товарного знака: договор, пошлина, подача в Роспатент и сроки записи перехода права. Пошагово для продавца и покупателя знака.",
-      "datePublished": "2026-12-23", // pragma: allowlist secret
-      "dateModified": "2026-12-23", // pragma: allowlist secret
-      "inLanguage": "ru",
-      "url": "/kak_oformit_otchuzhdenie_tovarnogo_znaka_i_zapis_v_reestre",
-      "author": {
-        "@id": "#lireate-organization"
-      }
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Нужна ли регистрация договора отчуждения?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, переход исключительного права на ТЗ подлежит государственной регистрации."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Когда покупатель становится правообладателем?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "После внесения записи в государственный реестр, если иное не оговорено недопустимым условием."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Какие документы нужны?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Договор, заявление, свидетельство, пошлина."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли продать знак с лицензией?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, но проверьте действующие лицензии и уведомите лицензиатов по договору."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Сколько длится регистрация?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Зависит от Роспатента; фиксированный срок в законе для всех дел не гарантируется."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чем отличается от лицензии?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Отчуждение передаёт право полностью; лицензия - право пользования на условиях договора."
+          }
+        }
+      ]
     }
   ]
 }
