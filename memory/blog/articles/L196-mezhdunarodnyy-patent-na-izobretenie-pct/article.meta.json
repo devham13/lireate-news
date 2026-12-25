@@ -1,0 +1,73 @@
+{
+  "topic_id": "L196",
+  "slug": "mezhdunarodnyy-patent-na-izobretenie-pct",
+  "h1": "Международный патент на изобретение: процедура PCT и зарубежное патентование",
+  "title": "Международный патент на изобретение: процедура PCT",
+  "seo_title": "Международный патент на изобретение: процедура PCT",
+  "description": "Как подать международную заявку по процедуре PCT, какие сроки для перехода на национальную фазу и как выбрать страны для охраны изобретения.",
+  "primary_query": "международный патент на изобретение",
+  "secondary_queries": [
+    "процедура pct",
+    "международная заявка на изобретение",
+    "национальная фаза pct",
+    "патентование за рубежом",
+    "евразийский патент"
+  ],
+  "keywords": [
+    "международный патент на изобретение",
+    "процедура pct",
+    "международная заявка",
+    "национальная фаза pct",
+    "патентование за рубежом",
+    "евразийский патент",
+    "роспатент pct",
+    "договор о патентной кооперации"
+  ],
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 20,
+  "lireate_category_name": "Патент",
+  "target_service": "patent",
+  "lireate_seo_url": "mezhdunarodnyy_patent_na_izobretenie_pct",
+  "canonical_path": "/mezhdunarodnyy_patent_na_izobretenie_pct",
+  "news_list_url": "/news?num=2&category=20",
+  "meta_ab": {
+    "title_seo": "Международный патент на изобретение: процедура PCT",
+    "title_ctr": "PCT и зарубежный патент: сроки и национальная фаза",
+    "title_aeo": "Международный патент на изобретение: как работает PCT?",
+    "description_seo": "Как подать международную заявку по процедуре PCT, какие сроки для перехода на национальную фазу и как выбрать страны для охраны изобретения.",
+    "description_ctr": "Международная заявка, 31 месяц для РФ и евразийский маршрут — без мифа о «мировом» патенте.",
+    "description_aeo": "Процедура PCT, ст. 1395–1397 ГК РФ и выбор стран перед национальной фазой."
+  },
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "PCT — сроки — ЕАПО",
+  "cover_headline": "Международный патент на изобретение: PCT",
+  "cover_highlight": "патент",
+  "cover_sticky": "PCT",
+  "cover_sticky_underline": "PCT",
+  "cover_label_chips": [
+    [
+      "1395",
+      "white"
+    ],
+    [
+      "PCT",
+      "black"
+    ],
+    [
+      "31 мес",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_left_memo": "ВОИС · РФ · ЕАПВ",
+  "cover_ui_title": "PCT",
+  "cover_ui_rows": [
+    "заявка",
+    "отчёт",
+    "нац. фаза"
+  ],
+  "cover_renderer": "html_chromium",
+  "char_count": 11605
+}

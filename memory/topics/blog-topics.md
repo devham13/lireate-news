@@ -4658,7 +4658,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L196 — Международный патент на изобретение: процедура PCT и зарубежное патентование
 
-- **status:** new
+- **status:** written
 - **priority:** P1
 - **site:** lireate
 - **lireate_category_id:** 20
