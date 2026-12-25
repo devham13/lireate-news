@@ -152,6 +152,16 @@ def build_index_xml(base, children):
     )
 
 
+def url_count(bundle):
+    """Number of <loc> entries across the child urlsets (the index itself is not counted)."""
+    total = 0
+    for fname, xml_text in (bundle or {}).items():
+        if fname == "sitemap.xml":
+            continue
+        total += (xml_text or "").count("<loc>")
+    return total
+
+
 def build_sitemap_bundle(site_url, article_rows, config=None):
     cfg = config if config is not None else load_config()
     base = _site_base(site_url)
