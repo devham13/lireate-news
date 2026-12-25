@@ -1,0 +1,24 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#lireate-organization",
+      "name": "Лирейт"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "#article-l197",
+      "headline": "Товарный знак и название компании: как разбирают конфликт",
+      "description": "Как сравнить объем прав, приоритеты и деятельность сторон в споре о названии. Какие документы нужны владельцу знака и компании с похожим наименованием.",
+      "datePublished": "2026-12-25", // pragma: allowlist secret
+      "dateModified": "2026-12-25", // pragma: allowlist secret
+      "inLanguage": "ru",
+      "url": "/konflikt_tovarnogo_znaka_i_firmennogo_naimenovaniya_kak_izbezhat_sudebnogo_spora",
+      "image": "/template/images/blog/l197_konflikt_tz_fn_cover.png",
+      "author": {
+        "@id": "#lireate-organization"
+      }
+    }
+  ]
+}
