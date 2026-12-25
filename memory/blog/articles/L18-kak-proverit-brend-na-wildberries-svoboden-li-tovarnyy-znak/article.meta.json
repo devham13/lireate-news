@@ -2,8 +2,8 @@
   "topic_id": "L18",
   "slug": "kak-proverit-brend-na-wildberries-svoboden-li-tovarnyy-znak",
   "h1": "Как проверить, свободен ли бренд на Wildberries, и когда нужен товарный знак",
-  "title": "Как проверить бренд на Wildberries: свободен ли товарный знак",
-  "description": "Пошаговая проверка бренда на Wildberries и в реестре Роспатента: справочник WB vs товарный знак, МКТУ, Ozon, чек-лист перед заявкой и продажами.",
+  "title": "Как проверить, свободен ли бренд на Wildberries: инструкция",
+  "description": "Как проверить, свободен ли бренд на Wildberries: поиск в каталоге WB, проверка в реестре ФИПС по классам МКТУ, риски штрафов и регистрация знака.",
   "keywords": [
     "как проверить есть ли такой бренд на вайлдберриз",
     "бренд на вайлдберриз как добавить",
@@ -19,7 +19,7 @@
     "проверка бренда на маркетплейсе",
     "свободен ли бренд для регистрации"
   ],
-  "char_count": 9389,
+  "char_count": 12205,
   "article_mode": "B",
   "site": "lireate",
   "lireate_category_id": 13,
@@ -55,5 +55,6 @@
   ],
   "cover_style": "collage-v1",
   "cover_renderer": "html_chromium",
-  "lireate_seo_url": "kak_proverit_brend_na_wildberries_svoboden_li_tovarnyy_znak"
+  "lireate_seo_url": "kak_proverit_brend_na_wildberries_svoboden_li_tovarnyy_znak",
+  "seo_title": "Как проверить, свободен ли бренд на Wildberries: инструкция"
 }
