@@ -1,0 +1,66 @@
+{
+  "article": "memory/blog/articles/L198-brend-v-sotssetyah-nik-gruppa/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 8,
+  "verified_facts_count": 2,
+  "unverified_facts_count": 6,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "а по ст. 1484 , ст. 1515 и ст. 1252 ГК РФ . 25.12.2026; не консультация адвоката. TL;DR / Быстрый инсайт",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "30 дней",
+      "kind": "metric_or_duration",
+      "context": "МКТУ → кто админ → жалоба VK/Telegram → претензия 30 дней (деньги с ЮЛ/ИП) → иск. Помощь с пакетом - споры",
+      "verified": true,
+      "reason": "Numerical value '30' matched in fact-bank context"
+    },
+    {
+      "fact": "1484",
+      "kind": "large_number",
+      "context": "рите пакет для платформы, претензии и суда по ст. 1484 , ст. 1515 и ст. 1252 ГК РФ . 25.12.2026; не конс",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1515",
+      "kind": "large_number",
+      "context": "для платформы, претензии и суда по ст. 1484 , ст. 1515 и ст. 1252 ГК РФ . 25.12.2026; не консультация адв",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1252",
+      "kind": "large_number",
+      "context": "мы, претензии и суда по ст. 1484 , ст. 1515 и ст. 1252 ГК РФ . 25.12.2026; не консультация адвоката. TL;D",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "162",
+      "kind": "large_number",
+      "context": "1484 важны сходство и вероятность смешения; по п. 162 ПП ВС № 10 достаточно опасности смешения. У комбин",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000",
+      "kind": "large_number",
+      "context": "авообладатель лично. Компенсация по ст. 1515 - от 10 000 до 10 000 000 ₽ по правилам закона; суды в отдельн",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000 000",
+      "kind": "large_number",
+      "context": "ель лично. Компенсация по ст. 1515 - от 10 000 до 10 000 000 ₽ по правилам закона; суды в отдельных делах запр",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

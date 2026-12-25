@@ -45,7 +45,7 @@
   "cover_family": "lireate_collage_v1",
   "cover_style": "collage-v1",
   "cover_scene_hint": "ник — реестр — фиксация",
-  "cover_highlight": "соцсети",
+  "cover_highlight": "спор",
   "cover_sticky": "1484",
   "cover_sticky_underline": "484",
   "cover_label_chips": [
@@ -63,7 +63,7 @@
     ]
   ],
   "cover_stage_background": "#ffffff",
-  "cover_left_memo": "ник · реестр · фиксация",
+  "cover_left_memo": "",
   "cover_ui_title": "Спор",
   "cover_ui_rows": [
     "название",
@@ -71,5 +71,5 @@
     "претензия"
   ],
   "cover_renderer": "html_chromium",
-  "cover_headline": "Бренд в названии аккаунта и группы: как подготовить спор"
+  "cover_headline": "Бренд в нике группы: подготовить спор"
 }
