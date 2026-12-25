@@ -2,8 +2,8 @@
   "topic_id": "L17",
   "slug": "mozhno-li-pokazyvat-chuzhie-logotipy-v-video-i-na-oblozhkah",
   "h1": "Чужой логотип в видео и на обложке: когда можно показывать без согласия",
-  "title": "Чужой логотип в видео и на обложке: когда законно по ГК РФ",
-  "description": "Чужой логотип в видео и на обложке: когда нужна лицензия по ГК РФ, как использовать товарный знак в обзоре и как защитить свой знак. Чек-лист перед публикацией.",
+  "title": "Чужой логотип в видео и на обложке: правила по ГК РФ",
+  "description": "Чужой логотип в видео и на обложке: когда нужно согласие по ст. 1484 и 1270 ГК РФ, как безопасно делать обзоры и что делать при претензии.",
   "keywords": [
     "чужой логотип в видео",
     "логотип на превью",
@@ -19,7 +19,7 @@
     "использование товарного знака в обзоре",
     "защитить логотип"
   ],
-  "char_count": 8577,
+  "char_count": 12551,
   "article_mode": "B",
   "site": "lireate",
   "lireate_category_id": 10,
@@ -55,5 +55,6 @@
   ],
   "cover_style": "collage-v1",
   "cover_renderer": "html_chromium",
-  "lireate_seo_url": "mozhno_li_pokazyivat_chuzhie_logotipyi_i_emblemyi_v_video_i_na_oblozhkax"
+  "lireate_seo_url": "mozhno_li_pokazyivat_chuzhie_logotipyi_i_emblemyi_v_video_i_na_oblozhkax",
+  "seo_title": "Чужой логотип в видео и на обложке: правила по ГК РФ"
 }
