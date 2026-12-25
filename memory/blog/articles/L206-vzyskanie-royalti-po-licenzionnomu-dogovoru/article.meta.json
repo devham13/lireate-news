@@ -1,0 +1,60 @@
+{
+  "topic_id": "L206",
+  "slug": "vzyskanie-royalti-po-licenzionnomu-dogovoru",
+  "h1": "Взыскание роялти по лицензионному договору: порядок, расчёт и документы",
+  "title": "Взыскание роялти по лицензионному договору: порядок",
+  "seo_title": "Взыскание роялти по лицензионному договору: шаги и суд",
+  "description": "Взыскание роялти по лицензионному договору по ст. 1235 и 1237 ГК РФ: расчёт долга без отчётов, односторонний отказ, неустойка и судебная практика СИП.",
+  "primary_query": "взыскание роялти по лицензионному договору",
+  "secondary_queries": [
+    "не платят роялти по лицензионному договору",
+    "расторжение лицензионного договора за неуплату",
+    "ст 1237 гк рф лицензионный договор",
+    "претензия о взыскании роялти"
+  ],
+  "keywords": [
+    "взыскание роялти по лицензионному договору",
+    "не платят роялти",
+    "ст. 1237 ГК РФ",
+    "лицензионный договор долг",
+    "односторонний отказ от лицензии"
+  ],
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 9,
+  "lireate_category_name": "Товарный знак",
+  "target_service": "licenzionnyy_dogovor_na_tovarnyy_znak",
+  "lireate_seo_url": "vzyskanie_royalti_po_licenzionnomu_dogovoru",
+  "canonical_path": "/vzyskanie_royalti_po_licenzionnomu_dogovoru",
+  "news_list_url": "/news?num=2&category=9",
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "лицензия — роялти — ст. 1237",
+  "cover_headline": "Взыскание роялти по лицензии",
+  "cover_highlight": "роялти",
+  "cover_sticky": "1237 ГК",
+  "cover_sticky_underline": "1237 ГК",
+  "cover_label_chips": [
+    [
+      "1237",
+      "white"
+    ],
+    [
+      "роялти",
+      "black"
+    ],
+    [
+      "30 дней",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_left_memo": "долг · отчёт · отказ",
+  "cover_ui_title": "Спор по лицензии",
+  "cover_ui_rows": [
+    "расчёт долга",
+    "претензия 30 дн",
+    "иск / отказ"
+  ],
+  "cover_renderer": "html_chromium"
+}

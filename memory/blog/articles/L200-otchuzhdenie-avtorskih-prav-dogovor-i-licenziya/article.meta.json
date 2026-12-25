@@ -1,0 +1,61 @@
+{
+  "topic_id": "L200",
+  "slug": "otchuzhdenie-avtorskih-prav-dogovor-i-licenziya",
+  "h1": "Отчуждение авторских прав и лицензионный договор: как передать права на произведение",
+  "title": "Отчуждение авторских прав и лицензионный договор",
+  "seo_title": "Отчуждение авторских прав: договор и отличие от лицензии",
+  "description": "Отчуждение авторских прав и лицензионный договор по ст. 1234, 1235, 1285 ГК РФ: обязательные условия, акт передачи, ошибки и судебная практика.",
+  "primary_query": "отчуждение авторских прав",
+  "secondary_queries": [
+    "договор об отчуждении авторских прав",
+    "лицензионный договор на произведение",
+    "передача исключительного права на произведение",
+    "отличие отчуждения от лицензии"
+  ],
+  "keywords": [
+    "отчуждение авторских прав",
+    "договор об отчуждении исключительного права",
+    "лицензионный договор",
+    "ст. 1234 ГК РФ",
+    "ст. 1285 ГК РФ",
+    "передача прав на произведение"
+  ],
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 17,
+  "lireate_category_name": "Авторское право",
+  "target_service": "zashchita_avtorskih_prav",
+  "lireate_seo_url": "otchuzhdenie_avtorskih_prav_dogovor_i_licenziya",
+  "canonical_path": "/otchuzhdenie_avtorskih_prav_dogovor_i_licenziya",
+  "news_list_url": "/news?num=2&category=17",
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "договор — отчуждение — лицензия",
+  "cover_headline": "Отчуждение авторских прав и лицензия",
+  "cover_highlight": "Отчуждение",
+  "cover_sticky": "ст. 1234",
+  "cover_sticky_underline": "ст. 1234",
+  "cover_label_chips": [
+    [
+      "1234",
+      "white"
+    ],
+    [
+      "1285",
+      "black"
+    ],
+    [
+      "акт",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_left_memo": "ГК РФ · акт · цена",
+  "cover_ui_title": "Передача прав",
+  "cover_ui_rows": [
+    "отчуждение",
+    "лицензия",
+    "акт файлов"
+  ],
+  "cover_renderer": "html_chromium"
+}

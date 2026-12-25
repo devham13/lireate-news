@@ -1,0 +1,61 @@
+{
+  "topic_id": "L202",
+  "slug": "sluzhebnaya-programma-dlya-evm",
+  "h1": "Служебная программа для ЭВМ: кому принадлежат права — работнику или работодателю",
+  "title": "Служебная программа для ЭВМ: кому принадлежат права",
+  "seo_title": "Служебная программа для ЭВМ: права работника и компании",
+  "description": "Служебная программа для ЭВМ по ст. 1295 ГК РФ: как оформить права работодателя, авторское вознаграждение, правило 3 лет и судебная практика.",
+  "primary_query": "служебная программа для эвм",
+  "secondary_queries": [
+    "права на служебную программу для эвм",
+    "служебное произведение программиста ст 1295 гк рф",
+    "вознаграждение за служебную программу",
+    "акт передачи служебного кода"
+  ],
+  "keywords": [
+    "служебная программа для эвм",
+    "ст. 1295 ГК РФ",
+    "права на код работодателя",
+    "служебное произведение",
+    "авторское вознаграждение программисту",
+    "регистрация программы для ЭВМ"
+  ],
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 19,
+  "lireate_category_name": "Программа ЭВМ",
+  "target_service": "registraciya_programm_evm",
+  "lireate_seo_url": "sluzhebnaya_programma_dlya_evm",
+  "canonical_path": "/sluzhebnaya_programma_dlya_evm",
+  "news_list_url": "/news?num=2&category=19",
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "код — задание — 3 года",
+  "cover_headline": "Служебная программа для ЭВМ: чьи права",
+  "cover_highlight": "программа",
+  "cover_sticky": "1295 ГК",
+  "cover_sticky_underline": "1295 ГК",
+  "cover_label_chips": [
+    [
+      "1295",
+      "white"
+    ],
+    [
+      "ЭВМ",
+      "black"
+    ],
+    [
+      "3 года",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_left_memo": "ТД · задание · акт",
+  "cover_ui_title": "Права на код",
+  "cover_ui_rows": [
+    "трудовой договор",
+    "акт коммитов",
+    "вознаграждение"
+  ],
+  "cover_renderer": "html_chromium"
+}

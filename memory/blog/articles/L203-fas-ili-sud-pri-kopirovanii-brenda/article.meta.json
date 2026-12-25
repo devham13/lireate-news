@@ -1,0 +1,61 @@
+{
+  "topic_id": "L203",
+  "slug": "fas-ili-sud-pri-kopirovanii-brenda",
+  "h1": "ФАС или суд при копировании бренда: как выбрать способ защиты",
+  "title": "ФАС или суд при копировании бренда: что выбрать",
+  "seo_title": "ФАС или суд при копировании бренда: сравнение и шаги",
+  "description": "ФАС или суд при копировании бренда: сравнение ст. 14.6 ФЗ № 135-ФЗ и ст. 1484, 1515 ГК РФ, сроки, доказательства, штрафы и компенсация.",
+  "primary_query": "фас или суд при копировании бренда",
+  "secondary_queries": [
+    "копируют бренд куда обращаться",
+    "недобросовестная конкуренция фас ст 14.6",
+    "иск о копировании бренда и упаковки",
+    "штраф фас за копирование бренда"
+  ],
+  "keywords": [
+    "фас или суд при копировании бренда",
+    "копирование бренда ФАС",
+    "ст. 14.6 ФЗ 135",
+    "ст. 1515 ГК РФ",
+    "недобросовестная конкуренция",
+    "защита бренда от копирования"
+  ],
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 9,
+  "lireate_category_name": "Товарный знак",
+  "target_service": "spory_po_ispolzovaniju_tovarnogo_znaka",
+  "lireate_seo_url": "fas_ili_sud_pri_kopirovanii_brenda",
+  "canonical_path": "/fas_ili_sud_pri_kopirovanii_brenda",
+  "news_list_url": "/news?num=2&category=9",
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "ФАС — суд — выбор стратегии",
+  "cover_headline": "ФАС или суд при копировании бренда",
+  "cover_highlight": "ФАС или суд",
+  "cover_sticky": "ст. 14.6",
+  "cover_sticky_underline": "ст. 14.6",
+  "cover_label_chips": [
+    [
+      "ФАС",
+      "white"
+    ],
+    [
+      "суд",
+      "black"
+    ],
+    [
+      "1515 ГК",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_left_memo": "135-ФЗ · ГК РФ · штраф",
+  "cover_ui_title": "Выбор защиты",
+  "cover_ui_rows": [
+    "ФАС: запрет",
+    "Суд: деньги",
+    "Комбинация"
+  ],
+  "cover_renderer": "html_chromium"
+}

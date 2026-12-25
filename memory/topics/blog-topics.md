@@ -4739,3 +4739,203 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **h2_outline:** вид лицензии; ограничения; размещение; юрист
 - **internal_links:** zashchita_avtorskih_prav, pretenziya-za-foto-iz-interneta, ukrali_fotografii
 - **cover_scene_hint:** лицензия — лимиты — сайт
+
+## L200 — Отчуждение авторских прав и лицензионный договор: как передать права на произведение
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 17
+- **lireate_category_name:** Авторское право
+- **slug:** otchuzhdenie-avtorskih-prav-dogovor-i-licenziya
+- **h1:** Отчуждение авторских прав и лицензионный договор: как передать права на произведение
+- **title:** Отчуждение авторских прав и лицензионный договор
+- **seo_title:** Отчуждение авторских прав: договор и отличие от лицензии
+- **description:** Отчуждение авторских прав и лицензионный договор по ст. 1234, 1235, 1285 ГК РФ: обязательные условия, акт передачи, ошибки и судебная практика.
+- **lireate_seo_url:** otchuzhdenie_avtorskih_prav_dogovor_i_licenziya
+- **primary_query:** отчуждение авторских прав
+- **search_intent:** undefined
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav
+- **internal_links:** 
+- **cover_scene_hint:** Отчуждение авторских прав и лицензия
+
+## L201 — Защита коммерческого обозначения: как подтвердить право в споре
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** zashchita-kommercheskogo-oboznacheniya
+- **h1:** Защита коммерческого обозначения: как подтвердить право в споре
+- **title:** Защита коммерческого обозначения в споре
+- **seo_title:** Защита коммерческого обозначения: доказательства и спор
+- **description:** Защита коммерческого обозначения по ст. 1538–1541 ГК РФ: как доказать известность, наличие предприятия и приоритет в споре с товарным знаком.
+- **lireate_seo_url:** zashchita_kommercheskogo_oboznacheniya
+- **primary_query:** защита коммерческого обозначения
+- **search_intent:** undefined
+- **article_mode:** B
+- **target_service:** spory_po_ispolzovaniju_tovarnogo_znaka
+- **internal_links:** 
+- **cover_scene_hint:** Защита коммерческого обозначения
+
+## L202 — Служебная программа для ЭВМ: кому принадлежат права — работнику или работодателю
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 19
+- **lireate_category_name:** Программа ЭВМ
+- **slug:** sluzhebnaya-programma-dlya-evm
+- **h1:** Служебная программа для ЭВМ: кому принадлежат права — работнику или работодателю
+- **title:** Служебная программа для ЭВМ: кому принадлежат права
+- **seo_title:** Служебная программа для ЭВМ: права работника и компании
+- **description:** Служебная программа для ЭВМ по ст. 1295 ГК РФ: как оформить права работодателя, авторское вознаграждение, правило 3 лет и судебная практика.
+- **lireate_seo_url:** sluzhebnaya_programma_dlya_evm
+- **primary_query:** служебная программа для эвм
+- **search_intent:** undefined
+- **article_mode:** B
+- **target_service:** registraciya_programm_evm
+- **internal_links:** 
+- **cover_scene_hint:** Служебная программа для ЭВМ: чьи права
+
+## L203 — ФАС или суд при копировании бренда: как выбрать способ защиты
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** fas-ili-sud-pri-kopirovanii-brenda
+- **h1:** ФАС или суд при копировании бренда: как выбрать способ защиты
+- **title:** ФАС или суд при копировании бренда: что выбрать
+- **seo_title:** ФАС или суд при копировании бренда: сравнение и шаги
+- **description:** ФАС или суд при копировании бренда: сравнение ст. 14.6 ФЗ № 135-ФЗ и ст. 1484, 1515 ГК РФ, сроки, доказательства, штрафы и компенсация.
+- **lireate_seo_url:** fas_ili_sud_pri_kopirovanii_brenda
+- **primary_query:** фас или суд при копировании бренда
+- **search_intent:** undefined
+- **article_mode:** B
+- **target_service:** spory_po_ispolzovaniju_tovarnogo_znaka
+- **internal_links:** 
+- **cover_scene_hint:** ФАС или суд при копировании бренда
+
+## L204 — Преобразование заявки на изобретение в полезную модель и обратно: когда это возможно
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** preobrazovanie-zayavki-na-izobretenie
+- **h1:** Преобразование заявки на изобретение в полезную модель и обратно: когда это возможно
+- **title:** Преобразование заявки на изобретение в полезную модель
+- **seo_title:** Преобразование заявки на изобретение в полезную модель
+- **description:** Преобразование заявки на изобретение в полезную модель и обратно по ст. 1379 ГК РФ: сроки до публикации, сохранение приоритета, ограничения и пошлины.
+- **lireate_seo_url:** preobrazovanie_zayavki_na_izobretenie
+- **primary_query:** преобразование заявки на изобретение
+- **search_intent:** undefined
+- **article_mode:** B
+- **target_service:** patent
+- **internal_links:** 
+- **cover_scene_hint:** Преобразование заявки на изобретение
+
+## L205 — Продление патента на промышленный образец: сроки, пошлины и порядок
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** prodlenie-patenta-na-promyshlennyy-obrazec
+- **h1:** Продление патента на промышленный образец: сроки, пошлины и порядок
+- **title:** Продление патента на промышленный образец: сроки и пошлины
+- **seo_title:** Продление патента на промышленный образец: сроки, пошлины
+- **description:** Продление патента на промышленный образец по ст. 1363 ГК РФ: срок действия до 25 лет, календарь подачи, пошлины Роспатента и восстановление срока.
+- **lireate_seo_url:** prodlenie_patenta_na_promyshlennyy_obrazec
+- **primary_query:** продление патента на промышленный образец
+- **search_intent:** undefined
+- **article_mode:** B
+- **target_service:** patent_prom_obr
+- **internal_links:** 
+- **cover_scene_hint:** Продление патента на промобразец
+
+## L206 — Взыскание роялти по лицензионному договору: порядок, расчёт и документы
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** vzyskanie-royalti-po-licenzionnomu-dogovoru
+- **h1:** Взыскание роялти по лицензионному договору: порядок, расчёт и документы
+- **title:** Взыскание роялти по лицензионному договору: порядок
+- **seo_title:** Взыскание роялти по лицензионному договору: шаги и суд
+- **description:** Взыскание роялти по лицензионному договору по ст. 1235 и 1237 ГК РФ: расчёт долга без отчётов, односторонний отказ, неустойка и судебная практика СИП.
+- **lireate_seo_url:** vzyskanie_royalti_po_licenzionnomu_dogovoru
+- **primary_query:** взыскание роялти по лицензионному договору
+- **search_intent:** undefined
+- **article_mode:** B
+- **target_service:** licenzionnyy_dogovor_na_tovarnyy_znak
+- **internal_links:** 
+- **cover_scene_hint:** Взыскание роялти по лицензии
+
+## L207 — Группа промышленных образцов: несколько вариантов дизайна в одной заявке
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** gruppa-promyshlennyh-obrazcov
+- **h1:** Группа промышленных образцов: несколько вариантов дизайна в одной заявке
+- **title:** Группа промышленных образцов: варианты в одной заявке
+- **seo_title:** Группа промышленных образцов: одна заявка и пошлины
+- **description:** Группа промышленных образцов по ст. 1377 ГК РФ: до 100 вариантов в одной заявке, требование единства, расчёт пошлин 2026 года и защита от обхода.
+- **lireate_seo_url:** gruppa_promyshlennyh_obrazcov
+- **primary_query:** группа промышленных образцов
+- **search_intent:** undefined
+- **article_mode:** B
+- **target_service:** patent_prom_obr
+- **internal_links:** 
+- **cover_scene_hint:** Группа промышленных образцов
+
+## L208 — Знак охраны авторского права ©: что означает и нужно ли его ставить
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 17
+- **lireate_category_name:** Авторское право
+- **slug:** znak-ohrany-avtorskogo-prava
+- **h1:** Знак охраны авторского права ©: что означает и нужно ли его ставить
+- **title:** Знак охраны авторского права ©: как правильно ставить
+- **seo_title:** Знак охраны авторского права ©: ст. 1271 ГК РФ и правила
+- **description:** Знак охраны авторского права © по ст. 1271 ГК РФ: из чего состоит, отличие от ® и ℗, ответственность за удаление по ст. 1300 и правила для сайта и фото.
+- **lireate_seo_url:** znak_ohrany_avtorskogo_prava
+- **primary_query:** знак охраны авторского права
+- **search_intent:** undefined
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav
+- **internal_links:** 
+- **cover_scene_hint:** Знак охраны авторского права ©
+
+## L209 — Как доказать копирование программного кода: фиксация, истребование и экспертиза
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 19
+- **lireate_category_name:** Программа ЭВМ
+- **slug:** kak-dokazat-kopirovanie-programmnogo-koda
+- **h1:** Как доказать копирование программного кода: фиксация, истребование и экспертиза
+- **title:** Как доказать копирование программного кода в суде
+- **seo_title:** Как доказать копирование программного кода: экспертиза
+- **description:** Как доказать копирование программного кода по ст. 1261 и 1301 ГК РФ: фиксация, истребование закрытых исходников, вопросы IT-экспертизе и ошибки истца.
+- **lireate_seo_url:** kak_dokazat_kopirovanie_programmnogo_koda
+- **primary_query:** как доказать копирование программного кода
+- **search_intent:** undefined
+- **article_mode:** B
+- **target_service:** registraciya_programm_evm
+- **internal_links:** 
+- **cover_scene_hint:** Как доказать копирование кода
