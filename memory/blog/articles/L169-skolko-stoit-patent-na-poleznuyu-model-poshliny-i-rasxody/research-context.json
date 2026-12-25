@@ -1,0 +1,14 @@
+{
+  "topic_id": "L169",
+  "slug": "skolko-stoit-patent-na-poleznuyu-model-poshliny-i-rasxody",
+  "utility_verdict": "PASS",
+  "research_date": "2026-12-21",
+  "primary_query": "патент на полезную модель стоимость",
+  "article_mode": "B",
+  "fee_canon": {
+    "pp_rf": "941",
+    "items": ["1.2", "1.9", "1.17", "1.18.1", "1.20.2"],
+    "minimum_electronic_rub": 15000,
+    "maintenance_6_10_rub": 23000
+  }
+}

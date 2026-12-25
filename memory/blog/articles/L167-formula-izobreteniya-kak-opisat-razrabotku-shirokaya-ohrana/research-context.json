@@ -1,0 +1,18 @@
+{
+  "agent": "excalibur-blog-writer",
+  "step": "writer",
+  "date_context": {
+    "today_iso": "2026-12-21",
+    "today_ru": "21.12.2026"
+  },
+  "topic": {
+    "topic_id": "L167",
+    "slug": "formula-izobreteniya-kak-opisat-razrabotku-shirokaya-ohrana",
+    "primary_query": "формула изобретения",
+    "article_mode": "B"
+  },
+  "utility_gate": {
+    "status": "PASS"
+  },
+  "output_dir": "memory/blog/articles/L167-formula-izobreteniya-kak-opisat-razrabotku-shirokaya-ohrana"
+}

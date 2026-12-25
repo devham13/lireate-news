@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "style": "collage-v1",
+  "illustrations": [
+    {
+      "slot": "inline_1",
+      "template": "bad_good",
+      "headline": "Карточка или счётчик",
+      "chips": [{"icon": "globe", "text": "URL"}, {"icon": "doc", "text": "п. 55"}, {"icon": "warning", "text": "витрина"}],
+      "sticky": {"text": "предложение ≠ оборот", "color": "pink"},
+      "bad": {"header": "BAD", "lines": ["Счётчик «купили N»", "Без продавца и SKU", "Один кадр галереи"]},
+      "good": {"header": "GOOD", "lines": ["URL + артикул + ИНН", "Серия дат на витрине", "Подпись и время съёмки"]},
+      "side_checklist": ["SKU", "период", "продавец"],
+      "conclusion": {"box_lines": ["карточка", "витрина"], "highlight_word": "карточка", "chip": "п. 55"},
+      "alt": "Сравнение: скрин счётчика на карточке маркетплейса против фиксации URL, артикула и предложения к продаже",
+      "figcaption": "Карточка доказывает использование на витрине, не весь оборот."
+    },
+    {
+      "slot": "inline_2",
+      "template": "process",
+      "headline": "Чек — артикул — отчёт",
+      "chips": [{"icon": "doc", "text": "чек"}, {"icon": "tag", "text": "SKU"}, {"icon": "layers", "text": "отчёт"}],
+      "sticky": {"text": "заказ ≠ выкуп", "color": "yellow"},
+      "steps": [
+        {"title": "Закупка", "subtitle": "чек и заказ", "chip": "п. 55", "variant": "toggles"},
+        {"title": "Артикул", "subtitle": "SKU ↔ образец", "chip": "таблица", "variant": "lines"},
+        {"title": "Оборот", "subtitle": "кабинет или МП", "chip": "п. 61", "variant": "icon"}
+      ],
+      "conclusion": {"box_lines": ["реализация", "объём"], "highlight_word": "объём", "chip": "ст. 66"},
+      "alt": "Цепочка доказательств: контрольная покупка с чеком, сверка артикула с товаром, отчёт о продажах за период",
+      "figcaption": "Одна закупка — эпизод; оборот — из выгрузки или истребования."
+    },
+    {
+      "slot": "inline_3",
+      "template": "checklist",
+      "headline": "Пакет для суда",
+      "chips": [{"icon": "doc", "text": "чек"}, {"icon": "shield", "text": "ст. 66"}, {"icon": "calendar", "text": "период"}],
+      "sticky": {"text": "реестр доказательств", "color": "pink"},
+      "checklist_title": "Перед иском",
+      "checklist_rows": [
+        {"text": "Скрины карточки с URL и датой", "icon": "globe"},
+        {"text": "Заказ, чек, фото товара", "icon": "doc"},
+        {"text": "Таблица SKU ↔ заказ ↔ лист", "icon": "layers"},
+        {"text": "Отчёт кабинета или аналитика", "icon": "warning"},
+        {"text": "Запрос или ходатайство об истребовании", "icon": "shield"}
+      ],
+      "conclusion": {"box_lines": ["источник", "лист"], "highlight_word": "источник", "chip": "п. 61"},
+      "alt": "Чек-лист доказательств продаж на маркетплейсе: карточка, контрольная закупка, артикул, отчёт и истребование",
+      "figcaption": "Каждый файл привяжите к обстоятельству и номеру листа."
+    }
+  ]
+}

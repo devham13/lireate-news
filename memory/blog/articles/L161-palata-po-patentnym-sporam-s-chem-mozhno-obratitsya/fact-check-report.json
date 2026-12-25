@@ -1,0 +1,262 @@
+{
+  "article": "memory/blog/articles/L161-palata-po-patentnym-sporam-s-chem-mozhno-obratitsya/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "warning",
+  "total_extracted_facts": 36,
+  "verified_facts_count": 8,
+  "unverified_facts_count": 28,
+  "facts": [
+    {
+      "fact": "14 000 руб",
+      "kind": "price_or_currency",
+      "context": "ая пошлина против охраны чужого товарного знака - 14 000 руб. (п. 2.28.4 таблицы на rospatent.gov.ru ). ППС -",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "9 000 руб",
+      "kind": "price_or_currency",
+      "context": "ние п. 3.1.2 4 месяца со дня решения ( ст. 1500 ) 9 000 руб. (п. 2.28.2) Отказ выдать ваш патент Возражение п",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "3 000 руб",
+      "kind": "price_or_currency",
+      "context": "патент Возражение п. 3.1.1 7 месяцев ( ст. 1387 ) 3 000 руб. за независимый пункт (п. 1.27.1) Оспорить охрану",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "5 000 руб",
+      "kind": "price_or_currency",
+      "context": ".2.1 В срок действия патента ( ст. 1398 ) 7 000 / 5 000 руб. за пункт/образец (п. 1.27.3) Досрочное прекращен",
+      "verified": true,
+      "reason": "Numerical value '5000' matched in fact-bank context"
+    },
+    {
+      "fact": "18 000 руб",
+      "kind": "price_or_currency",
+      "context": "Заявление п. 3.3.1 По правилам подачи От 6 000 до 18 000 руб. (пп. 2.33, 2.31 и др.) Делайте: при отказе по св",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "11 000 руб",
+      "kind": "price_or_currency",
+      "context": "месяца (п. 17 Правил); восстановление срока - до 11 000 руб. (п. 2.8.2) при наличии оснований. Нужна помощь с",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "срок, пошлина и пакет по Правилам 644/261 . 19.12.2026; не юридическая консультация. TL;DR / Быстрый инс",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2026 года",
+      "kind": "date_or_year",
+      "context": "ошлины сверены с открытыми источниками на декабрь 2026 года; статистические показатели по Вордстату на момент",
+      "verified": true,
+      "reason": "Numerical value '2026' matched in fact-bank context"
+    },
+    {
+      "fact": "1 7 месяцев",
+      "kind": "metric_or_duration",
+      "context": "2.28.2) Отказ выдать ваш патент Возражение п. 3.1.1 7 месяцев ( ст. 1387 ) 3 000 руб. за независимый пункт (п.",
+      "verified": true,
+      "reason": "Numerical value '17' matched in fact-bank context"
+    },
+    {
+      "fact": "10 5 лет",
+      "kind": "metric_or_duration",
+      "context": "ТЗ (сходство, п. 6–7 ст. 1483) Возражение п. 3.2.10 5 лет с публикации регистрации ( п. 2 ст. 1512 ) 14 000",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "8 недель",
+      "kind": "metric_or_duration",
+      "context": "3.3) и поставьте дедлайн в календарь с запасом 4–8 недель. Соберите пакет, оплатите пошлину, подайте с фикс",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "5 лет",
+      "kind": "metric_or_duration",
+      "context": "сходству с ранним знаком (п. 6–7, 10 ст. 1483) - 5 лет с даты публикации регистрации чужого знака. По ин",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "7 месяцев",
+      "kind": "metric_or_duration",
+      "context": "ения Роспатента (ст. 1500); по патенту на отказ - 7 месяцев (ст. 1387). Сколько стоит возражение и обязателен",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1248",
+      "kind": "large_number",
+      "context": "консультация. TL;DR / Быстрый инсайт: По п. 2 ст. 1248 ГК РФ споры о нарушении прав идут в суд ; споры о",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1514",
+      "kind": "large_number",
+      "context": "ие (например, досрочное прекращение охраны по ст. 1514 ). Неиспользование знака три года - суд по ст. 14",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1486",
+      "kind": "large_number",
+      "context": "14 ). Неиспользование знака три года - суд по ст. 1486 , не ППС. Типовая пошлина против охраны чужого то",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "14 000",
+      "kind": "large_number",
+      "context": "ая пошлина против охраны чужого товарного знака - 14 000 руб. (п. 2.28.4 таблицы на rospatent.gov.ru ). ППС",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1512",
+      "kind": "large_number",
+      "context": "ацию ТЗ/патента Возражение по п. 3.2 Правил ( ст. 1512 , ст. 1398 ) Оспаривается предоставленная охрана,",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1398",
+      "kind": "large_number",
+      "context": "ента Возражение по п. 3.2 Правил ( ст. 1512 , ст. 1398 ) Оспаривается предоставленная охрана, а не прода",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1493",
+      "kind": "large_number",
+      "context": "пока чужая заявка на экспертизе Обращение по ст. 1493 , не коллегия После регистрации - возражение по с",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1513",
+      "kind": "large_number",
+      "context": "не коллегия После регистрации - возражение по ст. 1513 Делайте: зафиксируйте номер и статус в реестре. Не",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2 4",
+      "kind": "large_number",
+      "context": "егистрировать ваш товарный знак Возражение п. 3.1.2 4 месяца со дня решения ( ст. 1500 ) 9 000 руб. (п.",
+      "verified": true,
+      "reason": "Numerical value '24' matched in fact-bank context"
+    },
+    {
+      "fact": "1500",
+      "kind": "large_number",
+      "context": "Возражение п. 3.1.2 4 месяца со дня решения ( ст. 1500 ) 9 000 руб. (п. 2.28.2) Отказ выдать ваш патент",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "9 000",
+      "kind": "large_number",
+      "context": "ние п. 3.1.2 4 месяца со дня решения ( ст. 1500 ) 9 000 руб. (п. 2.28.2) Отказ выдать ваш патент Возражени",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1 7",
+      "kind": "large_number",
+      "context": "2.28.2) Отказ выдать ваш патент Возражение п. 3.1.1 7 месяцев ( ст. 1387 ) 3 000 руб. за независимый пун",
+      "verified": true,
+      "reason": "Numerical value '17' matched in fact-bank context"
+    },
+    {
+      "fact": "1387",
+      "kind": "large_number",
+      "context": "ть ваш патент Возражение п. 3.1.1 7 месяцев ( ст. 1387 ) 3 000 руб. за независимый пункт (п. 1.27.1) Осп",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "3 000",
+      "kind": "large_number",
+      "context": "патент Возражение п. 3.1.1 7 месяцев ( ст. 1387 ) 3 000 руб. за независимый пункт (п. 1.27.1) Оспорить охр",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1483",
+      "kind": "large_number",
+      "context": ") Оспорить охрану чужого ТЗ (сходство, п. 6–7 ст. 1483) Возражение п. 3.2.10 5 лет с публикации регистра",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "10 5",
+      "kind": "large_number",
+      "context": "ТЗ (сходство, п. 6–7 ст. 1483) Возражение п. 3.2.10 5 лет с публикации регистрации ( п. 2 ст. 1512 ) 14",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "7 000",
+      "kind": "large_number",
+      "context": "ние п. 3.2.1 В срок действия патента ( ст. 1398 ) 7 000 / 5 000 руб. за пункт/образец (п. 1.27.3) Досрочн",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "5 000",
+      "kind": "large_number",
+      "context": ".2.1 В срок действия патента ( ст. 1398 ) 7 000 / 5 000 руб. за пункт/образец (п. 1.27.3) Досрочное прекра",
+      "verified": true,
+      "reason": "Numerical value '5000' matched in fact-bank context"
+    },
+    {
+      "fact": "6 000",
+      "kind": "large_number",
+      "context": "т. 1486) Заявление п. 3.3.1 По правилам подачи От 6 000 до 18 000 руб. (пп. 2.33, 2.31 и др.) Делайте: при",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "18 000",
+      "kind": "large_number",
+      "context": "Заявление п. 3.3.1 По правилам подачи От 6 000 до 18 000 руб. (пп. 2.33, 2.31 и др.) Делайте: при отказе по",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1247",
+      "kind": "large_number",
+      "context": "оплаты и, при представителе, доверенность по ст. 1247 . Укажите регистрационный номер патентного повере",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "11 000",
+      "kind": "large_number",
+      "context": "месяца (п. 17 Правил); восстановление срока - до 11 000 руб. (п. 2.8.2) при наличии оснований. Нужна помощ",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "261",
+      "kind": "large_number",
+      "context": "). Достоверность данных: нормы ГК РФ, Правила 644/261 и пошлины сверены с открытыми источниками на декаб",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

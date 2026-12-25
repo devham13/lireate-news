@@ -1,0 +1,60 @@
+{
+  "topic_id": "L207",
+  "slug": "gruppa-promyshlennyh-obrazcov",
+  "h1": "Группа промышленных образцов: несколько вариантов дизайна в одной заявке",
+  "title": "Группа промышленных образцов: варианты в одной заявке",
+  "seo_title": "Группа промышленных образцов: одна заявка и пошлины",
+  "description": "Группа промышленных образцов по ст. 1377 ГК РФ: до 100 вариантов в одной заявке, требование единства, расчёт пошлин 2026 года и защита от обхода.",
+  "primary_query": "группа промышленных образцов",
+  "secondary_queries": [
+    "несколько вариантов в одной заявке на промышленный образец",
+    "пошлина за группу промышленных образцов",
+    "единство промышленного образца ст 1377 гк рф",
+    "патент на серию дизайнов"
+  ],
+  "keywords": [
+    "группа промышленных образцов",
+    "ст. 1377 ГК РФ",
+    "варианты промышленного образца",
+    "пошлины промобразец",
+    "одна заявка несколько дизайнов"
+  ],
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 20,
+  "lireate_category_name": "Патент",
+  "target_service": "patent_prom_obr",
+  "lireate_seo_url": "gruppa_promyshlennyh_obrazcov",
+  "canonical_path": "/gruppa_promyshlennyh_obrazcov",
+  "news_list_url": "/news?num=2&category=20",
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "группа вариантов — 1 заявка — экономия",
+  "cover_headline": "Группа промышленных образцов",
+  "cover_highlight": "Группа",
+  "cover_sticky": "до 100",
+  "cover_sticky_underline": "до 100",
+  "cover_label_chips": [
+    [
+      "1377",
+      "white"
+    ],
+    [
+      "МКПО",
+      "black"
+    ],
+    [
+      "1 патент",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_left_memo": "серия · 1 заявка · ФИПС",
+  "cover_ui_title": "Группа дизайнов",
+  "cover_ui_rows": [
+    "до 100 вариантов",
+    "один класс МКПО",
+    "единый патент"
+  ],
+  "cover_renderer": "html_chromium"
+}

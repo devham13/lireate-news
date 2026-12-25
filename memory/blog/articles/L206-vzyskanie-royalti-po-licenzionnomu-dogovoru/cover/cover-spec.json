@@ -1,0 +1,32 @@
+{
+  "headline_lines": [
+    "Взыскание роялти по лицензии"
+  ],
+  "highlight": "роялти",
+  "sticky_text": "1237 ГК",
+  "sticky_underline": "1237 ГК",
+  "sticky_color": "yellow",
+  "badge_label": "ТЗ",
+  "label_chips": [
+    [
+      "1237",
+      "white"
+    ],
+    [
+      "роялти",
+      "black"
+    ],
+    [
+      "30 дней",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "Спор по лицензии",
+  "ui_card_rows": [
+    "расчёт долга",
+    "претензия 30 дн",
+    "иск / отказ"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": "долг · отчёт · отказ"
+}

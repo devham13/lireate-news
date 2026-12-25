@@ -14,6 +14,19 @@ from xml.sax.saxutils import escape
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 SITEMAP_STATIC_JSON = REPO_ROOT / "shared" / "lireate-sitemap-static.json"
+
+
+def resolve_sitemap_static_json():
+    """Config file: LIREATE_SITEMAP_STATIC_JSON, else $LIREATE_OFFICE_REPO/data/..., else shared/."""
+    env_path = (os.environ.get("LIREATE_SITEMAP_STATIC_JSON") or "").strip()
+    if env_path:
+        return Path(env_path)
+    office_repo = (os.environ.get("LIREATE_OFFICE_REPO") or "").strip()
+    if office_repo:
+        candidate = Path(office_repo) / "data" / "lireate-sitemap-static.json"
+        if candidate.is_file():
+            return candidate
+    return SITEMAP_STATIC_JSON
 INDEXNOW_ENDPOINT = "https://yandex.com/indexnow"
 
 
@@ -53,7 +66,7 @@ def datetime_to_lastmod(ts):
 
 
 def load_sitemap_static_config(path=None):
-    path = Path(path) if path else SITEMAP_STATIC_JSON
+    path = Path(path) if path else resolve_sitemap_static_json()
     if not path.is_file():
         return {"paths": [], "exclude_article_slugs": [], "dedupe_article_slugs": []}
     data = json.loads(path.read_text(encoding="utf-8"))
@@ -200,6 +213,76 @@ def write_sitemap_bundle_atomic(docroot, bundle):
     return written
 
 
+# Child maps maintained by the SEO build; the blog cron must not shrink them.
+PRESERVED_CHILD_MAPS = (
+    "sitemap-services.xml",
+    "sitemap-mktu.xml",
+    "sitemap-tools.xml",
+    "sitemap-portfolio.xml",
+    "sitemap-pages.xml",
+)
+
+
+def merge_existing_articles(docroot, bundle, site_url):
+    """Keep URLs already listed in docroot/sitemap-articles.xml (union).
+
+    The DB list can miss URLs kept by the SEO build (excluded slugs, /partners),
+    so a blog publish must not shrink the live articles map.
+    """
+    target = Path(docroot) / "sitemap-articles.xml"
+    xml_text = bundle.get("sitemap-articles.xml")
+    if not xml_text or not target.is_file():
+        return bundle
+    base, _host = _site_base(site_url)
+    try:
+        old_text = target.read_text(encoding="utf-8")
+    except (OSError, UnicodeDecodeError):
+        return bundle
+    if "<urlset" not in old_text:
+        return bundle
+    have = set(re.findall(r"<loc>\s*([^<]+?)\s*</loc>", xml_text))
+    add = []
+    for block in re.findall(r"<url>(.*?)</url>", old_text, flags=re.S):
+        m = re.search(r"<loc>\s*([^<]+?)\s*</loc>", block)
+        if not m:
+            continue
+        loc = m.group(1).strip()
+        if not base or not loc.startswith(base + "/") or loc in have:
+            continue
+        have.add(loc)
+        lm = re.search(r"<lastmod>\s*([^<]+?)\s*</lastmod>", block)
+        node = "  <url>\n    <loc>{0}</loc>\n".format(escape(loc))
+        if lm:
+            node += "    <lastmod>{0}</lastmod>\n".format(escape(lm.group(1).strip()))
+        node += "  </url>"
+        add.append(node)
+    if not add:
+        return bundle
+    merged = xml_text.rstrip()
+    idx = merged.rfind("</urlset>")
+    if idx < 0:
+        return bundle
+    merged = merged[:idx].rstrip("\n") + "\n" + "\n".join(add) + "\n</urlset>\n"
+    out = dict(bundle)
+    out["sitemap-articles.xml"] = merged
+    return out
+
+
+def select_index_writes(docroot, bundle):
+    """Index mode writes sitemap.xml (index) + sitemap-articles.xml.
+
+    Other child maps are written only when missing in docroot, so the full
+    SEO-build maps already on the site are kept as they are.
+    """
+    docroot = Path(docroot)
+    out = {}
+    for fname, xml_text in bundle.items():
+        if fname in PRESERVED_CHILD_MAPS and (docroot / fname).is_file():
+            continue
+        out[fname] = xml_text
+    return out
+
+
 def _sitemap_index_enabled(static_config):
     block = static_config.get("sitemap_index") if isinstance(static_config, dict) else None
     return bool(isinstance(block, dict) and block.get("enabled"))
@@ -294,7 +377,10 @@ def run_after_publish(docroot, site_url, article_url, log=None):
                     from lireate_sitemap_index_lib import build_sitemap_bundle, url_count
 
                     bundle = build_sitemap_bundle(site_url, rows, static_cfg)
-                    paths = write_sitemap_bundle_atomic(docroot_path, bundle)
+                    bundle = merge_existing_articles(docroot_path, bundle, site_url)
+                    paths = write_sitemap_bundle_atomic(
+                        docroot_path, select_index_writes(docroot_path, bundle)
+                    )
                     summary["sitemap"] = {
                         "ok": True,
                         "path": str(docroot_path / "sitemap.xml"),

@@ -1,3 +1,5 @@
+
+> **Статьи блога lireate.ru:** главные правила собраны в [docs/ARTICLE_GUIDE.md](../docs/ARTICLE_GUIDE.md). Если этот файл расходится с регламентом, для статей lireate.ru действует регламент.
 ﻿# Excalibur BLOG — контракт написания SEO/GEO статей
 
 **Utility-only:** публикуем только практические материалы (how-to, чеклист, comparison, workflow). См. `shared/editorial-utility-only.md` и `memory/brief/editorial-policy.json`. Режим **A запрещён**.

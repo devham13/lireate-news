@@ -1,0 +1,131 @@
+{
+  "source": "memory/blog/articles/L163-srok-deystviya-avtorskogo-prava-obshchestvennoe-dostoyanie/article.html",
+  "total_links": 13,
+  "failed_count": 0,
+  "privacy_policy_violations": [],
+  "verdict": "pass",
+  "links": [
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/675b81f0bc9b8ecd68ea332ecfd9d1562541fb98/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/366db9d9c7215d66ada95405f1654967f2ae5e4b/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/be05678dc42ddc67aae5be9ba9beebd367fb9a3f/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/registraciya_avtorskogo_prava_nuzhna_li_ona_i_kak_podtverdit_avtorstvo",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/registraciya_avtorskogo_prava_nuzhna_li_ona_i_kak_podtverdit_avtorstvo"
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/cfe9cf74f934cac0dab9be1a90e16f587314e59b/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64630/46b4b351a6eb6bf3c553d41eb663011c2cb38810/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/492c7481da2151c0e718f6b7a42b178d27059c6d/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/ca5bad21533745bc8f4ad6f42607820dd60a1436/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/citirovanie_illyustraciya_i_kopirovanie_chto_proveryayut_sudyi",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/citirovanie_illyustraciya_i_kopirovanie_chto_proveryayut_sudyi"
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/26eaf5de7ca59025f4388fe2980d3dd03dd5e775/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/chek_list_kartinyi_russkix_xudozhnikov_v_kommercii_sroki_i_isklyucheniya/",
+      "status": 404,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "repo_only_path": true,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/chek_list_kartinyi_russkix_xudozhnikov_v_kommercii_sroki_i_isklyucheniya/"
+    },
+    {
+      "url": "/zashchita_avtorskih_prav",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/zashchita_avtorskih_prav"
+    }
+  ]
+}

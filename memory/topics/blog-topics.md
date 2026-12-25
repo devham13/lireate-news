@@ -3819,7 +3819,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L159 — Реестр российского ПО Минцифры и регистрация в Роспатенте
 
-- **status:** new
+- **status:** written
 - **cluster_id:** PO
 - **priority:** P1
 - **site:** lireate
@@ -3891,3 +3891,1051 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **faq_hints:** Сроки; Пошлины; После решения ППС
 - **internal_links:** vozrazhenie_v_pps, palata_po_patentnym_sporam
 - **cover_scene_hint:** возражение — пошлина — решение
+
+## L162 — Как определить продавца и сохранить данные для иска
+
+- **status:** written
+- **cluster_id:** A58
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 15
+- **lireate_category_name:** Бизнес
+- **slug:** kak-opredelit-prodavtsa-i-sohranit-dannye-dlya-iska
+- **h1:** Как определить продавца и сохранить данные для иска
+- **title:** Как определить продавца и сохранить данные для иска
+- **seo_title:** Как определить продавца и сохранить данные для иска
+- **description:** Где искать сведения о продавце спорного товара и как связать их с карточкой, заказом и платежом. Что делать при смене названия магазина.
+- **lireate_seo_url:** kak_opredelit_prodavtsa_i_sohranit_dannye_dlya_iska
+- **primary_query:** как узнать продавца для иска на маркетплейсе
+- **secondary_queries:** найти ответчика wildberries; данные продавца ozon для суда; как узнать ип продавца на вайлдберриз; установить продавца контрафакта; продавец сменил магазин иск; инн продавца маркетплейс для претензии; как определить нарушителя по карточке; запрос сведений о продавце в суде
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** идентификация продавца на МП для иска по ИС
+- **target_service:** zashchita_avtorskih_prav
+- **h2_outline:** Данные в карточке и профиле; Заказ чек и документы; История продавца и карточки; Запросы и истребование сведений; Надлежащий ответчик
+- **faq_hints:** Как узнать продавца для иска на маркетплейсе?; Как узнать ип продавца на вайлдберриз?; Как определить нарушителя по карточке?
+- **internal_links:** narushenie-tovarnogo-znaka-na-marketpleyse, L80, L117, L158
+- **cover_scene_hint:** карточка — ИНН продавца — иск
+
+## L163 — Срок действия авторского права: сколько охраняется произведение и когда переходит в общественное достояние
+
+- **status:** written
+- **cluster_id:** A155
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 8
+- **lireate_category_name:** Авторское право
+- **slug:** srok-deystviya-avtorskogo-prava-obshchestvennoe-dostoyanie
+- **h1:** Срок действия авторского права: сколько охраняется произведение и когда переходит в общественное достояние
+- **title:** Срок действия авторского права и общественное достояние
+- **seo_title:** Срок действия авторского права и общественное достояние
+- **description:** Сколько лет действует исключительное право, как считать срок при нескольких авторах и после смерти автора, и что можно использовать свободно.
+- **lireate_seo_url:** srok_deystviya_avtorskogo_prava
+- **primary_query:** как узнать срок действия авторского права
+- **secondary_queries:** срок охраны авторских прав; общественное достояние; 70 лет авторское право; когда истекает авторское право
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** ст. 1281–1282 и соавторство; бессрочные личные права
+- **target_service:** zashchita_avtorskih_prav
+- **h2_outline:** Срок исключительного права; Соавторство; После смерти автора; Личные неимущественные права; Общественное достояние
+- **faq_hints:** Сколько действует авторское право?; Когда произведение переходит в общественное достояние?
+- **internal_links:** zashchita_avtorskih_prav, L143, L153
+- **cover_scene_hint:** 70 лет — общественное достояние — ГК РФ
+
+## L164 — Как подтвердить использование и продажи на маркетплейсе
+
+- **status:** written
+- **cluster_id:** A59
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 15
+- **lireate_category_name:** Бизнес
+- **slug:** kak-podtverdit-ispolzovanie-i-prodazhi-na-marketpleyse
+- **h1:** Как подтвердить использование и продажи на маркетплейсе
+- **title:** Как подтвердить использование и продажи на маркетплейсе
+- **seo_title:** Доказательства продаж на маркетплейсе в суде
+- **description:** Какие данные о карточке, заказе и оплате используют в интеллектуальном споре. Как оценить ограничения скриншотов и сторонних отчетов о продажах.
+- **lireate_seo_url:** sud_marketpleys_dokazatelstva_prodazh
+- **primary_query:** доказательства продаж на маркетплейсе в суде
+- **secondary_queries:** скриншот карточки товара доказательство; отчет продаж wildberries для суда; аналитика маркетплейса как доказательство; контрольная закупка на ozon; чек маркетплейса судебное доказательство; история карточки товара для суда; период нарушения на маркетплейсе; как доказать объем продаж контрафакта
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** доказательства продаж и периода нарушения на МП
+- **target_service:** zashchita_avtorskih_prav
+- **h2_outline:** Публикация карточки и предложение продажи; Контрольная покупка и чек; Артикул и идентификация товара; Данные аналитических сервисов; Истребование документов
+- **faq_hints:** Как доказать объем продаж контрафакта?; Какие документы нужны для оценки этой ситуации?; Какие факты могут изменить позицию сторон?
+- **internal_links:** narushenie-tovarnogo-znaka-na-marketpleyse, L117, L118, L134
+- **cover_scene_hint:** чек — артикул — отчет продаж
+
+## L165 — Как взыскать компенсацию за использование фото в рекламе?
+
+- **status:** written
+- **cluster_id:** B045
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 8
+- **lireate_category_name:** Авторское право
+- **slug:** kak-vzyskat-kompensaciyu-za-foto-v-reklame
+- **h1:** Как взыскать компенсацию за использование фото в рекламе?
+- **title:** Как взыскать компенсацию за использование фото в рекламе
+- **seo_title:** Компенсация за фото в рекламе: как взыскать
+- **description:** Как взыскать компенсацию за фото в рекламе: размещения, права, объем доказательств. Что подготовить для оценки ситуации юристом.
+- **lireate_seo_url:** kak_vzyskat_kompensaciyu_za_foto_v_reklame
+- **primary_query:** как взыскать компенсацию за использование моих фото в рекламе
+- **secondary_queries:** как подтвердить размещение фотографии в рекламном объявлении
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** рекламное использование фото; ст. 1301; доказательства
+- **target_service:** zashchita_avtorskih_prav
+- **h2_outline:** Рекламные размещения; Права и лицензии; Объем доказательств; Юридическая помощь
+- **faq_hints:** Как подтвердить размещение фотографии в рекламном объявлении?; Какие сведения о рекламной кампании сохранить?
+- **internal_links:** L85, L92, L155, zashchita_avtorskih_prav
+- **cover_scene_hint:** баннер — EXIF — компенсация
+
+## L166 — Как получить письмо-согласие на регистрацию товарного знака?
+
+- **status:** written
+- **cluster_id:** B22
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** kak-poluchit-pismo-soglasie-na-registraciyu-tovarnogo-znaka
+- **h1:** Как получить письмо-согласие на регистрацию товарного знака?
+- **title:** Как получить письмо-согласие на регистрацию товарного знака
+- **seo_title:** Письмо-согласие на регистрацию товарного знака
+- **description:** Как получить письмо-согласие на регистрацию товарного знака: кто выдает, содержание, перечень товаров. Какие документы нужны.
+- **lireate_seo_url:** kak_poluchit_pismo_soglasie_na_registraciyu_tovarnogo_znaka
+- **primary_query:** письмо согласие на регистрацию товарного знака
+- **secondary_queries:** согласие правообладателя на регистрацию товарного знака; письмо согласие роспатент
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** согласие при сходстве со старшим знаком; п. 6 ст. 1483
+- **target_service:** registraciya_tovarnogo_znaka
+- **h2_outline:** Кто выдает; Содержание; Перечень товаров; Ограничения применения
+- **faq_hints:** Нужно ли нотариальное согласие?; Можно ли сузить перечень товаров?
+- **internal_links:** L151, L06, registraciya_tovarnogo_znaka
+- **cover_scene_hint:** письмо-согласие — МКТУ — заявка
+
+## L167 — Формула изобретения: как описать разработку, чтобы получить широкую охрану
+
+- **status:** written
+- **cluster_id:** A142
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** formula-izobreteniya-kak-opisat-razrabotku-shirokaya-ohrana
+- **h1:** Формула изобретения: как описать разработку, чтобы получить широкую охрану
+- **title:** Формула изобретения: как получить широкую охрану
+- **seo_title:** Формула изобретения: как получить широкую охрану
+- **description:** Зачем нужна формула изобретения, чем независимый пункт отличается от зависимого и какие ошибки в формуле сужают охрану или ведут к отказу.
+- **lireate_seo_url:** formula_izobreteniya_kak_opisat_razrabotku_chtobyi_poluchit_shirokuyu_oxranu
+- **primary_query:** формула изобретения
+- **secondary_queries:** независимый пункт формулы изобретения; зависимый пункт формулы; описание изобретения; требования к формуле изобретения; объем охраны изобретения
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** объём охраны по ст. 1354; независимые и зависимые пункты; типичные ошибки
+- **target_service:** patent
+- **h2_outline:** Что такое формула и объём охраны; Независимые и зависимые пункты; Существенные признаки; Типичные ошибки; Изменение формулы в ходе экспертизы
+- **faq_hints:** Что такое формула изобретения?; Сколько пунктов может быть в формуле?; Можно ли изменить формулу после подачи?
+- **internal_links:** patentosposobnost_izobreteniya, patent
+- **cover_scene_hint:** формула — независимый пункт — охрана
+
+## L168 — Как оспорить патент на промышленный образец
+
+- **status:** written
+- **cluster_id:** A64
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** kak-osporit-patent-na-promyshlennyy-obrazec
+- **h1:** Как оспорить патент на промышленный образец
+- **title:** Как оспорить патент на промышленный образец
+- **seo_title:** Как оспорить патент на промышленный образец
+- **description:** Как искать материалы о ранее известном дизайне и проверять основания оспаривания промышленного образца. Что важно в датах и качестве доказательств.
+- **lireate_seo_url:** kak_osporit_patent_na_promyishlennyiy_obrazec
+- **primary_query:** оспаривание промышленного образца
+- **secondary_queries:** аннулировать промышленный образец; промышленный образец не новый; новизна промышленного образца спор; оригинальность промышленного образца оспаривание
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** возражение по ст. 1398; ранее известный дизайн; сопоставление изображений
+- **target_service:** palata_po_patentnym_sporam
+- **h2_outline:** Основания оспаривания; Ранее опубликованный дизайн; Источники и даты раскрытия; Сопоставление изображений; Порядок возражения
+- **faq_hints:** Какие документы нужны для оценки этой ситуации?; Какие факты могут изменить позицию сторон?; Когда нужно проверить актуальную судебную практику?
+- **internal_links:** osporivanie_patenta_osnovaniya_poryadok_i_dokumentyi, promyshlennyy_obrazets_kak_ocenivayut_narushenie_patenta
+- **cover_scene_hint:** изображения — дата раскрытия — возражение
+
+## L169 — Сколько стоит патент на полезную модель: пошлины и расходы
+
+- **status:** written
+- **cluster_id:** A149
+- **priority:** P3
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** skolko-stoit-patent-na-poleznuyu-model-poshliny-i-rasxody
+- **h1:** Сколько стоит патент на полезную модель: пошлины и расходы
+- **title:** Сколько стоит патент на полезную модель: пошлины и расходы
+- **seo_title:** Патент на полезную модель: пошлины и расходы
+- **description:** Пошлины Роспатента за заявку, экспертизу, регистрацию и поддержание патента на полезную модель, и когда их платить.
+- **lireate_seo_url:** skolko_stoit_patent_na_poleznuyu_model_poshlinyi_i_rasxodyi
+- **primary_query:** патент на полезную модель стоимость
+- **secondary_queries:** пошлина за регистрацию полезной модели; стоимость регистрации полезной модели; пошлины роспатент полезная модель
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** таблица по этапам пп. 1.2, 1.9, 1.17 ПП РФ № 941; поддержание
+- **target_service:** patent
+- **h2_outline:** Пошлина за подачу и формальную экспертизу; Экспертиза по существу; Регистрация и выдача патента; Поддержание; Льготы
+- **faq_hints:** Сколько стоит патент на полезную модель?; Когда платить пошлины?
+- **internal_links:** patent_na_poleznuyu_model_rospatent, chto_mozhno_zapatentovat_kak_poleznuyu_model
+- **cover_scene_hint:** пошлины — этапы — 10 лет
+
+## L170 — Издательство использует иллюстрации не по договору: что делать автору?
+
+- **status:** written
+- **cluster_id:** VIDEO
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 11
+- **lireate_category_name:** Авторское право
+- **slug:** izdatelstvo-illyustracii-ne-po-dogovoru-chto-delat-avtoru
+- **h1:** Издательство использует иллюстрации не по договору: что делать автору?
+- **title:** Иллюстрации не по договору: что делать автору
+- **seo_title:** Иллюстрации не по договору: что делать автору
+- **description:** Договор иллюстратора с издательством: согласованные способы использования, тираж и фактическое издание. Что подготовить для оценки ситуации юристом.
+- **lireate_seo_url:** izdatelstvo_ispolzuet_illyustracii_ne_po_dogovoru_chto_delat_avtoru
+- **primary_query:** как проверить договор если издательство использует иллюстрации не по договору
+- **secondary_queries:** что проверить в договоре иллюстратора с издательством
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** договор, тираж, способы использования; без обещания исхода
+- **target_service:** zashchita_avtorskih_prav
+- **h2_outline:** Договор; Согласованные способы использования; Фактическое издание; Когда стоит обратиться за юридической помощью
+- **faq_hints:** Что проверить в договоре иллюстратора с издательством?; Как сопоставить разрешённый тираж и фактическое использование?
+- **internal_links:** citirovanie_illyustraciya_i_kopirovanie_chto_proveryayut_sudyi, zashchita_avtorskih_prav
+- **cover_scene_hint:** договор — тираж — издание
+
+## L171 — Название фирмы совпадает с чужим товарным знаком: что делать?
+
+- **status:** written
+- **cluster_id:** C22
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** nazvanie-firmy-sovpadaet-s-chuzhim-tovarnym-znakom
+- **h1:** Название фирмы совпадает с чужим товарным знаком: что делать?
+- **title:** Название фирмы и чужой товарный знак: что делать
+- **seo_title:** Фирма и чужой товарный знак: что делать
+- **description:** Разные объекты права, хронология регистрации и фактическая деятельность. Какие документы собрать и когда обращаться за помощью.
+- **lireate_seo_url:** nazvanie_firmyi_sovpadaet_s_chuzhim_tovarnyim_znakom_chto_delat
+- **primary_query:** товарный знак и фирменное наименование
+- **secondary_queries:** конфликт фирменного наименования и товарного знака; сходство названия компании и знака
+- **search_intent:** how_to
+- **article_mode:** B
+- **angle:** ст. 1474 и 1484; приоритет и однородность; без кодов тем
+- **target_service:** registraciya_tovarnogo_znaka
+- **h2_outline:** Разные объекты; Хронология; Деятельность сторон; Доказательства
+- **faq_hints:** Чем фирменное наименование отличается от товарного знака?; Можно ли работать под похожим названием?
+- **internal_links:** konflikt_tovarnogo_znaka_i_firmennogo_naimenovaniya_kak_izbezhat_sudebnogo_spora, registraciya_tovarnogo_znaka
+- **cover_scene_hint:** ЕГРЮЛ — реестр ТЗ — однородность
+
+## L172 — Полезная модель: как подготовиться к спору о нарушении
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** poleznaya-model-kak-podgotovitsya-k-sporu-o-narushenii
+- **h1:** Полезная модель: как подготовиться к спору о нарушении
+- **title:** Полезная модель: подготовка к спору о нарушении
+- **seo_title:** Полезная модель: подготовка к спору о нарушении
+- **description:** Какие признаки формулы и характеристики продукции исследуют в споре о полезной модели. Как собрать технические документы и проверить доводы сторон.
+- **lireate_seo_url:** poleznaya_model_kak_podgotovitsya_k_sporu_o_narushenii
+- **primary_query:** нарушение патента на полезную модель
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** patent
+- **h2_outline:** Формула и пределы охраны; Устройство и документация; Сопоставление признаков; Доказательства использования; Оспаривание патента
+- **internal_links:** kak_dokazat_narushenie_patenta_analiz_obekta_i_dokazatelstva, osparivanie_patenta_osnovaniya_poryadok_i_dokumentyi
+- **cover_scene_hint:** формула — устройство — таблица признаков
+
+## L173 — Лицензионный договор на программу для ЭВМ: виды, условия и регистрация
+
+- **status:** written
+- **priority:** P3
+- **site:** lireate
+- **lireate_category_id:** 19
+- **lireate_category_name:** Программа ЭВМ
+- **slug:** licenzionnyy-dogovor-na-programmu-dlya-evm
+- **h1:** Лицензионный договор на программу для ЭВМ: виды, условия и регистрация
+- **title:** Лицензионный договор на программу для ЭВМ
+- **seo_title:** Лицензионный договор на программу для ЭВМ
+- **description:** Какие лицензии бывают на ПО, какие условия обязательны и нужно ли регистрировать договор, если программа зарегистрирована в Роспатенте.
+- **lireate_seo_url:** licenzionnyy_dogovor_na_programmu_dlya_evm
+- **primary_query:** как оформить лицензионный договор на программу для эвм
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** registraciya_programm_evm
+- **h2_outline:** Договор ст 1235 и 1286; Открытая лицензия; Присоединение; Регистрация распоряжения
+- **internal_links:** registraciya_programm_evm, registraciya_programmyi_dlya_evm_v_rospatente_dokumentyi_poshlina_i_sroki
+- **cover_scene_hint:** договор — лицензия — реестр
+
+## L174 — Изобретение в судебном споре: формула, эквиваленты и доказательства
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** izobretenie-v-sudebnom-spore-formula-ekvivalenty-i-dokazatelstva
+- **h1:** Изобретение в судебном споре: формула, эквиваленты и доказательства
+- **title:** Изобретение в споре: формула и доказательства
+- **seo_title:** Изобретение в споре: формула и доказательства
+- **description:** Что исследовать при требованиях о нарушении патента на изобретение. Технические материалы, сравнение признаков и вопросы для специалиста.
+- **lireate_seo_url:** izobretenie_v_sudebnom_spore_formula_ekvivalenty_i_dokazatelstva
+- **primary_query:** как подготовиться к спору о нарушении патента на изобретение
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** patent
+- **h2_outline:** Формула; Признаки решения; Эквивалентность; Испытания; Экспертиза
+- **internal_links:** kak_dokazat_narushenie_patenta_analiz_obekta_i_dokazatelstva, vozrazhenie_protiv_vydachi_patenta_konkurentu
+- **cover_scene_hint:** формула — эквивалент — экспертиза
+
+## L175 — Украли и продают мой онлайн-курс: что делать?
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 11
+- **lireate_category_name:** Авторское право
+- **slug:** ukrali-i-prodayut-moy-onlayn-kurs-chto-delat
+- **h1:** Украли и продают мой онлайн-курс: что делать?
+- **title:** Украли и продают мой онлайн-курс: что делать
+- **seo_title:** Украли и продают мой онлайн-курс: что делать
+- **description:** Разбор состава курса, принадлежности прав и продавцов копий. Что подготовить для оценки ситуации юристом — без обещания исхода спора.
+- **lireate_seo_url:** ukrali_i_prodayut_moy_onlayn_kurs_chto_delat
+- **primary_query:** украли и продают мой онлайн-курс: как действовать
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav
+- **h2_outline:** Состав курса; Принадлежность прав; Продавцы копий; Юридическая помощь
+- **internal_links:** zashchita_avtorskih_prav, kak_zafiksirovat_narushenie_intellektualnyh_prav_v_internete
+- **cover_scene_hint:** курс — копия — продавец
+
+## L176 — Что такое приоритет товарного знака и как его определить?
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** chto-takoe-prioritet-tovarnogo-znaka-i-kak-ego-opredelit
+- **h1:** Что такое приоритет товарного знака и как его определить?
+- **title:** Приоритет товарного знака: как определить
+- **seo_title:** Приоритет товарного знака: как определить
+- **description:** Что такое приоритет товарного знака и как его определить. Даты заявок, виды приоритета, документы. Когда обращаться за помощью.
+- **lireate_seo_url:** chto_takoe_prioritet_tovarnogo_znaka_i_kak_ego_opredelit
+- **primary_query:** приоритет товарного знака
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** registraciya_tovarnogo_znaka
+- **h2_outline:** Даты заявок; Виды приоритета; Документы; Значение в споре
+- **internal_links:** registraciya_tovarnogo_znaka, vozrazhenie_protiv_registracii_chuzhogo_tovarnogo_znaka_sroki_i_poryadok
+- **cover_scene_hint:** заявка — дата — реестр
+
+## L177 — Как зарегистрировать название приложения как товарный знак?
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** kak-zaregistrirovat-nazvanie-prilozheniya-kak-tovarnyy-znak
+- **h1:** Как зарегистрировать название приложения как товарный знак?
+- **title:** Название приложения как товарный знак: как подать
+- **seo_title:** Название приложения как товарный знак: как подать
+- **description:** Как зарегистрировать название мобильного приложения как товарный знак: классы МКТУ, проверка имени и иконки, заявка в Роспатент. Пошагово без дубля страницы услуги.
+- **lireate_seo_url:** kak_zaregistrirovat_nazvanie_prilozheniya_kak_tovarnyy_znak
+- **primary_query:** как зарегистрировать название приложения как товарный знак
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** tovarnyy_znak_dlya_prilozheniya
+- **lireate_service_links:** /tovarnyy_znak_dlya_prilozheniya/, /registraciya_nazvaniya_sayta/, /proverka_nazvaniya_pered_registraciey/, /tovarnyy_znak_dlya_igry/
+- **h2_outline:** Проверка имени; Классы МКТУ для ПО; Заявка; Иконка vs словесный знак
+- **internal_links:** registraciya_programmy_dlya_evm_v_rospatente_dokumenty_poshlina_i_sroki, proverit_nazvanie_na_unikalnost
+- **cover_scene_hint:** приложение — МКТУ — заявка
+
+## L178 — Как зарегистрировать товарный знак на английском языке в России?
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** kak-zaregistrirovat-tovarnyy-znak-na-angliyskom-yazyke-v-rossii
+- **h1:** Как зарегистрировать товарный знак на английском языке в России?
+- **title:** Товарный знак на английском: регистрация в РФ
+- **seo_title:** Товарный знак на английском: регистрация в РФ
+- **description:** Как зарегистрировать товарный знак на английском в России: транслитерация, различительность, проверка в реестре и частые возражения экспертизы. Пошаговый гайд.
+- **lireate_seo_url:** kak_zaregistrirovat_tovarnyy_znak_na_angliyskom_yazyke_v_rossii
+- **primary_query:** как зарегистрировать товарный знак на английском языке
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** tovarnyy_znak_na_angliyskom_yazyke
+- **lireate_service_links:** /tovarnyy_znak_na_angliyskom_yazyke/, /tovarnyy_znak_na_inostrannom_yazyke/, /registraciya_slovesnogo_tovarnogo_znaka/, /proverka_tovarnogo_znaka_na_unikalnost/
+- **h2_outline:** Проверка обозначения; Транслит и сходство; Классы; Ответ на уведомление
+- **internal_links:** registraciya_slovesnogo_tovarnogo_znaka, proverka_nazvaniya_v_rospatente
+- **cover_scene_hint:** латиница — реестр — МКТУ
+
+## L179 — Как защитить название кофейни и вывеску товарным знаком?
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** kak-zashchitit-nazvanie-kofeyni-i-vyvesku-tovarnym-znakom
+- **h1:** Как защитить название кофейни и вывеску товарным знаком?
+- **title:** Название кофейни и вывеска: товарный знак
+- **seo_title:** Название кофейни и вывеска: товарный знак
+- **description:** Как защитить название кофейни или пекарни и вывеску через товарный знак: что заявлять, классы услуг общепита, проверка сходства. Пошаговый чек-лист для точки.
+- **lireate_seo_url:** kak_zashchitit_nazvanie_kofeyni_i_vyvesku_tovarnym_znakom
+- **primary_query:** как зарегистрировать товарный знак для кофейни
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** tovarnyy_znak_dlya_kofeyni_i_pekarni
+- **lireate_service_links:** /tovarnyy_znak_dlya_kofeyni_i_pekarni/, /tovarnyy_znak_dlya_vyveski/, /tovarnyy_znak_dlya_kafe_i_restorana/, /nazvanie_salona_krasoty/
+- **h2_outline:** Проверка названия; Вывеска в заявке; Классы 43; Подача
+- **internal_links:** registraciya_logotipa, proverka_logotipa
+- **cover_scene_hint:** вывеска — чашка — заявка
+
+## L180 — Можно ли ускорить регистрацию товарного знака в Роспатенте?
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** mozhno-li-uskorit-registraciyu-tovarnogo-znaka-v-rospatente
+- **h1:** Можно ли ускорить регистрацию товарного знака в Роспатенте?
+- **title:** Ускоренная регистрация товарного знака: когда возможна
+- **seo_title:** Ускоренная регистрация товарного знака: когда возможна
+- **description:** Можно ли ускорить регистрацию товарного знака в Роспатенте: сроки экспертизы, ускоренные процедуры, что реально сокращает ожидание. Чек-лист для заявителя.
+- **lireate_seo_url:** mozhno_li_uskorit_registraciyu_tovarnogo_znaka_v_rospatente
+- **primary_query:** ускоренная регистрация товарного знака сроки
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** uskorennaya_registraciya_tovarnogo_znaka
+- **lireate_service_links:** /uskorennaya_registraciya_tovarnogo_znaka/, /sroki_registracii_tovarnogo_znaka/, /status_zayavki_na_tovarnyy_znak/, /registraciya_tovarnogo_znaka_v_rospatente/
+- **h2_outline:** Базовые сроки; Ускорение; Статус заявки; Ошибки ожидания
+- **internal_links:** reshenie_o_registratsii_tovarnogo_znaka_gde_posmotret_i_kak_uznat_status_zayavki, podacha_zayavki_na_tovarnyy_znak
+- **cover_scene_hint:** календарь — экспертиза — статус
+
+## L181 — Обращение третьего лица против заявки на товарный знак: что делать заявителю?
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** obrashchenie-tretego-litsa-protiv-zayavki-na-tovarnyy-znak
+- **h1:** Обращение третьего лица против заявки на товарный знак: что делать заявителю?
+- **title:** Обращение третьего лица по заявке на ТЗ: ответ
+- **seo_title:** Обращение третьего лица по заявке на ТЗ: ответ
+- **description:** Обращение третьего лица против вашей заявки на товарный знак: сроки, доводы, ответ в Роспатент и изменение перечня. Пошагово для заявителя без обещания исхода.
+- **lireate_seo_url:** obrashchenie_tretego_litsa_protiv_zayavki_na_tovarnyy_znak
+- **primary_query:** обращение третьего лица заявка товарный знак
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** obrashchenie_tretego_lica_po_zayavke
+- **lireate_service_links:** /obrashchenie_tretego_lica_po_zayavke/, /vozrazhenie_protiv_registracii_tovarnogo_znaka/, /izmeneniya_v_zayavke_na_tovarnyy_znak/, /yurist_po_tovarnym_znakam/
+- **h2_outline:** Уведомление; Сроки ответа; Доводы; Изменение заявки
+- **internal_links:** vozrazhenie_protiv_registracii_chuzhogo_tovarnogo_znaka_sroki_i_poryadok, kak_poluchit_pismo_soglasie_na_registraciyu_tovarnogo_znaka
+- **cover_scene_hint:** обращение — ответ — реестр
+
+## L182 — Как зарегистрировать товарный знак для франшизы до договора концессии?
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** kak-zaregistrirovat-tovarnyy-znak-dlya-franshizy
+- **h1:** Как зарегистрировать товарный знак для франшизы до договора концессии?
+- **title:** Товарный знак для франшизы: регистрация до концессии
+- **seo_title:** Товарный знак для франшизы: регистрация до концессии
+- **description:** Как зарегистрировать товарный знак для франшизы до договора концессии: правообладатель, классы, запись лицензии и типичные ошибки сети. Пошагово.
+- **lireate_seo_url:** kak_zaregistrirovat_tovarnyy_znak_dlya_franshizy
+- **primary_query:** товарный знак для франшизы как зарегистрировать
+- **search_intent:** workflow
+- **article_mode:** B
+- **target_service:** tovarnyy_znak_dlya_franshizy
+- **lireate_service_links:** /tovarnyy_znak_dlya_franshizy/, /dogovor_kommercheskoy_koncessii/, /registraciya_brenda_kak_tovarnogo_znaka/, /licenziya_na_tovarnyy_znak/
+- **h2_outline:** Кто владелец знака; Классы сети; Концессия; Запись в реестре
+- **internal_links:** licenzionnyy_dogovor_na_tovarnyy_znak, registraciya_brenda
+- **cover_scene_hint:** франшиза — знак — договор
+
+## L183 — Как зарегистрировать лицензию на товарный знак в Роспатенте?
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** kak-zaregistrirovat-licenziyu-na-tovarnyy-znak-v-rospatente
+- **h1:** Как зарегистрировать лицензию на товарный знак в Роспатенте?
+- **title:** Лицензия на товарный знак: регистрация в Роспатенте
+- **seo_title:** Лицензия на товарный знак: регистрация в Роспатенте
+- **description:** Как зарегистрировать лицензию на товарный знак в Роспатенте: договор, пошлина, сроки и последствия незарегистрированной лицензии. Инструкция для сторон.
+- **lireate_seo_url:** kak_zaregistrirovat_licenziyu_na_tovarnyy_znak_v_rospatente
+- **primary_query:** регистрация лицензионного договора товарный знак
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** licenzionnyy_dogovor_na_tovarnyy_znak
+- **lireate_service_links:** /licenzionnyy_dogovor_na_tovarnyy_znak/, /licenziya_na_tovarnyy_znak/, /soprovozhdenie_registracii_tovarnogo_znaka/, /patentnyy_poverennyy_po_tovarnym_znakam/
+- **h2_outline:** Условия договора; Пакет документов; Пошлина; Запись в реестре
+- **internal_links:** registraciya_perehoda_prava_na_tovarnyy_znak, prodlenie_tovarnogo_znaka
+- **cover_scene_hint:** лицензия — договор — реестр
+
+## L184 — Патент на полезную модель: срок действия и как не пропустить продление
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 10
+- **lireate_category_name:** Патенты
+- **slug:** patent-na-poleznuyu-model-srok-deystviya-i-prodlenie
+- **h1:** Патент на полезную модель: срок действия и как не пропустить продление?
+- **title:** Патент на полезную модель: срок и продление
+- **seo_title:** Патент на полезную модель: срок и продление
+- **description:** Патент на полезную модель: срок действия, поддержание в силе и пошлины за продление по ГК РФ. Чек-лист дат и платежей, чтобы не потерять исключительное право.
+- **lireate_seo_url:** patent_na_poleznuyu_model_srok_deystviya_i_prodlenie
+- **primary_query:** срок действия патента на полезную модель продление
+- **search_intent:** checklist
+- **article_mode:** B
+- **target_service:** patent_na_poleznuyu_model
+- **lireate_service_links:** /patent_na_poleznuyu_model/, /patent/, /stoimost_patenta_na_izobretenie/, /stoimost_soprovozhdeniya_registracii_tovarnogo_znaka/
+- **h2_outline:** Срок патента; Годовые пошлины; Продление; Последствия пропуска
+- **internal_links:** poleznaya_model_kak_podgotovitsya_k_sporu_o_narushenii, kak_oformit_patent_na_poleznuyu_model_v_rospatente
+- **cover_scene_hint:** патент — календарь — пошлина
+
+## L185 — Как оформить отчуждение товарного знака и запись в реестре Роспатента?
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** kak-oformit-otchuzhdenie-tovarnogo-znaka-i-zapis-v-reestre
+- **h1:** Как оформить отчуждение товарного знака и запись в реестре Роспатента?
+- **title:** Отчуждение товарного знака: запись в реестре
+- **seo_title:** Отчуждение товарного знака: запись в реестре
+- **description:** Как оформить отчуждение товарного знака: договор, пошлина, подача в Роспатент и сроки записи перехода права. Пошагово для продавца и покупателя знака.
+- **lireate_seo_url:** kak_oformit_otchuzhdenie_tovarnogo_znaka_i_zapis_v_reestre
+- **primary_query:** отчуждение товарного знака регистрация перехода права
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** otchuzhdenie_tovarnogo_znaka
+- **lireate_service_links:** /otchuzhdenie_tovarnogo_znaka/, /registraciya_perehoda_prava_na_tovarnyy_znak/, /pereoformlenie_tovarnogo_znaka/, /prodazha_tovarnogo_znaka/
+- **h2_outline:** Договор отчуждения; Пакет в Роспатент; Пошлины; Проверка записи
+- **internal_links:** kupit_tovarnyy_znak, izmeneniya_v_reestre_tovarnyh_znakov
+- **cover_scene_hint:** договор — свидетельство — реестр
+
+## L186 — Как зарегистрировать товарный знак в Беларуси российской компании?
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** kak-zaregistrirovat-tovarnyy-znak-v-belarusi-rossiyskoy-kompanii
+- **h1:** Как зарегистрировать товарный знак в Беларуси российской компании?
+- **title:** Товарный знак в Беларуси для компании из РФ
+- **seo_title:** Товарный знак в Беларуси для компании из РФ
+- **description:** Как зарегистрировать товарный знак в Беларуси российской компании: национальная заявка, ЕАЭС и проверка в реестре. План без путаницы с охраной знака в РФ.
+- **lireate_seo_url:** kak_zaregistrirovat_tovarnyy_znak_v_belarusi_rossiyskoy_kompanii
+- **primary_query:** регистрация товарного знака в Беларуси для российской компании
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** registraciya_tovarnogo_znaka_v_belarusi
+- **lireate_service_links:** /registraciya_tovarnogo_znaka_v_belarusi/, /registraciya_tovarnogo_znaka_v_eaes/, /mezhdunarodnaya_registraciya_tovarnogo_znaka/, /tovarnyy_znak_v_rossii_dlya_inostrannyh_kompaniy/
+- **h2_outline:** Схема защиты; Проверка в РБ; Подача; Связка с знаком в РФ
+- **internal_links:** madridskaya_sistema_poshliny_i_podacha_iz_rossii, proverka_torgovogo_znaka_zaregistrirovannogo_v_kazahstane_ili_po_mezhdunarodnoy_zayavke
+- **cover_scene_hint:** РФ — Беларусь — реестр
+
+## L187 — Служебное изобретение: кому принадлежит патент и как оформить права
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** sluzhebnoe-izobretenie-komu-prinadlezhit-patent-i-kak-oformit-prava
+- **h1:** Служебное изобретение: кому принадлежит патент и как оформить права
+- **title:** Служебное изобретение: кому принадлежит патент
+- **seo_title:** Служебное изобретение: кому принадлежит патент
+- **description:** Когда изобретение служебное, кто подаёт заявку, какие документы оформить до подачи и как устроено вознаграждение автору.
+- **lireate_seo_url:** sluzhebnoe_izobretenie_komu_prinadlezhit_patent_i_kak_oformit_prava
+- **primary_query:** служебное изобретение
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** patent
+- **h2_outline:** Когда изобретение служебное; Уведомление работодателя; Кто подаёт заявку; Вознаграждение; Документы
+- **internal_links:** patent, izobretenie_v_sudebnom_spore_formula_ekvivalenty_i_dokazatelstva
+- **cover_scene_hint:** уведомление — заявка — вознаграждение
+
+## L188 — Патентная экспертиза в суде: вопросы и материалы
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** patentnaya-ekspertiza-v-sude-voprosy-i-materialy
+- **h1:** Патентная экспертиза в суде: вопросы и материалы
+- **title:** Патентная экспертиза в суде: вопросы и материалы
+- **seo_title:** Патентная экспертиза в суде: вопросы и материалы
+- **description:** Как подготовить образцы и документы для судебной патентной экспертизы, сформулировать вопросы и проверить заключение.
+- **lireate_seo_url:** patentnaya_ekspertiza_v_sude_voprosy_i_materialy
+- **primary_query:** судебная патентная экспертиза
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** patent
+- **h2_outline:** Предмет исследования; Образцы и документы; Вопросы эксперту; Методика; Оценка заключения
+- **internal_links:** kak_dokazat_narushenie_patenta_analiz_obekta_i_dokazatelstva, osparivanie_patenta_osnovaniya_poryadok_i_dokumentyi
+- **cover_scene_hint:** образец — формула — заключение
+
+## L189 — Существенные признаки промышленного образца: как определить объём охраны дизайна
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** sushchestvennye-priznaki-promyshlennogo-obrazca-kak-opredelit-obem-ohrany-dizayna
+- **h1:** Существенные признаки промышленного образца: как определить объём охраны дизайна
+- **title:** Существенные признаки промышленного образца
+- **seo_title:** Существенные признаки промышленного образца
+- **description:** Что такое существенные признаки промобразца, как их перечислить в заявке и от чего зависит охрана внешнего вида изделия.
+- **lireate_seo_url:** sushchestvennye_priznaki_promyshlennogo_obrazca_kak_opredelit_obem_ohrany_dizayna
+- **primary_query:** существенные признаки промышленного образца
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** patent_prom_obr
+- **h2_outline:** Существенные признаки; Перечень; Связь с изображениями; Ошибки
+- **internal_links:** patent_prom_obr, promyshlennyy_obrazets_kak_ocenivayut_narushenie_patenta
+- **cover_scene_hint:** ракурс — перечень — реестр
+
+## L190 — Слили платный курс в Telegram: как защитить свои права?
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 11
+- **lireate_category_name:** Авторское право
+- **slug:** slili-platnyy-kurs-v-telegram-kak-zashchitit-svoi-prava
+- **h1:** Слили платный курс в Telegram: как защитить свои права?
+- **title:** Слили платный курс в Telegram: как защитить права
+- **seo_title:** Слили платный курс в Telegram: как защитить права
+- **description:** Слив платного курса в Telegram: права на материалы, фиксация распространения, данные об аккаунте и пакет для юриста.
+- **lireate_seo_url:** slili_platniy_kurs_v_telegram_kak_zashchitit_svoi_prava
+- **primary_query:** слили платный курс в telegram как защитить свои права
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav
+- **h2_outline:** Материалы и права; Фиксация; Участники; Юридическая помощь
+- **internal_links:** zashchita_avtorskih_prav, kak_zafiksirovat_narushenie_intellektualnyh_prav_v_internete, ukrali_i_prodayut_moy_onlayn_kurs_chto_delat
+- **cover_scene_hint:** канал — фиксация — претензия
+
+## L191 — Какие дела рассматривает Суд по интеллектуальным правам?
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** kakie-dela-rassmatrivaet-sud-po-intellektualnym-pravam
+- **h1:** Какие дела рассматривает Суд по интеллектуальным правам?
+- **title:** Какие дела рассматривает Суд по интеллектуальным правам
+- **seo_title:** Какие дела рассматривает Суд по интеллектуальным правам
+- **description:** Компетенция СИП: виды споров, первая инстанция и кассация, документы. Когда обращаться за помощью по маршруту дела.
+- **lireate_seo_url:** kakie_dela_rassmatrivaet_sud_po_intellektualnym_pravam
+- **primary_query:** суд по интеллектуальным правам
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** yurist_po_intellektualnoy_sobstvennosti
+- **h2_outline:** Вид спора; Стадия; Компетенция; Подготовка материалов
+- **internal_links:** v_kakoy_sud_obrashchatsya_po_intellektualnomu_sporu, kak_obzhalovat_reshenie_rospatenta_v_sude_po_intellektualnym_pravam, registraciya_tovarnogo_znaka
+- **cover_scene_hint:** СИП — стадия — документы
+
+## L192 — Право преждепользования: какие обстоятельства нужно доказать
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** pravo-prezhdepolzovaniya-kakie-obstoyatelstva-nuzhno-dokazat
+- **h1:** Право преждепользования: какие обстоятельства нужно доказать
+- **title:** Право преждепользования: какие обстоятельства нужно доказать
+- **seo_title:** Право преждепользования: какие обстоятельства нужно доказать
+- **description:** Как установить даты, объем использования и подготовительные действия до приоритета патента. Какие технические и хозяйственные документы сохранять.
+- **lireate_seo_url:** pravo_prezhdepolzovaniya_kakie_obstoyatelstva_nuzhno_dokazat
+- **primary_query:** право преждепользования судебная практика
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** patent
+- **h2_outline:** Хронология до приоритета; Использование и приготовления; Объем; Документы; Доводы в споре
+- **internal_links:** poluchili_pretenziyu_o_narushenii_patenta, kak_dokazat_narushenie_patenta, izobretenie_v_sudebnom_spore
+- **cover_scene_hint:** приоритет — приготовления — документы
+
+## L193 — Соавторство: как делят права несколько авторов одного произведения
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 11
+- **lireate_category_name:** Авторское право
+- **slug:** soavtorstvo-kak-delyat-prava-neskolko-avtorov-odnogo-proizvedeniya
+- **h1:** Соавторство: как делят права несколько авторов одного произведения
+- **title:** Соавторство: как делят права авторы
+- **seo_title:** Соавторство: как делят права авторы
+- **description:** Когда возникает соавторство, как авторы используют произведение вместе, делят доходы и что делать при споре о доле или согласии на передачу прав.
+- **lireate_seo_url:** soavtorstvo_kak_delyat_prava_neskolko_avtorov_odnogo_proizvedeniya
+- **primary_query:** соавторство
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav
+- **h2_outline:** ст. 1258; Неделимое произведение; Использование и доходы; Соглашения
+- **internal_links:** zashchita_avtorskih_prav, kak_dokazat_avtorstvo_i_isklyuchitelnoe_pravo_v_sude
+- **cover_scene_hint:** соавторы — согласие — договор
+
+## L194 — Спор об авторстве и патентообладателе: документы и требования
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** spor-ob-avtorstve-i-patentoobladatele-dokumenty-i-trebovaniya
+- **h1:** Спор об авторстве и патентообладателе: документы и требования
+- **title:** Спор об авторстве и патентообладателе: документы
+- **seo_title:** Спор об авторстве изобретения: требования
+- **description:** Как различаются вопросы авторства, служебного результата и права на получение патента. Какие документы помогают восстановить историю разработки.
+- **lireate_seo_url:** spor_ob_avtorstve_i_patentoobladatele_dokumentyi_i_trebovaniya
+- **primary_query:** спор об авторстве изобретения
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** patent
+- **h2_outline:** Авторский вклад; Служебный результат; Право на патент; Документы; Требования
+- **internal_links:** sluzhebnoe_izobretenie, spor_o_sluzhebnom_proizvedenii, patent
+- **cover_scene_hint:** автор — заявка — СИП
+
+## L195 — Мою электронную книгу продают без разрешения: что делать?
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 17
+- **lireate_category_name:** Авторское право
+- **slug:** moyu-elektronnuyu-knigu-prodayut-bez-razresheniya-chto-delat
+- **h1:** Мою электронную книгу продают без разрешения: что делать?
+- **title:** Мою электронную книгу продают без разрешения: что делать
+- **seo_title:** Мою электронную книгу продают без разрешения: что делать
+- **description:** Книгу продают без согласия: как подтвердить права, зафиксировать карточки магазинов и что передать юристу для оценки требований.
+- **lireate_seo_url:** moyu_elektronnuyu_knigu_prodayut_bez_razresheniya_chto_delat
+- **primary_query:** мою электронную книгу продают без разрешения: что делать
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav
+- **h2_outline:** Охрана книги; Подтверждение прав; Фиксация; Претензия; Юрист
+- **internal_links:** slili_platniy_kurs_v_telegram, ukrali_i_prodayut_moy_onlayn_kurs, zashchita_avtorskih_prav
+- **cover_scene_hint:** книга — магазин — претензия
+
+## L196 — Международный патент на изобретение: процедура PCT и зарубежное патентование
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** mezhdunarodnyy-patent-na-izobretenie-pct
+- **h1:** Международный патент на изобретение: процедура PCT и зарубежное патентование
+- **title:** Международный патент на изобретение: процедура PCT
+- **seo_title:** Международный патент на изобретение: процедура PCT
+- **description:** Как подать международную заявку по процедуре PCT, какие сроки для перехода на национальную фазу и как выбрать страны для охраны изобретения.
+- **lireate_seo_url:** mezhdunarodnyy_patent_na_izobretenie_pct
+- **primary_query:** международный патент на изобретение
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** patent
+- **h2_outline:** нет мирового патента; PCT международная фаза; сроки национальной фазы; ЕАПО; страны и расходы
+- **internal_links:** patent, sposoby-zashchity-izobreteniya, spor_ob_avtorstve_i_patentoobladatele
+- **cover_scene_hint:** PCT — сроки — ЕАПО
+
+## L197 — Товарный знак и название компании: как разбирают конфликт
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** tovarnyy-znak-i-nazvanie-kompanii-kak-razbirayut-konflikt
+- **h1:** Товарный знак и название компании: как разбирают конфликт
+- **title:** Товарный знак и название компании: как разбирают конфликт
+- **seo_title:** Товарный знак и название компании: как разбирают конфликт
+- **description:** Как сравнить объем прав, приоритеты и деятельность сторон в споре о названии. Какие документы нужны владельцу знака и компании с похожим наименованием.
+- **lireate_seo_url:** tovarnyy_znak_i_nazvanie_kompanii_kak_razbirayut_konflikt
+- **primary_query:** конфликт товарного знака и фирменного наименования
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** spory_po_ispolzovaniju_tovarnogo_znaka
+- **h2_outline:** объекты; хронология; сходство; использование; требования
+- **internal_links:** zashhita_firmennogo_naimenovanija, spory_po_ispolzovaniju_tovarnogo_znaka, chuzhoy_tovarnyy_znak_v_domene
+- **cover_scene_hint:** ЕГРЮЛ — ТЗ — однородность
+
+## L198 — Бренд в названии аккаунта и группы: как подготовить спор
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 13
+- **lireate_category_name:** Бренд
+- **slug:** brend-v-sotssetyah-nik-gruppa
+- **h1:** Бренд в названии аккаунта и группы: как подготовить спор
+- **title:** Бренд в названии аккаунта и группы: как подготовить спор
+- **seo_title:** Бренд в названии аккаунта и группы: как подготовить спор
+- **description:** Что проверить при использовании бренда в названии сообщества, аккаунта или канала. Как установить владельца и зафиксировать деятельность и контент.
+- **lireate_seo_url:** brend_v_sotssetyah_nik_gruppa
+- **primary_query:** чужой товарный знак в соцсетях
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** spory_po_ispolzovaniju_tovarnogo_znaka
+- **h2_outline:** название аккаунта; права; владелец; платформа; претензия суд
+- **internal_links:** spory_po_ispolzovaniju_tovarnogo_znaka, chuzhoy_tovarnyy_znak_v_domene, upominanie-chuzhogo-brenda-v-reklame
+- **cover_scene_hint:** ник — реестр — фиксация
+
+## L199 — Фотобанк предъявил претензию: как разобраться с лицензией?
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 17
+- **lireate_category_name:** Авторское право
+- **slug:** spor-s-fotobankom
+- **h1:** Фотобанк предъявил претензию: как разобраться с лицензией?
+- **title:** Фотобанк предъявил претензию: как разобраться с лицензией
+- **seo_title:** Фотобанк предъявил претензию: как разобраться с лицензией
+- **description:** Вид лицензии, разрешённое использование и фактическое размещение: что сверить с претензией и какие документы передать юристу для оценки.
+- **lireate_seo_url:** spor_s_fotobankom
+- **primary_query:** фотобанк предъявил претензию: как разобраться с лицензией
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav
+- **h2_outline:** вид лицензии; ограничения; размещение; юрист
+- **internal_links:** zashchita_avtorskih_prav, pretenziya-za-foto-iz-interneta, ukrali_fotografii
+- **cover_scene_hint:** лицензия — лимиты — сайт
+
+## L200 — Отчуждение авторских прав и лицензионный договор: как передать права на произведение
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 17
+- **lireate_category_name:** Авторское право
+- **slug:** otchuzhdenie-avtorskih-prav-dogovor-i-licenziya
+- **h1:** Отчуждение авторских прав и лицензионный договор: как передать права на произведение
+- **title:** Отчуждение авторских прав и лицензионный договор
+- **seo_title:** Отчуждение авторских прав: договор и отличие от лицензии
+- **description:** Отчуждение авторских прав и лицензионный договор по ст. 1234, 1235, 1285 ГК РФ: обязательные условия, акт передачи, ошибки и судебная практика.
+- **lireate_seo_url:** otchuzhdenie_avtorskih_prav_dogovor_i_licenziya
+- **primary_query:** отчуждение авторских прав
+- **search_intent:** undefined
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav
+- **internal_links:** 
+- **cover_scene_hint:** Отчуждение авторских прав и лицензия
+
+## L201 — Защита коммерческого обозначения: как подтвердить право в споре
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** zashchita-kommercheskogo-oboznacheniya
+- **h1:** Защита коммерческого обозначения: как подтвердить право в споре
+- **title:** Защита коммерческого обозначения в споре
+- **seo_title:** Защита коммерческого обозначения: доказательства и спор
+- **description:** Защита коммерческого обозначения по ст. 1538–1541 ГК РФ: как доказать известность, наличие предприятия и приоритет в споре с товарным знаком.
+- **lireate_seo_url:** zashchita_kommercheskogo_oboznacheniya
+- **primary_query:** защита коммерческого обозначения
+- **search_intent:** undefined
+- **article_mode:** B
+- **target_service:** spory_po_ispolzovaniju_tovarnogo_znaka
+- **internal_links:** 
+- **cover_scene_hint:** Защита коммерческого обозначения
+
+## L202 — Служебная программа для ЭВМ: кому принадлежат права — работнику или работодателю
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 19
+- **lireate_category_name:** Программа ЭВМ
+- **slug:** sluzhebnaya-programma-dlya-evm
+- **h1:** Служебная программа для ЭВМ: кому принадлежат права — работнику или работодателю
+- **title:** Служебная программа для ЭВМ: кому принадлежат права
+- **seo_title:** Служебная программа для ЭВМ: права работника и компании
+- **description:** Служебная программа для ЭВМ по ст. 1295 ГК РФ: как оформить права работодателя, авторское вознаграждение, правило 3 лет и судебная практика.
+- **lireate_seo_url:** sluzhebnaya_programma_dlya_evm
+- **primary_query:** служебная программа для эвм
+- **search_intent:** undefined
+- **article_mode:** B
+- **target_service:** registraciya_programm_evm
+- **internal_links:** 
+- **cover_scene_hint:** Служебная программа для ЭВМ: чьи права
+
+## L203 — ФАС или суд при копировании бренда: как выбрать способ защиты
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** fas-ili-sud-pri-kopirovanii-brenda
+- **h1:** ФАС или суд при копировании бренда: как выбрать способ защиты
+- **title:** ФАС или суд при копировании бренда: что выбрать
+- **seo_title:** ФАС или суд при копировании бренда: сравнение и шаги
+- **description:** ФАС или суд при копировании бренда: сравнение ст. 14.6 ФЗ № 135-ФЗ и ст. 1484, 1515 ГК РФ, сроки, доказательства, штрафы и компенсация.
+- **lireate_seo_url:** fas_ili_sud_pri_kopirovanii_brenda
+- **primary_query:** фас или суд при копировании бренда
+- **search_intent:** undefined
+- **article_mode:** B
+- **target_service:** spory_po_ispolzovaniju_tovarnogo_znaka
+- **internal_links:** 
+- **cover_scene_hint:** ФАС или суд при копировании бренда
+
+## L204 — Преобразование заявки на изобретение в полезную модель и обратно: когда это возможно
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** preobrazovanie-zayavki-na-izobretenie
+- **h1:** Преобразование заявки на изобретение в полезную модель и обратно: когда это возможно
+- **title:** Преобразование заявки на изобретение в полезную модель
+- **seo_title:** Преобразование заявки на изобретение в полезную модель
+- **description:** Преобразование заявки на изобретение в полезную модель и обратно по ст. 1379 ГК РФ: сроки до публикации, сохранение приоритета, ограничения и пошлины.
+- **lireate_seo_url:** preobrazovanie_zayavki_na_izobretenie
+- **primary_query:** преобразование заявки на изобретение
+- **search_intent:** undefined
+- **article_mode:** B
+- **target_service:** patent
+- **internal_links:** 
+- **cover_scene_hint:** Преобразование заявки на изобретение
+
+## L205 — Продление патента на промышленный образец: сроки, пошлины и порядок
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** prodlenie-patenta-na-promyshlennyy-obrazec
+- **h1:** Продление патента на промышленный образец: сроки, пошлины и порядок
+- **title:** Продление патента на промышленный образец: сроки и пошлины
+- **seo_title:** Продление патента на промышленный образец: сроки, пошлины
+- **description:** Продление патента на промышленный образец по ст. 1363 ГК РФ: срок действия до 25 лет, календарь подачи, пошлины Роспатента и восстановление срока.
+- **lireate_seo_url:** prodlenie_patenta_na_promyshlennyy_obrazec
+- **primary_query:** продление патента на промышленный образец
+- **search_intent:** undefined
+- **article_mode:** B
+- **target_service:** patent_prom_obr
+- **internal_links:** 
+- **cover_scene_hint:** Продление патента на промобразец
+
+## L206 — Взыскание роялти по лицензионному договору: порядок, расчёт и документы
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** vzyskanie-royalti-po-licenzionnomu-dogovoru
+- **h1:** Взыскание роялти по лицензионному договору: порядок, расчёт и документы
+- **title:** Взыскание роялти по лицензионному договору: порядок
+- **seo_title:** Взыскание роялти по лицензионному договору: шаги и суд
+- **description:** Взыскание роялти по лицензионному договору по ст. 1235 и 1237 ГК РФ: расчёт долга без отчётов, односторонний отказ, неустойка и судебная практика СИП.
+- **lireate_seo_url:** vzyskanie_royalti_po_licenzionnomu_dogovoru
+- **primary_query:** взыскание роялти по лицензионному договору
+- **search_intent:** undefined
+- **article_mode:** B
+- **target_service:** licenzionnyy_dogovor_na_tovarnyy_znak
+- **internal_links:** 
+- **cover_scene_hint:** Взыскание роялти по лицензии
+
+## L207 — Группа промышленных образцов: несколько вариантов дизайна в одной заявке
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** gruppa-promyshlennyh-obrazcov
+- **h1:** Группа промышленных образцов: несколько вариантов дизайна в одной заявке
+- **title:** Группа промышленных образцов: варианты в одной заявке
+- **seo_title:** Группа промышленных образцов: одна заявка и пошлины
+- **description:** Группа промышленных образцов по ст. 1377 ГК РФ: до 100 вариантов в одной заявке, требование единства, расчёт пошлин 2026 года и защита от обхода.
+- **lireate_seo_url:** gruppa_promyshlennyh_obrazcov
+- **primary_query:** группа промышленных образцов
+- **search_intent:** undefined
+- **article_mode:** B
+- **target_service:** patent_prom_obr
+- **internal_links:** 
+- **cover_scene_hint:** Группа промышленных образцов
+
+## L208 — Знак охраны авторского права ©: что означает и нужно ли его ставить
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 17
+- **lireate_category_name:** Авторское право
+- **slug:** znak-ohrany-avtorskogo-prava
+- **h1:** Знак охраны авторского права ©: что означает и нужно ли его ставить
+- **title:** Знак охраны авторского права ©: как правильно ставить
+- **seo_title:** Знак охраны авторского права ©: ст. 1271 ГК РФ и правила
+- **description:** Знак охраны авторского права © по ст. 1271 ГК РФ: из чего состоит, отличие от ® и ℗, ответственность за удаление по ст. 1300 и правила для сайта и фото.
+- **lireate_seo_url:** znak_ohrany_avtorskogo_prava
+- **primary_query:** знак охраны авторского права
+- **search_intent:** undefined
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav
+- **internal_links:** 
+- **cover_scene_hint:** Знак охраны авторского права ©
+
+## L209 — Как доказать копирование программного кода: фиксация, истребование и экспертиза
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 19
+- **lireate_category_name:** Программа ЭВМ
+- **slug:** kak-dokazat-kopirovanie-programmnogo-koda
+- **h1:** Как доказать копирование программного кода: фиксация, истребование и экспертиза
+- **title:** Как доказать копирование программного кода в суде
+- **seo_title:** Как доказать копирование программного кода: экспертиза
+- **description:** Как доказать копирование программного кода по ст. 1261 и 1301 ГК РФ: фиксация, истребование закрытых исходников, вопросы IT-экспертизе и ошибки истца.
+- **lireate_seo_url:** kak_dokazat_kopirovanie_programmnogo_koda
+- **primary_query:** как доказать копирование программного кода
+- **search_intent:** undefined
+- **article_mode:** B
+- **target_service:** registraciya_programm_evm
+- **internal_links:** 
+- **cover_scene_hint:** Как доказать копирование кода

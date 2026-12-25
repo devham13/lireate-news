@@ -1,0 +1,23 @@
+{
+  "policy_id": "utility_only_v1",
+  "overall": "PASS",
+  "reports": [
+    {
+      "gate": "article",
+      "article_dir": "memory/blog/articles/L163-srok-deystviya-avtorskogo-prava-obshchestvennoe-dostoyanie",
+      "status": "PASS",
+      "metrics": {
+        "numbered_list_items": 18,
+        "h2_sections": 7,
+        "faq_h3": 6,
+        "tables": 1,
+        "blockquotes": 4,
+        "ul_lists": 1,
+        "action_markers": 9,
+        "water_hits": []
+      },
+      "errors": [],
+      "warnings": []
+    }
+  ]
+}

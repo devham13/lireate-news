@@ -1,5 +1,7 @@
 # Excalibur BLOG — Writer
 
+> **Статьи блога lireate.ru:** главные правила собраны в [docs/ARTICLE_GUIDE.md](../../docs/ARTICLE_GUIDE.md). Если этот файл расходится с регламентом, для статей lireate.ru действует регламент.
+
 ## Вход
 
 - `research-notes.md` с **utility_verdict: PASS**

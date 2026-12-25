@@ -1,0 +1,33 @@
+{
+  "headline_lines": [
+    "Международный патент",
+    "на изобретение: PCT"
+  ],
+  "highlight": "патент",
+  "sticky_text": "PCT",
+  "sticky_underline": "PCT",
+  "sticky_color": "yellow",
+  "badge_label": "ПАТЕНТ",
+  "label_chips": [
+    [
+      "1395",
+      "white"
+    ],
+    [
+      "PCT",
+      "black"
+    ],
+    [
+      "31 мес",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "PCT",
+  "ui_card_rows": [
+    "заявка",
+    "отчёт",
+    "нац. фаза"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": "ВОИС · РФ · ЕАПВ"
+}

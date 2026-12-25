@@ -216,7 +216,7 @@ def verify_article(
             rel_norm = normalize_internal_href(href)
             if rel_norm in repo_canonicals:
                 r["ok"] = True
-                r["unpublished_in_repo"] = True
+                r["repo_only_path"] = True
                 r["status"] = r.get("status") or 404
                 r["error"] = None
         if (

@@ -1,0 +1,53 @@
+{
+  "topic_id": "L183",
+  "slug": "kak-zaregistrirovat-licenziyu-na-tovarnyy-znak-v-rospatente",
+  "h1": "Как зарегистрировать лицензию на товарный знак в Роспатенте?",
+  "title": "Регистрация лицензии на товарный знак в Роспатенте в 2026",
+  "seo_title": "Регистрация лицензии на товарный знак в Роспатенте в 2026",
+  "description": "Как зарегистрировать лицензионный договор на товарный знак в Роспатенте по ст. 1490 ГК РФ: заявление, выписка, сроки, госпошлина 15 000 ₽ и причины отказа.",
+  "primary_query": "регистрация лицензионного договора товарный знак",
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 9,
+  "lireate_category_name": "Товарный знак",
+  "target_service": "licenzionnyy_dogovor_na_tovarnyy_znak",
+  "lireate_seo_url": "kak_zaregistrirovat_licenziyu_na_tovarnyy_znak_v_rospatente",
+  "canonical_path": "/kak_zaregistrirovat_licenziyu_na_tovarnyy_znak_v_rospatente",
+  "news_list_url": "/news?num=2&category=9",
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_headline": "Лицензия на товарный знак в Роспатенте",
+  "cover_highlight": "Лицензия",
+  "cover_sticky": "реестр · заявка",
+  "cover_sticky_underline": "заявка",
+  "cover_label_chips": [
+    [
+      "ТЗ",
+      "black"
+    ],
+    [
+      "шаги",
+      "white"
+    ],
+    [
+      "Роспатент",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_left_memo": "поиск · пошлина · запись",
+  "cover_ui_title": "Лицензия на товарный знак в Роспатенте",
+  "cover_ui_rows": [
+    "searchplatform",
+    "online.rospatent",
+    "ГК РФ"
+  ],
+  "cover_renderer": "html_chromium",
+  "char_count": 9938,
+  "meta_ab": {
+    "title_seo": "Лицензия на товарный знак: регистрация в Роспатенте",
+    "title_ctr": "📄 Лицензия на ТЗ без записи в реестре? Регистрация в Роспатенте - шаги",
+    "title_aeo": "Как зарегистрировать лицензию на товарный знак в Роспатенте?",
+    "description_seo": "Как зарегистрировать лицензию на товарный знак в Роспатенте: договор, пошлина, сроки и последствия незарегистрированной лицензии. Пошаговая инструкция для сторон."
+  }
+}

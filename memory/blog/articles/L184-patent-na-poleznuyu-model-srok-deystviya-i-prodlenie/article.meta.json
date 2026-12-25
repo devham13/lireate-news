@@ -1,0 +1,53 @@
+{
+  "topic_id": "L184",
+  "slug": "patent-na-poleznuyu-model-srok-deystviya-i-prodlenie",
+  "h1": "Патент на полезную модель: срок действия и как не пропустить продление?",
+  "title": "Срок действия патента на полезную модель: поддержание в силе",
+  "seo_title": "Срок действия патента на полезную модель: поддержание в силе",
+  "description": "Срок действия патента на полезную модель по ст. 1363 ГК РФ — 10 лет без продления: график ежегодных пошлин за поддержание, льготные 6 месяцев и восстановление.",
+  "primary_query": "срок действия патента на полезную модель продление",
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 10,
+  "lireate_category_name": "Патенты",
+  "target_service": "patent_na_poleznuyu_model",
+  "lireate_seo_url": "patent_na_poleznuyu_model_srok_deystviya_i_prodlenie",
+  "canonical_path": "/patent_na_poleznuyu_model_srok_deystviya_i_prodlenie",
+  "news_list_url": "/news?num=2&category=10",
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_headline": "Срок патента на полезную модель",
+  "cover_highlight": "модель",
+  "cover_sticky": "реестр · заявка",
+  "cover_sticky_underline": "заявка",
+  "cover_label_chips": [
+    [
+      "ТЗ",
+      "black"
+    ],
+    [
+      "шаги",
+      "white"
+    ],
+    [
+      "Роспатент",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_left_memo": "поиск · пошлина · запись",
+  "cover_ui_title": "Срок патента на полезную модель",
+  "cover_ui_rows": [
+    "searchplatform",
+    "online.rospatent",
+    "ГК РФ"
+  ],
+  "cover_renderer": "html_chromium",
+  "char_count": 9898,
+  "meta_ab": {
+    "title_seo": "Патент на полезную модель: срок и продление",
+    "title_ctr": "⏰ Патент на полезную модель: срок 10 лет - не пропустите пошлины!",
+    "title_aeo": "Патент на полезную модель: срок действия и как не пропустить продление?",
+    "description_seo": "Патент на полезную модель: срок действия, поддержание в силе и пошлины за продление по ГК РФ. Чек-лист дат и платежей, чтобы не потерять исключительное право."
+  }
+}

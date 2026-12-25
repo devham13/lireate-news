@@ -1,0 +1,33 @@
+{
+  "headline_lines": [
+    "Знак охраны",
+    "авторского права ©"
+  ],
+  "highlight": "Знак",
+  "sticky_text": "1271 ГК",
+  "sticky_underline": "1271 ГК",
+  "sticky_color": "yellow",
+  "badge_label": "©",
+  "label_chips": [
+    [
+      "©",
+      "white"
+    ],
+    [
+      "1271 ГК",
+      "black"
+    ],
+    [
+      "1300 ГК",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "Копирайт по ГК РФ",
+  "ui_card_rows": [
+    "символ ©",
+    "правообладатель",
+    "год публикации"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": "© · имя · год"
+}

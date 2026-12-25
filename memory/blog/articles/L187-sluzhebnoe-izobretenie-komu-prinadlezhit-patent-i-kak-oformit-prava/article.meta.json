@@ -1,0 +1,69 @@
+{
+  "topic_id": "L187",
+  "slug": "sluzhebnoe-izobretenie-komu-prinadlezhit-patent-i-kak-oformit-prava",
+  "h1": "Служебное изобретение: кому принадлежит патент и как оформить права",
+  "title": "Служебное изобретение (ст. 1370 ГК РФ): права и выплаты",
+  "seo_title": "Служебное изобретение (ст. 1370 ГК РФ): права и выплаты",
+  "description": "Кому принадлежит патент на служебное изобретение, полезную модель или промобразец по ст. 1370 ГК РФ: 4-месячный срок работодателя, уведомление и вознаграждение.",
+  "primary_query": "служебное изобретение",
+  "secondary_queries": [
+    "права на служебное изобретение",
+    "работодатель патент на изобретение",
+    "уведомление работодателя о создании изобретения",
+    "вознаграждение автору изобретения"
+  ],
+  "keywords": [
+    "служебное изобретение",
+    "права на служебное изобретение",
+    "уведомление работодателя",
+    "вознаграждение за изобретение",
+    "патент работодателя"
+  ],
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 20,
+  "lireate_category_name": "Патент",
+  "target_service": "patent",
+  "lireate_seo_url": "sluzhebnoe_izobretenie_komu_prinadlezhit_patent_i_kak_oformit_prava",
+  "canonical_path": "/sluzhebnoe_izobretenie_komu_prinadlezhit_patent_i_kak_oformit_prava",
+  "news_list_url": "/news?num=2&category=20",
+  "meta_ab": {
+    "title_seo": "Служебное изобретение: кому принадлежит патент",
+    "title_ctr": "Служебное изобретение: заявку подаёт работодатель?",
+    "title_aeo": "Служебное изобретение: кому принадлежит патент?",
+    "description_seo": "Когда изобретение служебное, кто подаёт заявку, какие документы оформить до подачи и как устроено вознаграждение автору.",
+    "description_ctr": "Уведомление, 4 месяца на решение и вознаграждение по ПП РФ - в одном чеклисте.",
+    "description_aeo": "По ст. 1370 ГК РФ право на патент у работодателя; автор уведомляет письменно и получает вознаграждение при выдаче патента."
+  },
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "уведомление — заявка — вознаграждение",
+  "cover_headline": "Служебное изобретение",
+  "cover_highlight": "изобретение",
+  "cover_sticky": "1370",
+  "cover_sticky_underline": "1370",
+  "cover_label_chips": [
+    [
+      "уведомление",
+      "white"
+    ],
+    [
+      "1370",
+      "black"
+    ],
+    [
+      "вознаграждение",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_left_memo": "уведомление · 4 мес · патент",
+  "cover_ui_title": "Служебное ИЗ",
+  "cover_ui_rows": [
+    "уведомление",
+    "заявка",
+    "автор"
+  ],
+  "cover_renderer": "html_chromium",
+  "char_count": 9700
+}

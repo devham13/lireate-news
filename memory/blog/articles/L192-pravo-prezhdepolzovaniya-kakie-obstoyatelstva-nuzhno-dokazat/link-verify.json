@@ -1,0 +1,94 @@
+{
+  "source": "memory/blog/articles/L192-pravo-prezhdepolzovaniya-kakie-obstoyatelstva-nuzhno-dokazat/article.html",
+  "total_links": 9,
+  "failed_count": 1,
+  "privacy_policy_violations": [],
+  "verdict": "fail",
+  "links": [
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/5a4ab2c44c6de92cf3b0bb32fbc139d4c7efe320/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/c2fd6605bf324130cbc0494c94dcadb462165312/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/poluchili_pretenziyu_o_narushenii_patenta_chto_proverit",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/poluchili_pretenziyu_o_narushenii_patenta_chto_proverit"
+    },
+    {
+      "url": "/kak_dokazat_narushenie_patenta_analiz_obekta_i_dokazatelstva",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/kak_dokazat_narushenie_patenta_analiz_obekta_i_dokazatelstva"
+    },
+    {
+      "url": "/izobretenie_v_sudebnom_spore_formula_ekvivalenty_i_dokazatelstva",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/izobretenie_v_sudebnom_spore_formula_ekvivalenty_i_dokazatelstva"
+    },
+    {
+      "url": "https://rospatent.gov.ru/",
+      "status": null,
+      "ok": false,
+      "method": "GET",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/11c74717682795e6ef099015bbcba71081a5b918/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/patent",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/patent"
+    }
+  ]
+}

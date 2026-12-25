@@ -1,0 +1,60 @@
+{
+  "topic_id": "L205",
+  "slug": "prodlenie-patenta-na-promyshlennyy-obrazec",
+  "h1": "Продление патента на промышленный образец: сроки, пошлины и порядок",
+  "title": "Продление патента на промышленный образец: сроки и пошлины",
+  "seo_title": "Продление патента на промышленный образец: сроки, пошлины",
+  "description": "Продление патента на промышленный образец по ст. 1363 ГК РФ: срок действия до 25 лет, календарь подачи, пошлины Роспатента и восстановление срока.",
+  "primary_query": "продление патента на промышленный образец",
+  "secondary_queries": [
+    "срок действия патента на промышленный образец",
+    "пошлина за продление промышленного образца",
+    "восстановление патента на промышленный образец",
+    "ст 1363 гк рф промышленный образец"
+  ],
+  "keywords": [
+    "продление патента на промышленный образец",
+    "срок действия промышленного образца",
+    "ст. 1363 ГК РФ",
+    "пошлины Роспатента промобразец",
+    "восстановление патента ст 1400"
+  ],
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 20,
+  "lireate_category_name": "Патент",
+  "target_service": "patent_prom_obr",
+  "lireate_seo_url": "prodlenie_patenta_na_promyshlennyy_obrazec",
+  "canonical_path": "/prodlenie_patenta_na_promyshlennyy_obrazec",
+  "news_list_url": "/news?num=2&category=20",
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "5 лет — продление — до 25 лет",
+  "cover_headline": "Продление патента на промобразец",
+  "cover_highlight": "Продление",
+  "cover_sticky": "до 25 лет",
+  "cover_sticky_underline": "до 25 лет",
+  "cover_label_chips": [
+    [
+      "1363",
+      "white"
+    ],
+    [
+      "5 лет",
+      "black"
+    ],
+    [
+      "25 лет",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_left_memo": "ФИПС · 5×5 · ст. 1363",
+  "cover_ui_title": "Календарь патента",
+  "cover_ui_rows": [
+    "1–5 годы",
+    "6–25 годы",
+    "льгота 6 мес"
+  ],
+  "cover_renderer": "html_chromium"
+}

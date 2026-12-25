@@ -1,5 +1,7 @@
 # Excalibur BLOG Cloud Instructions
 
+> **Статьи блога lireate.ru:** главные правила выбора темы, текста, мета, ссылок, фактов и публикации собраны в [docs/ARTICLE_GUIDE.md](docs/ARTICLE_GUIDE.md). Если этот файл расходится с регламентом, для статей lireate.ru действует регламент.
+
 > ## ⛔ Lireate: правило очереди тем (обязательно, приоритет над всем ниже)
 > 1. Первым шагом: `python3 scripts/excalibur_blog_today.py` (или `python3 scripts/lireate_topic_queue.py`).
 > 2. Тема = первая карточка `## Lxx` в `memory/topics/blog-topics.md` со `status: new`, у которой **нет** папки `memory/blog/articles/Lxx-*`.

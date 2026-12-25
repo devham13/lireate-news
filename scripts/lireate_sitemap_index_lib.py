@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sitemap index + child urlsets (services, blog, mktu, tools, portfolio, pages)."""
+"""Sitemap index + child urlsets (services, articles, mktu, tools, portfolio, pages)."""
 from __future__ import print_function
 
 import json
@@ -12,14 +12,17 @@ NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_JSON = ROOT / "data" / "lireate-sitemap-static.json"
 
-GROUP_ORDER = (
+DEFAULT_CHILD_MAPS = (
     "sitemap-services.xml",
-    "sitemap-blog.xml",
+    "sitemap-articles.xml",
     "sitemap-mktu.xml",
     "sitemap-tools.xml",
     "sitemap-portfolio.xml",
     "sitemap-pages.xml",
 )
+
+# Back-compat alias (older drafts used sitemap-blog.xml).
+GROUP_ORDER = DEFAULT_CHILD_MAPS
 
 
 def _site_base(site_url):
@@ -46,12 +49,45 @@ def load_config(path=None):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def sitemap_index_enabled(cfg):
+    block = cfg.get("sitemap_index") if isinstance(cfg, dict) else None
+    return bool(isinstance(block, dict) and block.get("enabled"))
+
+
+def child_map_order(cfg):
+    block = cfg.get("sitemap_index") if isinstance(cfg, dict) else None
+    maps = block.get("child_maps") if isinstance(block, dict) else None
+    if isinstance(maps, list) and maps:
+        out = []
+        for name in maps:
+            name = (name or "").strip()
+            if name == "sitemap-blog.xml":
+                name = "sitemap-articles.xml"
+            if name.endswith(".xml"):
+                out.append(name)
+        if out:
+            return tuple(out)
+    return DEFAULT_CHILD_MAPS
+
+
+def group_key_from_child_map(fname):
+    return fname.replace("sitemap-", "").replace(".xml", "")
+
+
+def articles_group_key(child_order):
+    for fname in child_order:
+        key = group_key_from_child_map(fname)
+        if key in ("articles", "blog"):
+            return key
+    return "articles"
+
+
 def classify_path(path):
     p = (path or "/").strip()
     if not p.startswith("/"):
         p = "/" + p
     if p.rstrip("/") == "/news" or p == "/news/":
-        return "blog"
+        return "articles"
     if re.match(r"^/\d{1,2}/?$", p) or p.rstrip("/") == "/mktu":
         return "mktu"
     if p.startswith("/portfolio"):
@@ -116,17 +152,29 @@ def build_index_xml(base, children):
     )
 
 
+def url_count(bundle):
+    """Number of <loc> entries across the child urlsets (the index itself is not counted)."""
+    total = 0
+    for fname, xml_text in (bundle or {}).items():
+        if fname == "sitemap.xml":
+            continue
+        total += (xml_text or "").count("<loc>")
+    return total
+
+
 def build_sitemap_bundle(site_url, article_rows, config=None):
     cfg = config if config is not None else load_config()
     base = _site_base(site_url)
     if not base:
         raise ValueError("site_url required")
 
+    order = child_map_order(cfg)
+    article_grp = articles_group_key(order)
     exclude = set(cfg.get("exclude_article_slugs") or [])
     dedupe_once = set(cfg.get("dedupe_article_slugs") or [])
     seen_dedupe = set()
     seen_urls = set()
-    groups = {g.replace("sitemap-", "").replace(".xml", ""): [] for g in GROUP_ORDER}
+    groups = {group_key_from_child_map(g): [] for g in order}
 
     max_article_ts = 0
     for row in article_rows or []:
@@ -148,7 +196,7 @@ def build_sitemap_bundle(site_url, article_rows, config=None):
         if loc in seen_urls:
             continue
         seen_urls.add(loc)
-        groups["blog"].append((loc, datetime_to_lastmod(ts)))
+        groups.setdefault(article_grp, []).append((loc, datetime_to_lastmod(ts)))
 
     site_lm = datetime_to_lastmod(max_article_ts) if max_article_ts else None
 
@@ -159,6 +207,8 @@ def build_sitemap_bundle(site_url, article_rows, config=None):
         grp = item.get("group") if isinstance(item, dict) and item.get("group") else None
         if not grp:
             grp = classify_path(p if p.startswith("/") else "/" + p)
+        if grp == "blog":
+            grp = "articles"
         raw_loc = _static_loc(base, p)
         if raw_loc in seen_urls:
             continue
@@ -169,8 +219,8 @@ def build_sitemap_bundle(site_url, article_rows, config=None):
 
     out = {}
     index_children = []
-    for fname in GROUP_ORDER:
-        group_key = fname.replace("sitemap-", "").replace(".xml", "")
+    for fname in order:
+        group_key = group_key_from_child_map(fname)
         nodes = []
         child_max = None
         for loc, lm in groups.get(group_key, []):
@@ -179,16 +229,8 @@ def build_sitemap_bundle(site_url, article_rows, config=None):
                 child_max = lm
         if nodes:
             out[fname] = build_urlset(nodes)
-            index_children.append((fname, child_max))
+        # Index always lists every child map (as on production), even if empty.
+        index_children.append((fname, child_max))
 
     out["sitemap.xml"] = build_index_xml(base, index_children)
     return out
-
-
-def url_count(bundle):
-    total = 0
-    for name, xml in bundle.items():
-        if name == "sitemap.xml":
-            continue
-        total += xml.count("<loc>")
-    return total

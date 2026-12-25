@@ -1,0 +1,65 @@
+{
+  "topic_id": "L191",
+  "slug": "kakie-dela-rassmatrivaet-sud-po-intellektualnym-pravam",
+  "h1": "Какие дела рассматривает Суд по интеллектуальным правам?",
+  "title": "Суд по интеллектуальным правам (СИП): какие дела решает",
+  "seo_title": "Суд по интеллектуальным правам (СИП): какие дела решает",
+  "description": "Какие дела рассматривает Суд по интеллектуальным правам (СИП) по ст. 34 АПК РФ: первая инстанция (Роспатент, ФАС, ст. 1486) и кассация по всей России.",
+  "primary_query": "суд по интеллектуальным правам",
+  "secondary_queries": [
+    "представительство в суде по интеллектуальным правам",
+    "споры по товарным знакам"
+  ],
+  "keywords": [
+    "суд по интеллектуальным правам",
+    "СИП компетенция",
+    "споры по товарным знакам в суде"
+  ],
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 9,
+  "lireate_category_name": "Товарный знак",
+  "target_service": "yurist_po_intellektualnoy_sobstvennosti",
+  "lireate_seo_url": "kakie_dela_rassmatrivaet_sud_po_intellektualnym_pravam",
+  "canonical_path": "/kakie_dela_rassmatrivaet_sud_po_intellektualnym_pravam",
+  "news_list_url": "/news?num=2&category=9",
+  "meta_ab": {
+    "title_seo": "Какие дела рассматривает Суд по интеллектуальным правам",
+    "title_ctr": "Какие дела рассматривает Суд по интеллектуальным правам",
+    "title_aeo": "Какие дела рассматривает Суд по интеллектуальным правам?",
+    "description_seo": "Компетенция СИП: виды споров, первая инстанция и кассация, документы. Когда обращаться за помощью по маршруту дела и подаче иска.",
+    "description_ctr": "Компетенция СИП: виды споров, первая инстанция и кассация, документы. Когда обращаться за помощью по маршруту дела и подаче иска.",
+    "description_aeo": "Компетенция СИП: виды споров, первая инстанция и кассация, документы. Когда обращаться за помощью по маршруту дела и подаче иска."
+  },
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "СИП — стадия — документы",
+  "cover_headline": "Какие дела рассматривает СИП",
+  "cover_highlight": "СИП",
+  "cover_sticky": "43.4",
+  "cover_sticky_underline": "43.4",
+  "cover_label_chips": [
+    [
+      "ФИПС",
+      "white"
+    ],
+    [
+      "43.4",
+      "black"
+    ],
+    [
+      "документы",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_left_memo": "документы · норма · суд",
+  "cover_ui_title": "L191",
+  "cover_ui_rows": [
+    "документы",
+    "норма",
+    "суд"
+  ],
+  "cover_renderer": "html_chromium",
+  "char_count": 10964
+}

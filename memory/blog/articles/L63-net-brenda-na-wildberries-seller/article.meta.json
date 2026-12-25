@@ -2,8 +2,8 @@
   "topic_id": "L63",
   "slug": "net-brenda-na-wildberries-seller",
   "h1": "Как разобраться с полем \"Нет бренда\" на Wildberries: карточка, модерация и товарный знак",
-  "title": "Нет бренда на Wildberries: что значит поле, модерация и товарный знак",
-  "description": "Что значит \"Нет бренда\" в карточке WB: когда выбирать, запреты поля, отличие от ТЗ, модерация vs пустое поле, мосты к L59, L18 и L03.",
+  "title": "Поле «Нет бренда» на Wildberries: правила, риски и ТЗ",
+  "description": "Как разобраться с полем «Нет бренда» в Wildberries: когда его ставить, почему его нельзя использовать с чужим логотипом и когда регистрировать знак.",
   "keywords": [
     "как разобраться нет бренда в wildberries",
     "что значит нет бренда в валберис",
@@ -20,7 +20,7 @@
     "создать бренд в ЛК",
     "отличие от товарного знака"
   ],
-  "char_count": 8507,
+  "char_count": 12406,
   "article_mode": "B",
   "site": "lireate",
   "lireate_category_id": 13,
@@ -71,5 +71,6 @@
   ],
   "cover_left_memo": "WB · no-name · 2 р.д.",
   "cover_style": "collage-v1",
-  "cover_renderer": "html_chromium"
+  "cover_renderer": "html_chromium",
+  "seo_title": "Поле «Нет бренда» на Wildberries: правила, риски и ТЗ"
 }

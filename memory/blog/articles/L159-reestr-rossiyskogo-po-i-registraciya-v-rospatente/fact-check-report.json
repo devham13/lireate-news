@@ -1,0 +1,87 @@
+{
+  "article": "memory/blog/articles/L159-reestr-rossiyskogo-po-i-registraciya-v-rospatente/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 11,
+  "verified_facts_count": 4,
+  "unverified_facts_count": 7,
+  "facts": [
+    {
+      "fact": "5 000 руб",
+      "kind": "price_or_currency",
+      "context": "ста (объём по правилам ФИПС). Оплатите госпошлину 5 000 руб. по подп. 1 п. 1 ст. 333.30 НК РФ . Подайте через",
+      "verified": true,
+      "reason": "Numerical value '5000' matched in fact-bank context"
+    },
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "проверить запись в реестре программ ФИПС . 19.12.2026. TL;DR / Быстрый инсайт: Регистрация программы в",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2028",
+      "kind": "date_or_year",
+      "context": "ниями к правообладателю, инфраструктуре и (с 2026-2028) совместимости с доверенными ОС. Одно не заменяет",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2026 года",
+      "kind": "date_or_year",
+      "context": "ые сроки reestr.digital.gov.ru сверены на декабрь 2026 года; статистические объёмы спроса не применялись. Час",
+      "verified": true,
+      "reason": "Numerical value '2026' matched in fact-bank context"
+    },
+    {
+      "fact": "1262",
+      "kind": "large_number",
+      "context": "инсайт: Регистрация программы в Роспатенте по ст. 1262 ГК РФ - добровольная: вы получаете свидетельство и",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1 149",
+      "kind": "large_number",
+      "context": "чение в реестр на reestr.digital.gov.ru по ст. 12.1 149-ФЗ - отдельная процедура с требованиями к правооб",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1261",
+      "kind": "large_number",
+      "context": "объект авторского права с момента создания ( ст. 1261 ГК РФ ). Государственная регистрация по желанию пр",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1350",
+      "kind": "large_number",
+      "context": "программы \"как таковые\" не патентуют по п. 5 ст. 1350 ГК РФ . Проверьте , что депонируемые фрагменты код",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "900",
+      "kind": "large_number",
+      "context": "именно ваш релиз. Соберите заявление, реферат до 900 знаков и фрагменты исходного текста (объём по прав",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "5 000",
+      "kind": "large_number",
+      "context": "ста (объём по правилам ФИПС). Оплатите госпошлину 5 000 руб. по подп. 1 п. 1 ст. 333.30 НК РФ . Подайте че",
+      "verified": true,
+      "reason": "Numerical value '5000' matched in fact-bank context"
+    },
+    {
+      "fact": "1236",
+      "kind": "large_number",
+      "context": "ках программ. С 2026 действуют уточнения Правил № 1236: контроль российской организации (более 50% голос",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}
