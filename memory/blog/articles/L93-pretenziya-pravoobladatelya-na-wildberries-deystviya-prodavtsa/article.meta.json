@@ -3,7 +3,7 @@
   "slug": "pretenziya-pravoobladatelya-na-wildberries-deystviya-prodavtsa",
   "h1": "Претензия правообладателя на Wildberries: действия продавца",
   "title": "Претензия правообладателя на Wildberries: действия продавца",
-  "description": "Что проверить в требовании по бренду, фото или дизайну на Wildberries. Какие данные карточки и документы поставщика сохранить для ответа.",
+  "description": "Претензия правообладателя на Wildberries — что делать продавцу: Цифровой арбитраж WB, проверка свидетельства в ФИПС, документы от поставщика и суд.",
   "keywords": [
     "претензия правообладателя wildberries",
     "как ответить продавцу на wildberries",
@@ -25,7 +25,7 @@
     "жалоба правообладателя блокировка карточки",
     "суд за бренд на вайлдберриз"
   ],
-  "char_count": 8599,
+  "char_count": 12072,
   "article_mode": "B",
   "site": "lireate",
   "lireate_category_id": 15,
@@ -75,5 +75,6 @@
     "ответ"
   ],
   "cover_renderer": "html_chromium",
-  "cover_stage_background": "#ffffff"
+  "cover_stage_background": "#ffffff",
+  "seo_title": "Претензия правообладателя на Wildberries: действия продавца"
 }
