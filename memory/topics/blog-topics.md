@@ -4700,7 +4700,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L198 — Бренд в названии аккаунта и группы: как подготовить спор
 
-- **status:** new
+- **status:** written
 - **priority:** P1
 - **site:** lireate
 - **lireate_category_id:** 13
