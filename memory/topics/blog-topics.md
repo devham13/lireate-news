@@ -4689,7 +4689,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **title:** Товарный знак и название компании: как разбирают конфликт
 - **seo_title:** Товарный знак и название компании: как разбирают конфликт
 - **description:** Как сравнить объем прав, приоритеты и деятельность сторон в споре о названии. Какие документы нужны владельцу знака и компании с похожим наименованием.
-- **lireate_seo_url:** konflikt_tovarnogo_znaka_i_firmennogo_naimenovaniya_kak_izbezhat_sudebnogo_spora
+- **lireate_seo_url:** tovarnyy_znak_i_nazvanie_kompanii_kak_razbirayut_konflikt
 - **primary_query:** конфликт товарного знака и фирменного наименования
 - **search_intent:** how_to
 - **article_mode:** B
