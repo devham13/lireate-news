@@ -2,22 +2,57 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
-      "@id": "#lireate-organization",
-      "name": "Лирейт"
-    },
-    {
-      "@type": "BlogPosting",
-      "@id": "#article-l181",
-      "headline": "Обращение третьего лица против заявки на товарный знак: что делать заявителю?",
-      "description": "Обращение третьего лица против вашей заявки на товарный знак: сроки, доводы, ответ в Роспатент и изменение перечня. Пошагово для заявителя без обещания исхода.",
-      "datePublished": "2026-12-23", // pragma: allowlist secret
-      "dateModified": "2026-12-23", // pragma: allowlist secret,
-      "inLanguage": "ru",
-      "url": "/obrashchenie_tretego_litsa_protiv_zayavki_na_tovarnyy_znak",
-      "author": {
-        "@id": "#lireate-organization"
-      }
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Что такое обращение третьего лица по заявке?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Документ заинтересованного лица с аргументами против регистрации вашего обозначения на стадии рассмотрения заявки."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Обязан ли заявитель отвечать?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "При установленном сроке ответа - да, иначе риск неблагоприятного исхода или отзыва."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Чем отличается от возражения после решения о регистрации?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Разные стадии и процедуры; путать сроки нельзя."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Можно ли изменить перечень после обращения?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, если форма изменения допускается регламентом и укладывается в процесс."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Нужен ли патентный поверенный?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Не обязателен, но при сложном сходстве помогает структурировать отзыв."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Гарантирует ли отзыв регистрацию?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет, решение принимает экспертиза с учётом всех материалов."
+          }
+        }
+      ]
     }
   ]
 }
