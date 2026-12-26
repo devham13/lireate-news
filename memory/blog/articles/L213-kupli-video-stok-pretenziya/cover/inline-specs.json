@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "style": "collage-v1",
+  "illustrations": [
+    {
+      "slot": "inline_1",
+      "template": "process",
+      "headline": "Проверка стоковой лицензии",
+      "chips": [{"icon": "layers", "text": "сток"}, {"icon": "doc", "text": "1301"}, {"icon": "shield", "text": "лицензия"}],
+      "sticky": {"text": "file ID и тариф", "color": "pink"},
+      "steps": [
+        {"title": "Запросить сертификат стока", "subtitle": "invoice и file ID"},
+        {"title": "Сверить тариф", "subtitle": "commercial / editorial"},
+        {"title": "Проверить право заявителя", "subtitle": "цепочка прав"},
+        {"title": "Ответ на претензию", "subtitle": "без признания вины"}
+      ],
+      "conclusion": {"box_lines": ["1301", "лицензия"], "highlight_word": "лицензия", "chip": "ст. 1301"},
+      "alt": "Этапы проверки лицензии на стоковое видео после претензии правообладателя",
+      "figcaption": "Сначала сверяют file ID и тариф, затем — соответствие способа использования условиям стока."
+    },
+    {
+      "slot": "inline_2",
+      "template": "bad_good",
+      "headline": "Претензия за видео",
+      "chips": [{"icon": "warning", "text": "сток"}, {"icon": "layers", "text": "1301"}, {"icon": "shield", "text": "реклама"}],
+      "sticky": {"text": "тариф social vs TV", "color": "yellow"},
+      "bad": {"header": "BAD", "lines": ["Оплата без file ID", "Editorial в рекламе", "Мгновенный перевод заявителю"]},
+      "good": {"header": "GOOD", "lines": ["Extended для заказчика", "Документы на право", "Мотивированный ответ"]},
+      "side_checklist": ["1301", "сток", "лицензия"],
+      "conclusion": {"box_lines": ["проверено", "1301"], "highlight_word": "проверено", "chip": "ст. 1301"},
+      "alt": "Сравнение слабой и сильной цепочки прав в претензии за стоковое видео",
+      "figcaption": "Без договора с автором и доверенности претензию можно разобрать письменно, не оплачивая сразу."
+    }
+  ]
+}

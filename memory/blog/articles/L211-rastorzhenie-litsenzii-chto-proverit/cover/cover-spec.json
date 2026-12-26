@@ -1,0 +1,32 @@
+{
+  "headline_lines": [
+    "Расторжение лицензии: чек-лист"
+  ],
+  "highlight": "Расторжение",
+  "sticky_text": "ст. 1237",
+  "sticky_underline": "ст. 1237",
+  "sticky_color": "yellow",
+  "badge_label": "©",
+  "label_chips": [
+    [
+      "договор",
+      "white"
+    ],
+    [
+      "уведомление",
+      "black"
+    ],
+    [
+      "1235 ГК",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "До запрета",
+  "ui_card_rows": [
+    "основания",
+    "уведомление",
+    "документы"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": "лицензия · срок · компенсация"
+}
