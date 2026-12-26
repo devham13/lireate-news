@@ -1,0 +1,58 @@
+{
+  "topic_id": "L213",
+  "slug": "kupli-video-stok-pretenziya",
+  "h1": "Купили видео на стоке, но пришла претензия: что делать?",
+  "title": "Купили видео на стоке, но пришла претензия: что делать",
+  "seo_title": "Купили видео на стоке, но пришла претензия: что делать",
+  "description": "Купили видео на стоке, но пришла претензия: документы покупки, лицензионные ограничения, право заявителя. Что подготовить для оценки юристом.",
+  "primary_query": "купили видео на стоке, но пришла претензия: что делать",
+  "secondary_queries": [
+    "распространяется ли лицензия на рекламу заказчика",
+    "какие документы запросить у того кто купил видео"
+  ],
+  "keywords": [
+    "претензия за стоковое видео",
+    "лицензия стока реклама",
+    "ст. 1301 ГК РФ",
+    "видео со стока авторские права",
+    "защита авторских прав"
+  ],
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 8,
+  "lireate_category_name": "Авторское право",
+  "target_service": "zashchita_avtorskih_prav",
+  "lireate_seo_url": "kupli_video_na_stoke_no_prishla_pretenziya_chto_delat",
+  "canonical_path": "/kupli_video_na_stoke_no_prishla_pretenziya_chto_delat",
+  "news_list_url": "/news?num=2&category=8",
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "сток — лицензия — претензия",
+  "cover_headline": "Претензия за стоковое видео",
+  "cover_highlight": "стоковое",
+  "cover_sticky": "ст. 1301",
+  "cover_sticky_underline": "ст. 1301",
+  "cover_label_chips": [
+    [
+      "лицензия",
+      "white"
+    ],
+    [
+      "сток",
+      "black"
+    ],
+    [
+      "претензия",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_left_memo": "чек · ограничения · ответ",
+  "cover_ui_title": "Что проверить",
+  "cover_ui_rows": [
+    "покупка",
+    "лицензия",
+    "ответ"
+  ],
+  "cover_renderer": "html_chromium"
+}

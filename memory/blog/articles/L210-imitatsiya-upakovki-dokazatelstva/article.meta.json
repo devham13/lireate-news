@@ -1,0 +1,61 @@
+{
+  "topic_id": "L210",
+  "slug": "imitatsiya-upakovki-dokazatelstva",
+  "h1": "Имитация упаковки и оформления: какие доказательства собрать",
+  "title": "Имитация упаковки и оформления: какие доказательства собрать",
+  "seo_title": "Имитация упаковки и оформления: какие доказательства собрать",
+  "description": "Как исследуют конкурентные отношения, сходство оформления и возможность смешения. Какие материалы нужны для обращения по поводу имитации товара.",
+  "primary_query": "имитация упаковки недобросовестная конкуренция",
+  "secondary_queries": [
+    "копирование внешнего вида товара недобросовестная конкуренция",
+    "смешение брендов фас",
+    "имитация фирменного стиля",
+    "копирование упаковки статья 14 6",
+    "доказательства смешения потребителей"
+  ],
+  "keywords": [
+    "имитация упаковки недобросовестная конкуренция",
+    "ст. 14.6 Закона о защите конкуренции",
+    "смешение упаковок",
+    "защита оформления товара",
+    "недобросовестная конкуренция сходство"
+  ],
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 9,
+  "lireate_category_name": "Товарный знак",
+  "target_service": "spory_po_ispolzovaniju_tovarnogo_znaka",
+  "lireate_seo_url": "imitatsiya_brenda_upakovki_fas",
+  "canonical_path": "/imitatsiya_brenda_upakovki_fas",
+  "news_list_url": "/news?num=2&category=9",
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "сравнение упаковок — смешение — пакет документов",
+  "cover_headline": "Имитация упаковки: доказательства",
+  "cover_highlight": "Имитация",
+  "cover_sticky": "п. 2 ст. 14.6",
+  "cover_sticky_underline": "п. 2 ст. 14.6",
+  "cover_label_chips": [
+    [
+      "ФАС",
+      "white"
+    ],
+    [
+      "смешение",
+      "black"
+    ],
+    [
+      "упаковка",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_left_memo": "конкуренция · этикетка · опрос",
+  "cover_ui_title": "Доказательства",
+  "cover_ui_rows": [
+    "конкуренция",
+    "сравнение",
+    "смешение"
+  ],
+  "cover_renderer": "html_chromium"
+}

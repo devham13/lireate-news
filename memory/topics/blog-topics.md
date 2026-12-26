@@ -4939,3 +4939,71 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **target_service:** registraciya_programm_evm
 - **internal_links:** 
 - **cover_scene_hint:** Как доказать копирование кода
+
+## L210 — Имитация упаковки и оформления: какие доказательства собрать
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** imitatsiya-upakovki-dokazatelstva
+- **h1:** Имитация упаковки и оформления: какие доказательства собрать
+- **title:** Имитация упаковки и оформления: какие доказательства собрать
+- **seo_title:** Имитация упаковки и оформления: какие доказательства собрать
+- **description:** Как исследуют конкурентные отношения, сходство оформления и возможность смешения. Какие материалы нужны для обращения по поводу имитации товара.
+- **lireate_seo_url:** imitatsiya_brenda_upakovki_fas
+- **primary_query:** имитация упаковки недобросовестная конкуренция
+- **article_mode:** B
+- **target_service:** spory_po_ispolzovaniju_tovarnogo_znaka
+
+## L211 — Расторжение лицензии: что проверить до запрета использования
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 17
+- **lireate_category_name:** Авторское право
+- **slug:** rastorzhenie-litsenzii-chto-proverit
+- **h1:** Расторжение лицензии: что проверить до запрета использования
+- **title:** Расторжение лицензии: что проверить до запрета использования
+- **seo_title:** Расторжение лицензии: что проверить до запрета использования
+- **description:** Как условия договора и действия сторон влияют на прекращение лицензии и дальнейшее использование объекта. Какие документы нужны в споре.
+- **lireate_seo_url:** rastorzhenie_litsenzii_spor
+- **primary_query:** расторжение лицензионного договора спор
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav
+
+## L212 — Передача исключительных прав: как возникают договорные споры
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 17
+- **lireate_category_name:** Авторское право
+- **slug:** peredacha-isklyuchitelnyh-prav-spory
+- **h1:** Передача исключительных прав: как возникают договорные споры
+- **title:** Передача исключительных прав: как возникают договорные споры
+- **seo_title:** Передача исключительных прав: как возникают договорные споры
+- **description:** Как проверить предмет, момент перехода права, оплату и регистрационные действия. Какие требования обсуждают стороны при нарушении договора отчуждения.
+- **lireate_seo_url:** otchuzhdenie_prav_spor
+- **primary_query:** спор по договору отчуждения исключительного права
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav
+
+## L213 — Купили видео на стоке, но пришла претензия: что делать?
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 8
+- **lireate_category_name:** Авторское право
+- **slug:** kupli-video-stok-pretenziya
+- **h1:** Купили видео на стоке, но пришла претензия: что делать?
+- **title:** Купили видео на стоке, но пришла претензия: что делать
+- **seo_title:** Купили видео на стоке, но пришла претензия: что делать
+- **description:** Купили видео на стоке, но пришла претензия: документы покупки, лицензионные ограничения, право заявителя. Что подготовить для оценки юристом.
+- **lireate_seo_url:** kupli_video_na_stoke_no_prishla_pretenziya_chto_delat
+- **primary_query:** купили видео на стоке, но пришла претензия: что делать
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav
