@@ -5007,3 +5007,71 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **primary_query:** купили видео на стоке, но пришла претензия: что делать
 - **article_mode:** B
 - **target_service:** zashchita_avtorskih_prav
+
+## L214 — Спор по франшизе: товарный знак, платежи и прекращение договора
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** franshiza-tovarnyy-znak-spor
+- **h1:** Спор по франшизе: товарный знак, платежи и прекращение договора
+- **title:** Спор по франшизе: товарный знак, платежи и прекращение договора
+- **seo_title:** Спор по франшизе: товарный знак, выплаты, расторжение
+- **description:** Спор по франшизе и товарному знаку: что проверить в договоре концессии, роялти, регистрацию в Роспатенте, прекращение прав и снятие бренда с вывески.
+- **lireate_seo_url:** franshiza_tovarnyy_znak_spor
+- **primary_query:** спор по франшизе товарный знак
+- **article_mode:** B
+- **target_service:** spory_po_ispolzovaniju_tovarnogo_znaka
+
+## L215 — Претензия за использование ПО: лицензии и доказательства
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 19
+- **lireate_category_name:** Программа ЭВМ
+- **slug:** nelitsenzionnoe-po-pretenziya
+- **h1:** Претензия за использование ПО: лицензии и доказательства
+- **title:** Претензия за использование ПО: лицензии и доказательства
+- **seo_title:** Претензия за нелицензионное ПО: лицензии
+- **description:** Претензия за нелицензионное ПО: заявитель, объём лицензии, доказательства установки и платежи. Как ответить компании по ст. 1261 и 1301 ГК РФ.
+- **lireate_seo_url:** nelitsenzionnoe_po_pretenziya
+- **primary_query:** претензия за нелицензионное программное обеспечение
+- **article_mode:** B
+- **target_service:** registraciya_programm_evm
+
+## L216 — Сроки в интеллектуальном споре: что проверить перед обращением
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 15
+- **lireate_category_name:** Бизнес
+- **slug:** iskovaya-davnost-intellektualnye-prava
+- **h1:** Сроки в интеллектуальном споре: что проверить перед обращением
+- **title:** Сроки в интеллектуальном споре: что проверить перед обращением
+- **seo_title:** Исковая давность по интеллектуальным правам: чек-лист
+- **description:** Срок исковой давности по интеллектуальным правам: ст. 196 и 200, претензия по ст. 1252, отдельные сроки оспаривания. Таблица дат и чек-лист.
+- **lireate_seo_url:** sroki_v_intellektualnom_spore_chto_proverit
+- **primary_query:** срок исковой давности по интеллектуальным правам
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav
+
+## L217 — Заказчик повторно использует моё видео: можно ли требовать оплату?
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 17
+- **lireate_category_name:** Авторское право
+- **slug:** povtornoe-ispolzovanie-video-zakazchikom
+- **h1:** Заказчик повторно использует моё видео: можно ли требовать оплату?
+- **title:** Заказчик повторно использует моё видео: можно ли требовать оплату
+- **seo_title:** Заказчик снова использует видео: можно требовать оплату?
+- **description:** Заказчик снова крутит ваш ролик без доплаты: сверьте договор, лицензию по ст. 1235–1238 и 1288 ГК РФ и когда требовать роялти или компенсацию по ст. 1301.
+- **lireate_seo_url:** zakazchik_povtorno_ispolzuet_moe_video_mozhno_li_trebovat_oplatu
+- **primary_query:** заказчик повторно использует мое видео: можно ли требовать оплату
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav

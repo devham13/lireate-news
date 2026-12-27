@@ -1,0 +1,59 @@
+{
+  "topic_id": "L214",
+  "slug": "franshiza-tovarnyy-znak-spor",
+  "h1": "Спор по франшизе: товарный знак, платежи и прекращение договора",
+  "title": "Спор по франшизе: товарный знак, платежи и прекращение договора",
+  "seo_title": "Спор по франшизе: товарный знак, выплаты, расторжение",
+  "description": "Спор по франшизе и товарному знаку: что проверить в договоре концессии, роялти, регистрацию в Роспатенте, прекращение прав и снятие бренда с вывески.",
+  "primary_query": "спор по франшизе товарный знак",
+  "secondary_queries": [
+    "расторжение договора коммерческой концессии",
+    "роялти по франшизе неуплата",
+    "использование товарного знака после расторжения франшизы"
+  ],
+  "keywords": [
+    "спор по франшизе",
+    "договор коммерческой концессии",
+    "товарный знак франчайзи",
+    "ст. 1037 ГК РФ",
+    "роялти франшиза"
+  ],
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 9,
+  "lireate_category_name": "Товарный знак",
+  "target_service": "spory_po_ispolzovaniju_tovarnogo_znaka",
+  "lireate_seo_url": "franshiza_tovarnyy_znak_spor",
+  "canonical_path": "/franshiza_tovarnyy_znak_spor",
+  "news_list_url": "/news?num=2&category=9",
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "франшиза — знак — роялти",
+  "cover_headline": "Спор по франшизе: товарный знак",
+  "cover_highlight": "франшизе",
+  "cover_sticky": "роялти · бренд",
+  "cover_sticky_underline": "бренд",
+  "cover_label_chips": [
+    [
+      "концессия",
+      "white"
+    ],
+    [
+      "ТЗ",
+      "black"
+    ],
+    [
+      "роялти",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_left_memo": "договор · платежи · debrand",
+  "cover_ui_title": "Что сверить",
+  "cover_ui_rows": [
+    "реестр",
+    "роялти",
+    "вывеска"
+  ],
+  "cover_renderer": "html_chromium"
+}

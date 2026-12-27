@@ -1,0 +1,66 @@
+{
+  "topic_id": "L216",
+  "slug": "iskovaya-davnost-intellektualnye-prava",
+  "h1": "Сроки в интеллектуальном споре: что проверить перед обращением",
+  "title": "Сроки в интеллектуальном споре: что проверить перед обращением",
+  "seo_title": "Исковая давность по интеллектуальным правам: чек-лист",
+  "description": "Срок исковой давности по интеллектуальным правам: ст. 196 и 200, претензия по ст. 1252, отдельные сроки оспаривания. Таблица дат и чек-лист.",
+  "primary_query": "срок исковой давности по интеллектуальным правам",
+  "secondary_queries": [
+    "исковая давность авторские права три года",
+    "исковая давность товарный знак",
+    "срок давности компенсация ст 1301",
+    "длящееся нарушение исковая давность интернет",
+    "пропуск срока исковой давности интеллектуальная собственность",
+    "срок претензии перед иском ст 1252",
+    "срок обжалования решения роспатента"
+  ],
+  "keywords": [
+    "срок исковой давности по интеллектуальным правам",
+    "ст. 196 ГК РФ",
+    "ст. 200 ГК РФ",
+    "ст. 1252 ГК РФ",
+    "п. 5.1 ст. 1252",
+    "п. 62 ППВС № 10",
+    "п. 25 ППВС № 10",
+    "ст. 1487 ГК РФ"
+  ],
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 15,
+  "lireate_category_name": "Бизнес",
+  "target_service": "zashchita_avtorskih_prav",
+  "lireate_seo_url": "sroki_v_intellektualnom_spore_chto_proverit",
+  "canonical_path": "/sroki_v_intellektualnom_spore_chto_proverit",
+  "news_list_url": "/news?num=2&category=15",
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "календарь — три года — претензия 30 дней — иск",
+  "cover_headline": "Срок исковой давности в споре по ИС",
+  "cover_highlight": "давности",
+  "cover_sticky": "ст. 196–200",
+  "cover_sticky_underline": "ст. 196–200",
+  "cover_label_chips": [
+    [
+      "196 ГК",
+      "white"
+    ],
+    [
+      "1252",
+      "black"
+    ],
+    [
+      "ППВС № 10",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_left_memo": "196 ГК · 200 ГК · претензия 30 дн.",
+  "cover_ui_title": "До обращения",
+  "cover_ui_rows": [
+    "196 / 200",
+    "30 дней",
+    "иск"
+  ],
+  "cover_renderer": "html_chromium"
+}
