@@ -5007,3 +5007,20 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **primary_query:** купили видео на стоке, но пришла претензия: что делать
 - **article_mode:** B
 - **target_service:** zashchita_avtorskih_prav
+
+## L217 — Заказчик повторно использует моё видео: можно ли требовать оплату?
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 17
+- **lireate_category_name:** Авторское право
+- **slug:** povtornoe-ispolzovanie-video-zakazchikom
+- **h1:** Заказчик повторно использует моё видео: можно ли требовать оплату?
+- **title:** Заказчик повторно использует видео: можно требовать оплату
+- **seo_title:** Заказчик снова использует видео: можно требовать оплату?
+- **description:** Заказчик снова крутит ваш ролик без доплаты: сверьте договор, лицензию по ст. 1235–1238 и 1288 ГК РФ и когда требовать роялти или компенсацию по ст. 1301.
+- **lireate_seo_url:** zakazchik_povtorno_ispolzuet_moe_video_mozhno_li_trebovat_oplatu
+- **primary_query:** заказчик повторно использует мое видео: можно ли требовать оплату
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav
