@@ -5007,3 +5007,23 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **primary_query:** купили видео на стоке, но пришла претензия: что делать
 - **article_mode:** B
 - **target_service:** zashchita_avtorskih_prav
+
+## L216 — Сроки в интеллектуальном споре: что проверить перед обращением
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 15
+- **lireate_category_name:** Бизнес
+- **slug:** iskovaya-davnost-intellektualnye-prava
+- **h1:** Сроки в интеллектуальном споре: что проверить перед обращением
+- **title:** Сроки в интеллектуальном споре: что проверить перед обращением
+- **seo_title:** Срок исковой давности по интеллектуальным правам: что проверить
+- **description:** Срок исковой давности по интеллектуальным правам, ст. 196 и 200 ГК, претензия по ст. 1252, сроки СИП. Таблица и чек-лист до иска.
+- **lireate_seo_url:** sroki_v_intellektualnom_spore_chto_proverit
+- **primary_query:** срок исковой давности по интеллектуальным правам
+- **search_intent:** how_to
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav
+- **h2_outline:** давность 196–200; длящееся нарушение; претензия 1252; СИП; 1487; таблица сроков; чек-лист; ошибки
+- **internal_links:** zashchita_avtorskih_prav, registraciya_tovarnogo_znaka, pretenziya_zhaloba_platforme_ili_isk_kakoy_put_vybrat, kompensatsiya_za_narushenie_avtorskih_prav_kak_podgotovit_raschet
