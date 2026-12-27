@@ -1,0 +1,61 @@
+{
+  "topic_id": "L215",
+  "slug": "nelitsenzionnoe-po-pretenziya",
+  "h1": "Претензия за использование ПО: лицензии и доказательства",
+  "title": "Претензия за использование ПО: лицензии и доказательства",
+  "seo_title": "Претензия за нелицензионное ПО: лицензии",
+  "description": "Претензия за нелицензионное ПО: заявитель, объём лицензии, доказательства установки и платежи. Как ответить компании по ст. 1261 и 1301 ГК РФ.",
+  "primary_query": "претензия за нелицензионное программное обеспечение",
+  "secondary_queries": [
+    "претензия за использование по без лицензии",
+    "доказательства нелицензионного использования программ",
+    "лицензионный аудит претензия ответ",
+    "компенсация за нелицензионное по ст 1301"
+  ],
+  "keywords": [
+    "претензия за нелицензионное программное обеспечение",
+    "лицензия на программу для ЭВМ",
+    "ст. 1261 ГК РФ",
+    "ст. 1301 ГК РФ",
+    "досудебная претензия по ПО",
+    "лицензионный договор на программу"
+  ],
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 19,
+  "lireate_category_name": "Программа ЭВМ",
+  "target_service": "registraciya_programm_evm",
+  "lireate_seo_url": "nelitsenzionnoe_po_pretenziya",
+  "canonical_path": "/nelitsenzionnoe_po_pretenziya",
+  "news_list_url": "/news?num=2&category=19",
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "лицензия — аудит — претензия",
+  "cover_headline": "Претензия за нелицензионное ПО",
+  "cover_highlight": "нелицензионное",
+  "cover_sticky": "ст. 1261",
+  "cover_sticky_underline": "ст. 1261",
+  "cover_label_chips": [
+    [
+      "лицензия",
+      "white"
+    ],
+    [
+      "аудит",
+      "black"
+    ],
+    [
+      "претензия",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_left_memo": "договор · места · ответ",
+  "cover_ui_title": "Что проверить",
+  "cover_ui_rows": [
+    "заявитель",
+    "лицензия",
+    "доказательства"
+  ],
+  "cover_renderer": "html_chromium"
+}
