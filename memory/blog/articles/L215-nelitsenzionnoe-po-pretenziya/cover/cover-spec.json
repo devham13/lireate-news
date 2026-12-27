@@ -1,0 +1,32 @@
+{
+  "headline_lines": [
+    "Претензия за нелицензионное ПО"
+  ],
+  "highlight": "нелицензионное",
+  "sticky_text": "ст. 1261",
+  "sticky_underline": "ст. 1261",
+  "sticky_color": "yellow",
+  "badge_label": "ИС",
+  "label_chips": [
+    [
+      "лицензия",
+      "white"
+    ],
+    [
+      "аудит",
+      "black"
+    ],
+    [
+      "претензия",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "Что проверить",
+  "ui_card_rows": [
+    "заявитель",
+    "лицензия",
+    "доказательства"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": "договор · места · ответ"
+}
