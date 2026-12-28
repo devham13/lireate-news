@@ -1,132 +1,132 @@
 {
-  "generated_at": "2026-12-10T08:18:08+03:00",
+  "generated_at": "2026-12-28T08:17:02+03:00",
   "site": "lireate.ru",
   "counter_id": 52622734,
   "period": {
     "last7": [
-      "2026-12-03",
-      "2026-12-09"
+      "2026-12-21",
+      "2026-12-27"
     ],
     "prev7": [
-      "2026-11-26",
-      "2026-12-02"
+      "2026-12-14",
+      "2026-12-20"
     ],
     "last28": [
-      "2026-11-12",
-      "2026-12-09"
+      "2026-11-30",
+      "2026-12-27"
     ]
   },
   "totals": {
     "last7": {
-      "visits": 3238.0,
-      "users": 2967.0,
-      "bounce_rate": 44.07,
-      "page_depth": 3.42,
-      "avg_duration_sec": 29.53
+      "visits": 4507.0,
+      "users": 4467.0,
+      "bounce_rate": 87.95,
+      "page_depth": 1.24,
+      "avg_duration_sec": 13.39
     },
     "prev7": {
-      "visits": 5441.0,
-      "users": 5353.0,
-      "bounce_rate": 58.1,
-      "page_depth": 2.33,
-      "avg_duration_sec": 29.1
+      "visits": 872.0,
+      "users": 818.0,
+      "bounce_rate": 52.29,
+      "page_depth": 1.47,
+      "avg_duration_sec": 51.32
     },
     "last28": {
-      "visits": 11924.0,
-      "users": 11447.0,
-      "bounce_rate": 46.28,
-      "page_depth": 2.38,
-      "avg_duration_sec": 30.64
+      "visits": 11188.0,
+      "users": 10713.0,
+      "bounce_rate": 61.99,
+      "page_depth": 1.9,
+      "avg_duration_sec": 23.86
     },
     "wow_delta": {
       "visits": {
-        "abs": -2203.0,
-        "pct": -40.5
+        "abs": 3635.0,
+        "pct": 416.9
       },
       "users": {
-        "abs": -2386.0,
-        "pct": -44.6
+        "abs": 3649.0,
+        "pct": 446.1
       },
       "bounce_rate": {
-        "abs": -14.03,
-        "pct": -24.1
+        "abs": 35.66,
+        "pct": 68.2
       },
       "page_depth": {
-        "abs": 1.09,
-        "pct": 46.8
+        "abs": -0.23,
+        "pct": -15.6
       },
       "avg_duration_sec": {
-        "abs": 0.43,
-        "pct": 1.5
+        "abs": -37.93,
+        "pct": -73.9
       }
     }
   },
   "sources": [
     {
       "source": "Прямые заходы",
-      "visits": 2220.0,
-      "prev7_visits": 4455.0,
-      "bounce_rate": 44.41,
-      "page_depth": 4.45
-    },
-    {
-      "source": "Переходы по рекламе",
-      "visits": 802.0,
-      "prev7_visits": 334.0,
-      "bounce_rate": 48.5,
-      "page_depth": 1.02
-    },
-    {
-      "source": "Переходы из поисковых систем",
-      "visits": 148.0,
-      "prev7_visits": 153.0,
-      "bounce_rate": 21.62,
-      "page_depth": 1.47
+      "visits": 2976.0,
+      "prev7_visits": 339.0,
+      "bounce_rate": 89.21,
+      "page_depth": 1.3
     },
     {
       "source": "Переходы с сохранённых страниц",
-      "visits": 19.0,
-      "prev7_visits": 426.0,
-      "bounce_rate": 73.68,
-      "page_depth": 2.74
+      "visits": 1282.0,
+      "prev7_visits": 237.0,
+      "bounce_rate": 98.6,
+      "page_depth": 1.01
+    },
+    {
+      "source": "Переходы из поисковых систем",
+      "visits": 197.0,
+      "prev7_visits": 228.0,
+      "bounce_rate": 16.24,
+      "page_depth": 1.72
     },
     {
       "source": "Переходы по ссылкам на сайтах",
-      "visits": 18.0,
-      "prev7_visits": 21.0,
-      "bounce_rate": 16.67,
-      "page_depth": 1.56
-    },
-    {
-      "source": "Переходы из социальных сетей",
-      "visits": 12.0,
-      "prev7_visits": 1.0,
-      "bounce_rate": 0.0,
+      "visits": 24.0,
+      "prev7_visits": 25.0,
+      "bounce_rate": 25.0,
       "page_depth": 2.33
     },
     {
       "source": "Внутренние переходы",
-      "visits": 9.0,
-      "prev7_visits": 33.0,
-      "bounce_rate": 22.22,
-      "page_depth": 1.44
+      "visits": 14.0,
+      "prev7_visits": 18.0,
+      "bounce_rate": 50.0,
+      "page_depth": 1.21
     },
     {
       "source": "Переходы из рекомендательных систем",
-      "visits": 7.0,
-      "prev7_visits": 15.0,
+      "visits": 12.0,
+      "prev7_visits": 14.0,
       "bounce_rate": 0.0,
-      "page_depth": 2.14
+      "page_depth": 2.33
+    },
+    {
+      "source": "Переходы по рекламе",
+      "visits": 1.0,
+      "prev7_visits": 9.0,
+      "bounce_rate": 0.0,
+      "page_depth": 1.0
+    },
+    {
+      "source": "Переходы из социальных сетей",
+      "visits": 1.0,
+      "prev7_visits": 1.0,
+      "bounce_rate": 0.0,
+      "page_depth": 1.0
     }
   ],
   "search_engines": [
     {
       "engine": "Google",
-      "visits": 93.0
+      "visits": 120.0
     },
     {
       "engine": "Яндекс",
-      "visits": 48.0
+      "visits": 66.0
     },
     {
       "engine": "Bing",
@@ -134,166 +134,244 @@
     },
     {
       "engine": "Mail.ru",
+      "visits": 3.0
+    },
+    {
+      "engine": "Yahoo!",
+      "visits": 1.0
+    },
+    {
+      "engine": "Ecosia",
       "visits": 1.0
     }
   ],
   "top_queries": {
     "last7": [
       {
-        "phrase": "как безопасно придумать логотип",
-        "visits": 6.0,
-        "bounce_rate": 50.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 7.17
+        "phrase": "лирейт",
+        "visits": 5.0,
+        "bounce_rate": 0.0,
+        "page_depth": 3.4,
+        "avg_duration_sec": 106.4
       },
       {
-        "phrase": "\"40702810407500006834 1648040894 ооо \"\"лирейт\"\"\"",
+        "phrase": "лирейт патентное бюро",
+        "visits": 2.0,
+        "bounce_rate": 0.0,
+        "page_depth": 1.5,
+        "avg_duration_sec": 22.0
+      },
+      {
+        "phrase": "гк рефлама что делать",
+        "visits": 1.0,
+        "bounce_rate": 100.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 0.0
+      },
+      {
+        "phrase": "горбачев юрий александрович",
         "visits": 1.0,
         "bounce_rate": 0.0,
         "page_depth": 1.0,
-        "avg_duration_sec": 19.0
+        "avg_duration_sec": 16.0
       },
       {
-        "phrase": "изображения из игры роспатент",
+        "phrase": "дмитрий регистрация товарных знаков москва",
+        "visits": 1.0,
+        "bounce_rate": 0.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 16.0
+      },
+      {
+        "phrase": "заказчик заказал создание видеоролика купленной продукции с товарным знаком продавца. законно ли это",
         "visits": 1.0,
         "bounce_rate": 0.0,
         "page_depth": 1.0,
         "avg_duration_sec": 15.0
       },
       {
-        "phrase": "как безопасно придумать логотип сегодня",
+        "phrase": "изменить логотип россия 4",
         "visits": 1.0,
         "bounce_rate": 100.0,
         "page_depth": 1.0,
         "avg_duration_sec": 0.0
       },
       {
-        "phrase": "лирайт портал студента",
-        "visits": 1.0,
-        "bounce_rate": 100.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 0.0
-      },
-      {
-        "phrase": "лирейт",
+        "phrase": "как безопасно делать логотип сейчас",
         "visits": 1.0,
         "bounce_rate": 0.0,
         "page_depth": 1.0,
-        "avg_duration_sec": 21.0
+        "avg_duration_sec": 15.0
       },
       {
-        "phrase": "лирейт патентное бюро",
+        "phrase": "как безопасно придумать логотип",
+        "visits": 1.0,
+        "bounce_rate": 100.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 0.0
+      },
+      {
+        "phrase": "как безопасно создать логотип без ошибок",
+        "visits": 1.0,
+        "bounce_rate": 0.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 15.0
+      },
+      {
+        "phrase": "как безопасно создать логотип на практике",
+        "visits": 1.0,
+        "bounce_rate": 100.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 0.0
+      },
+      {
+        "phrase": "как добавить свой бренд на вайлдберриз",
         "visits": 1.0,
         "bounce_rate": 0.0,
         "page_depth": 2.0,
-        "avg_duration_sec": 91.0
+        "avg_duration_sec": 26.0
       },
       {
-        "phrase": "мкту расшифровка",
-        "visits": 1.0,
-        "bounce_rate": 100.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 0.0
-      },
-      {
-        "phrase": "можно ли использовать логотип ютуба",
-        "visits": 1.0,
-        "bounce_rate": 100.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 0.0
-      },
-      {
-        "phrase": "можно ли использовать логотипы каналов",
-        "visits": 1.0,
-        "bounce_rate": 100.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 0.0
-      },
-      {
-        "phrase": "товарные знаки проверить онлайн",
-        "visits": 1.0,
-        "bounce_rate": 100.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 0.0
-      },
-      {
-        "phrase": "что означает нет бренда",
+        "phrase": "красиво права на видео принадлежат",
         "visits": 1.0,
         "bounce_rate": 0.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 63.0
+        "page_depth": 2.0,
+        "avg_duration_sec": 89.0
       },
       {
-        "phrase": "что подразумевается домен это нма",
-        "visits": 1.0,
-        "bounce_rate": 100.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 0.0
-      },
-      {
-        "phrase": "эльдар уразаев",
+        "phrase": "личная переписка является объектом авторского права",
         "visits": 1.0,
         "bounce_rate": 0.0,
         "page_depth": 1.0,
         "avg_duration_sec": 14.0
+      },
+      {
+        "phrase": "лоуэнхайм, фредерик а., «промышленные химикаты»",
+        "visits": 1.0,
+        "bounce_rate": 0.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 18.0
+      },
+      {
+        "phrase": "машины мкту",
+        "visits": 1.0,
+        "bounce_rate": 100.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 0.0
+      },
+      {
+        "phrase": "ооо лирейт зеленодольск",
+        "visits": 1.0,
+        "bounce_rate": 0.0,
+        "page_depth": 25.0,
+        "avg_duration_sec": 356.0
+      },
+      {
+        "phrase": "при инвентаризации нма 2026 год что считается инвентаризируется наличие каких документов нма должно быть какими документами отразить инвентаризацию нма какие столбцы должны быть",
+        "visits": 1.0,
+        "bounce_rate": 0.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 15.0
+      },
+      {
+        "phrase": "пропустит ли ютуб видео если перелать чужой значок и себе вставить в видео",
+        "visits": 1.0,
+        "bounce_rate": 0.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 15.0
+      },
+      {
+        "phrase": "является ли официальное письмо интеллектуальной собственностью",
+        "visits": 1.0,
+        "bounce_rate": 0.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 15.0
       }
     ],
     "last28": [
       {
         "phrase": "лирейт",
-        "visits": 28.0,
-        "bounce_rate": 3.57,
-        "page_depth": 11.18,
-        "avg_duration_sec": 910.14
+        "visits": 18.0,
+        "bounce_rate": 0.0,
+        "page_depth": 6.0,
+        "avg_duration_sec": 604.06
       },
       {
         "phrase": "как безопасно придумать логотип",
-        "visits": 7.0,
-        "bounce_rate": 57.14,
+        "visits": 11.0,
+        "bounce_rate": 63.64,
         "page_depth": 1.0,
-        "avg_duration_sec": 6.14
+        "avg_duration_sec": 5.36
       },
       {
         "phrase": "лирейт патентное бюро",
-        "visits": 6.0,
+        "visits": 5.0,
         "bounce_rate": 0.0,
-        "page_depth": 4.0,
-        "avg_duration_sec": 576.17
+        "page_depth": 1.8,
+        "avg_duration_sec": 78.4
       },
       {
-        "phrase": "ооо лирейт",
+        "phrase": "что значит нет бренда",
         "visits": 3.0,
         "bounce_rate": 0.0,
-        "page_depth": 2.67,
-        "avg_duration_sec": 41.0
+        "page_depth": 1.0,
+        "avg_duration_sec": 15.0
       },
       {
-        "phrase": "регистрация товарного знака под ключ",
-        "visits": 3.0,
+        "phrase": "lireate",
+        "visits": 2.0,
         "bounce_rate": 0.0,
-        "page_depth": 50.67,
-        "avg_duration_sec": 3789.33
+        "page_depth": 3.0,
+        "avg_duration_sec": 214.5
+      },
+      {
+        "phrase": "как безопасно придумать логотип дома",
+        "visits": 2.0,
+        "bounce_rate": 50.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 7.5
+      },
+      {
+        "phrase": "как безопасно придумать логотип сегодня",
+        "visits": 2.0,
+        "bounce_rate": 100.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 0.0
+      },
+      {
+        "phrase": "красиво права на видео принадлежат",
+        "visits": 2.0,
+        "bounce_rate": 0.0,
+        "page_depth": 2.0,
+        "avg_duration_sec": 60.5
       },
       {
         "phrase": "лирейт регистрация товарного знака",
         "visits": 2.0,
-        "bounce_rate": 50.0,
-        "page_depth": 24.5,
-        "avg_duration_sec": 526.0
+        "bounce_rate": 0.0,
+        "page_depth": 2.5,
+        "avg_duration_sec": 53.0
       },
       {
-        "phrase": "патентное бюро «лирейт»",
+        "phrase": "ооо \"лирейт\"",
         "visits": 2.0,
         "bounce_rate": 0.0,
-        "page_depth": 4.5,
-        "avg_duration_sec": 113.5
+        "page_depth": 1.5,
+        "avg_duration_sec": 95.0
       },
       {
-        "phrase": "регистрация товарного знака лирейт",
+        "phrase": "ооо лирейт",
         "visits": 2.0,
         "bounce_rate": 0.0,
-        "page_depth": 7.5,
-        "avg_duration_sec": 672.5
+        "page_depth": 2.0,
+        "avg_duration_sec": 31.0
+      },
+      {
+        "phrase": "ооо лирейт зеленодольск",
+        "visits": 2.0,
+        "bounce_rate": 0.0,
+        "page_depth": 13.0,
+        "avg_duration_sec": 191.5
       },
       {
         "phrase": "\"40702810407500006834 1648040894 ооо \"\"лирейт\"\"\"",
@@ -303,116 +381,116 @@
         "avg_duration_sec": 19.0
       },
       {
-        "phrase": "31 класс мгту",
+        "phrase": "/reg-tz-main",
         "visits": 1.0,
         "bounce_rate": 0.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 15.0
+        "page_depth": 4.0,
+        "avg_duration_sec": 475.0
       },
       {
-        "phrase": "40702810407500006834",
-        "visits": 1.0,
-        "bounce_rate": 0.0,
-        "page_depth": 3.0,
-        "avg_duration_sec": 783.0
-      },
-      {
-        "phrase": "422540, республика татарстан, г. зеленодольск, ул. карла маркса, дом 24, офис 1, ооо лирейт",
+        "phrase": "djphf;tybt d hjcgfntyn ghjnbd gjlfyyjq pfzdrb",
         "visits": 1.0,
         "bounce_rate": 0.0,
         "page_depth": 2.0,
-        "avg_duration_sec": 19.0
+        "avg_duration_sec": 18.0
       },
       {
-        "phrase": "lirate",
+        "phrase": "https://lireate.ru/",
         "visits": 1.0,
         "bounce_rate": 0.0,
-        "page_depth": 2.0,
-        "avg_duration_sec": 34.0
+        "page_depth": 16.0,
+        "avg_duration_sec": 927.0
       },
       {
-        "phrase": "авторское вознаграждение размер и порядок в 2026 году",
-        "visits": 1.0,
-        "bounce_rate": 0.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 15.0
-      },
-      {
-        "phrase": "андрей бураков зеленодольск",
+        "phrase": "в валберисе пишут нет бренда как понять",
         "visits": 1.0,
         "bounce_rate": 0.0,
         "page_depth": 1.0,
         "avg_duration_sec": 15.0
       },
       {
-        "phrase": "без ошибок как сохранить бренд",
-        "visits": 1.0,
-        "bounce_rate": 100.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 0.0
-      },
-      {
-        "phrase": "белькевич антон юрьевич лениногорск",
-        "visits": 1.0,
-        "bounce_rate": 100.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 0.0
-      },
-      {
-        "phrase": "бюро «лирейт»",
+        "phrase": "в какой срок можно подать возражение против регистрации товарного знака",
         "visits": 1.0,
         "bounce_rate": 0.0,
-        "page_depth": 2.0,
-        "avg_duration_sec": 30.0
+        "page_depth": 1.0,
+        "avg_duration_sec": 14.0
       },
       {
-        "phrase": "ведущий производитель можно использовать в рекламе",
+        "phrase": "валерия сенатова юрист",
         "visits": 1.0,
         "bounce_rate": 100.0,
         "page_depth": 1.0,
         "avg_duration_sec": 0.0
       },
       {
-        "phrase": "возражение на решение роспатента о выдаче",
+        "phrase": "возражение против регистрации товарного знака",
+        "visits": 1.0,
+        "bounce_rate": 0.0,
+        "page_depth": 8.0,
+        "avg_duration_sec": 174.0
+      },
+      {
+        "phrase": "вывеска с товарный знак случайно попал в рекламу",
+        "visits": 1.0,
+        "bounce_rate": 0.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 17.0
+      },
+      {
+        "phrase": "гк рефлама что делать",
+        "visits": 1.0,
+        "bounce_rate": 100.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 0.0
+      },
+      {
+        "phrase": "горбачев юрий александрович",
+        "visits": 1.0,
+        "bounce_rate": 0.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 16.0
+      },
+      {
+        "phrase": "дмитрий регистрация товарных знаков москва",
+        "visits": 1.0,
+        "bounce_rate": 0.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 16.0
+      },
+      {
+        "phrase": "договор франчайзинга стороны",
+        "visits": 1.0,
+        "bounce_rate": 100.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 0.0
+      },
+      {
+        "phrase": "домен в виде нма",
+        "visits": 1.0,
+        "bounce_rate": 0.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 16.0
+      },
+      {
+        "phrase": "дубль права на видео принадлежат ооо",
         "visits": 1.0,
         "bounce_rate": 0.0,
         "page_depth": 1.0,
         "avg_duration_sec": 15.0
       },
       {
-        "phrase": "директор горбачев",
-        "visits": 1.0,
-        "bounce_rate": 100.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 0.0
-      },
-      {
-        "phrase": "домен как нематериальный актив",
-        "visits": 1.0,
-        "bounce_rate": 100.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 0.0
-      },
-      {
-        "phrase": "домен это нематериальный актив",
-        "visits": 1.0,
-        "bounce_rate": 100.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 0.0
-      },
-      {
-        "phrase": "если в тик ток выгружать скриншоты с игры найди отличия нарушить ли это авторские права",
+        "phrase": "заказчик заказал создание видеоролика купленной продукции с товарным знаком продавца. законно ли это",
         "visits": 1.0,
         "bounce_rate": 0.0,
         "page_depth": 1.0,
         "avg_duration_sec": 15.0
       },
       {
-        "phrase": "если использовал чужой логотип в ролике про юмор",
+        "phrase": "изменить логотип россия 4",
         "visits": 1.0,
-        "bounce_rate": 0.0,
+        "bounce_rate": 100.0,
         "page_depth": 1.0,
-        "avg_duration_sec": 25.0
+        "avg_duration_sec": 0.0
       },
       {
         "phrase": "изображения из игры роспатент",
@@ -429,49 +507,63 @@
         "avg_duration_sec": 16.0
       },
       {
-        "phrase": "использование в тв передаче логотипов брендов",
+        "phrase": "как безопасно делать логотип сейчас",
         "visits": 1.0,
         "bounce_rate": 0.0,
         "page_depth": 1.0,
         "avg_duration_sec": 15.0
       },
       {
-        "phrase": "как безопасно придумать логотип дома",
-        "visits": 1.0,
-        "bounce_rate": 100.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 0.0
-      },
-      {
-        "phrase": "как безопасно придумать логотип сегодня",
-        "visits": 1.0,
-        "bounce_rate": 100.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 0.0
-      },
-      {
-        "phrase": "как доработать логотип",
-        "visits": 1.0,
-        "bounce_rate": 100.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 0.0
-      },
-      {
-        "phrase": "как зарегистрировать торговую марку самостоятельно в россии на физическое лицо",
+        "phrase": "как безопасно создать логотип без ошибок",
         "visits": 1.0,
         "bounce_rate": 0.0,
         "page_depth": 1.0,
         "avg_duration_sec": 15.0
       },
       {
-        "phrase": "как проверить есть ци бренд на вайлдберриз для начинающих",
+        "phrase": "как безопасно создать логотип на практике",
+        "visits": 1.0,
+        "bounce_rate": 100.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 0.0
+      },
+      {
+        "phrase": "как бывшему директору исключить себя жз егрюл",
+        "visits": 1.0,
+        "bounce_rate": 0.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 15.0
+      },
+      {
+        "phrase": "как добавить свой бренд на вайлдберриз",
         "visits": 1.0,
         "bounce_rate": 0.0,
         "page_depth": 2.0,
-        "avg_duration_sec": 37.0
+        "avg_duration_sec": 26.0
       },
       {
-        "phrase": "как проверить зарегистрирован ли товарный знак",
+        "phrase": "как зарегистрировать бренд одежды",
+        "visits": 1.0,
+        "bounce_rate": 0.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 13.0
+      },
+      {
+        "phrase": "как подать возражение на регистрацию товарного знака",
+        "visits": 1.0,
+        "bounce_rate": 0.0,
+        "page_depth": 2.0,
+        "avg_duration_sec": 22.0
+      },
+      {
+        "phrase": "как проверить занят ли бренд на вб",
+        "visits": 1.0,
+        "bounce_rate": 100.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 0.0
+      },
+      {
+        "phrase": "как продавать товары из китая на wildberries",
         "visits": 1.0,
         "bounce_rate": 100.0,
         "page_depth": 1.0,
@@ -485,11 +577,11 @@
         "avg_duration_sec": 14.0
       },
       {
-        "phrase": "конкурент зарегистрировал товарный знак первым",
+        "phrase": "когда в ссср появился лейкопластырь",
         "visits": 1.0,
-        "bounce_rate": 100.0,
+        "bounce_rate": 0.0,
         "page_depth": 1.0,
-        "avg_duration_sec": 0.0
+        "avg_duration_sec": 15.0
       },
       {
         "phrase": "лирайт портал студента",
@@ -499,13 +591,6 @@
         "avg_duration_sec": 0.0
       },
       {
-        "phrase": "лирейд компания патент",
-        "visits": 1.0,
-        "bounce_rate": 0.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 42.0
-      },
-      {
         "phrase": "лирейт блог",
         "visits": 1.0,
         "bounce_rate": 0.0,
@@ -513,14 +598,21 @@
         "avg_duration_sec": 211.0
       },
       {
-        "phrase": "лирейт патент",
+        "phrase": "личная переписка является объектом авторского права",
         "visits": 1.0,
         "bounce_rate": 0.0,
         "page_depth": 1.0,
-        "avg_duration_sec": 25.0
+        "avg_duration_sec": 14.0
       },
       {
-        "phrase": "логотип происхождение",
+        "phrase": "лоуэнхайм, фредерик а., «промышленные химикаты»",
+        "visits": 1.0,
+        "bounce_rate": 0.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 18.0
+      },
+      {
+        "phrase": "машины мкту",
         "visits": 1.0,
         "bounce_rate": 100.0,
         "page_depth": 1.0,
@@ -541,18 +633,11 @@
         "avg_duration_sec": 0.0
       },
       {
-        "phrase": "можно ли в своём видео на ютуб показывать логотипы известных брендов",
+        "phrase": "можно ли использовать картины художников в рекламе",
         "visits": 1.0,
         "bounce_rate": 0.0,
         "page_depth": 1.0,
-        "avg_duration_sec": 85.0
-      },
-      {
-        "phrase": "можно ли в своём видео показывать чужой товарный знак и фирменное наименрвание",
-        "visits": 1.0,
-        "bounce_rate": 0.0,
-        "page_depth": 2.0,
-        "avg_duration_sec": 79.0
+        "avg_duration_sec": 15.0
       },
       {
         "phrase": "можно ли использовать логотип ютуба",
@@ -569,67 +654,39 @@
         "avg_duration_sec": 0.0
       },
       {
-        "phrase": "можно ли использовать логотипы компаний в саоём видео",
+        "phrase": "можно ли публиковать фотографии картин из музея в соцсетях",
         "visits": 1.0,
         "bounce_rate": 0.0,
         "page_depth": 1.0,
         "avg_duration_sec": 15.0
       },
       {
-        "phrase": "на практике логотип йа видео что этэ",
-        "visits": 1.0,
-        "bounce_rate": 100.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 0.0
-      },
-      {
-        "phrase": "неохраняемые слова для названия магазина",
+        "phrase": "можно ли считать домен нма",
         "visits": 1.0,
         "bounce_rate": 0.0,
         "page_depth": 1.0,
         "avg_duration_sec": 15.0
       },
       {
-        "phrase": "нет бренда на валбересе что это значит",
+        "phrase": "образец ответа на претензию по использованию двух одинаковых товарных знака",
         "visits": 1.0,
         "bounce_rate": 0.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 28.0
+        "page_depth": 4.0,
+        "avg_duration_sec": 1677.0
       },
       {
-        "phrase": "образец письма извинения по использованию товарного знака",
-        "visits": 1.0,
-        "bounce_rate": 100.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 0.0
-      },
-      {
-        "phrase": "ооо «лирейт»",
+        "phrase": "патентные услуги",
         "visits": 1.0,
         "bounce_rate": 0.0,
-        "page_depth": 2.0,
-        "avg_duration_sec": 15.0
-      },
-      {
-        "phrase": "ооо «лирейт» шторы",
-        "visits": 1.0,
-        "bounce_rate": 100.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 0.0
-      },
-      {
-        "phrase": "ответ на претензию о товарном знаке",
-        "visits": 1.0,
-        "bounce_rate": 0.0,
-        "page_depth": 2.0,
-        "avg_duration_sec": 45.0
-      },
-      {
-        "phrase": "патентные бюро владивосток",
-        "visits": 1.0,
-        "bounce_rate": 0.0,
-        "page_depth": 2.0,
+        "page_depth": 3.0,
         "avg_duration_sec": 192.0
+      },
+      {
+        "phrase": "патентование мобильного приложения",
+        "visits": 1.0,
+        "bounce_rate": 0.0,
+        "page_depth": 8.0,
+        "avg_duration_sec": 1439.0
       },
       {
         "phrase": "после отказ патент пп3.9.ст.18.закона куда обращаться можно",
@@ -639,25 +696,39 @@
         "avg_duration_sec": 13.0
       },
       {
-        "phrase": "сделала перевод книги а кому это надо",
+        "phrase": "при инвентаризации нма 2026 год что считается инвентаризируется наличие каких документов нма должно быть какими документами отразить инвентаризацию нма какие столбцы должны быть",
         "visits": 1.0,
         "bounce_rate": 0.0,
         "page_depth": 1.0,
         "avg_duration_sec": 15.0
       },
       {
-        "phrase": "сенатова валерия станиславовна",
-        "visits": 1.0,
-        "bounce_rate": 100.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 0.0
-      },
-      {
-        "phrase": "смог зарегистрировать товарный знак из-за ранее",
+        "phrase": "пропустит ли ютуб видео если перелать чужой значок и себе вставить в видео",
         "visits": 1.0,
         "bounce_rate": 0.0,
-        "page_depth": 2.0,
-        "avg_duration_sec": 29.0
+        "page_depth": 1.0,
+        "avg_duration_sec": 15.0
+      },
+      {
+        "phrase": "регистрация товарного знака для wildberries",
+        "visits": 1.0,
+        "bounce_rate": 0.0,
+        "page_depth": 8.0,
+        "avg_duration_sec": 49.0
+      },
+      {
+        "phrase": "стоимость возражения о предоставлении правовой охраны товарному знаку",
+        "visits": 1.0,
+        "bounce_rate": 0.0,
+        "page_depth": 8.0,
+        "avg_duration_sec": 919.0
+      },
+      {
+        "phrase": "стоит ли разработчику регистрировать в роспатенте право на созданное им мобильное приложение если он планирует размещать его в магазинах электронных приложений",
+        "visits": 1.0,
+        "bounce_rate": 0.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 15.0
       },
       {
         "phrase": "товарные знаки проверить онлайн",
@@ -665,6 +736,27 @@
         "bounce_rate": 100.0,
         "page_depth": 1.0,
         "avg_duration_sec": 0.0
+      },
+      {
+        "phrase": "удавалось ли удалить со складчины",
+        "visits": 1.0,
+        "bounce_rate": 100.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 0.0
+      },
+      {
+        "phrase": "ц1 горбачев юрий александрович",
+        "visits": 1.0,
+        "bounce_rate": 100.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 0.0
+      },
+      {
+        "phrase": "что означает на валберис нет бренда",
+        "visits": 1.0,
+        "bounce_rate": 0.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 14.0
       },
       {
         "phrase": "что означает нет бренда",
@@ -686,476 +778,483 @@
         "bounce_rate": 0.0,
         "page_depth": 1.0,
         "avg_duration_sec": 14.0
+      },
+      {
+        "phrase": "является ли логотип компании в видео рекламой",
+        "visits": 1.0,
+        "bounce_rate": 0.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 51.0
+      },
+      {
+        "phrase": "является ли официальное письмо интеллектуальной собственностью",
+        "visits": 1.0,
+        "bounce_rate": 0.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 15.0
       }
     ],
     "note": "Метрика: ym:s:lastSearchPhrase (большая часть фраз скрыта поисковиками)",
-    "brand_share_pct_28d": 47.7
+    "brand_share_pct_28d": 31.9
   },
   "top_landing_pages": {
     "last7": [
       {
+        "url": "file:///home/runner/work/lireate/lireate/tests/fixtures/live-render/after/home.html",
+        "visits": 1121.0,
+        "bounce_rate": 99.38,
+        "page_depth": 1.0,
+        "avg_duration_sec": 0.09
+      },
+      {
+        "url": "https://lireate.ru/team",
+        "visits": 726.0,
+        "bounce_rate": 99.86,
+        "page_depth": 1.0,
+        "avg_duration_sec": 0.02
+      },
+      {
         "url": "https://lireate.ru/registraciya_tovarnogo_znaka/",
-        "visits": 592.0,
-        "bounce_rate": 51.01,
-        "page_depth": 1.03,
-        "avg_duration_sec": 25.67
+        "visits": 460.0,
+        "bounce_rate": 96.74,
+        "page_depth": 1.01,
+        "avg_duration_sec": 4.97
       },
       {
         "url": "https://lireate.ru/",
-        "visits": 470.0,
-        "bounce_rate": 52.77,
-        "page_depth": 4.39,
-        "avg_duration_sec": 37.97
-      },
-      {
-        "url": "https://lireate.ru/uslugi/",
-        "visits": 99.0,
-        "bounce_rate": 8.08,
-        "page_depth": 1.0,
-        "avg_duration_sec": 21.87
-      },
-      {
-        "url": "https://lireate.ru/mktu",
-        "visits": 96.0,
-        "bounce_rate": 10.42,
-        "page_depth": 1.0,
-        "avg_duration_sec": 21.29
-      },
-      {
-        "url": "https://lireate.ru/reviews",
-        "visits": 88.0,
-        "bounce_rate": 3.41,
-        "page_depth": 1.0,
-        "avg_duration_sec": 22.8
+        "visits": 427.0,
+        "bounce_rate": 63.47,
+        "page_depth": 1.92,
+        "avg_duration_sec": 29.16
       },
       {
         "url": "https://lireate.ru/news",
-        "visits": 84.0,
-        "bounce_rate": 7.14,
-        "page_depth": 35.99,
-        "avg_duration_sec": 113.76
+        "visits": 389.0,
+        "bounce_rate": 98.71,
+        "page_depth": 1.06,
+        "avg_duration_sec": 0.8
       },
       {
-        "url": "https://lireate.ru/registraciya_tovarnogo_znaka/?utm_placement=context",
-        "visits": 80.0,
-        "bounce_rate": 53.75,
+        "url": "https://lireate.ru/avtorskie_prava/",
+        "visits": 89.0,
+        "bounce_rate": 95.51,
         "page_depth": 1.0,
-        "avg_duration_sec": 52.08
-      },
-      {
-        "url": "https://lireate.ru/patent_prom_obr",
-        "visits": 79.0,
-        "bounce_rate": 6.33,
-        "page_depth": 1.04,
-        "avg_duration_sec": 25.92
-      },
-      {
-        "url": "https://lireate.ru/portfolio",
-        "visits": 77.0,
-        "bounce_rate": 7.79,
-        "page_depth": 1.01,
-        "avg_duration_sec": 25.26
-      },
-      {
-        "url": "https://lireate.ru/poisk_tovarnyh_znakov/",
-        "visits": 76.0,
-        "bounce_rate": 11.84,
-        "page_depth": 1.0,
-        "avg_duration_sec": 20.83
-      },
-      {
-        "url": "https://lireate.ru/ekspertiza_tovarnogo_znaka/",
-        "visits": 71.0,
-        "bounce_rate": 5.63,
-        "page_depth": 1.0,
-        "avg_duration_sec": 22.17
+        "avg_duration_sec": 0.66
       },
       {
         "url": "https://lireate.ru/contacts/",
-        "visits": 63.0,
-        "bounce_rate": 4.76,
-        "page_depth": 1.03,
-        "avg_duration_sec": 23.78
-      },
-      {
-        "url": "https://lireate.ru/patent",
-        "visits": 63.0,
-        "bounce_rate": 4.76,
-        "page_depth": 1.03,
-        "avg_duration_sec": 25.89
-      },
-      {
-        "url": "https://lireate.ru/findtz/",
-        "visits": 35.0,
-        "bounce_rate": 88.57,
-        "page_depth": 1.03,
-        "avg_duration_sec": 4.34
-      },
-      {
-        "url": "https://lireate.ru/process_registracii_tovarnogo_znaka/",
-        "visits": 35.0,
-        "bounce_rate": 5.71,
+        "visits": 59.0,
+        "bounce_rate": 79.66,
         "page_depth": 1.0,
-        "avg_duration_sec": 22.66
+        "avg_duration_sec": 4.37
       },
       {
-        "url": "https://lireate.ru/prodlenie_tovarnogo_znaka/",
+        "url": "https://lireate.ru/registraciya_programm_evm/",
+        "visits": 59.0,
+        "bounce_rate": 86.44,
+        "page_depth": 1.81,
+        "avg_duration_sec": 193.14
+      },
+      {
+        "url": "https://lireate.ru/docs",
+        "visits": 53.0,
+        "bounce_rate": 98.11,
+        "page_depth": 1.0,
+        "avg_duration_sec": 0.3
+      },
+      {
+        "url": "https://lireate.ru/patentnye-zadachi/poshliny-registraciya/",
+        "visits": 47.0,
+        "bounce_rate": 89.36,
+        "page_depth": 1.09,
+        "avg_duration_sec": 1.38
+      },
+      {
+        "url": "http://127.0.0.1:8766/registraciya_programm_evm/",
+        "visits": 42.0,
+        "bounce_rate": 95.24,
+        "page_depth": 1.17,
+        "avg_duration_sec": 0.45
+      },
+      {
+        "url": "https://lireate.ru/patentnye-zadachi/",
+        "visits": 39.0,
+        "bounce_rate": 92.31,
+        "page_depth": 1.03,
+        "avg_duration_sec": 0.92
+      },
+      {
+        "url": "https://lireate.ru/dogovory/",
+        "visits": 35.0,
+        "bounce_rate": 97.14,
+        "page_depth": 1.0,
+        "avg_duration_sec": 0.43
+      },
+      {
+        "url": "http://127.0.0.1:8888/dogovory/",
         "visits": 32.0,
         "bounce_rate": 100.0,
         "page_depth": 1.0,
         "avg_duration_sec": 0.0
       },
       {
-        "url": "https://lireate.ru/dogovory/",
-        "visits": 29.0,
-        "bounce_rate": 96.55,
-        "page_depth": 1.03,
-        "avg_duration_sec": 2.48
-      },
-      {
-        "url": "https://lireate.ru/sroki_deystviya_avtorskix_prav_na_kakoy_srok_predostavlyayutsya_avtorskie_prava_i_chto_proisxodit_posle_ix_istecheniya/",
-        "visits": 25.0,
-        "bounce_rate": 16.0,
-        "page_depth": 2.04,
-        "avg_duration_sec": 122.92
-      },
-      {
-        "url": "https://lireate.ru/team",
-        "visits": 24.0,
-        "bounce_rate": 8.33,
-        "page_depth": 1.08,
-        "avg_duration_sec": 21.0
-      },
-      {
-        "url": "https://lireate.ru/registracija_torgovyh_marok_i_logotipov/",
-        "visits": 23.0,
-        "bounce_rate": 13.04,
-        "page_depth": 1.04,
-        "avg_duration_sec": 22.74
-      },
-      {
-        "url": "https://lireate.ru/vsyo_chto_nuzhno_znat_o_dogovore_franchayzinga_/",
-        "visits": 21.0,
-        "bounce_rate": 14.29,
-        "page_depth": 1.71,
-        "avg_duration_sec": 59.38
-      },
-      {
-        "url": "https://lireate.ru/registraciya_programm_evm/",
-        "visits": 16.0,
+        "url": "https://lireate.ru/o_kompanii",
+        "visits": 32.0,
         "bounce_rate": 100.0,
         "page_depth": 1.0,
         "avg_duration_sec": 0.0
       },
       {
-        "url": "https://lireate.ru/docs",
-        "visits": 14.0,
-        "bounce_rate": 14.29,
-        "page_depth": 1.14,
-        "avg_duration_sec": 84.29
+        "url": "https://lireate.ru/patentnaya_ekspertiza_v_sude_voprosy_i_materialy/",
+        "visits": 32.0,
+        "bounce_rate": 100.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 0.0
+      },
+      {
+        "url": "https://lireate.ru/vsyo_chto_nuzhno_znat_o_dogovore_franchayzinga_/",
+        "visits": 31.0,
+        "bounce_rate": 3.23,
+        "page_depth": 2.29,
+        "avg_duration_sec": 184.71
+      },
+      {
+        "url": "https://lireate.ru/sroki_deystviya_avtorskix_prav_na_kakoy_srok_predostavlyayutsya_avtorskie_prava_i_chto_proisxodit_posle_ix_istecheniya/",
+        "visits": 28.0,
+        "bounce_rate": 3.57,
+        "page_depth": 2.25,
+        "avg_duration_sec": 189.75
+      },
+      {
+        "url": "https://lireate.ru/zapatentovat_nazvanie/",
+        "visits": 24.0,
+        "bounce_rate": 83.33,
+        "page_depth": 1.21,
+        "avg_duration_sec": 8.17
+      },
+      {
+        "url": "https://lireate.ru/vozrazhenie_protiv_registracii_tovarnogo_znaka/",
+        "visits": 22.0,
+        "bounce_rate": 100.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 0.0
+      },
+      {
+        "url": "https://lireate.ru/zashchita_avtorskih_prav/",
+        "visits": 20.0,
+        "bounce_rate": 90.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 1.55
       },
       {
         "url": "https://lireate.ru/kak_bezopasno_pridumat_logotip_pravovoy_chek_list_do_dizayna/",
+        "visits": 17.0,
+        "bounce_rate": 58.82,
+        "page_depth": 1.0,
+        "avg_duration_sec": 6.18
+      },
+      {
+        "url": "http://127.0.0.1:8888/zashchita_avtorskih_prav/",
+        "visits": 15.0,
+        "bounce_rate": 73.33,
+        "page_depth": 1.2,
+        "avg_duration_sec": 2.93
+      },
+      {
+        "url": "https://lireate.ru/patentnye-zadachi/fail-slovesnogo-znaka/",
+        "visits": 15.0,
+        "bounce_rate": 86.67,
+        "page_depth": 1.27,
+        "avg_duration_sec": 1.2
+      },
+      {
+        "url": "https://lireate.ru/patentnye-zadachi/redaktor-mktu/",
+        "visits": 15.0,
+        "bounce_rate": 86.67,
+        "page_depth": 1.27,
+        "avg_duration_sec": 1.2
+      },
+      {
+        "url": "file:///agent/repos/lireate/tests/fixtures/live-render/after/home.html",
         "visits": 14.0,
+        "bounce_rate": 100.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 0.0
+      },
+      {
+        "url": "https://lireate.ru/patentnye-zadachi/adres-zayavitelya/",
+        "visits": 14.0,
+        "bounce_rate": 85.71,
+        "page_depth": 1.29,
+        "avg_duration_sec": 1.29
+      },
+      {
+        "url": "https://lireate.ru/chto_takoe_prioritet_tovarnogo_znaka_i_kak_ego_opredelit/",
+        "visits": 12.0,
+        "bounce_rate": 16.67,
+        "page_depth": 7.33,
+        "avg_duration_sec": 31.17
+      },
+      {
+        "url": "https://lireate.ru/proverka_tovarnogo_znaka_pered_registraciey_chek_list_po_reestram_rospatenta/",
+        "visits": 11.0,
+        "bounce_rate": 18.18,
+        "page_depth": 1.0,
+        "avg_duration_sec": 16.55
+      },
+      {
+        "url": "https://lireate.ru/mktu",
+        "visits": 10.0,
         "bounce_rate": 50.0,
         "page_depth": 1.0,
-        "avg_duration_sec": 7.36
-      },
-      {
-        "url": "https://lireate.ru/mktu_chto_izmenilos_v_122025_i_chto_gotovit_132026/",
-        "visits": 14.0,
-        "bounce_rate": 7.14,
-        "page_depth": 1.0,
-        "avg_duration_sec": 22.43
-      },
-      {
-        "url": "https://lireate.ru/moy_brend_zaregistrirovali_konkurentyi_chto_delat/",
-        "visits": 14.0,
-        "bounce_rate": 14.29,
-        "page_depth": 1.0,
-        "avg_duration_sec": 21.21
-      },
-      {
-        "url": "https://lireate.ru/partners",
-        "visits": 14.0,
-        "bounce_rate": 7.14,
-        "page_depth": 1.0,
-        "avg_duration_sec": 21.93
-      },
-      {
-        "url": "https://lireate.ru/registraciya_tovarnogo_znaka_s_oplatoy_za_rezultat/",
-        "visits": 14.0,
-        "bounce_rate": 92.86,
-        "page_depth": 1.14,
-        "avg_duration_sec": 27.86
-      },
-      {
-        "url": "https://lireate.ru/12/",
-        "visits": 13.0,
-        "bounce_rate": 30.77,
-        "page_depth": 2.62,
-        "avg_duration_sec": 47.69
-      },
-      {
-        "url": "https://lireate.ru/politika_konfidencialnosti/",
-        "visits": 13.0,
-        "bounce_rate": 7.69,
-        "page_depth": 1.08,
-        "avg_duration_sec": 22.69
+        "avg_duration_sec": 11.6
       }
     ],
     "last28": [
       {
         "url": "https://lireate.ru/",
-        "visits": 2092.0,
-        "bounce_rate": 50.24,
-        "page_depth": 2.9,
-        "avg_duration_sec": 53.72
+        "visits": 1598.0,
+        "bounce_rate": 57.32,
+        "page_depth": 2.42,
+        "avg_duration_sec": 36.35
       },
       {
         "url": "https://lireate.ru/registraciya_tovarnogo_znaka/",
-        "visits": 865.0,
-        "bounce_rate": 60.46,
-        "page_depth": 1.36,
-        "avg_duration_sec": 51.55
-      },
-      {
-        "url": "https://lireate.ru/news",
-        "visits": 508.0,
-        "bounce_rate": 27.56,
-        "page_depth": 6.87,
-        "avg_duration_sec": 32.77
-      },
-      {
-        "url": "https://lireate.ru/mktu",
-        "visits": 470.0,
-        "bounce_rate": 19.36,
-        "page_depth": 2.84,
-        "avg_duration_sec": 24.87
-      },
-      {
-        "url": "https://lireate.ru/uslugi/",
-        "visits": 416.0,
-        "bounce_rate": 13.22,
-        "page_depth": 1.02,
-        "avg_duration_sec": 21.4
-      },
-      {
-        "url": "https://lireate.ru/reviews",
-        "visits": 366.0,
-        "bounce_rate": 4.64,
-        "page_depth": 1.01,
-        "avg_duration_sec": 23.38
-      },
-      {
-        "url": "https://lireate.ru/patent_prom_obr",
-        "visits": 361.0,
-        "bounce_rate": 14.96,
-        "page_depth": 1.06,
-        "avg_duration_sec": 21.04
-      },
-      {
-        "url": "https://lireate.ru/portfolio",
-        "visits": 345.0,
-        "bounce_rate": 9.86,
+        "visits": 1188.0,
+        "bounce_rate": 71.55,
         "page_depth": 1.04,
-        "avg_duration_sec": 23.29
+        "avg_duration_sec": 20.24
       },
       {
-        "url": "https://lireate.ru/findtz/",
-        "visits": 339.0,
-        "bounce_rate": 87.91,
-        "page_depth": 1.71,
-        "avg_duration_sec": 13.55
-      },
-      {
-        "url": "https://lireate.ru/patent",
-        "visits": 330.0,
-        "bounce_rate": 25.76,
-        "page_depth": 1.06,
-        "avg_duration_sec": 21.55
-      },
-      {
-        "url": "https://lireate.ru/poisk_tovarnyh_znakov/",
-        "visits": 307.0,
-        "bounce_rate": 4.56,
+        "url": "file:///home/runner/work/lireate/lireate/tests/fixtures/live-render/after/home.html",
+        "visits": 1121.0,
+        "bounce_rate": 99.38,
         "page_depth": 1.0,
-        "avg_duration_sec": 23.11
-      },
-      {
-        "url": "https://lireate.ru/contacts/",
-        "visits": 268.0,
-        "bounce_rate": 23.51,
-        "page_depth": 1.03,
-        "avg_duration_sec": 19.34
-      },
-      {
-        "url": "https://lireate.ru/prodlenie_tovarnogo_znaka/",
-        "visits": 212.0,
-        "bounce_rate": 94.81,
-        "page_depth": 1.36,
-        "avg_duration_sec": 1.67
-      },
-      {
-        "url": "https://lireate.ru/ekspertiza_tovarnogo_znaka/",
-        "visits": 201.0,
-        "bounce_rate": 6.97,
-        "page_depth": 1.0,
-        "avg_duration_sec": 22.42
-      },
-      {
-        "url": "http://127.0.0.1:19081/",
-        "visits": 172.0,
-        "bounce_rate": 94.19,
-        "page_depth": 1.12,
-        "avg_duration_sec": 0.16
+        "avg_duration_sec": 0.09
       },
       {
         "url": "https://lireate.ru/team",
-        "visits": 149.0,
-        "bounce_rate": 60.4,
-        "page_depth": 1.05,
-        "avg_duration_sec": 9.44
-      },
-      {
-        "url": "https://lireate.ru/process_registracii_tovarnogo_znaka/",
-        "visits": 145.0,
-        "bounce_rate": 4.14,
-        "page_depth": 1.0,
-        "avg_duration_sec": 23.1
-      },
-      {
-        "url": "https://lireate.ru/dogovory/",
-        "visits": 134.0,
-        "bounce_rate": 98.51,
+        "visits": 777.0,
+        "bounce_rate": 96.01,
         "page_depth": 1.01,
-        "avg_duration_sec": 0.58
+        "avg_duration_sec": 0.98
       },
       {
-        "url": "https://lireate.ru/vsyo_chto_nuzhno_znat_o_dogovore_franchayzinga_/",
-        "visits": 121.0,
-        "bounce_rate": 10.74,
-        "page_depth": 1.82,
-        "avg_duration_sec": 85.5
+        "url": "https://lireate.ru/news",
+        "visits": 575.0,
+        "bounce_rate": 73.74,
+        "page_depth": 6.18,
+        "avg_duration_sec": 20.27
+      },
+      {
+        "url": "https://lireate.ru/mktu",
+        "visits": 193.0,
+        "bounce_rate": 10.88,
+        "page_depth": 1.01,
+        "avg_duration_sec": 21.64
+      },
+      {
+        "url": "http://127.0.0.1:8899/spory-po-tovarnym-znakam/",
+        "visits": 191.0,
+        "bounce_rate": 63.87,
+        "page_depth": 1.47,
+        "avg_duration_sec": 3.61
+      },
+      {
+        "url": "https://lireate.ru/uslugi/",
+        "visits": 189.0,
+        "bounce_rate": 8.99,
+        "page_depth": 1.0,
+        "avg_duration_sec": 21.69
+      },
+      {
+        "url": "https://lireate.ru/contacts/",
+        "visits": 185.0,
+        "bounce_rate": 34.59,
+        "page_depth": 1.01,
+        "avg_duration_sec": 16.11
+      },
+      {
+        "url": "https://lireate.ru/reviews",
+        "visits": 177.0,
+        "bounce_rate": 7.34,
+        "page_depth": 1.01,
+        "avg_duration_sec": 22.18
+      },
+      {
+        "url": "https://lireate.ru/patent",
+        "visits": 170.0,
+        "bounce_rate": 13.53,
+        "page_depth": 1.09,
+        "avg_duration_sec": 28.41
+      },
+      {
+        "url": "https://lireate.ru/portfolio",
+        "visits": 165.0,
+        "bounce_rate": 7.88,
+        "page_depth": 1.02,
+        "avg_duration_sec": 24.7
+      },
+      {
+        "url": "https://lireate.ru/patent_prom_obr",
+        "visits": 157.0,
+        "bounce_rate": 9.55,
+        "page_depth": 1.02,
+        "avg_duration_sec": 23.57
+      },
+      {
+        "url": "https://lireate.ru/poisk_tovarnyh_znakov/",
+        "visits": 146.0,
+        "bounce_rate": 9.59,
+        "page_depth": 1.01,
+        "avg_duration_sec": 21.77
       },
       {
         "url": "https://lireate.ru/sroki_deystviya_avtorskix_prav_na_kakoy_srok_predostavlyayutsya_avtorskie_prava_i_chto_proisxodit_posle_ix_istecheniya/",
-        "visits": 113.0,
-        "bounce_rate": 7.96,
-        "page_depth": 2.11,
-        "avg_duration_sec": 129.11
+        "visits": 124.0,
+        "bounce_rate": 4.03,
+        "page_depth": 2.23,
+        "avg_duration_sec": 151.02
       },
       {
-        "url": "https://lireate.ru/registraciya_tovarnogo_znaka/?utm_placement=context",
-        "visits": 80.0,
-        "bounce_rate": 53.75,
-        "page_depth": 1.0,
-        "avg_duration_sec": 52.08
-      },
-      {
-        "url": "https://lireate.ru/registraciya_tovarnogo_znaka_s_oplatoy_za_rezultat/",
-        "visits": 70.0,
-        "bounce_rate": 95.71,
-        "page_depth": 1.26,
-        "avg_duration_sec": 31.77
+        "url": "https://lireate.ru/vsyo_chto_nuzhno_znat_o_dogovore_franchayzinga_/",
+        "visits": 119.0,
+        "bounce_rate": 10.08,
+        "page_depth": 1.95,
+        "avg_duration_sec": 107.8
       },
       {
         "url": "https://lireate.ru/registraciya_programm_evm/",
-        "visits": 66.0,
-        "bounce_rate": 100.0,
+        "visits": 98.0,
+        "bounce_rate": 90.82,
+        "page_depth": 1.49,
+        "avg_duration_sec": 116.43
+      },
+      {
+        "url": "https://lireate.ru/avtorskie_prava/",
+        "visits": 96.0,
+        "bounce_rate": 93.75,
+        "page_depth": 1.07,
+        "avg_duration_sec": 7.81
+      },
+      {
+        "url": "https://lireate.ru/findtz/",
+        "visits": 88.0,
+        "bounce_rate": 92.05,
+        "page_depth": 1.07,
+        "avg_duration_sec": 2.27
+      },
+      {
+        "url": "https://lireate.ru/dogovory/",
+        "visits": 87.0,
+        "bounce_rate": 96.55,
+        "page_depth": 1.02,
+        "avg_duration_sec": 1.56
+      },
+      {
+        "url": "https://lireate.ru/ekspertiza_tovarnogo_znaka/",
+        "visits": 84.0,
+        "bounce_rate": 7.14,
+        "page_depth": 1.01,
+        "avg_duration_sec": 21.92
+      },
+      {
+        "url": "https://lireate.ru/process_registracii_tovarnogo_znaka/",
+        "visits": 84.0,
+        "bounce_rate": 9.52,
         "page_depth": 1.0,
-        "avg_duration_sec": 0.0
+        "avg_duration_sec": 21.62
+      },
+      {
+        "url": "https://lireate.ru/registraciya_tovarnogo_znaka/?utm_placement=context",
+        "visits": 81.0,
+        "bounce_rate": 54.32,
+        "page_depth": 1.0,
+        "avg_duration_sec": 51.43
       },
       {
         "url": "https://lireate.ru/docs",
-        "visits": 56.0,
-        "bounce_rate": 17.86,
-        "page_depth": 1.43,
-        "avg_duration_sec": 52.23
+        "visits": 79.0,
+        "bounce_rate": 69.62,
+        "page_depth": 1.03,
+        "avg_duration_sec": 18.56
       },
       {
-        "url": "https://lireate.ru/avtor/",
-        "visits": 52.0,
-        "bounce_rate": 92.31,
-        "page_depth": 1.04,
-        "avg_duration_sec": 31.69
+        "url": "https://lireate.ru/prodlenie_tovarnogo_znaka/",
+        "visits": 68.0,
+        "bounce_rate": 98.53,
+        "page_depth": 1.06,
+        "avg_duration_sec": 5.12
+      },
+      {
+        "url": "https://lireate.ru/12/",
+        "visits": 51.0,
+        "bounce_rate": 58.82,
+        "page_depth": 1.76,
+        "avg_duration_sec": 23.92
       },
       {
         "url": "https://lireate.ru/o_kompanii",
-        "visits": 49.0,
-        "bounce_rate": 30.61,
-        "page_depth": 34.71,
-        "avg_duration_sec": 24.49
+        "visits": 47.0,
+        "bounce_rate": 72.34,
+        "page_depth": 1.0,
+        "avg_duration_sec": 6.7
       },
       {
-        "url": "file:///agent/repos/lireate/tests/fixtures/live-render/after/home.html",
-        "visits": 48.0,
+        "url": "https://lireate.ru/patentnye-zadachi/poshliny-registraciya/",
+        "visits": 47.0,
+        "bounce_rate": 89.36,
+        "page_depth": 1.09,
+        "avg_duration_sec": 1.38
+      },
+      {
+        "url": "https://lireate.ru/kak_bezopasno_pridumat_logotip_pravovoy_chek_list_do_dizayna/",
+        "visits": 45.0,
+        "bounce_rate": 53.33,
+        "page_depth": 1.02,
+        "avg_duration_sec": 7.02
+      },
+      {
+        "url": "http://127.0.0.1:8766/registraciya_programm_evm/",
+        "visits": 44.0,
+        "bounce_rate": 95.45,
+        "page_depth": 1.16,
+        "avg_duration_sec": 0.43
+      },
+      {
+        "url": "https://lireate.ru/patentnye-zadachi/",
+        "visits": 40.0,
+        "bounce_rate": 90.0,
+        "page_depth": 1.05,
+        "avg_duration_sec": 2.8
+      },
+      {
+        "url": "http://127.0.0.1:8888/dogovory/",
+        "visits": 32.0,
         "bounce_rate": 100.0,
         "page_depth": 1.0,
         "avg_duration_sec": 0.0
       },
       {
-        "url": "https://lireate.ru/12/",
-        "visits": 46.0,
-        "bounce_rate": 45.65,
-        "page_depth": 2.04,
-        "avg_duration_sec": 41.07
+        "url": "https://lireate.ru/chuzhoy_tovarnyiy_znak_v_reklame_i_na_vyiveske_riski_spora/",
+        "visits": 32.0,
+        "bounce_rate": 81.25,
+        "page_depth": 1.31,
+        "avg_duration_sec": 6.47
       },
       {
-        "url": "https://lireate.ru/patentnye-zadachi/",
-        "visits": 41.0,
-        "bounce_rate": 95.12,
-        "page_depth": 1.37,
-        "avg_duration_sec": 22.07
-      },
-      {
-        "url": "https://lireate.ru/proverka_tovarnogo_znaka_na_unikalnost/",
-        "visits": 40.0,
-        "bounce_rate": 5.0,
-        "page_depth": 1.02,
-        "avg_duration_sec": 24.68
-      },
-      {
-        "url": "https://lireate.ru/registracija_torgovyh_marok_i_logotipov/",
-        "visits": 40.0,
-        "bounce_rate": 10.0,
-        "page_depth": 1.02,
-        "avg_duration_sec": 22.73
-      },
-      {
-        "url": "https://lireate.ru/partners",
-        "visits": 37.0,
-        "bounce_rate": 48.65,
-        "page_depth": 20.43,
-        "avg_duration_sec": 13.95
-      },
-      {
-        "url": "https://lireate.ru/portfolio/svoya-kultura/",
-        "visits": 37.0,
-        "bounce_rate": 72.97,
-        "page_depth": 1.03,
-        "avg_duration_sec": 3.89
-      },
-      {
-        "url": "http://127.0.0.1:8799/pages/avtor/_preview/rendered-preview.html",
-        "visits": 35.0,
-        "bounce_rate": 97.14,
+        "url": "https://lireate.ru/patentnaya_ekspertiza_v_sude_voprosy_i_materialy/",
+        "visits": 32.0,
+        "bounce_rate": 100.0,
         "page_depth": 1.0,
-        "avg_duration_sec": 0.4
+        "avg_duration_sec": 0.0
       },
       {
         "url": "https://lireate.ru/politika_konfidencialnosti/",
-        "visits": 33.0,
-        "bounce_rate": 12.12,
+        "visits": 31.0,
+        "bounce_rate": 9.68,
         "page_depth": 1.52,
-        "avg_duration_sec": 12.82
-      },
-      {
-        "url": "https://lireate.ru/private_data/",
-        "visits": 29.0,
-        "bounce_rate": 20.69,
-        "page_depth": 1.41,
-        "avg_duration_sec": 11.38
+        "avg_duration_sec": 12.97
       },
       {
         "url": "https://lireate.ru/registraciya_tovarnogo_znaka/?ybaip=1",
@@ -1166,306 +1265,313 @@
       },
       {
         "url": "https://lireate.ru/vyiplata_avtorskogo_voznagrazhdeniya_avtoru_komu_polozheno_i_kak_rasschitat_/",
-        "visits": 28.0,
-        "bounce_rate": 3.57,
-        "page_depth": 2.21,
-        "avg_duration_sec": 126.18
+        "visits": 29.0,
+        "bounce_rate": 0.0,
+        "page_depth": 2.24,
+        "avg_duration_sec": 136.69
       },
       {
-        "url": "https://lireate.ru/slabyie_i_silnyie_tovarnyie_znaki/",
+        "url": "https://lireate.ru/kuda_podat_vozrazhenie_protiv_registracii_tovarnogo_znaka/",
         "visits": 27.0,
         "bounce_rate": 0.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 24.26
+        "page_depth": 2.11,
+        "avg_duration_sec": 111.22
       },
       {
-        "url": "https://lireate.ru/registraciya_tovarnogo_znaka_v_kitae/",
+        "url": "https://lireate.ru/net_brenda_na_wildberries_seller/",
+        "visits": 27.0,
+        "bounce_rate": 14.81,
+        "page_depth": 1.07,
+        "avg_duration_sec": 51.7
+      },
+      {
+        "url": "https://lireate.ru/private_data/",
+        "visits": 27.0,
+        "bounce_rate": 14.81,
+        "page_depth": 1.44,
+        "avg_duration_sec": 12.22
+      },
+      {
+        "url": "https://lireate.ru/registraciya_tovarnogo_znaka_s_oplatoy_za_rezultat/",
+        "visits": 27.0,
+        "bounce_rate": 96.3,
+        "page_depth": 1.07,
+        "avg_duration_sec": 14.44
+      },
+      {
+        "url": "https://lireate.ru/vozrazhenie_protiv_registracii_tovarnogo_znaka/",
+        "visits": 27.0,
+        "bounce_rate": 92.59,
+        "page_depth": 1.3,
+        "avg_duration_sec": 7.11
+      },
+      {
+        "url": "https://lireate.ru/19/",
         "visits": 26.0,
+        "bounce_rate": 69.23,
+        "page_depth": 1.38,
+        "avg_duration_sec": 20.46
+      },
+      {
+        "url": "https://lireate.ru/zashchita_avtorskih_prav/",
+        "visits": 25.0,
+        "bounce_rate": 84.0,
+        "page_depth": 1.12,
+        "avg_duration_sec": 41.92
+      },
+      {
+        "url": "http://127.0.0.1:19080/",
+        "visits": 24.0,
+        "bounce_rate": 58.33,
+        "page_depth": 1.5,
+        "avg_duration_sec": 6.42
+      },
+      {
+        "url": "https://lireate.ru/zapatentovat_nazvanie/",
+        "visits": 24.0,
+        "bounce_rate": 83.33,
+        "page_depth": 1.21,
+        "avg_duration_sec": 8.17
+      },
+      {
+        "url": "https://lireate.ru/registracija_torgovyh_marok_i_logotipov/",
+        "visits": 23.0,
+        "bounce_rate": 13.04,
+        "page_depth": 1.04,
+        "avg_duration_sec": 22.74
+      },
+      {
+        "url": "file:///agent/repos/lireate/tests/fixtures/live-render/after/home.html",
+        "visits": 22.0,
         "bounce_rate": 100.0,
         "page_depth": 1.0,
         "avg_duration_sec": 0.0
       },
       {
-        "url": "https://lireate.ru/19/",
-        "visits": 25.0,
-        "bounce_rate": 72.0,
-        "page_depth": 1.32,
-        "avg_duration_sec": 18.96
-      },
-      {
-        "url": "https://lireate.ru/contacts/?view=contacts",
-        "visits": 25.0,
-        "bounce_rate": 96.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 0.64
-      },
-      {
-        "url": "https://lireate.ru/kuda_podat_vozrazhenie_protiv_registracii_tovarnogo_znaka/",
-        "visits": 25.0,
-        "bounce_rate": 0.0,
-        "page_depth": 2.0,
-        "avg_duration_sec": 93.32
-      },
-      {
-        "url": "https://lireate.ru/27/",
-        "visits": 24.0,
-        "bounce_rate": 66.67,
-        "page_depth": 1.29,
-        "avg_duration_sec": 16.83
-      },
-      {
-        "url": "https://lireate.ru/kak-zapatentovat-nazvanie-i-logotip/",
-        "visits": 24.0,
-        "bounce_rate": 54.17,
-        "page_depth": 1.0,
-        "avg_duration_sec": 11.46
-      },
-      {
-        "url": "https://lireate.ru/uslugi/?view=uslugi",
-        "visits": 24.0,
-        "bounce_rate": 95.83,
-        "page_depth": 1.0,
-        "avg_duration_sec": 0.62
-      },
-      {
-        "url": "http://127.0.0.1:19080/",
-        "visits": 23.0,
-        "bounce_rate": 52.17,
-        "page_depth": 2.09,
-        "avg_duration_sec": 14.74
-      },
-      {
-        "url": "https://lireate.ru/brendyi_stavshie_naricatelnyimi/",
-        "visits": 23.0,
-        "bounce_rate": 21.74,
-        "page_depth": 1.35,
-        "avg_duration_sec": 82.91
-      },
-      {
-        "url": "https://lireate.ru/patentnye-zadachi/redaktor-mktu/",
+        "url": "http://127.0.0.1:8911/spory-po-tovarnym-znakam/",
         "visits": 22.0,
         "bounce_rate": 90.91,
         "page_depth": 1.0,
-        "avg_duration_sec": 1.41
+        "avg_duration_sec": 1.32
       },
       {
-        "url": "https://lireate.ru/proverka_tovarnogo_znaka_pered_registraciey_chek_list_po_reestram_rospatenta/",
+        "url": "https://lireate.ru/kak_legalno_opublikovat_perevod_zarubezhnoy_knigi/",
         "visits": 22.0,
-        "bounce_rate": 77.27,
-        "page_depth": 1.05,
-        "avg_duration_sec": 73.09
+        "bounce_rate": 31.82,
+        "page_depth": 1.09,
+        "avg_duration_sec": 79.5
       }
     ],
     "organic_last28": [
       {
         "url": "https://lireate.ru/",
-        "visits": 99.0,
-        "bounce_rate": 15.15,
-        "page_depth": 4.71,
-        "avg_duration_sec": 350.65
+        "visits": 81.0,
+        "bounce_rate": 11.11,
+        "page_depth": 3.23,
+        "avg_duration_sec": 232.0
       },
       {
         "url": "https://lireate.ru/sroki_deystviya_avtorskix_prav_na_kakoy_srok_predostavlyayutsya_avtorskie_prava_i_chto_proisxodit_posle_ix_istecheniya/",
-        "visits": 59.0,
-        "bounce_rate": 1.69,
-        "page_depth": 2.07,
-        "avg_duration_sec": 125.53
+        "visits": 78.0,
+        "bounce_rate": 0.0,
+        "page_depth": 2.21,
+        "avg_duration_sec": 136.24
       },
       {
         "url": "https://lireate.ru/vsyo_chto_nuzhno_znat_o_dogovore_franchayzinga_/",
-        "visits": 58.0,
-        "bounce_rate": 3.45,
-        "page_depth": 1.86,
-        "avg_duration_sec": 87.98
+        "visits": 67.0,
+        "bounce_rate": 4.48,
+        "page_depth": 2.06,
+        "avg_duration_sec": 118.03
       },
       {
-        "url": "https://lireate.ru/brendyi_stavshie_naricatelnyimi/",
-        "visits": 21.0,
-        "bounce_rate": 19.05,
-        "page_depth": 1.33,
-        "avg_duration_sec": 37.05
+        "url": "https://lireate.ru/kak_bezopasno_pridumat_logotip_pravovoy_chek_list_do_dizayna/",
+        "visits": 44.0,
+        "bounce_rate": 54.55,
+        "page_depth": 1.0,
+        "avg_duration_sec": 6.8
+      },
+      {
+        "url": "https://lireate.ru/net_brenda_na_wildberries_seller/",
+        "visits": 27.0,
+        "bounce_rate": 14.81,
+        "page_depth": 1.07,
+        "avg_duration_sec": 51.7
       },
       {
         "url": "https://lireate.ru/vyiplata_avtorskogo_voznagrazhdeniya_avtoru_komu_polozheno_i_kak_rasschitat_/",
-        "visits": 21.0,
-        "bounce_rate": 4.76,
-        "page_depth": 2.19,
-        "avg_duration_sec": 127.9
+        "visits": 20.0,
+        "bounce_rate": 0.0,
+        "page_depth": 2.2,
+        "avg_duration_sec": 133.45
+      },
+      {
+        "url": "https://lireate.ru/avtorskoe-voznagrazhdenie-po-gk-rf/",
+        "visits": 19.0,
+        "bounce_rate": 21.05,
+        "page_depth": 1.21,
+        "avg_duration_sec": 152.74
+      },
+      {
+        "url": "https://lireate.ru/brendyi_stavshie_naricatelnyimi/",
+        "visits": 17.0,
+        "bounce_rate": 17.65,
+        "page_depth": 1.65,
+        "avg_duration_sec": 48.18
       },
       {
         "url": "https://lireate.ru/kuda_podat_vozrazhenie_protiv_registracii_tovarnogo_znaka/",
-        "visits": 18.0,
+        "visits": 17.0,
         "bounce_rate": 0.0,
-        "page_depth": 1.89,
-        "avg_duration_sec": 71.94
+        "page_depth": 2.06,
+        "avg_duration_sec": 87.88
       },
       {
         "url": "https://lireate.ru/mozhno_li_pokazyivat_chuzhie_logotipyi_i_emblemyi_v_video_i_na_oblozhkax/",
         "visits": 17.0,
-        "bounce_rate": 29.41,
-        "page_depth": 1.06,
-        "avg_duration_sec": 19.12
-      },
-      {
-        "url": "https://lireate.ru/kak_bezopasno_pridumat_logotip_pravovoy_chek_list_do_dizayna/",
-        "visits": 16.0,
-        "bounce_rate": 56.25,
-        "page_depth": 1.0,
-        "avg_duration_sec": 6.44
-      },
-      {
-        "url": "https://lireate.ru/avtorskoe-voznagrazhdenie-po-gk-rf/",
-        "visits": 14.0,
-        "bounce_rate": 35.71,
-        "page_depth": 1.07,
-        "avg_duration_sec": 124.86
-      },
-      {
-        "url": "https://lireate.ru/net_brenda_na_wildberries_seller/",
-        "visits": 14.0,
-        "bounce_rate": 7.14,
-        "page_depth": 1.14,
-        "avg_duration_sec": 89.0
-      },
-      {
-        "url": "https://lireate.ru/mogu_li_ya_vyikladyivat_sobstvennyiy_perevod_zarubezhnogo_proizvedeniya/",
-        "visits": 12.0,
-        "bounce_rate": 0.0,
-        "page_depth": 1.17,
-        "avg_duration_sec": 106.92
-      },
-      {
-        "url": "https://lireate.ru/markirovka_importnyix_tovarov_chestnyiy_znak/",
-        "visits": 8.0,
-        "bounce_rate": 25.0,
-        "page_depth": 1.75,
-        "avg_duration_sec": 59.25
-      },
-      {
-        "url": "https://lireate.ru/registraciya_tovarnogo_znaka/",
-        "visits": 7.0,
-        "bounce_rate": 0.0,
-        "page_depth": 29.0,
-        "avg_duration_sec": 1780.43
-      },
-      {
-        "url": "https://lireate.ru/dorabotka_tovarnogo_znaka_kak_dorabotat_logotip_i_naimenovanie/",
-        "visits": 6.0,
-        "bounce_rate": 50.0,
-        "page_depth": 1.17,
-        "avg_duration_sec": 43.0
+        "bounce_rate": 23.53,
+        "page_depth": 1.12,
+        "avg_duration_sec": 17.06
       },
       {
         "url": "https://lireate.ru/kak_legalno_opublikovat_perevod_zarubezhnoy_knigi/",
-        "visits": 6.0,
-        "bounce_rate": 0.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 34.5
-      },
-      {
-        "url": "https://lireate.ru/narushenie-tovarnogo-znaka-na-marketpleyse/",
-        "visits": 6.0,
-        "bounce_rate": 50.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 7.67
-      },
-      {
-        "url": "https://lireate.ru/docs",
-        "visits": 5.0,
+        "visits": 15.0,
         "bounce_rate": 20.0,
-        "page_depth": 1.6,
-        "avg_duration_sec": 191.0
+        "page_depth": 1.13,
+        "avg_duration_sec": 114.07
       },
       {
-        "url": "https://lireate.ru/konkurentyi_zaregistrirovali_tovarnyiy_znak_ranshe_kak_deystvovat_chtobyi_vernut_brend/",
-        "visits": 5.0,
-        "bounce_rate": 20.0,
-        "page_depth": 1.2,
-        "avg_duration_sec": 15.0
+        "url": "https://lireate.ru/registraciya_tovarnogo_znaka/",
+        "visits": 13.0,
+        "bounce_rate": 38.46,
+        "page_depth": 1.23,
+        "avg_duration_sec": 44.62
+      },
+      {
+        "url": "https://lireate.ru/upominanie_chuzhogo_brenda_v_reklame_zakonnyie_formatyi_i_riski/",
+        "visits": 13.0,
+        "bounce_rate": 7.69,
+        "page_depth": 1.15,
+        "avg_duration_sec": 219.0
       },
       {
         "url": "https://lireate.ru/domennoe_imya_nma_ili_net_uchet_i_zaschita_domena_po_fsbu_14_2022/",
-        "visits": 4.0,
-        "bounce_rate": 0.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 15.0
+        "visits": 9.0,
+        "bounce_rate": 22.22,
+        "page_depth": 1.11,
+        "avg_duration_sec": 15.22
       },
       {
-        "url": "https://lireate.ru/ispolzovanie_chuzhix_proizvedeniy_kogda_neobxodimo_poluchat_razreshenie_na_ispolzovanie_chuzhogo_kontenta/",
+        "url": "https://lireate.ru/rospatent-fips-proverit-tovarnyy-znak-onlayn-besplatno/",
+        "visits": 8.0,
+        "bounce_rate": 25.0,
+        "page_depth": 1.25,
+        "avg_duration_sec": 20.75
+      },
+      {
+        "url": "https://lireate.ru/chestnyiy_znak_import_prostyimi_slovami_poshagovyiy_marshrut/",
+        "visits": 7.0,
+        "bounce_rate": 0.0,
+        "page_depth": 1.14,
+        "avg_duration_sec": 77.0
+      },
+      {
+        "url": "https://lireate.ru/kak_obzhalovat_reshenie_rospatenta_v_sude_po_intellektualnym_pravam/",
+        "visits": 6.0,
+        "bounce_rate": 0.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 74.0
+      },
+      {
+        "url": "https://lireate.ru/vozrazhenie-na-otkaz-v-registracii-svoego-tovarnogo-znaka/",
+        "visits": 6.0,
+        "bounce_rate": 16.67,
+        "page_depth": 1.0,
+        "avg_duration_sec": 12.5
+      },
+      {
+        "url": "https://lireate.ru/_parallelnyiy_import_kogda_mozhno_vvozit_tovar_bez_soglasiya_pravoobladatelya/",
+        "visits": 5.0,
+        "bounce_rate": 0.0,
+        "page_depth": 1.2,
+        "avg_duration_sec": 278.8
+      },
+      {
+        "url": "https://lireate.ru/contacts/",
+        "visits": 5.0,
+        "bounce_rate": 40.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 19.2
+      },
+      {
+        "url": "https://lireate.ru/komu_prinadlezhit_tovarnyy_znak_kak_nayti_pravoobladatelya_po_nazvaniyu_i_inn/",
+        "visits": 5.0,
+        "bounce_rate": 0.0,
+        "page_depth": 1.2,
+        "avg_duration_sec": 17.0
+      },
+      {
+        "url": "https://lireate.ru/lichnaya-perepiska-avtorskoe-pravo/",
+        "visits": 5.0,
+        "bounce_rate": 40.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 9.0
+      },
+      {
+        "url": "https://lireate.ru/skhodstvo_oboznacheniy_v_sude_chto_nuzhno_dokazat/",
+        "visits": 5.0,
+        "bounce_rate": 80.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 3.0
+      },
+      {
+        "url": "https://lireate.ru/kak_nayti_tovarnyy_znak_po_nomeru_svidetelstva_poshagovaya_proverka/",
+        "visits": 4.0,
+        "bounce_rate": 25.0,
+        "page_depth": 2.5,
+        "avg_duration_sec": 48.0
+      },
+      {
+        "url": "https://lireate.ru/pretenziya_za_foto_iz_interneta_chto_proverit_do_oplatyi/",
+        "visits": 4.0,
+        "bounce_rate": 50.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 7.5
+      },
+      {
+        "url": "https://lireate.ru/proverka_tovarnogo_znaka_po_mktu_kak_iskat_sovpadeniya_v_svoem_klasse/",
+        "visits": 4.0,
+        "bounce_rate": 75.0,
+        "page_depth": 1.0,
+        "avg_duration_sec": 6.25
+      },
+      {
+        "url": "https://lireate.ru/registraciya_mobilnogo_prilozheniya_v_rospatente/",
+        "visits": 4.0,
+        "bounce_rate": 0.0,
+        "page_depth": 3.0,
+        "avg_duration_sec": 493.5
+      },
+      {
+        "url": "https://lireate.ru/skrinshotyi_iz_igr_i_filmov_rasprostranyayutsya_li_na_nix_avtorskie_prava/",
         "visits": 4.0,
         "bounce_rate": 0.0,
         "page_depth": 1.0,
         "avg_duration_sec": 15.25
       },
       {
-        "url": "https://lireate.ru/istoriya_proisxozhdeniya_logotipa/",
-        "visits": 4.0,
-        "bounce_rate": 50.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 7.25
-      },
-      {
-        "url": "https://lireate.ru/plagiat_kak_vyiyavit_i_presech_plagiat_svoix_proizvedeniy/",
-        "visits": 4.0,
-        "bounce_rate": 25.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 11.5
-      },
-      {
-        "url": "https://lireate.ru/poisk_tovarnyh_znakov/",
-        "visits": 4.0,
-        "bounce_rate": 100.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 0.0
-      },
-      {
-        "url": "https://lireate.ru/pretenziya_za_ispolzovanie_tovarnogo_znaka_kak_otvetit/",
+        "url": "https://lireate.ru/vozrazhenie_protiv_registracii_chuzhogo_tovarnogo_znaka_sroki_i_poryadok/",
         "visits": 4.0,
         "bounce_rate": 0.0,
-        "page_depth": 2.25,
-        "avg_duration_sec": 67.75
+        "page_depth": 1.25,
+        "avg_duration_sec": 49.25
       },
       {
-        "url": "https://lireate.ru/vsyo_chto_nuzhno_znat_o_dogovore_franchayzinga_&source=tabbar",
-        "visits": 4.0,
-        "bounce_rate": 0.0,
-        "page_depth": 2.75,
-        "avg_duration_sec": 214.5
-      },
-      {
-        "url": "https://lireate.ru/yavlyaetsya_li_publikaciya_skrinshotov_iz_igr_narusheniem_avtorskix_prav/",
-        "visits": 4.0,
-        "bounce_rate": 0.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 15.0
-      },
-      {
-        "url": "https://lireate.ru/_parallelnyiy_import_kogda_mozhno_vvozit_tovar_bez_soglasiya_pravoobladatelya/",
-        "visits": 3.0,
-        "bounce_rate": 0.0,
-        "page_depth": 1.67,
-        "avg_duration_sec": 311.33
-      },
-      {
-        "url": "https://lireate.ru/findtz/",
-        "visits": 3.0,
-        "bounce_rate": 66.67,
-        "page_depth": 1.0,
-        "avg_duration_sec": 5.0
-      },
-      {
-        "url": "https://lireate.ru/kak_nayti_tovarnyy_znak_po_nomeru_svidetelstva_poshagovaya_proverka/",
+        "url": "https://lireate.ru/domennoe-imya-nematerialnyy-aktiv/",
         "visits": 3.0,
         "bounce_rate": 33.33,
-        "page_depth": 2.33,
-        "avg_duration_sec": 31.67
-      },
-      {
-        "url": "https://lireate.ru/kak_obzhalovat_reshenie_rospatenta_v_sude_po_intellektualnym_pravam/",
-        "visits": 3.0,
-        "bounce_rate": 0.0,
-        "page_depth": 1.0,
-        "avg_duration_sec": 132.33
+        "page_depth": 1.67,
+        "avg_duration_sec": 131.67
       }
     ]
   },
@@ -1476,18 +1582,18 @@
       "type": "url",
       "last7": {
         "reaches": 1.0,
-        "conversion_rate": 0.03,
+        "conversion_rate": 0.02,
         "visits": 1.0
       },
       "prev7": {
-        "reaches": 6.0,
-        "conversion_rate": 0.06,
-        "visits": 3.0
+        "reaches": 0.0,
+        "conversion_rate": 0.0,
+        "visits": 0.0
       },
       "last28": {
-        "reaches": 10.0,
-        "conversion_rate": 0.06,
-        "visits": 7.0
+        "reaches": 8.0,
+        "conversion_rate": 0.04,
+        "visits": 5.0
       }
     },
     {
@@ -1495,18 +1601,18 @@
       "name": "Автоцель: отправка формы",
       "type": "form",
       "last7": {
-        "reaches": 8.0,
-        "conversion_rate": 0.25,
-        "visits": 8.0
+        "reaches": 1.0,
+        "conversion_rate": 0.02,
+        "visits": 1.0
       },
       "prev7": {
-        "reaches": 33.0,
-        "conversion_rate": 0.24,
-        "visits": 13.0
+        "reaches": 9.0,
+        "conversion_rate": 0.92,
+        "visits": 8.0
       },
       "last28": {
-        "reaches": 52.0,
-        "conversion_rate": 0.26,
+        "reaches": 54.0,
+        "conversion_rate": 0.28,
         "visits": 31.0
       }
     },
@@ -1515,19 +1621,19 @@
       "name": "Автоцель: переход в соц.сеть",
       "type": "social",
       "last7": {
-        "reaches": 1.0,
-        "conversion_rate": 0.03,
-        "visits": 1.0
-      },
-      "prev7": {
         "reaches": 4.0,
-        "conversion_rate": 0.07,
+        "conversion_rate": 0.09,
         "visits": 4.0
       },
+      "prev7": {
+        "reaches": 0.0,
+        "conversion_rate": 0.0,
+        "visits": 0.0
+      },
       "last28": {
-        "reaches": 9.0,
-        "conversion_rate": 0.07,
-        "visits": 8.0
+        "reaches": 6.0,
+        "conversion_rate": 0.05,
+        "visits": 6.0
       }
     },
     {
@@ -1556,18 +1662,18 @@
       "type": "phone",
       "last7": {
         "reaches": 5.0,
-        "conversion_rate": 0.15,
+        "conversion_rate": 0.11,
         "visits": 5.0
       },
       "prev7": {
-        "reaches": 8.0,
-        "conversion_rate": 0.15,
-        "visits": 8.0
+        "reaches": 6.0,
+        "conversion_rate": 0.46,
+        "visits": 4.0
       },
       "last28": {
-        "reaches": 19.0,
-        "conversion_rate": 0.16,
-        "visits": 19.0
+        "reaches": 20.0,
+        "conversion_rate": 0.14,
+        "visits": 16.0
       }
     },
     {
@@ -1585,9 +1691,9 @@
         "visits": 0.0
       },
       "last28": {
-        "reaches": 1.0,
-        "conversion_rate": 0.01,
-        "visits": 1.0
+        "reaches": 0.0,
+        "conversion_rate": 0.0,
+        "visits": 0.0
       }
     },
     {
@@ -1595,19 +1701,19 @@
       "name": "Автоцель: переход в мессенджер",
       "type": "messenger",
       "last7": {
-        "reaches": 13.0,
-        "conversion_rate": 0.25,
-        "visits": 8.0
+        "reaches": 8.0,
+        "conversion_rate": 0.16,
+        "visits": 7.0
       },
       "prev7": {
-        "reaches": 28.0,
-        "conversion_rate": 0.42,
-        "visits": 23.0
+        "reaches": 13.0,
+        "conversion_rate": 1.15,
+        "visits": 10.0
       },
       "last28": {
-        "reaches": 56.0,
-        "conversion_rate": 0.37,
-        "visits": 44.0
+        "reaches": 49.0,
+        "conversion_rate": 0.34,
+        "visits": 38.0
       }
     },
     {
@@ -1625,9 +1731,9 @@
         "visits": 0.0
       },
       "last28": {
-        "reaches": 1.0,
-        "conversion_rate": 0.01,
-        "visits": 1.0
+        "reaches": 0.0,
+        "conversion_rate": 0.0,
+        "visits": 0.0
       }
     },
     {
@@ -1636,17 +1742,17 @@
       "type": "contact_data",
       "last7": {
         "reaches": 2.0,
-        "conversion_rate": 0.06,
+        "conversion_rate": 0.04,
         "visits": 2.0
       },
       "prev7": {
-        "reaches": 5.0,
-        "conversion_rate": 0.09,
-        "visits": 5.0
+        "reaches": 3.0,
+        "conversion_rate": 0.34,
+        "visits": 3.0
       },
       "last28": {
         "reaches": 13.0,
-        "conversion_rate": 0.11,
+        "conversion_rate": 0.12,
         "visits": 13.0
       }
     },
@@ -1655,19 +1761,19 @@
       "name": "Переход в телеграмм",
       "type": "messenger",
       "last7": {
-        "reaches": 6.0,
-        "conversion_rate": 0.12,
-        "visits": 4.0
+        "reaches": 2.0,
+        "conversion_rate": 0.04,
+        "visits": 2.0
       },
       "prev7": {
-        "reaches": 13.0,
-        "conversion_rate": 0.18,
-        "visits": 10.0
+        "reaches": 4.0,
+        "conversion_rate": 0.34,
+        "visits": 3.0
       },
       "last28": {
-        "reaches": 25.0,
-        "conversion_rate": 0.17,
-        "visits": 20.0
+        "reaches": 19.0,
+        "conversion_rate": 0.14,
+        "visits": 16.0
       }
     },
     {
@@ -1676,18 +1782,18 @@
       "type": "contact_data_sent",
       "last7": {
         "reaches": 1.0,
-        "conversion_rate": 0.03,
+        "conversion_rate": 0.02,
         "visits": 1.0
       },
       "prev7": {
         "reaches": 3.0,
-        "conversion_rate": 0.06,
+        "conversion_rate": 0.34,
         "visits": 3.0
       },
       "last28": {
-        "reaches": 8.0,
-        "conversion_rate": 0.07,
-        "visits": 8.0
+        "reaches": 10.0,
+        "conversion_rate": 0.09,
+        "visits": 10.0
       }
     },
     {
@@ -1695,19 +1801,19 @@
       "name": "Заявка с сайта (JS)",
       "type": "action",
       "last7": {
-        "reaches": 5.0,
-        "conversion_rate": 0.15,
-        "visits": 5.0
+        "reaches": 1.0,
+        "conversion_rate": 0.02,
+        "visits": 1.0
       },
       "prev7": {
-        "reaches": 17.0,
-        "conversion_rate": 0.11,
-        "visits": 6.0
+        "reaches": 3.0,
+        "conversion_rate": 0.34,
+        "visits": 3.0
       },
       "last28": {
-        "reaches": 25.0,
-        "conversion_rate": 0.12,
-        "visits": 14.0
+        "reaches": 27.0,
+        "conversion_rate": 0.14,
+        "visits": 16.0
       }
     },
     {
@@ -1715,19 +1821,19 @@
       "name": "Переход в Telegram (JS)",
       "type": "action",
       "last7": {
-        "reaches": 6.0,
-        "conversion_rate": 0.12,
-        "visits": 4.0
+        "reaches": 2.0,
+        "conversion_rate": 0.04,
+        "visits": 2.0
       },
       "prev7": {
-        "reaches": 13.0,
-        "conversion_rate": 0.18,
-        "visits": 10.0
+        "reaches": 3.0,
+        "conversion_rate": 0.34,
+        "visits": 3.0
       },
       "last28": {
-        "reaches": 22.0,
+        "reaches": 18.0,
         "conversion_rate": 0.14,
-        "visits": 17.0
+        "visits": 16.0
       }
     },
     {
@@ -1735,19 +1841,19 @@
       "name": "Переход в мессенджер (JS)",
       "type": "action",
       "last7": {
-        "reaches": 8.0,
-        "conversion_rate": 0.15,
-        "visits": 5.0
+        "reaches": 5.0,
+        "conversion_rate": 0.09,
+        "visits": 4.0
       },
       "prev7": {
-        "reaches": 15.0,
-        "conversion_rate": 0.28,
-        "visits": 15.0
+        "reaches": 9.0,
+        "conversion_rate": 0.92,
+        "visits": 8.0
       },
       "last28": {
-        "reaches": 29.0,
+        "reaches": 30.0,
         "conversion_rate": 0.21,
-        "visits": 25.0
+        "visits": 24.0
       }
     }
   ],
@@ -1757,13 +1863,13 @@
     "note": "Цель «Заявка» срабатывает на URL со «spasibo». Исключены прямые заходы на /spasibo и служебные проверки форм (?nc=, ?qa=).",
     "raw_reaches": {
       "last7": 1.0,
-      "prev7": 6.0,
-      "last28": 10.0
+      "prev7": 0.0,
+      "last28": 8.0
     },
     "real_reaches": {
       "last7": 1.0,
-      "prev7": 6.0,
-      "last28": 10.0
+      "prev7": 0,
+      "last28": 8.0
     },
     "excluded_tests": {
       "last7": 0,
@@ -1773,44 +1879,15 @@
     "real_events": {
       "last7": [
         {
-          "date": "2026-12-03",
+          "date": "2026-12-23",
           "start_url": "https://lireate.ru/",
-          "city": "Самара",
-          "source": "Прямые заходы",
-          "reaches": 1.0
-        }
-      ],
-      "prev7": [
-        {
-          "date": "2026-12-02",
-          "start_url": "https://lireate.ru/",
-          "city": "Ашберн",
-          "source": "Прямые заходы",
-          "reaches": 5.0
-        },
-        {
-          "date": "2026-11-30",
-          "start_url": "https://lireate.ru/",
-          "city": "Ижевск",
-          "source": "Прямые заходы",
-          "reaches": 1.0
-        }
-      ],
-      "last28": [
-        {
-          "date": "2026-11-12",
-          "start_url": "https://lireate.ru/",
-          "city": "Подольск",
-          "source": "Прямые заходы",
-          "reaches": 2.0
-        },
-        {
-          "date": "2026-11-19",
-          "start_url": "https://lireate.ru/",
-          "city": "Санкт-Петербург",
+          "city": "Иркутск",
           "source": "Переходы из поисковых систем",
           "reaches": 1.0
-        },
+        }
+      ],
+      "prev7": [],
+      "last28": [
         {
           "date": "2026-12-02",
           "start_url": "https://lireate.ru/",
@@ -1830,6 +1907,13 @@
           "start_url": "https://lireate.ru/",
           "city": "Самара",
           "source": "Прямые заходы",
+          "reaches": 1.0
+        },
+        {
+          "date": "2026-12-23",
+          "start_url": "https://lireate.ru/",
+          "city": "Иркутск",
+          "source": "Переходы из поисковых систем",
           "reaches": 1.0
         }
       ]
@@ -1840,8 +1924,8 @@
       "last28": []
     },
     "real_wow": {
-      "abs": -5.0,
-      "pct": -83.3
+      "abs": 1.0,
+      "pct": null
     }
   },
   "webmaster": {
@@ -2313,8 +2397,8 @@
     "indexing": {
       "summary": {
         "sqi": 50,
-        "excluded_pages_count": 14,
-        "searchable_pages_count": 367,
+        "excluded_pages_count": 37,
+        "searchable_pages_count": 687,
         "site_problems": {
           "POSSIBLE_PROBLEM": 5
         }
@@ -2322,58 +2406,6 @@
       "indexing_history": {
         "indicators": {
           "HTTP_3XX": [
-            {
-              "date": "2026-11-17T23:00:00.000+03:00",
-              "value": 18
-            },
-            {
-              "date": "2026-11-18T21:00:00.000+03:00",
-              "value": 31
-            },
-            {
-              "date": "2026-11-19T22:00:00.000+03:00",
-              "value": 28
-            },
-            {
-              "date": "2026-11-20T22:00:00.000+03:00",
-              "value": 58
-            },
-            {
-              "date": "2026-11-21T22:00:00.000+03:00",
-              "value": 25
-            },
-            {
-              "date": "2026-11-22T22:00:00.000+03:00",
-              "value": 24
-            },
-            {
-              "date": "2026-11-23T19:00:00.000+03:00",
-              "value": 40
-            },
-            {
-              "date": "2026-11-24T20:00:00.000+03:00",
-              "value": 23
-            },
-            {
-              "date": "2026-11-25T18:00:00.000+03:00",
-              "value": 34
-            },
-            {
-              "date": "2026-11-26T20:00:00.000+03:00",
-              "value": 42
-            },
-            {
-              "date": "2026-11-27T19:00:00.000+03:00",
-              "value": 45
-            },
-            {
-              "date": "2026-11-28T09:00:00.000+03:00",
-              "value": 1
-            },
-            {
-              "date": "2026-11-29T08:00:00.000+03:00",
-              "value": 1
-            },
             {
               "date": "2026-11-30T23:00:00.000+03:00",
               "value": 9
@@ -2399,159 +2431,83 @@
               "value": 2
             },
             {
-              "date": "2026-12-08T11:00:00.000+03:00",
-              "value": 4
-            }
-          ],
-          "HTTP_5XX": [
-            {
-              "date": "2026-11-17T10:00:00.000+03:00",
-              "value": 1
-            },
-            {
-              "date": "2026-11-18T10:00:00.000+03:00",
-              "value": 1
-            },
-            {
-              "date": "2026-11-21T11:00:00.000+03:00",
-              "value": 1
-            },
-            {
-              "date": "2026-11-22T14:00:00.000+03:00",
-              "value": 2
-            },
-            {
-              "date": "2026-11-25T18:00:00.000+03:00",
-              "value": 3
-            },
-            {
-              "date": "2026-11-26T18:00:00.000+03:00",
-              "value": 3
-            },
-            {
-              "date": "2026-11-27T14:00:00.000+03:00",
-              "value": 24
-            },
-            {
-              "date": "2026-12-02T08:00:00.000+03:00",
-              "value": 1
-            }
-          ],
-          "HTTP_4XX": [
-            {
-              "date": "2026-11-19T22:00:00.000+03:00",
-              "value": 2
-            },
-            {
-              "date": "2026-11-20T15:00:00.000+03:00",
-              "value": 1
-            },
-            {
-              "date": "2026-11-22T07:00:00.000+03:00",
-              "value": 1
-            },
-            {
-              "date": "2026-11-24T18:00:00.000+03:00",
-              "value": 1
-            },
-            {
-              "date": "2026-11-25T18:00:00.000+03:00",
-              "value": 3
-            },
-            {
-              "date": "2026-11-26T21:00:00.000+03:00",
-              "value": 2
-            },
-            {
-              "date": "2026-11-27T21:00:00.000+03:00",
+              "date": "2026-12-08T16:00:00.000+03:00",
               "value": 5
             },
             {
-              "date": "2026-11-28T08:00:00.000+03:00",
-              "value": 3
+              "date": "2026-12-09T20:00:00.000+03:00",
+              "value": 12
             },
             {
-              "date": "2026-12-02T18:00:00.000+03:00",
-              "value": 2
+              "date": "2026-12-10T23:00:00.000+03:00",
+              "value": 9
             },
             {
-              "date": "2026-12-04T12:00:00.000+03:00",
-              "value": 1
+              "date": "2026-12-11T18:00:00.000+03:00",
+              "value": 9
             },
             {
-              "date": "2026-12-08T10:00:00.000+03:00",
-              "value": 3
+              "date": "2026-12-13T20:00:00.000+03:00",
+              "value": 10
+            },
+            {
+              "date": "2026-12-14T12:00:00.000+03:00",
+              "value": 7
+            },
+            {
+              "date": "2026-12-15T23:00:00.000+03:00",
+              "value": 8
+            },
+            {
+              "date": "2026-12-16T17:00:00.000+03:00",
+              "value": 15
+            },
+            {
+              "date": "2026-12-17T18:00:00.000+03:00",
+              "value": 8
+            },
+            {
+              "date": "2026-12-18T22:00:00.000+03:00",
+              "value": 14
+            },
+            {
+              "date": "2026-12-19T22:00:00.000+03:00",
+              "value": 14
+            },
+            {
+              "date": "2026-12-20T22:00:00.000+03:00",
+              "value": 11
+            },
+            {
+              "date": "2026-12-21T15:00:00.000+03:00",
+              "value": 10
+            },
+            {
+              "date": "2026-12-22T17:00:00.000+03:00",
+              "value": 13
+            },
+            {
+              "date": "2026-12-23T21:00:00.000+03:00",
+              "value": 26
+            },
+            {
+              "date": "2026-12-24T19:00:00.000+03:00",
+              "value": 9
+            },
+            {
+              "date": "2026-12-25T15:00:00.000+03:00",
+              "value": 20
+            },
+            {
+              "date": "2026-12-26T14:00:00.000+03:00",
+              "value": 8
+            },
+            {
+              "date": "2026-12-27T11:00:00.000+03:00",
+              "value": 9
             }
           ],
           "HTTP_2XX": [
-            {
-              "date": "2026-11-17T23:00:00.000+03:00",
-              "value": 202
-            },
-            {
-              "date": "2026-11-18T21:00:00.000+03:00",
-              "value": 246
-            },
-            {
-              "date": "2026-11-19T23:00:00.000+03:00",
-              "value": 312
-            },
-            {
-              "date": "2026-11-20T07:00:00.000+03:00",
-              "value": 1
-            },
-            {
-              "date": "2026-11-20T22:00:00.000+03:00",
-              "value": 726
-            },
-            {
-              "date": "2026-11-21T13:00:00.000+03:00",
-              "value": 1
-            },
-            {
-              "date": "2026-11-21T22:00:00.000+03:00",
-              "value": 336
-            },
-            {
-              "date": "2026-11-22T22:00:00.000+03:00",
-              "value": 372
-            },
-            {
-              "date": "2026-11-23T23:00:00.000+03:00",
-              "value": 491
-            },
-            {
-              "date": "2026-11-24T20:00:00.000+03:00",
-              "value": 318
-            },
-            {
-              "date": "2026-11-25T14:00:00.000+03:00",
-              "value": 1
-            },
-            {
-              "date": "2026-11-25T18:00:00.000+03:00",
-              "value": 374
-            },
-            {
-              "date": "2026-11-26T23:00:00.000+03:00",
-              "value": 763
-            },
-            {
-              "date": "2026-11-27T18:00:00.000+03:00",
-              "value": 1
-            },
-            {
-              "date": "2026-11-27T19:00:00.000+03:00",
-              "value": 2027
-            },
-            {
-              "date": "2026-11-28T21:00:00.000+03:00",
-              "value": 269
-            },
-            {
-              "date": "2026-11-29T16:00:00.000+03:00",
-              "value": 118
-            },
             {
               "date": "2026-11-30T23:00:00.000+03:00",
               "value": 222
@@ -2593,549 +2549,748 @@
               "value": 98
             },
             {
-              "date": "2026-12-08T13:00:00.000+03:00",
-              "value": 189
+              "date": "2026-12-08T22:00:00.000+03:00",
+              "value": 242
+            },
+            {
+              "date": "2026-12-09T23:00:00.000+03:00",
+              "value": 928
+            },
+            {
+              "date": "2026-12-10T16:00:00.000+03:00",
+              "value": 112
+            },
+            {
+              "date": "2026-12-11T23:00:00.000+03:00",
+              "value": 219
+            },
+            {
+              "date": "2026-12-12T19:00:00.000+03:00",
+              "value": 85
+            },
+            {
+              "date": "2026-12-13T20:00:00.000+03:00",
+              "value": 408
+            },
+            {
+              "date": "2026-12-14T23:00:00.000+03:00",
+              "value": 570
+            },
+            {
+              "date": "2026-12-15T20:00:00.000+03:00",
+              "value": 267
+            },
+            {
+              "date": "2026-12-16T23:00:00.000+03:00",
+              "value": 270
+            },
+            {
+              "date": "2026-12-17T22:00:00.000+03:00",
+              "value": 222
+            },
+            {
+              "date": "2026-12-18T19:00:00.000+03:00",
+              "value": 185
+            },
+            {
+              "date": "2026-12-19T22:00:00.000+03:00",
+              "value": 102
+            },
+            {
+              "date": "2026-12-20T21:00:00.000+03:00",
+              "value": 73
+            },
+            {
+              "date": "2026-12-21T22:00:00.000+03:00",
+              "value": 152
+            },
+            {
+              "date": "2026-12-22T18:00:00.000+03:00",
+              "value": 745
+            },
+            {
+              "date": "2026-12-23T05:00:00.000+03:00",
+              "value": 1
+            },
+            {
+              "date": "2026-12-23T21:00:00.000+03:00",
+              "value": 326
+            },
+            {
+              "date": "2026-12-24T18:00:00.000+03:00",
+              "value": 349
+            },
+            {
+              "date": "2026-12-25T23:00:00.000+03:00",
+              "value": 1163
+            },
+            {
+              "date": "2026-12-26T23:00:00.000+03:00",
+              "value": 137
+            },
+            {
+              "date": "2026-12-27T11:00:00.000+03:00",
+              "value": 140
+            }
+          ],
+          "HTTP_4XX": [
+            {
+              "date": "2026-12-02T18:00:00.000+03:00",
+              "value": 2
+            },
+            {
+              "date": "2026-12-04T12:00:00.000+03:00",
+              "value": 1
+            },
+            {
+              "date": "2026-12-08T10:00:00.000+03:00",
+              "value": 3
+            },
+            {
+              "date": "2026-12-10T10:00:00.000+03:00",
+              "value": 1
+            },
+            {
+              "date": "2026-12-11T10:00:00.000+03:00",
+              "value": 4
+            },
+            {
+              "date": "2026-12-12T06:00:00.000+03:00",
+              "value": 1
+            },
+            {
+              "date": "2026-12-13T19:00:00.000+03:00",
+              "value": 1
+            },
+            {
+              "date": "2026-12-14T12:00:00.000+03:00",
+              "value": 1
+            },
+            {
+              "date": "2026-12-15T09:00:00.000+03:00",
+              "value": 1
+            },
+            {
+              "date": "2026-12-16T14:00:00.000+03:00",
+              "value": 1
+            },
+            {
+              "date": "2026-12-18T20:00:00.000+03:00",
+              "value": 1
+            },
+            {
+              "date": "2026-12-19T22:00:00.000+03:00",
+              "value": 1
+            },
+            {
+              "date": "2026-12-22T18:00:00.000+03:00",
+              "value": 3
+            },
+            {
+              "date": "2026-12-23T10:00:00.000+03:00",
+              "value": 2
+            },
+            {
+              "date": "2026-12-24T18:00:00.000+03:00",
+              "value": 5
+            },
+            {
+              "date": "2026-12-27T08:00:00.000+03:00",
+              "value": 1
+            }
+          ],
+          "HTTP_5XX": [
+            {
+              "date": "2026-12-02T08:00:00.000+03:00",
+              "value": 1
+            },
+            {
+              "date": "2026-12-20T17:00:00.000+03:00",
+              "value": 1
+            },
+            {
+              "date": "2026-12-22T02:00:00.000+03:00",
+              "value": 1
+            },
+            {
+              "date": "2026-12-25T11:00:00.000+03:00",
+              "value": 21
             }
           ]
         }
       },
       "search_urls_in_search": {
-        "count": 370,
+        "count": 690,
         "samples": [
           {
-            "url": "https://lireate.ru/registraciya_tovarnogo_znaka/",
-            "last_access": "2026-12-04T09:52:31.000+03:00",
-            "title": "Регистрация товарного знака под ключ в Роспатенте — Лирейт"
+            "url": "https://lireate.ru/proverka_tovarnogo_znaka_po_nazvaniyu/",
+            "last_access": "2026-12-25T21:37:52.000+03:00",
+            "title": "Роспатент: проверить товарный знак по названию онлайн"
           },
           {
-            "url": "https://lireate.ru/news?page=28",
-            "last_access": "2026-12-03T11:49:59.000+03:00",
-            "title": "Блог Лирейт — товарные знаки, патенты и защита прав"
-          },
-          {
-            "url": "https://lireate.ru/prodlenie_tovarnogo_znaka/",
-            "last_access": "2026-11-26T15:57:17.000+03:00",
-            "title": "Продление товарного знака в Роспатенте — LIREATE"
-          },
-          {
-            "url": "https://lireate.ru/processing-consent.html",
-            "last_access": "2026-11-23T07:09:43.000+03:00",
-            "title": "Согласие на обработку персональных данных для ответа на обращение — ЛИРЕЙТ"
-          },
-          {
-            "url": "https://lireate.ru/marketing-data-consent.html",
-            "last_access": "2026-11-23T07:09:41.000+03:00",
-            "title": "Согласие на обработку персональных данных для рекламы — ЛИРЕЙТ"
-          },
-          {
-            "url": "https://lireate.ru/advertising-consent.html",
-            "last_access": "2026-11-23T07:09:38.000+03:00",
-            "title": "Согласие на получение рекламы — ЛИРЕЙТ"
-          },
-          {
-            "url": "https://lireate.ru/",
-            "last_access": "2026-11-23T07:08:45.000+03:00",
-            "title": "Юридическая защита интеллектуальной собственности в России"
-          },
-          {
-            "url": "https://lireate.ru/avtorskoe_pravo_na_kontent_v_socsetyax_vozmozhnosti_i_problemyi_zaschityi_polzovatelskogo_kontenta/",
-            "last_access": "2026-11-23T07:03:16.000+03:00",
-            "title": "Авторское право на контент в соцсетях: Возможности и проблемы защиты"
-          },
-          {
-            "url": "https://lireate.ru/mogu_li_ya_vyikladyivat_sobstvennyiy_perevod_zarubezhnogo_proizvedeniya/",
-            "last_access": "2026-11-23T07:01:40.000+03:00",
-            "title": "Могу ли я выкладывать собственный перевод зарубежного произведения?"
-          },
-          {
-            "url": "https://lireate.ru/registraciya_tovarnogo_znaka/",
-            "last_access": "2026-11-23T06:55:51.000+03:00",
-            "title": "Регистрация товарного знака под ключ в Роспатенте — Лирейт"
-          },
-          {
-            "url": "https://lireate.ru/contacts/",
-            "last_access": "2026-11-23T06:08:54.000+03:00",
-            "title": "Контакты Лирейт — телефоны, адрес и команда"
-          },
-          {
-            "url": "https://lireate.ru/patent",
-            "last_access": "2026-11-23T05:41:13.000+03:00",
-            "title": "Патентование изобретений в Роспатенте — Лирейт"
-          },
-          {
-            "url": "https://lireate.ru/uslugi/",
-            "last_access": "2026-11-23T05:36:28.000+03:00",
-            "title": "Услуги LIREATE — регистрация и защита ИС"
-          },
-          {
-            "url": "https://lireate.ru/reviews",
-            "last_access": "2026-11-23T05:23:20.000+03:00",
-            "title": "Видеоотзывы клиентов о регистрации товарных знаков — Лирейт"
-          },
-          {
-            "url": "https://lireate.ru/tri_prichinyi_dlya_registracii_tovarnogo_znaka/",
-            "last_access": "2026-11-23T05:18:13.000+03:00",
-            "title": "Три причины для регистрации товарного знака"
-          },
-          {
-            "url": "https://lireate.ru/news",
-            "last_access": "2026-11-23T04:19:12.000+03:00",
-            "title": "Блог Лирейта - защита интеллектуальной собственности"
-          },
-          {
-            "url": "https://lireate.ru/konkurent_povesil_vyivesku_s_moim_tovarnyim_znakom__chto_delat/",
-            "last_access": "2026-11-23T03:52:18.000+03:00",
-            "title": "Конкурент повесил вывеску с моим товарным знаком – что делать?"
-          },
-          {
-            "url": "https://lireate.ru/poluchili_pretenziyu_ot_pravoobladatelya_chto_proverit/",
-            "last_access": "2026-11-23T03:51:17.000+03:00",
-            "title": "Получили претензию от правообладателя: что проверить"
-          },
-          {
-            "url": "https://lireate.ru/pretenziya_za_ispolzovanie_tovarnogo_znaka_kak_otvetit/",
-            "last_access": "2026-11-23T03:46:19.000+03:00",
-            "title": "Претензия за использование товарного знака: как ответить"
-          },
-          {
-            "url": "https://lireate.ru/kakie_obektyi_mozhno_zaregistrirovat_v_kachestve_tovarnogo_znaka/",
-            "last_access": "2026-11-23T03:25:47.000+03:00",
-            "title": "Какие объекты можно зарегистрировать в качестве товарного знака?"
-          },
-          {
-            "url": "https://lireate.ru/patentovanie_promyishlennogo_obrazca/",
-            "last_access": "2026-11-23T03:21:26.000+03:00",
-            "title": "Патентование промышленного образца, дизайна и вида изделия"
-          },
-          {
-            "url": "https://lireate.ru/portfolio",
-            "last_access": "2026-11-23T02:30:20.000+03:00",
-            "title": "Портфолио компании Lireate"
-          },
-          {
-            "url": "https://lireate.ru/patent_prom_obr",
-            "last_access": "2026-11-22T22:27:06.000+03:00",
-            "title": "Патент на промышленный образец в Роспатенте — Лирейт"
-          },
-          {
-            "url": "https://lireate.ru/template/page/docs/documents/%D0%98%D0%BD%D0%BD.pdf",
-            "last_access": "2026-11-22T22:19:40.000+03:00",
-            "title": "Федеральная налоговая служба"
-          },
-          {
-            "url": "https://lireate.ru/dosrochnoe_prekraschenie_registracii_tovarnogo_znaka_v_rossii_pravovyie_aspektyi_i_procedura/",
-            "last_access": "2026-11-22T22:10:52.000+03:00",
-            "title": "Досрочное прекращение регистрации товарного знака в России: Правовые"
-          },
-          {
-            "url": "https://lireate.ru/registraciya_programm_evm/",
-            "last_access": "2026-11-22T21:38:54.000+03:00",
-            "title": "Регистрация программ для ЭВМ и баз данных — LIREATE"
-          },
-          {
-            "url": "https://lireate.ru/team",
-            "last_access": "2026-11-22T18:28:05.000+03:00",
-            "title": "Команда патентного бюро «Лирейт»"
-          },
-          {
-            "url": "https://lireate.ru/prodlenie_tovarnogo_znaka/",
-            "last_access": "2026-11-22T18:06:45.000+03:00",
-            "title": "Продление товарного знака в Роспатенте — LIREATE"
-          },
-          {
-            "url": "https://lireate.ru/findtz/",
-            "last_access": "2026-11-22T18:02:59.000+03:00",
-            "title": "Проверка товарного знака перед регистрацией — LIREATE"
+            "url": "https://lireate.ru/pretenziya_rao_ili_vois_dokumentyi_i_poziciya_po_sporu/",
+            "last_access": "2026-12-25T15:38:49.000+03:00",
+            "title": "Претензия РАО или ВОИС: документы и позиция"
           },
           {
             "url": "https://lireate.ru/dogovory/",
-            "last_access": "2026-11-22T17:58:44.000+03:00",
+            "last_access": "2026-12-21T15:10:57.000+03:00",
             "title": "Договоры в сфере интеллектуальной собственности — LIREATE"
           },
           {
-            "url": "https://lireate.ru/14/",
-            "last_access": "2026-11-22T17:58:39.000+03:00",
-            "title": "МКТУ - Класс 14"
+            "url": "https://lireate.ru/news?page=28",
+            "last_access": "2026-12-19T12:23:57.000+03:00",
+            "title": "Блог Лирейт — товарные знаки, патенты и защита прав"
           },
           {
-            "url": "https://lireate.ru/4/",
-            "last_access": "2026-11-22T17:56:35.000+03:00",
-            "title": "МКТУ - Класс 4"
+            "url": "https://lireate.ru/registraciya_tovarnogo_znaka/",
+            "last_access": "2026-12-19T12:05:53.000+03:00",
+            "title": "Регистрация товарного знака под ключ в Роспатенте — Лирейт"
           },
           {
-            "url": "https://lireate.ru/9/",
-            "last_access": "2026-11-22T17:50:41.000+03:00",
-            "title": "МКТУ - Класс 9"
+            "url": "https://lireate.ru/vsyo_chto_nuzhno_znat_o_dogovore_franchayzinga_/",
+            "last_access": "2026-12-19T11:58:11.000+03:00",
+            "title": "Договор франчайзинга: ключевые условия"
           },
           {
-            "url": "https://lireate.ru/patentnyie_trolli_v_rossii/",
-            "last_access": "2026-11-22T16:06:35.000+03:00",
-            "title": "Патентные тролли в России"
+            "url": "https://lireate.ru/chto_mozhno_zapatentovat_kak_poleznuyu_model/",
+            "last_access": "2026-12-19T11:49:24.000+03:00",
+            "title": "Что можно запатентовать как полезную модель"
           },
           {
-            "url": "https://lireate.ru/kak_uvelichit_stoimost_biznesa_za_schet_nma/",
-            "last_access": "2026-11-22T15:52:44.000+03:00",
-            "title": "Как увеличить стоимость бизнеса за счет НМА"
+            "url": "https://lireate.ru/reestr_rossiyskogo_po_i_registraciya_v_rospatente/",
+            "last_access": "2026-12-19T11:49:23.000+03:00",
+            "title": "Реестр российского ПО и регистрация в Роспатенте"
           },
           {
-            "url": "https://lireate.ru/19/",
-            "last_access": "2026-11-22T15:45:08.000+03:00",
-            "title": "МКТУ - Класс 19"
+            "url": "https://lireate.ru/patentosposobnost_izobreteniya/",
+            "last_access": "2026-12-19T11:49:22.000+03:00",
+            "title": "Патентоспособность изобретения: три условия"
           },
           {
-            "url": "https://lireate.ru/process_registracii_tovarnogo_znaka/",
-            "last_access": "2026-11-22T15:13:58.000+03:00",
-            "title": "Процесс регистрации товарного знака"
+            "url": "https://lireate.ru/citirovanie_illyustraciya_i_kopirovanie_chto_proveryayut_sudyi/",
+            "last_access": "2026-12-19T11:49:22.000+03:00",
+            "title": "Цитирование и копирование: что смотрят суды"
           },
           {
-            "url": "https://lireate.ru/ekspertiza_tovarnogo_znaka/",
-            "last_access": "2026-11-22T14:53:56.000+03:00",
-            "title": "Экспертиза товарного знака при споре о правах — Лирейт"
+            "url": "https://lireate.ru/",
+            "last_access": "2026-12-19T11:47:40.000+03:00",
+            "title": "Патентное бюро Лирейт — защита ИС и товарных знаков"
           },
           {
-            "url": "https://lireate.ru/oformlenie_tovarnogo_znaka_s_patentnyim_poverennyim_argumentyi_za/",
-            "last_access": "2026-11-22T14:45:48.000+03:00",
-            "title": "Оформление товарного знака с патентным поверенным: аргументы «за»"
+            "url": "https://lireate.ru/prishel_isk_za_kartinku_na_upakovke_tovara_kak_zashchititsya/",
+            "last_access": "2026-12-19T10:56:36.000+03:00",
+            "title": "Иск за картинку на упаковке: как защититься"
           },
           {
-            "url": "https://lireate.ru/partners",
-            "last_access": "2026-11-22T14:13:36.000+03:00",
-            "title": "Партнёры компании Lireate"
+            "url": "https://lireate.ru/izderzhki_registracii_tovarnogo_znaka_ili_kak_ne_stat_plagiatorom/",
+            "last_access": "2026-12-19T10:33:47.000+03:00",
+            "title": "Регистрация ТЗ без плагиата: издержки и проверка"
           },
           {
-            "url": "https://lireate.ru/domennoe-imya-nematerialnyy-aktiv/",
-            "last_access": "2026-11-22T14:13:08.000+03:00",
-            "title": "Доменное имя как нематериальный актив: учёт, договор и товарный знак"
+            "url": "https://lireate.ru/udalili_spornoe_foto_kakie_voprosyi_ostayutsya_v_spore/",
+            "last_access": "2026-12-19T10:05:32.000+03:00",
+            "title": "Удалили фото после претензии: что остаётся в споре"
           },
           {
-            "url": "https://lireate.ru/registracija_naimenovanija_mesta_proishozhdenija_tovarov/",
-            "last_access": "2026-11-22T14:13:06.000+03:00",
-            "title": "Регистрация наименования места происхождения товаров"
+            "url": "https://lireate.ru/mozhno_li_zapatentovat_programmu_dlya_evm_ili_algoritm/",
+            "last_access": "2026-12-19T10:05:01.000+03:00",
+            "title": "Можно ли запатентовать программу для ЭВМ или алгоритм"
           },
           {
-            "url": "https://lireate.ru/41/",
-            "last_access": "2026-11-22T14:09:50.000+03:00",
-            "title": "МКТУ - Класс 41"
+            "url": "https://lireate.ru/pretenziya_rao_ili_vois_dokumentyi_i_poziciya_po_sporu/",
+            "last_access": "2026-12-19T10:04:47.000+03:00",
+            "title": "Претензия РАО или ВОИС: документы и позиция"
           },
           {
-            "url": "https://lireate.ru/32/",
-            "last_access": "2026-11-22T14:08:33.000+03:00",
-            "title": "МКТУ - Класс 32"
+            "url": "https://lireate.ru/patent_na_graficheskiy_interfeys_kak_promyshlennyy_obrazec/",
+            "last_access": "2026-12-19T10:04:40.000+03:00",
+            "title": "Патент на графический интерфейс как промобразец"
           },
           {
-            "url": "https://lireate.ru/36/",
-            "last_access": "2026-11-22T14:08:29.000+03:00",
-            "title": "МКТУ - Класс 36"
+            "url": "https://lireate.ru/personazhi_i_printy_na_tovarah_kak_voznikayut_sudebnye_spory/",
+            "last_access": "2026-12-19T10:02:07.000+03:00",
+            "title": "Персонажи и принты на товарах: судебные споры"
           },
           {
-            "url": "https://lireate.ru/22/",
-            "last_access": "2026-11-22T14:08:09.000+03:00",
-            "title": "МКТУ - Класс 22"
+            "url": "https://lireate.ru/kak_sostavit_pretenziyu_za_nezakonnoe_ispolzovanie_tovarnogo_znaka/",
+            "last_access": "2026-12-19T10:02:01.000+03:00",
+            "title": "Претензия за незаконное использование товарного знака"
           },
           {
-            "url": "https://lireate.ru/29/",
-            "last_access": "2026-11-22T14:08:08.000+03:00",
-            "title": "МКТУ - Класс 29"
+            "url": "https://lireate.ru/registraciya_avtorskogo_prava_nuzhna_li_ona_i_kak_podtverdit_avtorstvo/",
+            "last_access": "2026-12-19T10:01:55.000+03:00",
+            "title": "Регистрация авторского права: нужна ли она"
           },
           {
-            "url": "https://lireate.ru/18/",
-            "last_access": "2026-11-22T14:03:09.000+03:00",
-            "title": "МКТУ - Класс 18"
+            "url": "https://lireate.ru/klientu_prishla_pretenziya_za_reklamnyiy_kreativ_chto_delat_agentstvu/",
+            "last_access": "2026-12-19T10:01:50.000+03:00",
+            "title": "Претензия за рекламный креатив: что делать агентству"
           },
           {
-            "url": "https://lireate.ru/mktu",
-            "last_access": "2026-11-22T11:24:08.000+03:00",
-            "title": "МКТУ: классы товаров и услуг для товарного знака"
+            "url": "https://lireate.ru/prishlo_neskolko_pretenziy_za_foto_chto_delat/",
+            "last_access": "2026-12-19T10:01:46.000+03:00",
+            "title": "Несколько претензий за фото: что делать"
           },
           {
-            "url": "https://lireate.ru/kak_zaregistrirovat_brend_v_rossii/",
-            "last_access": "2026-11-22T10:34:10.000+03:00",
-            "title": "Как зарегистрировать бренд в России. Как быть и что делать?"
+            "url": "https://lireate.ru/mozhno_li_ispolzovat_tovarnyy_znak_po_pismu_soglasiyu_bez_licenzii/",
+            "last_access": "2026-12-19T10:01:09.000+03:00",
+            "title": "Товарный знак по письму-согласию без лицензии"
           },
           {
-            "url": "https://lireate.ru/o_kompanii",
-            "last_access": "2026-11-22T08:54:18.000+03:00",
-            "title": "О компании Lireate"
+            "url": "https://lireate.ru/mozhno_li_ispolzovat_chuzhoy_tovarnyiy_znak_na_sayte_i_v_kartochke_tovara/",
+            "last_access": "2026-12-19T10:01:06.000+03:00",
+            "title": "Чужой товарный знак на сайте и в карточке"
           },
           {
-            "url": "https://lireate.ru/mezhdunarodnaja_registracija_tovarnogo_znaka/",
-            "last_access": "2026-11-22T08:50:23.000+03:00",
-            "title": "Международная регистрация товарного знака — Лирейт"
-          },
-          {
-            "url": "https://lireate.ru/kak_dobavit_brend_na_wildberries_seller/",
-            "last_access": "2026-11-22T08:22:01.000+03:00",
-            "title": "Как добавить бренд на Wildberries: Мои бренды, модерация и товарный знак"
-          },
-          {
-            "url": "https://lireate.ru/ispolzovanie_proizvedeniy_v_obrazovatelnyix_uchrezhdeniyax_kakie_ogranicheniya_i_vozmozhnosti_suschestvuyut/",
-            "last_access": "2026-11-22T07:48:31.000+03:00",
-            "title": "Использование произведений в образовательных учреждениях: Какие огран"
-          },
-          {
-            "url": "https://lireate.ru/etapyi_registracii_tovarnogo_znaka/",
-            "last_access": "2026-11-22T07:19:22.000+03:00",
-            "title": "Этапы регистрации товарного знака"
-          },
-          {
-            "url": "https://lireate.ru/istoriya_proisxozhdeniya_logotipa/",
-            "last_access": "2026-11-22T07:12:58.000+03:00",
-            "title": "История происхождения логотипа"
-          },
-          {
-            "url": "https://lireate.ru/docs",
-            "last_access": "2026-11-22T07:12:08.000+03:00",
-            "title": "Документы и реквизиты ООО «ЛИРЕЙТ»"
-          },
-          {
-            "url": "https://lireate.ru/kak_annulirovat_patent_konkurenta_esli_ego_pretenzii_nepravomernyi/",
-            "last_access": "2026-11-22T06:21:12.000+03:00",
-            "title": "Как аннулировать патент конкурента, если его претензии неправомерны"
-          },
-          {
-            "url": "https://lireate.ru/patent_na_poleznuyu_model_rospatent/",
-            "last_access": "2026-11-22T03:38:20.000+03:00",
-            "title": "Патент на полезную модель в Роспатенте: заявка, 15 000 ₽ и документы"
-          },
-          {
-            "url": "https://lireate.ru/kak_proverit_zaregistrirovan_li_tovarnyiy_znak2023/",
-            "last_access": "2026-11-22T01:47:41.000+03:00",
-            "title": "Как проверить зарегистрирован ли товарный знак?"
-          },
-          {
-            "url": "https://lireate.ru/soxranenie_domennogo_imeni_pri_konflikte_s_pravoobladatelem_tovarnogo_znaka/",
-            "last_access": "2026-11-22T01:33:18.000+03:00",
-            "title": "Сохранение доменного имени при конфликте с правообладателем товарного"
-          },
-          {
-            "url": "https://lireate.ru/narushayut_tovarnyy_znak_chto_delat_pravoobladatelyu/",
-            "last_access": "2026-11-22T00:11:47.000+03:00",
-            "title": "Нарушение прав на товарный знак что делать: ст. 1484, доказательства и претензия"
-          },
-          {
-            "url": "https://lireate.ru/sposobyi_zaschityi_kompyuternoy_programmyi_ot_nezakonnogo_ispolzovaniya/",
-            "last_access": "2026-11-22T00:04:28.000+03:00",
-            "title": "Способы защиты компьютерной программы от незаконного использования"
-          },
-          {
-            "url": "https://lireate.ru/patentnyy_trolling_kak_proverit_pretenziyu_i_zashchititsya/",
-            "last_access": "2026-11-21T22:04:35.000+03:00",
-            "title": "Патентный троллинг: как проверить претензию и защититься"
-          },
-          {
-            "url": "https://lireate.ru/ispolzovanie_chuzhix_proizvedeniy_kogda_neobxodimo_poluchat_razreshenie_na_ispolzovanie_chuzhogo_kontenta/",
-            "last_access": "2026-11-21T21:28:39.000+03:00",
-            "title": "Использование чужих произведений: Когда необходимо получать разрешени"
-          },
-          {
-            "url": "https://lireate.ru/neobxodimo_li_ispolzovat_znachok__ryadom_s_moim_tovarnyim_znakom/",
-            "last_access": "2026-11-21T20:18:12.000+03:00",
-            "title": "Необходимо ли использовать значок ® рядом с моим товарным знаком?"
-          },
-          {
-            "url": "https://lireate.ru/33/",
-            "last_access": "2026-11-21T19:53:29.000+03:00",
-            "title": "МКТУ - Класс 33"
-          },
-          {
-            "url": "https://lireate.ru/7_prichin_zaregestrirovat_tovarnyiy_znak/",
-            "last_access": "2026-11-21T19:14:47.000+03:00",
-            "title": "7 причин зарегистрировать товарный знак"
-          },
-          {
-            "url": "https://lireate.ru/zaschita_brenda_v_google_adwords_pri_pomoschi_tovarnogo_znaka/",
-            "last_access": "2026-11-21T19:10:46.000+03:00",
-            "title": "Защита бренда в Google AdWords при помощи товарного знака"
-          },
-          {
-            "url": "https://lireate.ru/proxozhdenie_registracii_tovarnogo_znaka_po_nacionalnoy_procedure/",
-            "last_access": "2026-11-21T18:46:28.000+03:00",
-            "title": "Прохождение регистрации товарного знака по национальной процедуре"
-          },
-          {
-            "url": "https://lireate.ru/vyiplata_avtorskogo_voznagrazhdeniya_avtoru_komu_polozheno_i_kak_rasschitat_/",
-            "last_access": "2026-11-21T18:33:28.000+03:00",
-            "title": "Выплата авторского вознаграждения автору. Кому положено и как рассчит"
-          },
-          {
-            "url": "https://lireate.ru/kakie_gosposhlinyi_neobxodimo_oplatit_za_registraciyu_tovarnogo_znaka/",
-            "last_access": "2026-11-21T18:02:55.000+03:00",
-            "title": "Госпошлины за регистрацию товарного знака: ставки и расчёт — Лирейт"
-          },
-          {
-            "url": "https://lireate.ru/skolko_dlitsya_registraciya_tovarnogo_znaka/",
-            "last_access": "2026-11-21T17:27:48.000+03:00",
-            "title": "Сколько длится регистрация товарного знака?"
-          },
-          {
-            "url": "https://lireate.ru/patentnye-zadachi/",
-            "last_access": "2026-11-21T17:20:41.000+03:00",
-            "title": "Патентные задачи — инструменты LIREATE"
-          },
-          {
-            "url": "https://lireate.ru/nuzhno_li_registrirovat_tovarnyiy_znak_za_granicey_esli_myi_proizvodim_tovar_na_eksport/",
-            "last_access": "2026-11-21T16:44:52.000+03:00",
-            "title": "Нужно ли регистрировать товарный знак за границей, если мы производим"
-          },
-          {
-            "url": "https://lireate.ru/dogovor_avtorskogo_zakaza_chto_nuzhno_znat__/",
-            "last_access": "2026-11-21T15:30:08.000+03:00",
-            "title": "Договор авторского заказа. Что нужно знать?"
-          },
-          {
-            "url": "https://lireate.ru/prichinyi_neudach_pri_rassmotrenii_v_sudebnom_poryadke_sporov_o_zaschite_delovoy_reputacii/",
-            "last_access": "2026-11-21T13:44:35.000+03:00",
-            "title": "Причины неудач при рассмотрении в судебном порядке споров о защите де"
-          },
-          {
-            "url": "https://lireate.ru/chestnyy_znak_import_ved_obuchenie/",
-            "last_access": "2026-11-21T13:18:36.000+03:00",
-            "title": "Честный знак импорт: обучение менеджера ВЭД до таможни"
-          },
-          {
-            "url": "https://lireate.ru/tovarnyiy_znak_vvodit_v_zabluzhdenie_chto_eto_znachit__razbiraem_podrobno/",
-            "last_access": "2026-11-21T11:43:19.000+03:00",
-            "title": "Товарный знак вводит в заблуждение: что это значит – разбираем подроб"
-          },
-          {
-            "url": "https://lireate.ru/vozrazhenie-na-otkaz-v-registracii-svoego-tovarnogo-znaka/",
-            "last_access": "2026-11-21T11:20:17.000+03:00",
-            "title": "Возражение на отказ в регистрации своего товарного знака: сроки ППС"
-          },
-          {
-            "url": "https://lireate.ru/chestnyiy_znak_import_prostyimi_slovami_poshagovyiy_marshrut/",
-            "last_access": "2026-11-21T11:20:13.000+03:00",
-            "title": "Честный знак импорт простыми словами: пошаговый маршрут"
-          },
-          {
-            "url": "https://lireate.ru/kak_zashchitit_intellektualnye_prava_v_sude/",
-            "last_access": "2026-11-21T11:20:10.000+03:00",
-            "title": "как защитить интеллектуальные права в суде"
-          },
-          {
-            "url": "https://lireate.ru/pravila_podachi_zayavki_na_registraciyu_tovarnogo_znaka/",
-            "last_access": "2026-11-21T11:02:00.000+03:00",
-            "title": "Правила подачи заявки на регистрацию товарного знака"
-          },
-          {
-            "url": "https://lireate.ru/ob_avtorskom_prave_zamolvite_slovo/",
-            "last_access": "2026-11-21T10:41:37.000+03:00",
-            "title": "Как защитить авторские права на контент в интернете"
-          },
-          {
-            "url": "https://lireate.ru/avtorskoe_pravo_sotrudnika_kotoryiy_rabotal_po_naymu/",
-            "last_access": "2026-11-21T10:29:01.000+03:00",
-            "title": "Авторское право сотрудника, который работал по найму "
-          },
-          {
-            "url": "https://lireate.ru/osnovaniya_dlya_otkaza_v_registracii_tovarnogo_znaka/",
-            "last_access": "2026-11-21T06:43:07.000+03:00",
-            "title": "Основания для отказа в регистрации товарного знака"
-          },
-          {
-            "url": "https://lireate.ru/zachem_registrirovat_familiyu_kak_tovarnyiy_znak_pravovyie_i_kommercheskie_aspektyi/",
-            "last_access": "2026-11-21T05:40:51.000+03:00",
-            "title": "Зачем регистрировать фамилию как товарный знак: Правовые и коммерческ"
-          },
-          {
-            "url": "https://lireate.ru/fas_mozhet_primenit_meryi_k_yandeksu_izza_reklamnogo_slogana/",
-            "last_access": "2026-11-21T05:05:51.000+03:00",
-            "title": "ФАС может применить меры к \"Яндексу\" из-за рекламного слогана"
-          },
-          {
-            "url": "https://lireate.ru/registraciya_brendatovarnogo_znaka_programm_evm/",
-            "last_access": "2026-11-21T04:53:34.000+03:00",
-            "title": "Регистрация бренда/товарного знака программ ЭВМ"
-          },
-          {
-            "url": "https://lireate.ru/primenenie_nouxau_na_praktike/",
-            "last_access": "2026-11-21T04:22:42.000+03:00",
-            "title": "Применение ноу-хау на практике"
-          },
-          {
-            "url": "https://lireate.ru/dorabotka_tovarnogo_znaka_kak_dorabotat_logotip_i_naimenovanie/",
-            "last_access": "2026-11-21T04:00:33.000+03:00",
-            "title": "Доработка товарного знака: как доработать логотип и наименование?"
+            "url": "https://lireate.ru/ispolzovanie_video_i_muzyiki_kakie_prava_proveryat_v_spore/",
+            "last_access": "2026-12-19T10:00:56.000+03:00",
+            "title": "Использование видео и музыки: права в споре"
           },
           {
             "url": "https://lireate.ru/zaschita_originalnosti_tovarnoy_upakovki/",
-            "last_access": "2026-11-21T03:33:14.000+03:00",
+            "last_access": "2026-12-19T09:55:40.000+03:00",
             "title": "Защита оригинальности товарной упаковки"
           },
           {
-            "url": "https://lireate.ru/dogovoryi_ob_otchuzhdeniilicenzii_tovarnyix_znakov_obyazatelnaya_gosregistraciya_v_rospatente__inache_prava_ne_perexodyat/",
-            "last_access": "2026-11-21T03:29:44.000+03:00",
-            "title": "Договоры об отчуждении/лицензии товарных знаков: обязательная госреги"
+            "url": "https://lireate.ru/vozrazhenie_protiv_registracii_chuzhogo_tovarnogo_znaka_sroki_i_poryadok/",
+            "last_access": "2026-12-19T09:55:05.000+03:00",
+            "title": "Как подать возражение на регистрацию товарного знака"
           },
           {
-            "url": "https://lireate.ru/kak_zakrepit_za_soboy_avtorstvo_muzyiki/",
-            "last_access": "2026-11-21T02:40:37.000+03:00",
-            "title": "Как закрепить за собой авторство музыки?"
+            "url": "https://lireate.ru/contacts/",
+            "last_access": "2026-12-19T08:57:19.000+03:00",
+            "title": "Контакты патентного бюро Лирейт — телефоны и адрес"
           },
           {
-            "url": "https://lireate.ru/obyazan_li_prodavec_franshizyi_vernut_uplachennyie_dengi_esli_biznes_frachayzi_ne_poshel/",
-            "last_access": "2026-11-21T01:19:59.000+03:00",
-            "title": "Обязан ли продавец франшизы вернуть уплаченные деньги, если бизнес фр"
+            "url": "https://lireate.ru/mktu",
+            "last_access": "2026-12-19T08:27:23.000+03:00",
+            "title": "МКТУ — классификатор 45 классов товаров и услуг"
           },
           {
-            "url": "https://lireate.ru/zaschita_kompyuternoy_programmyi_i_bazyi_dannyix_pravovyie_metodyi/",
-            "last_access": "2026-11-21T00:17:24.000+03:00",
-            "title": "Защита компьютерной программы и базы данных: правовые методы"
+            "url": "https://lireate.ru/avtor/",
+            "last_access": "2026-12-19T07:28:25.000+03:00",
+            "title": "Юрий Горбачев — директор патентного бюро Лирейт"
           },
           {
-            "url": "https://lireate.ru/yavlyaetsya_li_publikaciya_skrinshotov_iz_igr_narusheniem_avtorskix_prav/",
-            "last_access": "2026-11-20T23:08:03.000+03:00",
-            "title": "Является ли публикация скриншотов из игр нарушением авторских прав?"
+            "url": "https://lireate.ru/mogu_li_ya_vyikladyivat_sobstvennyiy_perevod_zarubezhnogo_proizvedeniya/",
+            "last_access": "2026-12-19T06:59:20.000+03:00",
+            "title": "Свой перевод книги: публикация и риски"
           },
           {
-            "url": "https://lireate.ru/kak_zaregistrirovat_nazvanie_magazina_individualnogo_predprinimatelya/",
-            "last_access": "2026-11-20T21:38:17.000+03:00",
-            "title": "Как зарегистрировать название магазина индивидуального предпринимателя"
+            "url": "https://lireate.ru/patentnye-zadachi/poshliny-prodlenie/",
+            "last_access": "2026-12-19T06:03:12.000+03:00",
+            "title": "Калькулятор пошлин продления ТЗ — LIREATE"
           },
           {
-            "url": "https://lireate.ru/pochemu_ne_stoit_zatyagivat_registraciyu_tovarnogo_znaka/",
-            "last_access": "2026-11-20T20:38:44.000+03:00",
-            "title": "Почему не стоит затягивать регистрацию товарного знака"
+            "url": "https://lireate.ru/straxovaya_kompaniya_s_religioznyim_uklonom_realnost_ili_fantastika/",
+            "last_access": "2026-12-19T05:55:41.000+03:00",
+            "title": "ТЗ со словом «Божий»: отказ суда в регистрации"
           },
           {
-            "url": "https://lireate.ru/osobennosti_ispolzovaniya_tovarnogo_znaka_pri_provedenii_vyistavok/",
-            "last_access": "2026-11-20T19:53:50.000+03:00",
-            "title": "Особенности использования товарного знака при проведении выставок"
+            "url": "https://lireate.ru/kuda_podat_vozrazhenie_protiv_registracii_tovarnogo_znaka/",
+            "last_access": "2026-12-19T05:48:20.000+03:00",
+            "title": "Куда подать возражение против регистрации товарного знака"
+          },
+          {
+            "url": "https://lireate.ru/kak-zaregistrirovat-tovarnyy-znak-samostoyatelno-2026/",
+            "last_access": "2026-12-19T05:16:06.000+03:00",
+            "title": "Как зарегистрировать товарный знак самостоятельно"
+          },
+          {
+            "url": "https://lireate.ru/12/",
+            "last_access": "2026-12-19T04:46:56.000+03:00",
+            "title": "12 класс МКТУ — транспорт | Лирейт"
+          },
+          {
+            "url": "https://lireate.ru/chestnyiy_znak_import_prostyimi_slovami_poshagovyiy_marshrut/",
+            "last_access": "2026-12-19T03:48:00.000+03:00",
+            "title": "Честный знак импорт простыми словами: пошаговый маршрут"
+          },
+          {
+            "url": "https://lireate.ru/nejming_i_logotip_soglasovanie/",
+            "last_access": "2026-12-19T02:41:04.000+03:00",
+            "title": "Нейминг и логотип: согласование до подачи в Роспатент"
+          },
+          {
+            "url": "https://lireate.ru/otvet_na_pretenziyu_o_narushenii_isklyuchitelnyix_prav_na_tovarnyiy_znak_nuzhen_li/",
+            "last_access": "2026-12-19T02:11:22.000+03:00",
+            "title": "Ответ на претензию по товарному знаку: нужен ли"
+          },
+          {
+            "url": "https://lireate.ru/registraciya-tovarnogo-znaka-na-fizicheskoe-lico/",
+            "last_access": "2026-12-19T01:14:47.000+03:00",
+            "title": "На кого регистрировать товарный знак: физлицо, ИП или ООО"
+          },
+          {
+            "url": "https://lireate.ru/diler_prodal_produkciyu_do_registracii_tovarnogo_znaka_pravoobladatelem_pravovyie_aspektyi_i_rekomendacii/",
+            "last_access": "2026-12-19T00:42:08.000+03:00",
+            "title": "Продажа до регистрации ТЗ: риски для дилера"
+          },
+          {
+            "url": "https://lireate.ru/news",
+            "last_access": "2026-12-19T00:25:04.000+03:00",
+            "title": "Блог Лирейт — товарные знаки, патенты и защита прав"
+          },
+          {
+            "url": "https://lireate.ru/schitaetsya_li_vorovstvom_kontenta_razmeschenie_fotografii_kartinyi_s_ukazaniem_avtorstva/",
+            "last_access": "2026-12-18T23:09:40.000+03:00",
+            "title": "Фото картины с указанием автора: нарушение"
+          },
+          {
+            "url": "https://lireate.ru/s_chego_nachat_registraciyu_tovarnogo_znaka_dlya_ip_poshagovoe_rukovodstvo/",
+            "last_access": "2026-12-18T22:41:16.000+03:00",
+            "title": "Регистрация товарного знака для ИП: с чего начать"
+          },
+          {
+            "url": "https://lireate.ru/brendyi_stavshie_naricatelnyimi/",
+            "last_access": "2026-12-18T22:24:08.000+03:00",
+            "title": "Бренды, ставшие нарицательными: уроки для ТЗ"
+          },
+          {
+            "url": "https://lireate.ru/proverka_tovarnogo_znaka_pered_registraciey_chek_list_po_reestram_rospatenta/",
+            "last_access": "2026-12-18T21:23:13.000+03:00",
+            "title": "Проверка товарного знака перед регистрацией: чек-лист"
+          },
+          {
+            "url": "https://lireate.ru/rospatent-fips-proverit-tovarnyy-znak-onlayn-besplatno/",
+            "last_access": "2026-12-18T21:22:44.000+03:00",
+            "title": "Как проверить товарный знак онлайн в Роспатенте и ФИПС"
+          },
+          {
+            "url": "https://lireate.ru/pretenziya_za_ispolzovanie_tovarnogo_znaka_kak_otvetit/",
+            "last_access": "2026-12-18T20:12:46.000+03:00",
+            "title": "Получили претензию за товарный знак: что проверить"
+          },
+          {
+            "url": "https://lireate.ru/o_kompanii",
+            "last_access": "2026-12-18T20:07:11.000+03:00",
+            "title": "О патентном бюро Лирейт — опыт и специализация"
+          },
+          {
+            "url": "https://lireate.ru/proverit-brend-onlayn-unikalnost/",
+            "last_access": "2026-12-18T19:52:37.000+03:00",
+            "title": "Как проверить название бренда на уникальность онлайн"
+          },
+          {
+            "url": "https://lireate.ru/skolko_stoit_registraciya_tovarnogo_znaka_dlya_samozanyatogo_mozhno_li_sekonomit/",
+            "last_access": "2026-12-18T18:40:40.000+03:00",
+            "title": "Сколько стоит товарный знак для самозанятого"
+          },
+          {
+            "url": "https://lireate.ru/kak_obzhalovat_reshenie_rospatenta_v_sude_po_intellektualnym_pravam/",
+            "last_access": "2026-12-18T18:19:19.000+03:00",
+            "title": "Как обжаловать решение Роспатента в СИП"
+          },
+          {
+            "url": "https://lireate.ru/vozrazhenie_v_pps_na_pravovuyu_oxranu_tz_st_1513_14_000_rub_i_srok_5_let/",
+            "last_access": "2026-12-18T18:00:24.000+03:00",
+            "title": "Возражение в ППС на правовую охрану чужого ТЗ"
+          },
+          {
+            "url": "https://lireate.ru/zashchita_avtorskih_prav/",
+            "last_access": "2026-12-18T17:53:46.000+03:00",
+            "title": "Защита авторских прав: претензии и судебные споры — Лирейт"
+          },
+          {
+            "url": "https://lireate.ru/registraciya_programm_evm/",
+            "last_access": "2026-12-18T17:36:05.000+03:00",
+            "title": "Регистрация программ для ЭВМ и баз данных — LIREATE"
+          },
+          {
+            "url": "https://lireate.ru/patent_prom_obr",
+            "last_access": "2026-12-18T16:21:04.000+03:00",
+            "title": "Патент на промышленный образец — защита дизайна изделия"
+          },
+          {
+            "url": "https://lireate.ru/registraciya_avtorskix_prav_kak_pravilno_zaregistrirovat_avtorskoe_pravo_i_naskolko_eto_vazhno/",
+            "last_access": "2026-12-18T16:09:37.000+03:00",
+            "title": "Регистрация авторских прав: нужна ли она автору"
+          },
+          {
+            "url": "https://lireate.ru/offshoryi_i_nouxau/",
+            "last_access": "2026-12-18T15:23:44.000+03:00",
+            "title": "Оффшоры и ноу-хау"
+          },
+          {
+            "url": "https://lireate.ru/vyiplata_avtorskogo_voznagrazhdeniya_avtoru_komu_polozheno_i_kak_rasschitat_/",
+            "last_access": "2026-12-18T15:21:55.000+03:00",
+            "title": "Выплата авторского вознаграждения: кому и сколько"
+          },
+          {
+            "url": "https://lireate.ru/kak_zastavit_konkurentov_ubrat_moy_tovarnyiy_znak_s_ix_sayta_/",
+            "last_access": "2026-12-18T14:21:08.000+03:00",
+            "title": "Как убрать свой товарный знак с чужого сайта"
+          },
+          {
+            "url": "https://lireate.ru/mozhno_li_upominat_pri_reklamirovanii_produkcii_brendyi_prinadlezhaschie_drugim_vladelcam/",
+            "last_access": "2026-12-18T13:45:22.000+03:00",
+            "title": "Упоминать чужие бренды в рекламе: можно ли"
+          },
+          {
+            "url": "https://lireate.ru/vozrazhenie-na-otkaz-v-registracii-svoego-tovarnogo-znaka/",
+            "last_access": "2026-12-18T12:35:36.000+03:00",
+            "title": "Возражение на отказ в регистрации товарного знака"
+          },
+          {
+            "url": "https://lireate.ru/patent_na_promyishlennyiy_obrazec_dlya_upakovki_flakona_i_etiketki/",
+            "last_access": "2026-12-18T12:33:22.000+03:00",
+            "title": "Патент на промышленный образец: упаковка и флакон"
+          },
+          {
+            "url": "https://lireate.ru/kopirovanie_upakovki_kak_vyibrat_sposob_zaschityi/",
+            "last_access": "2026-12-18T12:33:21.000+03:00",
+            "title": "Копирование упаковки: как выбрать способ защиты"
+          },
+          {
+            "url": "https://lireate.ru/processing-consent.html",
+            "last_access": "2026-12-18T12:33:18.000+03:00",
+            "title": "Согласие на обработку персональных данных для ответа на обращение — ЛИРЕЙТ"
+          },
+          {
+            "url": "https://lireate.ru/isk_o_narushenii_tovarnogo_znaka_trebovaniya_i_dokazatelstva/",
+            "last_access": "2026-12-18T12:30:25.000+03:00",
+            "title": "Иск о нарушении прав на товарный знак: как подать"
+          },
+          {
+            "url": "https://lireate.ru/40/",
+            "last_access": "2026-12-18T12:25:39.000+03:00",
+            "title": "40 класс МКТУ — обработка материалов | Лирейт"
+          },
+          {
+            "url": "https://lireate.ru/news?page=25",
+            "last_access": "2026-12-18T12:13:56.000+03:00",
+            "title": "Блог Лирейт — товарные знаки, патенты и защита прав"
+          },
+          {
+            "url": "https://lireate.ru/priznanie_tovarnogo_znaka_obshheizvestnym/",
+            "last_access": "2026-12-18T11:57:21.000+03:00",
+            "title": "Признание товарного знака общеизвестным — Лирейт"
+          },
+          {
+            "url": "https://lireate.ru/patent",
+            "last_access": "2026-12-18T11:25:24.000+03:00",
+            "title": "Патентование изобретений в Роспатенте — Лирейт"
+          },
+          {
+            "url": "https://lireate.ru/findtz/",
+            "last_access": "2026-12-18T11:22:46.000+03:00",
+            "title": "Проверка товарного знака перед регистрацией — Лирейт"
+          },
+          {
+            "url": "https://lireate.ru/dorabotka_tovarnogo_znaka_kak_dorabotat_logotip_i_naimenovanie/",
+            "last_access": "2026-12-18T11:14:05.000+03:00",
+            "title": "Доработка товарного знака: логотип и название"
+          },
+          {
+            "url": "https://lireate.ru/news?page=2",
+            "last_access": "2026-12-18T09:19:53.000+03:00",
+            "title": "Блог Лирейт — товарные знаки, патенты и защита прав"
+          },
+          {
+            "url": "https://lireate.ru/myi_zakazali_u_xudozhnika_oformlenie_soobschestva_i_oplatili_rabotu_kak_zakrepit_za_soboy_avtorskie_prava/",
+            "last_access": "2026-12-18T09:19:41.000+03:00",
+            "title": "Оформление сообщества: закрепление авторских прав"
+          },
+          {
+            "url": "https://lireate.ru/kak_proverit_zaregistrirovan_li_tovarnyiy_znak/",
+            "last_access": "2026-12-18T08:34:30.000+03:00",
+            "title": "Как узнать, зарегистрирован ли товарный знак"
+          },
+          {
+            "url": "https://lireate.ru/chto_delat_esli_otkazali_v_vyidache_patenta/",
+            "last_access": "2026-12-18T06:42:22.000+03:00",
+            "title": "Отказ в выдаче патента: что делать дальше"
+          },
+          {
+            "url": "https://lireate.ru/annulirovanie_chuzhogo_tovarnogo_znaka/",
+            "last_access": "2026-12-18T06:38:31.000+03:00",
+            "title": "Аннулирование чужого товарного знака"
+          },
+          {
+            "url": "https://lireate.ru/problemyi_s_kollektivnyimi_organizaciyami_vzaimodeystvie_s_rao_i_drugimi_organizaciyami_po_kollektivnomu_upravleniyu_pravami/",
+            "last_access": "2026-12-18T03:54:59.000+03:00",
+            "title": "РАО и коллективные организации: взаимодействие"
+          },
+          {
+            "url": "https://lireate.ru/prodlenie_tovarnogo_znaka/",
+            "last_access": "2026-12-18T02:34:52.000+03:00",
+            "title": "Продление товарного знака в Роспатенте — LIREATE"
+          },
+          {
+            "url": "https://lireate.ru/licenzirovanie_i_peredacha_prav_kak_gramotno_sostavit_licenzionnyie_i_avtorskie_dogovoryi/",
+            "last_access": "2026-12-18T02:15:34.000+03:00",
+            "title": "Лицензионный и авторский договор: как составить"
+          },
+          {
+            "url": "https://lireate.ru/zaschita_v_reklamnyix_kampaniyax_kak_pravilno_ispolzovat_proizvedeniya_i_elementyi_v_reklamnyix_materialax_chtobyi_ne_narushat_prava/",
+            "last_access": "2026-12-18T02:03:52.000+03:00",
+            "title": "Реклама и авторские права: как не нарушить при съёмке"
+          },
+          {
+            "url": "https://lireate.ru/skopirovali_dizayn_sayta_chto_dokazyivat_v_spore/",
+            "last_access": "2026-12-18T01:44:50.000+03:00",
+            "title": "Скопировали дизайн сайта: что доказывать"
+          },
+          {
+            "url": "https://lireate.ru/otvet_na_pretenziyu_pravoobladatelya_tovarnogo_znaka_poryadok_srok_30_dney_i_obrazec/",
+            "last_access": "2026-12-18T01:16:31.000+03:00",
+            "title": "Ответ на претензию по товарному знаку: сроки и образец"
+          },
+          {
+            "url": "https://lireate.ru/kak_zapolnit_zayavku_na_tovarnyiy_znak/",
+            "last_access": "2026-12-18T01:15:29.000+03:00",
+            "title": "Как заполнить заявку на товарный знак: инструкция"
+          },
+          {
+            "url": "https://lireate.ru/news?page=5",
+            "last_access": "2026-12-18T00:53:07.000+03:00",
+            "title": "Блог Лирейт — товарные знаки, патенты и защита прав"
+          },
+          {
+            "url": "https://lireate.ru/pravila_podachi_zayavki_na_registraciyu_tovarnogo_znaka/",
+            "last_access": "2026-12-18T00:51:29.000+03:00",
+            "title": "Правила подачи заявки на товарный знак"
+          },
+          {
+            "url": "https://lireate.ru/19/",
+            "last_access": "2026-12-18T00:15:43.000+03:00",
+            "title": "19 класс МКТУ — неметаллические строительные материалы | Лирейт"
+          },
+          {
+            "url": "https://lireate.ru/mozhno_li_zapretit_vvozit_kontrafakt_s_nashim_tovarnyim_znakom_na_tamozhne/",
+            "last_access": "2026-12-17T22:09:54.000+03:00",
+            "title": "Запрет ввоза контрафакта на таможне по ТЗ"
+          },
+          {
+            "url": "https://lireate.ru/istoriya_proisxozhdeniya_logotipa/",
+            "last_access": "2026-12-17T22:00:52.000+03:00",
+            "title": "История происхождения логотипа: от эмблемы к ТЗ"
+          },
+          {
+            "url": "https://lireate.ru/kak_poluchit_patent_na_izobretenie_etapyi_dokumentyi_i_sroki/",
+            "last_access": "2026-12-17T18:21:35.000+03:00",
+            "title": "Как получить патент на изобретение: этапы и документы"
+          },
+          {
+            "url": "https://lireate.ru/nouxau_po_franshize/",
+            "last_access": "2026-12-17T18:17:41.000+03:00",
+            "title": "Ноу-хау по франшизе: как защитить секреты сети"
+          },
+          {
+            "url": "https://lireate.ru/kak_legalno_opublikovat_perevod_zarubezhnoy_knigi/",
+            "last_access": "2026-12-17T18:16:52.000+03:00",
+            "title": "Перевод книги: издать или выложить в интернет"
+          },
+          {
+            "url": "https://lireate.ru/chto_delat_kogda_ktoto_pyitaetsya_zarabotat_ispolzuya_vash_brend/",
+            "last_access": "2026-12-17T18:16:33.000+03:00",
+            "title": "Конкурент кликает на ваш бренд в рекламе: что делать"
+          },
+          {
+            "url": "https://lireate.ru/promyshlennyy_obrazets_kak_ocenivayut_narushenie_patenta/",
+            "last_access": "2026-12-17T18:14:29.000+03:00",
+            "title": "Промышленный образец: как оценивают нарушение патента"
+          },
+          {
+            "url": "https://lireate.ru/41/",
+            "last_access": "2026-12-17T16:02:03.000+03:00",
+            "title": "41 класс МКТУ — образование | Лирейт"
+          },
+          {
+            "url": "https://lireate.ru/dogovory/",
+            "last_access": "2026-12-17T15:56:34.000+03:00",
+            "title": "Договоры в сфере интеллектуальной собственности — LIREATE"
+          },
+          {
+            "url": "https://lireate.ru/tovarnyi_znak_info/",
+            "last_access": "2026-12-17T15:01:52.000+03:00",
+            "title": "Что такое товарный знак и какие права он даёт"
+          },
+          {
+            "url": "https://lireate.ru/struktura_mktu_kak_opredelit_klass_dlya_tovara_i_uslugi/",
+            "last_access": "2026-12-17T14:50:47.000+03:00",
+            "title": "Структура МКТУ: класс для товара и услуги"
+          },
+          {
+            "url": "https://lireate.ru/news?page=26",
+            "last_access": "2026-12-17T14:46:47.000+03:00",
+            "title": "Блог Лирейт — товарные знаки, патенты и защита прав"
+          },
+          {
+            "url": "https://lireate.ru/net_brenda_na_wildberries_seller/",
+            "last_access": "2026-12-17T14:46:29.000+03:00",
+            "title": "Нет бренда на Wildberries: поле, модерация и ТЗ"
           }
         ]
       }
     },
     "errors": {
       "problems": {
-        "ERROR_IN_ROBOTS_TXT": {
-          "severity": "POSSIBLE_PROBLEM",
-          "state": "PRESENT",
-          "last_state_update": "2026-10-07T20:13:12.000+03:00"
-        },
-        "NO_REGIONS": {
-          "severity": "RECOMMENDATION",
-          "state": "ABSENT",
-          "last_state_update": null
-        },
         "NOT_MOBILE_FRIENDLY": {
           "severity": "RECOMMENDATION",
           "state": "NOT_APPLICABLE",
           "last_state_update": "2026-10-07T00:10:46.000+03:00"
+        },
+        "DISALLOWED_IN_ROBOTS": {
+          "severity": "FATAL",
+          "state": "NOT_APPLICABLE",
+          "last_state_update": null
+        },
+        "VIDEOHOST_OFFER_FAILED": {
+          "severity": "POSSIBLE_PROBLEM",
+          "state": "ABSENT",
+          "last_state_update": null
+        },
+        "NO_METRIKA_COUNTER_CRAWL_ENABLED": {
+          "severity": "POSSIBLE_PROBLEM",
+          "state": "ABSENT",
+          "last_state_update": null
+        },
+        "INSIGNIFICANT_CGI_PARAMETER": {
+          "severity": "RECOMMENDATION",
+          "state": "NOT_APPLICABLE",
+          "last_state_update": null
+        },
+        "DNS_ERROR": {
+          "severity": "FATAL",
+          "state": "NOT_APPLICABLE",
+          "last_state_update": null
+        },
+        "THREATS": {
+          "severity": "FATAL",
+          "state": "ABSENT",
+          "last_state_update": null
+        },
+        "FAVICON_PROBLEM": {
+          "severity": "RECOMMENDATION",
+          "state": "ABSENT",
+          "last_state_update": null
+        },
+        "MAIN_PAGE_REDIRECTS": {
+          "severity": "POSSIBLE_PROBLEM",
+          "state": "NOT_APPLICABLE",
+          "last_state_update": null
+        },
+        "NO_SITEMAP_MODIFICATIONS": {
+          "severity": "POSSIBLE_PROBLEM",
+          "state": "ABSENT",
+          "last_state_update": null
         },
         "ERRORS_IN_SITEMAPS": {
           "severity": "POSSIBLE_PROBLEM",
           "state": "ABSENT",
           "last_state_update": null
         },
-        "MAIN_MIRROR_IS_NOT_HTTPS": {
-          "severity": "POSSIBLE_PROBLEM",
+        "NO_REGIONS": {
+          "severity": "RECOMMENDATION",
           "state": "ABSENT",
           "last_state_update": null
         },
-        "DUPLICATE_PAGES": {
-          "severity": "POSSIBLE_PROBLEM",
-          "state": "PRESENT",
-          "last_state_update": "2026-09-30T07:41:42.815+03:00"
+        "NOT_IN_SPRAV": {
+          "severity": "RECOMMENDATION",
+          "state": "ABSENT",
+          "last_state_update": null
         },
         "URL_ALERT_5XX": {
           "severity": "CRITICAL",
@@ -3147,28 +3302,48 @@
           "state": "ABSENT",
           "last_state_update": "2026-10-06T08:07:54.295+03:00"
         },
-        "VIDEOHOST_OFFER_NEED_PAPER": {
+        "DUPLICATE_PAGES": {
+          "severity": "POSSIBLE_PROBLEM",
+          "state": "PRESENT",
+          "last_state_update": "2026-09-30T07:41:42.815+03:00"
+        },
+        "MAIN_PAGE_ERROR": {
+          "severity": "FATAL",
+          "state": "NOT_APPLICABLE",
+          "last_state_update": null
+        },
+        "MAIN_MIRROR_IS_NOT_HTTPS": {
           "severity": "POSSIBLE_PROBLEM",
           "state": "ABSENT",
           "last_state_update": null
         },
-        "INSIGNIFICANT_CGI_PARAMETER": {
-          "severity": "RECOMMENDATION",
-          "state": "NOT_APPLICABLE",
-          "last_state_update": null
-        },
-        "MAIN_PAGE_REDIRECTS": {
+        "DOCUMENTS_MISSING_DESCRIPTION": {
           "severity": "POSSIBLE_PROBLEM",
-          "state": "NOT_APPLICABLE",
-          "last_state_update": null
+          "state": "PRESENT",
+          "last_state_update": "2026-09-30T07:41:42.815+03:00"
         },
         "NO_SITEMAPS": {
           "severity": "POSSIBLE_PROBLEM",
           "state": "ABSENT",
           "last_state_update": null
         },
-        "FAVICON_PROBLEM": {
-          "severity": "RECOMMENDATION",
+        "CONNECT_FAILED": {
+          "severity": "FATAL",
+          "state": "NOT_APPLICABLE",
+          "last_state_update": null
+        },
+        "ERROR_IN_ROBOTS_TXT": {
+          "severity": "POSSIBLE_PROBLEM",
+          "state": "PRESENT",
+          "last_state_update": "2026-10-07T20:13:12.000+03:00"
+        },
+        "DOCUMENTS_MISSING_TITLE": {
+          "severity": "POSSIBLE_PROBLEM",
+          "state": "ABSENT",
+          "last_state_update": null
+        },
+        "VIDEOHOST_OFFER_NEED_PAPER": {
+          "severity": "POSSIBLE_PROBLEM",
           "state": "ABSENT",
           "last_state_update": null
         },
@@ -3177,10 +3352,10 @@
           "state": "ABSENT",
           "last_state_update": null
         },
-        "NOT_IN_SPRAV": {
-          "severity": "RECOMMENDATION",
-          "state": "ABSENT",
-          "last_state_update": null
+        "TOO_MANY_DOMAINS_ON_SEARCH": {
+          "severity": "POSSIBLE_PROBLEM",
+          "state": "PRESENT",
+          "last_state_update": "2026-10-07T13:03:14.448+03:00"
         },
         "NO_ROBOTS_TXT": {
           "severity": "POSSIBLE_PROBLEM",
@@ -3192,39 +3367,9 @@
           "state": "NOT_APPLICABLE",
           "last_state_update": null
         },
-        "NO_SITEMAP_MODIFICATIONS": {
-          "severity": "POSSIBLE_PROBLEM",
-          "state": "ABSENT",
-          "last_state_update": null
-        },
-        "VIDEOHOST_OFFER_FAILED": {
-          "severity": "POSSIBLE_PROBLEM",
-          "state": "ABSENT",
-          "last_state_update": null
-        },
-        "DNS_ERROR": {
-          "severity": "FATAL",
-          "state": "NOT_APPLICABLE",
-          "last_state_update": null
-        },
-        "CONNECT_FAILED": {
-          "severity": "FATAL",
-          "state": "NOT_APPLICABLE",
-          "last_state_update": null
-        },
-        "URL_ALERT_4XX": {
+        "BIG_FAVICON_ABSENT": {
           "severity": "RECOMMENDATION",
-          "state": "NOT_APPLICABLE",
-          "last_state_update": null
-        },
-        "THREATS": {
-          "severity": "FATAL",
           "state": "ABSENT",
-          "last_state_update": null
-        },
-        "MAIN_PAGE_ERROR": {
-          "severity": "FATAL",
-          "state": "NOT_APPLICABLE",
           "last_state_update": null
         },
         "NO_METRIKA_COUNTER_BINDING": {
@@ -3232,40 +3377,15 @@
           "state": "ABSENT",
           "last_state_update": null
         },
-        "TOO_MANY_DOMAINS_ON_SEARCH": {
-          "severity": "POSSIBLE_PROBLEM",
-          "state": "PRESENT",
-          "last_state_update": "2026-10-07T13:03:14.448+03:00"
-        },
-        "DISALLOWED_IN_ROBOTS": {
-          "severity": "FATAL",
-          "state": "NOT_APPLICABLE",
-          "last_state_update": null
-        },
-        "BIG_FAVICON_ABSENT": {
-          "severity": "RECOMMENDATION",
-          "state": "ABSENT",
-          "last_state_update": null
-        },
-        "DOCUMENTS_MISSING_TITLE": {
-          "severity": "POSSIBLE_PROBLEM",
-          "state": "ABSENT",
-          "last_state_update": null
-        },
-        "NO_METRIKA_COUNTER_CRAWL_ENABLED": {
-          "severity": "POSSIBLE_PROBLEM",
-          "state": "ABSENT",
-          "last_state_update": null
-        },
-        "DOCUMENTS_MISSING_DESCRIPTION": {
-          "severity": "POSSIBLE_PROBLEM",
-          "state": "PRESENT",
-          "last_state_update": "2026-09-30T07:41:42.815+03:00"
-        },
         "DUPLICATE_CONTENT_ATTRS": {
           "severity": "POSSIBLE_PROBLEM",
           "state": "PRESENT",
           "last_state_update": "2026-09-30T07:41:42.815+03:00"
+        },
+        "URL_ALERT_4XX": {
+          "severity": "RECOMMENDATION",
+          "state": "NOT_APPLICABLE",
+          "last_state_update": null
         }
       }
     },
@@ -3274,31 +3394,23 @@
   "keyword_opportunities": {
     "queries": [
       {
-        "query": "регистрация товарного знака под ключ",
+        "query": "что значит нет бренда",
         "source": "metrika",
         "visits_28d": 3.0,
         "bounce_rate": 0.0,
         "landing": null,
-        "reason": "небрендовый информационный запрос с единичными визитами — потенциал роста позиций"
-      },
-      {
-        "query": "31 класс мгту",
-        "source": "metrika",
-        "visits_28d": 1.0,
-        "bounce_rate": 0.0,
-        "landing": null,
         "reason": "короткий визит"
       },
       {
-        "query": "40702810407500006834",
+        "query": "красиво права на видео принадлежат",
         "source": "metrika",
-        "visits_28d": 1.0,
+        "visits_28d": 2.0,
         "bounce_rate": 0.0,
         "landing": null,
         "reason": "небрендовый информационный запрос с единичными визитами — потенциал роста позиций"
       },
       {
-        "query": "lirate",
+        "query": "/reg-tz-main",
         "source": "metrika",
         "visits_28d": 1.0,
         "bounce_rate": 0.0,
@@ -3306,7 +3418,7 @@
         "reason": "небрендовый информационный запрос с единичными визитами — потенциал роста позиций"
       },
       {
-        "query": "авторское вознаграждение размер и порядок в 2026 году",
+        "query": "djphf;tybt d hjcgfntyn ghjnbd gjlfyyjq pfzdrb",
         "source": "metrika",
         "visits_28d": 1.0,
         "bounce_rate": 0.0,
@@ -3314,31 +3426,7 @@
         "reason": "короткий визит"
       },
       {
-        "query": "без ошибок как сохранить бренд",
-        "source": "metrika",
-        "visits_28d": 1.0,
-        "bounce_rate": 100.0,
-        "landing": null,
-        "reason": "высокий отказ — страница не отвечает на запрос; короткий визит"
-      },
-      {
-        "query": "белькевич антон юрьевич лениногорск",
-        "source": "metrika",
-        "visits_28d": 1.0,
-        "bounce_rate": 100.0,
-        "landing": null,
-        "reason": "высокий отказ — страница не отвечает на запрос; короткий визит"
-      },
-      {
-        "query": "ведущий производитель можно использовать в рекламе",
-        "source": "metrika",
-        "visits_28d": 1.0,
-        "bounce_rate": 100.0,
-        "landing": null,
-        "reason": "высокий отказ — страница не отвечает на запрос; короткий визит"
-      },
-      {
-        "query": "возражение на решение роспатента о выдаче",
+        "query": "в валберисе пишут нет бренда как понять",
         "source": "metrika",
         "visits_28d": 1.0,
         "bounce_rate": 0.0,
@@ -3346,31 +3434,7 @@
         "reason": "короткий визит"
       },
       {
-        "query": "директор горбачев",
-        "source": "metrika",
-        "visits_28d": 1.0,
-        "bounce_rate": 100.0,
-        "landing": null,
-        "reason": "высокий отказ — страница не отвечает на запрос; короткий визит"
-      },
-      {
-        "query": "домен как нематериальный актив",
-        "source": "metrika",
-        "visits_28d": 1.0,
-        "bounce_rate": 100.0,
-        "landing": null,
-        "reason": "высокий отказ — страница не отвечает на запрос; короткий визит"
-      },
-      {
-        "query": "домен это нематериальный актив",
-        "source": "metrika",
-        "visits_28d": 1.0,
-        "bounce_rate": 100.0,
-        "landing": null,
-        "reason": "высокий отказ — страница не отвечает на запрос; короткий визит"
-      },
-      {
-        "query": "если в тик ток выгружать скриншоты с игры найди отличия нарушить ли это авторские права",
+        "query": "в какой срок можно подать возражение против регистрации товарного знака",
         "source": "metrika",
         "visits_28d": 1.0,
         "bounce_rate": 0.0,
@@ -3378,12 +3442,92 @@
         "reason": "короткий визит"
       },
       {
-        "query": "если использовал чужой логотип в ролике про юмор",
+        "query": "валерия сенатова юрист",
+        "source": "metrika",
+        "visits_28d": 1.0,
+        "bounce_rate": 100.0,
+        "landing": null,
+        "reason": "высокий отказ — страница не отвечает на запрос; короткий визит"
+      },
+      {
+        "query": "возражение против регистрации товарного знака",
         "source": "metrika",
         "visits_28d": 1.0,
         "bounce_rate": 0.0,
         "landing": null,
         "reason": "небрендовый информационный запрос с единичными визитами — потенциал роста позиций"
+      },
+      {
+        "query": "вывеска с товарный знак случайно попал в рекламу",
+        "source": "metrika",
+        "visits_28d": 1.0,
+        "bounce_rate": 0.0,
+        "landing": null,
+        "reason": "короткий визит"
+      },
+      {
+        "query": "гк рефлама что делать",
+        "source": "metrika",
+        "visits_28d": 1.0,
+        "bounce_rate": 100.0,
+        "landing": null,
+        "reason": "высокий отказ — страница не отвечает на запрос; короткий визит"
+      },
+      {
+        "query": "горбачев юрий александрович",
+        "source": "metrika",
+        "visits_28d": 1.0,
+        "bounce_rate": 0.0,
+        "landing": null,
+        "reason": "короткий визит"
+      },
+      {
+        "query": "дмитрий регистрация товарных знаков москва",
+        "source": "metrika",
+        "visits_28d": 1.0,
+        "bounce_rate": 0.0,
+        "landing": null,
+        "reason": "короткий визит"
+      },
+      {
+        "query": "договор франчайзинга стороны",
+        "source": "metrika",
+        "visits_28d": 1.0,
+        "bounce_rate": 100.0,
+        "landing": null,
+        "reason": "высокий отказ — страница не отвечает на запрос; короткий визит"
+      },
+      {
+        "query": "домен в виде нма",
+        "source": "metrika",
+        "visits_28d": 1.0,
+        "bounce_rate": 0.0,
+        "landing": null,
+        "reason": "короткий визит"
+      },
+      {
+        "query": "дубль права на видео принадлежат ооо",
+        "source": "metrika",
+        "visits_28d": 1.0,
+        "bounce_rate": 0.0,
+        "landing": null,
+        "reason": "короткий визит"
+      },
+      {
+        "query": "заказчик заказал создание видеоролика купленной продукции с товарным знаком продавца. законно ли это",
+        "source": "metrika",
+        "visits_28d": 1.0,
+        "bounce_rate": 0.0,
+        "landing": null,
+        "reason": "короткий визит"
+      },
+      {
+        "query": "изменить логотип россия 4",
+        "source": "metrika",
+        "visits_28d": 1.0,
+        "bounce_rate": 100.0,
+        "landing": null,
+        "reason": "высокий отказ — страница не отвечает на запрос; короткий визит"
       },
       {
         "query": "изображения из игры роспатент",
@@ -3402,7 +3546,7 @@
         "reason": "короткий визит"
       },
       {
-        "query": "использование в тв передаче логотипов брендов",
+        "query": "как безопасно делать логотип сейчас",
         "source": "metrika",
         "visits_28d": 1.0,
         "bounce_rate": 0.0,
@@ -3410,15 +3554,7 @@
         "reason": "короткий визит"
       },
       {
-        "query": "как доработать логотип",
-        "source": "metrika",
-        "visits_28d": 1.0,
-        "bounce_rate": 100.0,
-        "landing": null,
-        "reason": "высокий отказ — страница не отвечает на запрос; короткий визит"
-      },
-      {
-        "query": "как зарегистрировать торговую марку самостоятельно в россии на физическое лицо",
+        "query": "как бывшему директору исключить себя жз егрюл",
         "source": "metrika",
         "visits_28d": 1.0,
         "bounce_rate": 0.0,
@@ -3426,7 +3562,7 @@
         "reason": "короткий визит"
       },
       {
-        "query": "как проверить есть ци бренд на вайлдберриз для начинающих",
+        "query": "как добавить свой бренд на вайлдберриз",
         "source": "metrika",
         "visits_28d": 1.0,
         "bounce_rate": 0.0,
@@ -3434,7 +3570,31 @@
         "reason": "небрендовый информационный запрос с единичными визитами — потенциал роста позиций"
       },
       {
-        "query": "как проверить зарегистрирован ли товарный знак",
+        "query": "как зарегистрировать бренд одежды",
+        "source": "metrika",
+        "visits_28d": 1.0,
+        "bounce_rate": 0.0,
+        "landing": null,
+        "reason": "короткий визит"
+      },
+      {
+        "query": "как подать возражение на регистрацию товарного знака",
+        "source": "metrika",
+        "visits_28d": 1.0,
+        "bounce_rate": 0.0,
+        "landing": null,
+        "reason": "небрендовый информационный запрос с единичными визитами — потенциал роста позиций"
+      },
+      {
+        "query": "как проверить занят ли бренд на вб",
+        "source": "metrika",
+        "visits_28d": 1.0,
+        "bounce_rate": 100.0,
+        "landing": null,
+        "reason": "высокий отказ — страница не отвечает на запрос; короткий визит"
+      },
+      {
+        "query": "как продавать товары из китая на wildberries",
         "source": "metrika",
         "visits_28d": 1.0,
         "bounce_rate": 100.0,
@@ -3450,12 +3610,12 @@
         "reason": "короткий визит"
       },
       {
-        "query": "конкурент зарегистрировал товарный знак первым",
+        "query": "когда в ссср появился лейкопластырь",
         "source": "metrika",
         "visits_28d": 1.0,
-        "bounce_rate": 100.0,
+        "bounce_rate": 0.0,
         "landing": null,
-        "reason": "высокий отказ — страница не отвечает на запрос; короткий визит"
+        "reason": "короткий визит"
       },
       {
         "query": "лирайт портал студента",
@@ -3466,7 +3626,23 @@
         "reason": "высокий отказ — страница не отвечает на запрос; короткий визит"
       },
       {
-        "query": "логотип происхождение",
+        "query": "личная переписка является объектом авторского права",
+        "source": "metrika",
+        "visits_28d": 1.0,
+        "bounce_rate": 0.0,
+        "landing": null,
+        "reason": "короткий визит"
+      },
+      {
+        "query": "лоуэнхайм, фредерик а., «промышленные химикаты»",
+        "source": "metrika",
+        "visits_28d": 1.0,
+        "bounce_rate": 0.0,
+        "landing": null,
+        "reason": "короткий визит"
+      },
+      {
+        "query": "машины мкту",
         "source": "metrika",
         "visits_28d": 1.0,
         "bounce_rate": 100.0,
@@ -3490,20 +3666,12 @@
         "reason": "высокий отказ — страница не отвечает на запрос; короткий визит"
       },
       {
-        "query": "можно ли в своём видео на ютуб показывать логотипы известных брендов",
+        "query": "можно ли использовать картины художников в рекламе",
         "source": "metrika",
         "visits_28d": 1.0,
         "bounce_rate": 0.0,
         "landing": null,
-        "reason": "небрендовый информационный запрос с единичными визитами — потенциал роста позиций"
-      },
-      {
-        "query": "можно ли в своём видео показывать чужой товарный знак и фирменное наименрвание",
-        "source": "metrika",
-        "visits_28d": 1.0,
-        "bounce_rate": 0.0,
-        "landing": null,
-        "reason": "небрендовый информационный запрос с единичными визитами — потенциал роста позиций"
+        "reason": "короткий визит"
       },
       {
         "query": "можно ли использовать логотип ютуба",
@@ -3522,7 +3690,7 @@
         "reason": "высокий отказ — страница не отвечает на запрос; короткий визит"
       },
       {
-        "query": "можно ли использовать логотипы компаний в саоём видео",
+        "query": "можно ли публиковать фотографии картин из музея в соцсетях",
         "source": "metrika",
         "visits_28d": 1.0,
         "bounce_rate": 0.0,
@@ -3530,15 +3698,7 @@
         "reason": "короткий визит"
       },
       {
-        "query": "на практике логотип йа видео что этэ",
-        "source": "metrika",
-        "visits_28d": 1.0,
-        "bounce_rate": 100.0,
-        "landing": null,
-        "reason": "высокий отказ — страница не отвечает на запрос; короткий визит"
-      },
-      {
-        "query": "неохраняемые слова для названия магазина",
+        "query": "можно ли считать домен нма",
         "source": "metrika",
         "visits_28d": 1.0,
         "bounce_rate": 0.0,
@@ -3546,7 +3706,7 @@
         "reason": "короткий визит"
       },
       {
-        "query": "нет бренда на валбересе что это значит",
+        "query": "образец ответа на претензию по использованию двух одинаковых товарных знака",
         "source": "metrika",
         "visits_28d": 1.0,
         "bounce_rate": 0.0,
@@ -3554,15 +3714,7 @@
         "reason": "небрендовый информационный запрос с единичными визитами — потенциал роста позиций"
       },
       {
-        "query": "образец письма извинения по использованию товарного знака",
-        "source": "metrika",
-        "visits_28d": 1.0,
-        "bounce_rate": 100.0,
-        "landing": null,
-        "reason": "высокий отказ — страница не отвечает на запрос; короткий визит"
-      },
-      {
-        "query": "ответ на претензию о товарном знаке",
+        "query": "патентные услуги",
         "source": "metrika",
         "visits_28d": 1.0,
         "bounce_rate": 0.0,
@@ -3570,7 +3722,7 @@
         "reason": "небрендовый информационный запрос с единичными визитами — потенциал роста позиций"
       },
       {
-        "query": "патентные бюро владивосток",
+        "query": "патентование мобильного приложения",
         "source": "metrika",
         "visits_28d": 1.0,
         "bounce_rate": 0.0,
@@ -3586,7 +3738,7 @@
         "reason": "короткий визит"
       },
       {
-        "query": "сделала перевод книги а кому это надо",
+        "query": "при инвентаризации нма 2026 год что считается инвентаризируется наличие каких документов нма должно быть какими документами отразить инвентаризацию нма какие столбцы должны быть",
         "source": "metrika",
         "visits_28d": 1.0,
         "bounce_rate": 0.0,
@@ -3594,20 +3746,36 @@
         "reason": "короткий визит"
       },
       {
-        "query": "сенатова валерия станиславовна",
+        "query": "пропустит ли ютуб видео если перелать чужой значок и себе вставить в видео",
         "source": "metrika",
         "visits_28d": 1.0,
-        "bounce_rate": 100.0,
+        "bounce_rate": 0.0,
         "landing": null,
-        "reason": "высокий отказ — страница не отвечает на запрос; короткий визит"
+        "reason": "короткий визит"
       },
       {
-        "query": "смог зарегистрировать товарный знак из-за ранее",
+        "query": "регистрация товарного знака для wildberries",
         "source": "metrika",
         "visits_28d": 1.0,
         "bounce_rate": 0.0,
         "landing": null,
         "reason": "небрендовый информационный запрос с единичными визитами — потенциал роста позиций"
+      },
+      {
+        "query": "стоимость возражения о предоставлении правовой охраны товарному знаку",
+        "source": "metrika",
+        "visits_28d": 1.0,
+        "bounce_rate": 0.0,
+        "landing": null,
+        "reason": "небрендовый информационный запрос с единичными визитами — потенциал роста позиций"
+      },
+      {
+        "query": "стоит ли разработчику регистрировать в роспатенте право на созданное им мобильное приложение если он планирует размещать его в магазинах электронных приложений",
+        "source": "metrika",
+        "visits_28d": 1.0,
+        "bounce_rate": 0.0,
+        "landing": null,
+        "reason": "короткий визит"
       },
       {
         "query": "товарные знаки проверить онлайн",
@@ -3616,6 +3784,30 @@
         "bounce_rate": 100.0,
         "landing": null,
         "reason": "высокий отказ — страница не отвечает на запрос; короткий визит"
+      },
+      {
+        "query": "удавалось ли удалить со складчины",
+        "source": "metrika",
+        "visits_28d": 1.0,
+        "bounce_rate": 100.0,
+        "landing": null,
+        "reason": "высокий отказ — страница не отвечает на запрос; короткий визит"
+      },
+      {
+        "query": "ц1 горбачев юрий александрович",
+        "source": "metrika",
+        "visits_28d": 1.0,
+        "bounce_rate": 100.0,
+        "landing": null,
+        "reason": "высокий отказ — страница не отвечает на запрос; короткий визит"
+      },
+      {
+        "query": "что означает на валберис нет бренда",
+        "source": "metrika",
+        "visits_28d": 1.0,
+        "bounce_rate": 0.0,
+        "landing": null,
+        "reason": "короткий визит"
       },
       {
         "query": "что означает нет бренда",
@@ -3640,81 +3832,107 @@
         "bounce_rate": 0.0,
         "landing": null,
         "reason": "короткий визит"
+      },
+      {
+        "query": "является ли логотип компании в видео рекламой",
+        "source": "metrika",
+        "visits_28d": 1.0,
+        "bounce_rate": 0.0,
+        "landing": null,
+        "reason": "небрендовый информационный запрос с единичными визитами — потенциал роста позиций"
+      },
+      {
+        "query": "является ли официальное письмо интеллектуальной собственностью",
+        "source": "metrika",
+        "visits_28d": 1.0,
+        "bounce_rate": 0.0,
+        "landing": null,
+        "reason": "короткий визит"
       }
     ],
     "article_topic_candidates": [
       {
         "topic": "Товарные знаки: регистрация, возражения, споры",
         "evidence_queries": [
-          "регистрация товарного знака под ключ",
-          "без ошибок как сохранить бренд",
-          "возражение на решение роспатента о выдаче",
-          "инфо для регистрации тз в троис",
-          "использование в тв передаче логотипов брендов",
-          "как проверить есть ци бренд на вайлдберриз для начинающих",
-          "как проверить зарегистрирован ли товарный знак",
-          "конкурент зарегистрировал товарный знак первым"
+          "что значит нет бренда",
+          "в валберисе пишут нет бренда как понять",
+          "в какой срок можно подать возражение против регистрации товарного знака",
+          "возражение против регистрации товарного знака",
+          "вывеска с товарный знак случайно попал в рекламу",
+          "дмитрий регистрация товарных знаков москва",
+          "заказчик заказал создание видеоролика купленной продукции с товарным знаком продавца. законно ли это",
+          "инфо для регистрации тз в троис"
         ],
-        "query_count": 41
-      },
-      {
-        "topic": "Логотипы и чужие эмблемы в контенте/видео",
-        "evidence_queries": [
-          "если использовал чужой логотип в ролике про юмор",
-          "использование в тв передаче логотипов брендов",
-          "как доработать логотип",
-          "логотип происхождение",
-          "можно ли в своём видео на ютуб показывать логотипы известных брендов",
-          "можно ли использовать логотип ютуба",
-          "можно ли использовать логотипы каналов",
-          "можно ли использовать логотипы компаний в саоём видео"
-        ],
-        "query_count": 13
+        "query_count": 44
       },
       {
         "topic": "Промышленный дизайн и патенты",
         "evidence_queries": [
-          "возражение на решение роспатента о выдаче",
           "изображения из игры роспатент",
-          "патентные бюро владивосток",
+          "патентные услуги",
+          "патентование мобильного приложения",
           "после отказ патент пп3.9.ст.18.закона куда обращаться можно",
+          "стоит ли разработчику регистрировать в роспатенте право на созданное им мобильное приложение если он планирует размещать его в магазинах электронных приложений",
           "регистрация мобильного приложения в роспатенте",
           "патентование дизайна",
-          "решением роспатента от 12 апреля 2022 г. досрочно прекращена правовая охрана товарного знака зао «рассвет» в виде шахматной фигуры ферзя на голубом фоне, так как он не использовался в течение 3 лет со дня выдачи свидетельства. первоначальная стоимость товарного знака по данным бухгалтерского учета зао «рассвет» составляла 125 000 руб., срок действия свидетельства на товарный знак – 10 лет; пошлина",
-          "лирейт патентное бюро"
+          "решением роспатента от 12 апреля 2022 г. досрочно прекращена правовая охрана товарного знака зао «рассвет» в виде шахматной фигуры ферзя на голубом фоне, так как он не использовался в течение 3 лет со дня выдачи свидетельства. первоначальная стоимость товарного знака по данным бухгалтерского учета зао «рассвет» составляла 125 000 руб., срок действия свидетельства на товарный знак – 10 лет; пошлина"
         ],
-        "query_count": 10
+        "query_count": 11
+      },
+      {
+        "topic": "Логотипы и чужие эмблемы в контенте/видео",
+        "evidence_queries": [
+          "изменить логотип россия 4",
+          "как безопасно делать логотип сейчас",
+          "можно ли использовать логотип ютуба",
+          "можно ли использовать логотипы каналов",
+          "является ли логотип компании в видео рекламой",
+          "защитить логотип",
+          "можно ли использовать логотип и название компании или бренда в познавательном клипе во вконтакте",
+          "можно ли использовать логотип и название компании или бренда в познавательном клипе во вконтакте где мы рассказываем об успешных кейсах маргетинга"
+        ],
+        "query_count": 9
       },
       {
         "topic": "Авторское право: сроки, вознаграждение, нарушения",
         "evidence_queries": [
-          "авторское вознаграждение размер и порядок в 2026 году",
-          "если в тик ток выгружать скриншоты с игры найди отличия нарушить ли это авторские права",
+          "личная переписка является объектом авторского права",
           "авторский гонорар онлайн флекс",
           "можно ли использовать картину художника в посте без авторских прав",
           "авторское письмо",
           "нарушение товарного знака на маркетплейсе gpg.ru/magazine/trademark/tovarnyy-znak-dlya-marketpleysov-ozon-i-wildberries.html"
         ],
-        "query_count": 6
+        "query_count": 5
       },
       {
         "topic": "Переводы и публикация переводов",
         "evidence_queries": [
-          "сделала перевод книги а кому это надо",
           "можно ли публиковать в своем блоге переводы статей из зарубежных журналов?",
           "нужно ли получать разрешение на перевод художественного произведения с иностранного языка на русский?"
         ],
-        "query_count": 3
+        "query_count": 2
+      },
+      {
+        "topic": "Франчайзинг и договоры (лицензии, отчуждение)",
+        "evidence_queries": [
+          "договор франчайзинга стороны"
+        ],
+        "query_count": 1
       }
     ]
   },
   "new_topics_status": "есть новые темы",
   "new_topics": [
     {
-      "topic": "Товарные знаки: регистрация, возражения, споры",
+      "topic": "Логотипы и чужие эмблемы в контенте/видео",
       "new_queries": [
-        "как проверить зарегистрирован ли товарный знак",
-        "конкурент зарегистрировал товарный знак первым"
+        "как безопасно делать логотип сейчас"
+      ]
+    },
+    {
+      "topic": "Авторское право: сроки, вознаграждение, нарушения",
+      "new_queries": [
+        "личная переписка является объектом авторского права"
       ]
     }
   ],
@@ -3723,51 +3941,43 @@
     "lireate.com": {
       "totals": {
         "last7": {
-          "visits": 8045.0,
-          "users": 6481.0,
-          "bounce_rate": 40.32,
-          "page_depth": 1.01,
-          "avg_duration_sec": 55.14
+          "visits": 223.0,
+          "users": 196.0,
+          "bounce_rate": 52.91,
+          "page_depth": 1.03,
+          "avg_duration_sec": 36.07
         },
         "prev7": {
-          "visits": 595.0,
-          "users": 567.0,
-          "bounce_rate": 73.11,
+          "visits": 7672.0,
+          "users": 6085.0,
+          "bounce_rate": 47.45,
           "page_depth": 1.01,
-          "avg_duration_sec": 17.8
+          "avg_duration_sec": 55.27
         },
         "last28": {
-          "visits": 8740.0,
-          "users": 7121.0,
-          "bounce_rate": 42.71,
+          "visits": 21060.0,
+          "users": 16205.0,
+          "bounce_rate": 44.65,
           "page_depth": 1.01,
-          "avg_duration_sec": 52.08
+          "avg_duration_sec": 55.3
         }
       },
       "sources_last7": [
         {
           "source": "Переходы по рекламе",
-          "visits": 7828.0
-        },
-        {
-          "source": "Переходы с сохранённых страниц",
-          "visits": 85.0
+          "visits": 184.0
         },
         {
           "source": "Прямые заходы",
-          "visits": 61.0
+          "visits": 17.0
         },
         {
           "source": "Переходы из поисковых систем",
-          "visits": 10.0
-        },
-        {
-          "source": "Переходы по ссылкам на сайтах",
-          "visits": 5.0
+          "visits": 1.0
         },
         {
           "source": "Переходы из социальных сетей",
-          "visits": 4.0
+          "visits": 1.0
         }
       ]
     },
