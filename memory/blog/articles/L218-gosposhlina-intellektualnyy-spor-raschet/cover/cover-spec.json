@@ -1,0 +1,33 @@
+{
+  "headline_lines": [
+    "Госпошлина в",
+    "споре по ИС"
+  ],
+  "highlight": "Госпошлина",
+  "sticky_text": "333.21",
+  "sticky_underline": "333.21",
+  "sticky_color": "yellow",
+  "badge_label": "ИС",
+  "label_chips": [
+    [
+      "арбитраж",
+      "white"
+    ],
+    [
+      "СИП",
+      "black"
+    ],
+    [
+      "расчёт",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "Сверить",
+  "ui_card_rows": [
+    "суд",
+    "сумма",
+    "КБК"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": "цена иска · подпункт · платёжка"
+}
