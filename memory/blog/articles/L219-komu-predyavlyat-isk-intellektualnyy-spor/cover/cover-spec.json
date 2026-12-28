@@ -1,0 +1,33 @@
+{
+  "headline_lines": [
+    "Кому предъявить",
+    "иск по ИС"
+  ],
+  "highlight": "иск",
+  "sticky_text": "1253.1",
+  "sticky_underline": "1253.1",
+  "sticky_color": "yellow",
+  "badge_label": "ИС",
+  "label_chips": [
+    [
+      "продавец",
+      "white"
+    ],
+    [
+      "домен",
+      "black"
+    ],
+    [
+      "посредник",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "Выбор ответчика",
+  "ui_card_rows": [
+    "нарушитель",
+    "площадка",
+    "владелец сайта"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": "кто пользователь · кто посредник · соответчики"
+}

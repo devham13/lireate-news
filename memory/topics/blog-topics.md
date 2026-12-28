@@ -5075,3 +5075,71 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **primary_query:** заказчик повторно использует мое видео: можно ли требовать оплату
 - **article_mode:** B
 - **target_service:** zashchita_avtorskih_prav
+
+## L218 — Госпошлина в интеллектуальном споре: как проверить расчёт
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 15
+- **lireate_category_name:** Бизнес
+- **slug:** gosposhlina-intellektualnyy-spor-raschet
+- **h1:** Госпошлина в интеллектуальном споре: как проверить расчёт
+- **title:** Госпошлина в интеллектуальном споре: как проверить расчёт
+- **seo_title:** Госпошлина в интеллектуальном споре: проверка расчёта
+- **description:** Госпошлина по интеллектуальным спорам: сверка суммы по ст. 333.21 и 333.19 НК РФ (259-ФЗ), арбитраж, СИП и ГПК. Таблица и чек-лист до подачи иска.
+- **lireate_seo_url:** gosposhlina_v_intellektualnom_spore_kak_proverit_raschet
+- **primary_query:** госпошлина по интеллектуальным спорам
+- **article_mode:** B
+- **target_service:** yurist_po_intellektualnoy_sobstvennosti
+
+## L219 — К кому предъявлять иск: продавец, площадка или владелец сайта
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 15
+- **lireate_category_name:** Бизнес
+- **slug:** komu-predyavlyat-isk-intellektualnyy-spor
+- **h1:** К кому предъявлять иск: продавец, площадка или владелец сайта
+- **title:** К кому предъявлять иск: продавец, площадка или владелец сайта
+- **seo_title:** Надлежащий ответчик по интеллектуальному спору: кому иск
+- **description:** Надлежащий ответчик по интеллектуальному спору: продавец, маркетплейс, владелец сайта или хостер. Ст. 1250 и 1253.1 ГК РФ, соответчики и чек-лист до иска.
+- **lireate_seo_url:** k_komu_predyavlyat_isk_prodavec_ploschadka_ili_vladelec_sayta
+- **primary_query:** надлежащий ответчик по интеллектуальному спору
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav
+
+## L220 — Экспертиза в интеллектуальном споре: когда и зачем нужна
+
+- **status:** written
+- **priority:** P2
+- **site:** lireate
+- **lireate_category_id:** 15
+- **lireate_category_name:** Бизнес
+- **slug:** ekspertiza-intellektualnyy-spor
+- **h1:** Экспертиза в интеллектуальном споре: когда и зачем нужна
+- **title:** Экспертиза в интеллектуальном споре: когда и зачем нужна
+- **seo_title:** Судебная экспертиза по интеллектуальным правам: когда нужна
+- **description:** Судебная экспертиза по интеллектуальным правам: виды заключений по ТЗ, авторскому тексту и ПО, вопросы эксперту, сроки и проверка выводов без упора на патенты.
+- **lireate_seo_url:** ekspertiza_v_intellektualnom_spore_kogda_i_zachem_nuzhna
+- **primary_query:** судебная экспертиза по интеллектуальным правам
+- **article_mode:** B
+- **target_service:** yurist_po_intellektualnoy_sobstvennosti
+
+## L221 — Мой рисунок печатают на мерче без разрешения: что делать?
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 17
+- **lireate_category_name:** Авторское право
+- **slug:** risunok-na-merche-bez-razresheniya
+- **h1:** Мой рисунок печатают на мерче без разрешения: что делать?
+- **title:** Рисунок на мерче без разрешения: что делать автору
+- **seo_title:** Рисунок на мерче без согласия: что делать автору
+- **description:** Мой рисунок печатают на мерче без разрешения — что делать: фиксация карточки, претензия, компенсация по ст. 1301 ГК РФ. Маршрут для художника, не для продавца.
+- **lireate_seo_url:** moy_risunok_pechatayut_na_merche_bez_razresheniya_chto_delat
+- **primary_query:** мой рисунок печатают на мерче без разрешения что делать
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav
