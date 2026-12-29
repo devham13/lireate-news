@@ -5143,3 +5143,71 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **primary_query:** мой рисунок печатают на мерче без разрешения что делать
 - **article_mode:** B
 - **target_service:** zashchita_avtorskih_prav
+
+## L222 — Обеспечительные меры по интеллектуальным спорам: что обосновать в заявлении
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 15
+- **lireate_category_name:** Бизнес
+- **slug:** obespechitelnye-mery-intellektualnyy-spor
+- **h1:** Обеспечительные меры по интеллектуальным спорам: что обосновать в заявлении
+- **title:** Обеспечительные меры по интеллектуальным спорам: что обосновать в заявлении
+- **seo_title:** Обеспечительные меры в споре по ИС: что обосновать
+- **description:** Обеспечительные меры по интеллектуальным спорам: что обосновать в заявлении, какие документы приложить и чем отличаются правила АПК и ГПК.
+- **lireate_seo_url:** obespechitelnye_mery_po_intellektualnym_sporam_chto_obosnovat_v_zayavlenii
+- **primary_query:** обеспечительные меры по интеллектуальным спорам
+- **article_mode:** B
+- **target_service:** yurist_po_intellektualnoy_sobstvennosti
+
+## L223 — Судебные расходы по интеллектуальным спорам: оценка и взыскание
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 15
+- **lireate_category_name:** Бизнес
+- **slug:** sudebnye-rashody-intellektualnyy-spor
+- **h1:** Судебные расходы по интеллектуальным спорам: оценка и взыскание
+- **title:** Судебные расходы по интеллектуальным спорам: оценка и взыскание
+- **seo_title:** Судебные расходы по интеллектуальным спорам: оценка
+- **description:** Судебные расходы по интеллектуальным спорам: оценка бюджета дела, взыскание расходов на юриста, экспертизу и нотариуса. Разумность в СИП и госпошлина отдельно.
+- **lireate_seo_url:** sudebnye_rashody_po_intellektualnym_sporam_ocenka_i_vzyskanie
+- **primary_query:** судебные расходы по интеллектуальным спорам
+- **article_mode:** B
+- **target_service:** yurist_po_intellektualnoy_sobstvennosti
+
+## L224 — Обжалование решения по интеллектуальным правам: апелляция и кассация
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 15
+- **lireate_category_name:** Бизнес
+- **slug:** apellyatsiya-kassatsiya-intellektualnyy-spor
+- **h1:** Обжалование решения по интеллектуальным правам: апелляция и кассация
+- **title:** Обжалование решения по интеллектуальным правам: апелляция и кассация
+- **seo_title:** Обжалование решения по интеллектуальным правам: апелляция
+- **description:** Обжалование решения по интеллектуальным правам: срок апелляции, кассационная жалоба в СИП, документы к жалобе и чем апелляция отличается от кассации.
+- **lireate_seo_url:** obzhalovanie_resheniya_po_intellektualnym_pravam_apellyaciya_i_kassaciya
+- **primary_query:** обжалование решения по интеллектуальным правам
+- **article_mode:** B
+- **target_service:** yurist_po_intellektualnoy_sobstvennosti
+
+## L225 — Конкурент скопировал мою одежду: как защитить дизайн?
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 17
+- **lireate_category_name:** Авторское право
+- **slug:** kopirovanie-odezhdy-dizayn
+- **h1:** Конкурент скопировал мою одежду: как защитить дизайн?
+- **title:** Конкурент скопировал одежду: как защитить дизайн
+- **seo_title:** Конкурент скопировал мою одежду: как защитить дизайн
+- **description:** Конкурент скопировал мою одежду: как защитить дизайн принта, эскиза и фасона. Что подтвердить документами: авторское право, промобразец или знак.
+- **lireate_seo_url:** konkurent_skopiroval_moyu_odezhdu_kak_zashchitit_dizayn
+- **primary_query:** конкурент скопировал мою одежду как защитить дизайн
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav
