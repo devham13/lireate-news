@@ -33,24 +33,22 @@
       "error": null
     },
     {
-      "url": "/skrinshotyi_iz_igr_i_filmov_rasprostranyayutsya_li_na_nix_avtorskie_prava",
-      "status": 200,
-      "ok": true,
-      "method": "HEAD",
-      "error": null,
+      "url": "/skrinshotyi_iz_igr_i_filmov_rasprostranyayutsya_li_na_nix_avtorskie_prava/",
       "kind": "internal_relative",
-      "skipped": false,
-      "checked_url": "/skrinshotyi_iz_igr_i_filmov_rasprostranyayutsya_li_na_nix_avtorskie_prava"
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": "relative link; pass --site-base to verify"
     },
     {
-      "url": "/konkurent_skopiroval_moyu_odezhdu_kak_zashchitit_dizayn",
-      "status": 200,
-      "ok": true,
-      "method": "HEAD",
-      "error": null,
+      "url": "/konkurent_skopiroval_moyu_odezhdu_kak_zashchitit_dizayn/",
       "kind": "internal_relative",
-      "skipped": false,
-      "checked_url": "/konkurent_skopiroval_moyu_odezhdu_kak_zashchitit_dizayn"
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": "relative link; pass --site-base to verify"
     },
     {
       "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/a68c2e03d7967da86ff598906972cd025196845e/",
@@ -126,23 +124,21 @@
     },
     {
       "url": "/patent_prom_obr",
-      "status": 200,
-      "ok": true,
-      "method": "HEAD",
-      "error": null,
       "kind": "internal_relative",
-      "skipped": false,
-      "checked_url": "/patent_prom_obr"
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": "relative link; pass --site-base to verify"
     },
     {
-      "url": "/registraciya_tovarnogo_znaka",
-      "status": 200,
-      "ok": true,
-      "method": "HEAD",
-      "error": null,
+      "url": "/registraciya_tovarnogo_znaka/",
       "kind": "internal_relative",
-      "skipped": false,
-      "checked_url": "/registraciya_tovarnogo_znaka"
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": "relative link; pass --site-base to verify"
     },
     {
       "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/44bf2477089f6ece7185aaf3e37bae5ace2954cf/",
@@ -154,14 +150,13 @@
       "error": null
     },
     {
-      "url": "/zashchita_avtorskih_prav",
-      "status": 200,
-      "ok": true,
-      "method": "HEAD",
-      "error": null,
+      "url": "/zashchita_avtorskih_prav/",
       "kind": "internal_relative",
-      "skipped": false,
-      "checked_url": "/zashchita_avtorskih_prav"
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": "relative link; pass --site-base to verify"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "source": "memory/blog/articles/L228-sotrudnik-peredal-informaciyu-konkurentu/article.html",
-  "total_links": 8,
+  "total_links": 13,
   "failed_count": 0,
   "privacy_policy_violations": [],
   "verdict": "pass",
@@ -24,7 +24,7 @@
       "error": null
     },
     {
-      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/f8743d677137889f4c521c9e3e17a5d837ed54bf/",
       "kind": "external",
       "status": null,
       "ok": true,
@@ -33,14 +33,22 @@
       "error": null
     },
     {
-      "url": "/sluzhebnoe-proizvedenie-prava-sotrudnika",
-      "status": 200,
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/138e4dc6c25427ed91c90877d4fa9119ea62a634/",
+      "kind": "external",
+      "status": null,
       "ok": true,
-      "method": "HEAD",
-      "error": null,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "/sluzhebnoe-proizvedenie-prava-sotrudnika/",
       "kind": "internal_relative",
-      "skipped": false,
-      "checked_url": "/sluzhebnoe-proizvedenie-prava-sotrudnika"
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": "relative link; pass --site-base to verify"
     },
     {
       "url": "https://www.consultant.ru/document/cons_doc_LAW_34683/",
@@ -61,17 +69,52 @@
       "error": null
     },
     {
-      "url": "/yurist_po_intellektualnoy_sobstvennosti",
-      "status": 200,
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_5142/c1cbc60ba2b77d2acc7884f02c80b239e0a5e810/",
+      "kind": "external",
+      "status": null,
       "ok": true,
-      "method": "HEAD",
-      "error": null,
-      "kind": "internal_relative",
-      "skipped": false,
-      "checked_url": "/yurist_po_intellektualnoy_sobstvennosti"
+      "skipped": true,
+      "method": null,
+      "error": null
     },
     {
-      "url": "https://www.consultant.ru/document/cons_doc_LAW_5142/",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/50adc0a304622c2a2733f9933536983b5c475a2e/",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/f58d81812816dd0c72a0d04432ce3b8b0e74cc1b/",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_5142/3d482473916d866a40ae4e2f7ba06b4c0a7c8e0f/",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "/yurist_po_intellektualnoy_sobstvennosti/",
+      "kind": "internal_relative",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": "relative link; pass --site-base to verify"
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_5142/a992ff0519e81b1a597c60e6dffb14f61bc5e1a/",
       "kind": "external",
       "status": null,
       "ok": true,
