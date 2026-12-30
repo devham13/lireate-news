@@ -5211,3 +5211,71 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **primary_query:** конкурент скопировал мою одежду как защитить дизайн
 - **article_mode:** B
 - **target_service:** zashchita_avtorskih_prav
+
+## L226 — Как исполнить решение о защите интеллектуальных прав
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 15
+- **lireate_category_name:** Бизнес
+- **slug:** ispolnenie-resheniya-intellektualnye-prava
+- **h1:** Как исполнить решение о защите интеллектуальных прав
+- **title:** Как исполнить решение о защите интеллектуальных прав
+- **seo_title:** Исполнение решения по защите интеллектуальных прав
+- **description:** Исполнение решения по защите интеллектуальных прав: взыскание компенсации, запреты, удаление контента, сроки и действия через приставов или банк.
+- **lireate_seo_url:** kak_ispolnit_reshenie_o_zashchite_intellektualnyh_prav
+- **primary_query:** исполнение решения по интеллектуальным правам
+- **article_mode:** B
+- **target_service:** yurist_po_intellektualnoy_sobstvennosti
+
+## L227 — Как искать и проверять практику по интеллектуальному спору
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 15
+- **lireate_category_name:** Бизнес
+- **slug:** sudebnaya-praktika-intellektualnye-spory
+- **h1:** Как искать и проверять практику по интеллектуальному спору
+- **title:** Как искать и проверять практику по интеллектуальному спору
+- **seo_title:** Судебная практика по ИС: поиск и проверка дел
+- **description:** Судебная практика по интеллектуальным правам: поиск на kad.arbitr.ru и в СИП, проверка карточки дела, инстанций и сопоставление фактов без выдуманных исходов.
+- **lireate_seo_url:** kak_iskat_i_proveryat_praktiku_po_intellektualnomu_sporu
+- **primary_query:** судебная практика по интеллектуальным правам
+- **article_mode:** B
+- **target_service:** yurist_po_intellektualnoy_sobstvennosti
+
+## L228 — Сотрудник передал информацию конкуренту: как готовить доказательства
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 15
+- **lireate_category_name:** Бизнес
+- **slug:** sotrudnik-peredal-informaciyu-konkurentu
+- **h1:** Сотрудник передал информацию конкуренту: как готовить доказательства
+- **title:** Сотрудник передал информацию конкуренту: как готовить доказательства
+- **seo_title:** Утечка к конкуренту: как собрать доказательства
+- **description:** Сотрудник передал коммерческую тайну конкуренту: охраняемый объект, документы режима, цифровые следы и связь доступа с передачей для суда.
+- **lireate_seo_url:** sotrudnik_peredal_informaciyu_konkurentu_kak_gotovit_dokazatelstva
+- **primary_query:** сотрудник передал коммерческую тайну конкуренту
+- **article_mode:** B
+- **target_service:** yurist_po_intellektualnoy_sobstvennosti
+
+## L229 — Скопировали мою настольную игру: что можно защитить?
+
+- **status:** written
+- **priority:** P1
+- **site:** lireate
+- **lireate_category_id:** 17
+- **lireate_category_name:** Авторское право
+- **slug:** kopirovanie-nastolnoy-igry
+- **h1:** Скопировали мою настольную игру: что можно защитить?
+- **title:** Скопировали настольную игру: что можно защитить
+- **seo_title:** Скопировали мою настольную игру: что можно защитить?
+- **description:** Скопировали настольную игру: что охраняется по ГК РФ - арт, макет и текст правил, а не механика. Как собрать сравнение, документы и когда подключать юриста.
+- **lireate_seo_url:** skopirovali_moyu_nastolnuyu_igru_chto_mozhno_zashchitit
+- **primary_query:** скопировали мою настольную игру что можно защитить
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav
