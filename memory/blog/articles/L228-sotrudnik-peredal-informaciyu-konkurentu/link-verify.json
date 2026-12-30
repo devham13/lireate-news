@@ -1,0 +1,83 @@
+{
+  "source": "memory/blog/articles/L228-sotrudnik-peredal-informaciyu-konkurentu/article.html",
+  "total_links": 8,
+  "failed_count": 0,
+  "privacy_policy_violations": [],
+  "verdict": "pass",
+  "links": [
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_48699/0ca1b144b64eaa68cd80ca51ad37ac4047c47775/",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_48699/",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "/sluzhebnoe-proizvedenie-prava-sotrudnika",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/sluzhebnoe-proizvedenie-prava-sotrudnika"
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_34683/",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_48699/1baefc3a58183ff7712fb7baf06689440ed24c98/",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "/yurist_po_intellektualnoy_sobstvennosti",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/yurist_po_intellektualnoy_sobstvennosti"
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_5142/",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    }
+  ]
+}

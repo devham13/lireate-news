@@ -1,0 +1,66 @@
+{
+  "article": "memory/blog/articles/L228-sotrudnik-peredal-informaciyu-konkurentu/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 8,
+  "verified_facts_count": 1,
+  "unverified_facts_count": 7,
+  "facts": [
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "ые следы: почта, мессенджеры, облако и носители В 2026 году основной пласт доказательств — логи. Их нужно",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "90 дней",
+      "kind": "metric_or_duration",
+      "context": "ивной почты и SaaS срок хранения событий часто 30–90 дней, личные аккаунты сотрудника без суда вы не получи",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "6 ч",
+      "kind": "metric_or_duration",
+      "context": "линарное взыскание или увольнение по подп. «в» п. 6 ч. 1 ст. 81 ТК РФ при доказанном разглашении; иск о",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1472",
+      "kind": "large_number",
+      "context": "тся по ГК РФ при соглашении о неразглашении ( ст. 1472 ГК РФ ). База клиентов сама по себе не равна КТ: ч",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "193",
+      "kind": "large_number",
+      "context": "й ответственности при наличии доказательств ( ст. 193 ТК РФ ). Для будущего спора о КТ полезно, чтобы пр",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1476",
+      "kind": "large_number",
+      "context": "убытков, а с соглашением — договорные меры ( ст. 1476 ГК РФ ). База клиентов — отдельный пласт. Контакты",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1473",
+      "kind": "large_number",
+      "context": "с обязанностью сохранять конфиденциальность ( ст. 1473 ГК РФ ). Если технология передавалась контрагенту",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "196",
+      "kind": "large_number",
+      "context": "ель узнал или должен был узнать о нарушении ( ст. 196 ГК РФ ). Логи и носители собирают раньше — из-за р",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

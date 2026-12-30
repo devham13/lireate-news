@@ -1,0 +1,32 @@
+{
+  "headline_lines": [
+    "Исполнение решения по ИС"
+  ],
+  "highlight": "ИС",
+  "sticky_text": "лист",
+  "sticky_underline": "лист",
+  "sticky_color": "yellow",
+  "badge_label": "ИС",
+  "label_chips": [
+    [
+      "деньги",
+      "white"
+    ],
+    [
+      "запрет",
+      "black"
+    ],
+    [
+      "контент",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "После суда",
+  "ui_card_rows": [
+    "срок",
+    "лист",
+    "контроль"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": "деньги · запрет · удаление"
+}
