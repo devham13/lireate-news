@@ -1,0 +1,227 @@
+{
+  "article": "memory/blog/articles/L230-nda-kak-proveryayut-v-spore/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 31,
+  "verified_facts_count": 2,
+  "unverified_facts_count": 29,
+  "facts": [
+    {
+      "fact": "2016",
+      "kind": "date_or_year",
+      "context": "которых спор обычно рассыпается. В деле А56-92673/2016 суд взыскал штраф 400 000 ₽ и назвал существенными",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2025",
+      "kind": "date_or_year",
+      "context": "5 ст. 10 98-ФЗ ). Дата критична. В деле А40-74532/2025 суд отказал во взыскании неустойки по соглашению о",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2022",
+      "kind": "date_or_year",
+      "context": "ечень не был определён, положение утвердили 05.06.2022 после окончания отношений, ознакомления и учёта до",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2020",
+      "kind": "date_or_year",
+      "context": "ФЗ и при подписанном соглашении. В деле А45-18365/2020 отказали во взыскании 1 000 000 ₽: суды указали на",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2019",
+      "kind": "date_or_year",
+      "context": "о опубликованному обзору практики в деле А53-1024/2019 отказали во взыскании 1 000 000 ₽, потому что исте",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2021",
+      "kind": "date_or_year",
+      "context": "ентам после подписания соглашения. В деле А53-380/2021 документацию на насосы передали по акту и назвали",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "421",
+      "kind": "large_number",
+      "context": "договор, который стороны вправе заключить по ст. 421 ГК РФ . Коммерческая тайна в законе — режим конфид",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "3 98",
+      "kind": "large_number",
+      "context": "не любая бумага с пометкой «секретно» ( п. 1 ст. 3 98-ФЗ ). Практика неоднородна: в одних делах штраф в",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "333",
+      "kind": "large_number",
+      "context": "санкции Расчёт штрафа, заявление ответчика по ст. 333 ГК РФ Крупный штраф без связи с ценой договора и п",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 98",
+      "kind": "large_number",
+      "context": "тают установленным после пяти мер из ч. 1 и 2 ст. 10 98-ФЗ : перечень сведений; ограничение доступа и кон",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1 98",
+      "kind": "large_number",
+      "context": "никают с момента установления режима ( ч. 1 ст. 6.1 98-ФЗ ). Передача контрагенту по договору с обязанно",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "5 98",
+      "kind": "large_number",
+      "context": "труда, нарушения закона и другие категории из ст. 5 98-ФЗ . Если в претензии смешаны «секретный прайс» и",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "330",
+      "kind": "large_number",
+      "context": ", кредитор не обязан доказывать убытки ( п. 1 ст. 330 ГК РФ ). Если неустойки нет, остаются убытки за не",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "393",
+      "kind": "large_number",
+      "context": "таются убытки за неисполнение обязательства ( ст. 393 ГК РФ ). По общему правилу убытки взыскивают в час",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "394",
+      "kind": "large_number",
+      "context": ", это должно быть прямо записано в договоре ( ст. 394 ГК РФ ). Режим коммерческой тайны по 98-ФЗ. Наруше",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "14 98",
+      "kind": "large_number",
+      "context": "ле гражданско-правовую ответственность ( ч. 1 ст. 14 98-ФЗ ). Это основание сильнее, когда вы требуете за",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1465",
+      "kind": "large_number",
+      "context": "па и разумных мерах конфиденциальности ( п. 1 ст. 1465 ГК РФ ). Право действует, пока сохраняется конфиде",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1467",
+      "kind": "large_number",
+      "context": "ствует, пока сохраняется конфиденциальность ( ст. 1467 ГК РФ ). Нарушитель возмещает убытки, если иная от",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1472",
+      "kind": "large_number",
+      "context": "не предусмотрена законом или договором ( п. 1 ст. 1472 ГК РФ ). Кто не знал и не должен был знать о незак",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1471",
+      "kind": "large_number",
+      "context": "подрядчику, если договор не установил иное ( ст. 1471 ГК РФ ). NDA не заменяет условие о том, кому прина",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "727",
+      "kind": "large_number",
+      "context": "также сведения с режимом коммерческой тайны ( ст. 727 ГК РФ ). Для услуг это правило применяют, если оно",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "92673",
+      "kind": "large_number",
+      "context": ", без которых спор обычно рассыпается. В деле А56-92673/2016 суд взыскал штраф 400 000 ₽ и назвал существ",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "400 000",
+      "kind": "large_number",
+      "context": "сыпается. В деле А56-92673/2016 суд взыскал штраф 400 000 ₽ и назвал существенными условиями определение ко",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "11 98",
+      "kind": "large_number",
+      "context": "адателю режима полезны ознакомление и меры по ст. 11 98-ФЗ , но пакет спора с подрядчиком строится вокруг",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "74532",
+      "kind": "large_number",
+      "context": "( ч. 5 ст. 10 98-ФЗ ). Дата критична. В деле А40-74532/2025 суд отказал во взыскании неустойки по соглаш",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "18365",
+      "kind": "large_number",
+      "context": "им 98-ФЗ и при подписанном соглашении. В деле А45-18365/2020 отказали во взыскании 1 000 000 ₽: суды указ",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1 000 000",
+      "kind": "large_number",
+      "context": "ении. В деле А45-18365/2020 отказали во взыскании 1 000 000 ₽: суды указали на отсутствие режима коммерческой",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1024",
+      "kind": "large_number",
+      "context": "ем. По опубликованному обзору практики в деле А53-1024/2019 отказали во взыскании 1 000 000 ₽, потому чт",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "5126",
+      "kind": "large_number",
+      "context": "ормацию, обязанности по охране и срок. В деле А43-5126/2025 апелляция оставила взыскание 200 000 ₽ неуст",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "200 000",
+      "kind": "large_number",
+      "context": "В деле А43-5126/2025 апелляция оставила взыскание 200 000 ₽ неустойки: сведения направили контрагентам посл",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "3 000 000",
+      "kind": "large_number",
+      "context": "ровал предложение изделий на сайте; из заявленных 3 000 000 ₽ взыскали 1 000 000 ₽ после снижения по ст. 333",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

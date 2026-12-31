@@ -1,0 +1,26 @@
+{
+  "policy_id": "utility_only_v1",
+  "overall": "PASS",
+  "reports": [
+    {
+      "gate": "article",
+      "article_dir": "memory/blog/articles/L230-nda-kak-proveryayut-v-spore",
+      "status": "PASS",
+      "metrics": {
+        "numbered_list_items": 5,
+        "h2_sections": 12,
+        "faq_h3": 7,
+        "tables": 2,
+        "blockquotes": 2,
+        "ul_lists": 0,
+        "action_markers": 32,
+        "water_hits": []
+      },
+      "errors": [],
+      "warnings": [
+        "meta_ab.title_seo не содержит ключевые слова из primary_query: ['судебная', 'практика']",
+        "char_count=30815 вне 8500–9500"
+      ]
+    }
+  ]
+}

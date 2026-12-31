@@ -5279,3 +5279,75 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **primary_query:** скопировали мою настольную игру что можно защитить
 - **article_mode:** B
 - **target_service:** zashchita_avtorskih_prav
+
+## L230 — NDA и режим коммерческой тайны: что проверяют в споре
+
+- **status:** written
+- **priority:** P2
+- **search_intent:** how_to
+- **site:** lireate
+- **lireate_category_id:** 15
+- **lireate_category_name:** Бизнес
+- **slug:** nda-kak-proveryayut-v-spore
+- **h1:** NDA и режим коммерческой тайны: что проверяют в споре
+- **title:** NDA и режим коммерческой тайны: что проверяют в споре
+- **seo_title:** NDA и коммерческая тайна: что проверяют в споре
+- **description:** Как соотносятся соглашение о конфиденциальности, перечень информации и меры защиты. Какие документы нужны для требований о разглашении.
+- **lireate_seo_url:** nda_i_rezhim_kommercheskoy_taynyi_chto_proveryayut_v_spore
+- **primary_query:** nda судебная практика как проверить документы в споре
+- **article_mode:** B
+- **target_service:** yurist_po_intellektualnoy_sobstvennosti
+
+## L231 — Переработали чужое произведение: какие права проверять
+
+- **status:** new
+- **priority:** P2
+- **search_intent:** how_to
+- **site:** lireate
+- **lireate_category_id:** 17
+- **lireate_category_name:** Авторское право
+- **slug:** pererabotka-proizvedeniya-spor
+- **h1:** Переработали чужое произведение: какие права проверять
+- **title:** Переработали чужое произведение: какие права проверять
+- **seo_title:** Переработка произведения без согласия: какие права
+- **description:** Как определить исходное произведение, характер изменений и условия разрешенного использования. Какие доказательства нужны в споре о переработке.
+- **lireate_seo_url:** pererabotali_chuzhoe_proizvedenie_kakie_prava_proveryat
+- **primary_query:** переработка произведения без согласия автора как проверить права
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav
+
+## L232 — Не указали автора или изменили произведение: как готовить требования
+
+- **status:** new
+- **priority:** P2
+- **search_intent:** how_to
+- **site:** lireate
+- **lireate_category_id:** 17
+- **lireate_category_name:** Авторское право
+- **slug:** avtorstvo-imya-neprikosnovennost
+- **h1:** Не указали автора или изменили произведение: как готовить требования
+- **title:** Не указали автора или изменили произведение: как готовить требования
+- **seo_title:** Нарушение права авторства и имени: требования
+- **description:** Как различаются авторство, имя автора, неприкосновенность произведения и исключительное право. Какие факты и документы проверить по каждому требованию.
+- **lireate_seo_url:** ne_ukazali_avtora_ili_izmenili_proizvedenie_kak_gotovit_trebovaniya
+- **primary_query:** нарушение права авторства и права на имя
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav
+
+## L233 — Мой архитектурный проект используют без разрешения: что делать?
+
+- **status:** new
+- **priority:** P2
+- **search_intent:** how_to
+- **site:** lireate
+- **lireate_category_id:** 17
+- **lireate_category_name:** Авторское право
+- **slug:** arhitekturnyy-proekt
+- **h1:** Мой архитектурный проект используют без разрешения: что делать?
+- **title:** Мой архитектурный проект используют без разрешения: что делать
+- **seo_title:** Архитектурный проект без разрешения: что делать
+- **description:** Мой архитектурный проект используют без разрешения: что делать. Договоры, проектные материалы, использование результата. Что подготовить для оценки юристом.
+- **lireate_seo_url:** moy_arxitekturnyiy_proekt_ispolzuyut_bez_razresheniya_chto_delat
+- **primary_query:** мой архитектурный проект используют без разрешения как действовать
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav
