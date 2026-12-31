@@ -1,0 +1,26 @@
+{
+  "policy_id": "utility_only_v1",
+  "overall": "PASS",
+  "reports": [
+    {
+      "gate": "article",
+      "article_dir": "memory/blog/articles/L231-pererabotka-proizvedeniya-spor",
+      "status": "PASS",
+      "metrics": {
+        "numbered_list_items": 14,
+        "h2_sections": 12,
+        "faq_h3": 7,
+        "tables": 1,
+        "blockquotes": 2,
+        "ul_lists": 0,
+        "action_markers": 32,
+        "water_hits": []
+      },
+      "errors": [],
+      "warnings": [
+        "meta_ab.title_seo не содержит ключевые слова из primary_query: ['автора', 'проверить']",
+        "char_count=31797 вне 8500–9500"
+      ]
+    }
+  ]
+}

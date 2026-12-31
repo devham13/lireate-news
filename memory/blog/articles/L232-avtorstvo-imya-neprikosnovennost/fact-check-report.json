@@ -1,0 +1,157 @@
+{
+  "article": "memory/blog/articles/L232-avtorstvo-imya-neprikosnovennost/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 21,
+  "verified_facts_count": 1,
+  "unverified_facts_count": 20,
+  "facts": [
+    {
+      "fact": "2019",
+      "kind": "date_or_year",
+      "context": "постановление Пленума Верховного Суда РФ от 23.04.2019 № 10, п. 32 ). Для претензии сначала называют зат",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2022",
+      "kind": "date_or_year",
+      "context": "постановление Пленума Верховного Суда РФ от 15.11.2022 № 33, п. 54 , ст. 151 ГК РФ ). Указание имени сам",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2026",
+      "kind": "date_or_year",
+      "context": "але ст. 1301. Закон такой замены не даёт. С 04.01.2026 действует специальное правило. Если использование",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2024",
+      "kind": "date_or_year",
+      "context": "ную публикацию. Обзор Верховного Суда РФ от 29.05.2024, п. 30, допускает моральный вред при использовани",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1265",
+      "kind": "large_number",
+      "context": "венность — целостность того же произведения ( ст. 1265 ГК РФ , ст. 1266 ГК РФ ). Эти права не переходят в",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1266",
+      "kind": "large_number",
+      "context": "ность того же произведения ( ст. 1265 ГК РФ , ст. 1266 ГК РФ ). Эти права не переходят вместе с исключите",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1251",
+      "kind": "large_number",
+      "context": "м, отказ от них ничтожен. Защита идёт по п. 1 ст. 1251 ГК РФ : признание права, восстановление положения,",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1301",
+      "kind": "large_number",
+      "context": "ьный вред, публикация решения. Компенсация по ст. 1301 ГК РФ относится к исключительному праву и не замен",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1255",
+      "kind": "large_number",
+      "context": "произведения и право на обнародование ( п. 2 ст. 1255 ГК РФ ). Личные права автора отделены от имуществе",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1228",
+      "kind": "large_number",
+      "context": "от них ничтожен ( п. 1 ст. 1265 ГК РФ , п. 2 ст. 1228 ГК РФ ). Право на неприкосновенность касается цело",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1257",
+      "kind": "large_number",
+      "context": "е, считается автором, пока не доказано иное ( ст. 1257 ГК РФ ). Этого достаточно, чтобы отделить автора о",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1270",
+      "kind": "large_number",
+      "context": "рнуть исходную редакцию Исключительное право, ст. 1270 Использование произведения Скопировали, распростра",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1252",
+      "kind": "large_number",
+      "context": "ользование ( ст. 1270 ГК РФ ). Защита идёт по ст. 1252 ГК РФ : пресечение, убытки или компенсация. Компен",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "151",
+      "kind": "large_number",
+      "context": "ерховного Суда РФ от 15.11.2022 № 33, п. 54 , ст. 151 ГК РФ ). Указание имени само по себе не разрешает",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1300",
+      "kind": "large_number",
+      "context": "это можно требовать убытки или компенсацию по ст. 1300 ( ст. 1300 ГК РФ ). Этот режим не подменяет ст. 1",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1250",
+      "kind": "large_number",
+      "context": "ыбирают с учётом существа нарушенного права ( ст. 1250 ГК РФ ). Фиксированной шкалы морального вреда зако",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1233",
+      "kind": "large_number",
+      "context": "фактических сведений — только в случаях п. 5 ст. 1233 и п. 2 ст. 1286.1 и при сохранении замысла и целос",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1286",
+      "kind": "large_number",
+      "context": "дений — только в случаях п. 5 ст. 1233 и п. 2 ст. 1286.1 и при сохранении замысла и целостности восприят",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "152",
+      "kind": "large_number",
+      "context": "ацию автора, дают право на защиту по правилам ст. 152 ГК РФ; после смерти автора такая защита допускаетс",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1267",
+      "kind": "large_number",
+      "context": "— наследники и другие заинтересованные лица ( ст. 1267 ГК РФ ). Сделайте: составьте таблицу отличий «исхо",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1282",
+      "kind": "large_number",
+      "context": "прикосновенность продолжают охраняться ( п. 2 ст. 1282 ГК РФ ). Срок исключительного права разобран в ста",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

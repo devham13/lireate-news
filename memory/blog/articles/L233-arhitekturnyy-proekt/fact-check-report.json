@@ -1,0 +1,171 @@
+{
+  "article": "memory/blog/articles/L233-arhitekturnyy-proekt/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "pass",
+  "total_extracted_facts": 23,
+  "verified_facts_count": 4,
+  "unverified_facts_count": 19,
+  "facts": [
+    {
+      "fact": "2025",
+      "kind": "date_or_year",
+      "context": "новление Суда по интеллектуальным правам от 26.05.2025 по делу А62-1672/2022 ). Суммы из конкретного дела",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "2022",
+      "kind": "date_or_year",
+      "context": "лектуальным правам от 26.05.2025 по делу А62-1672/2022 ). Суммы из конкретного дела не используют как пр",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2026 года",
+      "kind": "date_or_year",
+      "context": "бладатель может требовать компенсацию. С 4 января 2026 года за нарушение исключительного права на произведени",
+      "verified": true,
+      "reason": "Numerical value '2026' matched in fact-bank context"
+    },
+    {
+      "fact": "30 дней",
+      "kind": "metric_or_duration",
+      "context": "етензии. Иск можно подать после отказа либо через 30 дней со дня направления претензии, если договором не у",
+      "verified": true,
+      "reason": "Numerical value '30' matched in fact-bank context"
+    },
+    {
+      "fact": "1301",
+      "kind": "large_number",
+      "context": "ования. Компенсацию вместо убытков считают по ст. 1301: твёрдая сумма от 10 000 до 10 000 000 ₽ либо дву",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000",
+      "kind": "large_number",
+      "context": "сто убытков считают по ст. 1301: твёрдая сумма от 10 000 до 10 000 000 ₽ либо двукратная стоимость права ис",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000 000",
+      "kind": "large_number",
+      "context": "в считают по ст. 1301: твёрдая сумма от 10 000 до 10 000 000 ₽ либо двукратная стоимость права использования;",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1259",
+      "kind": "large_number",
+      "context": "ектов, чертежей, изображений и макетов ( п. 1 ст. 1259 ГК РФ ). Регистрация для возникновения и защиты пр",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1270",
+      "kind": "large_number",
+      "context": "а использованием произведения ( подп. 10 п. 2 ст. 1270 ГК РФ ). По общему правилу применение положений пр",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1229",
+      "kind": "large_number",
+      "context": "сутствие запрета согласием не являются ( п. 1 ст. 1229 ГК РФ ). Зафиксируйте использование до переписки:",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1257",
+      "kind": "large_number",
+      "context": "м, считается автором, пока не доказано иное ( ст. 1257 ГК РФ ). Авторские права и исключительное право —",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1288",
+      "kind": "large_number",
+      "context": "да, когда это прямо предусмотрено договором ( ст. 1288 ГК РФ ). Передача флешки, распечатанного альбома и",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1296",
+      "kind": "large_number",
+      "context": "зчику, если договором не предусмотрено иное ( ст. 1296 ГК РФ ). Когда право осталось у подрядчика, заказч",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1295",
+      "kind": "large_number",
+      "context": "ичные авторские права остаются у сотрудника ( ст. 1295 ГК РФ ). Тогда требование обычно заявляет бюро-раб",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1294",
+      "kind": "large_number",
+      "context": ", если договором не предусмотрено иное ( п. 1 ст. 1294 ГК РФ ). Использование проекта для реализации допу",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1234",
+      "kind": "large_number",
+      "context": "ение формы влечёт недействительность ( п. 1–2 ст. 1234 ГК РФ ). Второй: есть ли лицензия и на какие спосо",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "762",
+      "kind": "large_number",
+      "context": "ащиеся в ней данные без согласия подрядчика ( ст. 762 ГК РФ ). Поэтому фраза заказчика «мы заплатили, зн",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1266",
+      "kind": "large_number",
+      "context": "ст. 20 закона об архитектурной деятельности, ст. 1266 Сравнить архитектурные решения и зафиксировать изм",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1672",
+      "kind": "large_number",
+      "context": "интеллектуальным правам от 26.05.2025 по делу А62-1672/2022 ). Суммы из конкретного дела не используют к",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "5816",
+      "kind": "large_number",
+      "context": "тельства целиком ( постановление Президиума ВАС № 5816/11 ). Инженерные разделы, которые не входят в арх",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1252",
+      "kind": "large_number",
+      "context": "ли договором не установлен иной срок ( п. 5.1 ст. 1252 ГК РФ ). Для требований о признании права и о прес",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2026",
+      "kind": "large_number",
+      "context": "бладатель может требовать компенсацию. С 4 января 2026 года за нарушение исключительного права на произве",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    },
+    {
+      "fact": "196",
+      "kind": "large_number",
+      "context": "Общий срок исковой давности — три года ( п. 1 ст. 196 ГК РФ ). Даты фиксации и даты начала повторной стр",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    }
+  ]
+}

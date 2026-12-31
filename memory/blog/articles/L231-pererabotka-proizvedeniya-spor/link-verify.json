@@ -1,0 +1,187 @@
+{
+  "source": "memory/blog/articles/L231-pererabotka-proizvedeniya-spor/article.html",
+  "total_links": 19,
+  "failed_count": 0,
+  "privacy_policy_violations": [],
+  "verdict": "pass",
+  "links": [
+    {
+      "url": "https://rulaws.ru/gk-rf-chast-4/Razdel-VII/Glava-70/Statya-1270/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://rulaws.ru/gk-rf-chast-4/Razdel-VII/Glava-69/Statya-1229/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://rulaws.ru/gk-rf-chast-4/Razdel-VII/Glava-69/Statya-1235/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://rulaws.ru/vs_rf/Postanovlenie-Plenuma-Verhovnogo-Suda-RF-ot-23.04.2019-N-10/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/kak_legalno_opublikovat_perevod_zarubezhnoy_knigi",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/kak_legalno_opublikovat_perevod_zarubezhnoy_knigi"
+    },
+    {
+      "url": "https://rulaws.ru/gk-rf-chast-4/Razdel-VII/Glava-70/Statya-1259/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/registraciya_programm_evm",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/registraciya_programm_evm"
+    },
+    {
+      "url": "https://rulaws.ru/gk-rf-chast-4/Razdel-VII/Glava-70/Statya-1260/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://rulaws.ru/gk-rf-chast-4/Razdel-VII/Glava-70/Statya-1281/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://rulaws.ru/gk-rf-chast-4/Razdel-VII/Glava-70/Statya-1282/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/srok_deystviya_avtorskogo_prava",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/srok_deystviya_avtorskogo_prava"
+    },
+    {
+      "url": "https://rulaws.ru/gk-rf-chast-4/Razdel-VII/Glava-70/Statya-1286/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/dogovory",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/dogovory"
+    },
+    {
+      "url": "/ekspertiza_v_intellektualnom_spore_kogda_i_zachem_nuzhna",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/ekspertiza_v_intellektualnom_spore_kogda_i_zachem_nuzhna"
+    },
+    {
+      "url": "https://rulaws.ru/gk-rf-chast-4/Razdel-VII/Glava-70/Statya-1274/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://rulaws.ru/gk-rf-chast-4/Razdel-VII/Glava-69/Statya-1252/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://rulaws.ru/gk-rf-chast-4/Razdel-VII/Glava-70/Statya-1301/",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/zashchita_avtorskih_prav",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/zashchita_avtorskih_prav"
+    },
+    {
+      "url": "/yurist_po_intellektualnoy_sobstvennosti",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/yurist_po_intellektualnoy_sobstvennosti"
+    }
+  ]
+}

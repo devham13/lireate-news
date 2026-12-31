@@ -1,0 +1,72 @@
+{
+  "topic_id": "L230",
+  "slug": "nda-kak-proveryayut-v-spore",
+  "h1": "NDA и режим коммерческой тайны: что проверяют в споре",
+  "title": "NDA и режим коммерческой тайны: что проверяют в споре",
+  "seo_title": "NDA и коммерческая тайна: что проверяют в споре",
+  "description": "NDA судебная практика: проверка соглашения о конфиденциальности, перечня сведений и режима коммерческой тайны в споре с контрагентом или подрядчиком.",
+  "keywords": [
+    "nda судебная практика",
+    "nda и коммерческая тайна",
+    "соглашение о конфиденциальности суд",
+    "98-ФЗ коммерческая тайна NDA",
+    "соглашение о неразглашении судебная практика",
+    "нарушение NDA штраф",
+    "достаточно ли NDA без режима коммерческой тайны"
+  ],
+  "primary_query": "nda судебная практика",
+  "secondary_queries": [
+    "nda и коммерческая тайна",
+    "соглашение о конфиденциальности суд",
+    "соглашение о неразглашении судебная практика",
+    "нарушение NDA штраф",
+    "что проверяют в споре о разглашении конфиденциальной информации"
+  ],
+  "char_count": 30815,
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 15,
+  "lireate_category_name": "Бизнес",
+  "target_service": "yurist_po_intellektualnoy_sobstvennosti",
+  "lireate_seo_url": "nda_i_rezhim_kommercheskoy_taynyi_chto_proveryayut_v_spore",
+  "canonical_path": "/nda_i_rezhim_kommercheskoy_taynyi_chto_proveryayut_v_spore",
+  "news_list_url": "/news?num=2&category=15",
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "папка NDA, перечень сведений, акт передачи подрядчику",
+  "cover_headline": "NDA в споре: что проверяют",
+  "cover_highlight": "проверяют",
+  "cover_sticky": "пакет",
+  "cover_sticky_underline": "пакет",
+  "cover_label_chips": [
+    [
+      "NDA",
+      "white"
+    ],
+    [
+      "перечень",
+      "black"
+    ],
+    [
+      "передача",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_left_memo": "NDA · перечень · акт",
+  "cover_ui_title": "Что сверить",
+  "cover_ui_rows": [
+    "соглашение",
+    "передача",
+    "разглашение"
+  ],
+  "cover_renderer": "html_chromium",
+  "meta_ab": {
+    "title_seo": "NDA и коммерческая тайна: что проверяют в споре",
+    "title_ctr": "Подписали NDA с подрядчиком? Сначала сверьте перечень, акт и фиксацию раскрытия",
+    "title_aeo": "NDA судебная практика: какие документы проверяют в споре?",
+    "description_seo": "NDA судебная практика: соглашение, перечень сведений, режим коммерческой тайны и доказательства передачи в споре с контрагентом.",
+    "description_ctr": "Чек-лист документов, таблица дел и учебный пример: чертежи подрядчику по акту и без акта.",
+    "description_aeo": "В споре по NDA проверяют предмет соглашения, передачу сведений, меры охраны и факт разглашения, а не одну подпись."
+  }
+}
