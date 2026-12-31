@@ -1,0 +1,231 @@
+{
+  "source": "memory/blog/articles/L232-avtorstvo-imya-neprikosnovennost/article.html",
+  "total_links": 24,
+  "failed_count": 18,
+  "privacy_policy_violations": [],
+  "verdict": "fail",
+  "links": [
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/01cf40c9e42efacdb8dff7cdd410e2542bbbfdf4/",
+      "status": null,
+      "ok": false,
+      "method": "GET",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1001)>",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/2e5f7a6ad08a484234d2fb2e82558971e37eac2e/",
+      "status": null,
+      "ok": false,
+      "method": "GET",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1001)>",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/34cb4b35c91b4a57312a305b1b6065cd3dc909fa/",
+      "status": null,
+      "ok": false,
+      "method": "GET",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1001)>",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/c2f79b53ce582e92680379e2ebd23eeb9fb7855a/",
+      "status": null,
+      "ok": false,
+      "method": "GET",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1001)>",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/kak_dokazat_avtorstvo_i_isklyuchitelnoe_pravo_v_sude",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/kak_dokazat_avtorstvo_i_isklyuchitelnoe_pravo_v_sude"
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/5d2874854e8d6f002a2ab6ca07ef78313363ee73/",
+      "status": null,
+      "ok": false,
+      "method": "GET",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1001)>",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_323470/43aaf13dab686e10fefdb4ac1f79c32a2fdfef3b/",
+      "status": null,
+      "ok": false,
+      "method": "GET",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1001)>",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/61d6709b930465436b5adb0943843ed28ff5dd8e/",
+      "status": null,
+      "ok": false,
+      "method": "GET",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1001)>",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/7dde8dbb10c5ce94297e5eb859712be091044d70/",
+      "status": null,
+      "ok": false,
+      "method": "GET",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1001)>",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/dffcf0b87b80ff38f430dc822a0074e76ccd41a0/",
+      "status": null,
+      "ok": false,
+      "method": "GET",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1001)>",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/a68c2e03d7967da86ff598906972cd025196845e/",
+      "status": null,
+      "ok": false,
+      "method": "GET",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1001)>",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/kompensatsiya_za_narushenie_avtorskih_prav_kak_podgotovit_raschet",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/kompensatsiya_za_narushenie_avtorskih_prav_kak_podgotovit_raschet"
+    },
+    {
+      "url": "https://storage.consultant.ru/ondb/attachments/202211/17/Postanovlenie_Plenuma_Verhovnogo_Suda_Rossijskoj_Federacii_ot_15_noabra_2022_goda_No_33_eAf.pdf",
+      "status": null,
+      "ok": false,
+      "method": "GET",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1001)>",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_5142/ec459f13483f7f47883f57fda6aace1b2cb86ac4/",
+      "status": null,
+      "ok": false,
+      "method": "GET",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1001)>",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/510639c114afe9742a1114add641bb1ce4dd8352/",
+      "status": null,
+      "ok": false,
+      "method": "GET",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1001)>",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/94d663a2837c82cb9312f6d06c9584731bc6d0b8/",
+      "status": null,
+      "ok": false,
+      "method": "GET",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1001)>",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://storage.consultant.ru/site20/202405/29/vs_290524_int.pdf",
+      "status": null,
+      "ok": false,
+      "method": "GET",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1001)>",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_323470/ee07ed989eace60044215bd4b9b812f99a2f6919/",
+      "status": null,
+      "ok": false,
+      "method": "GET",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1001)>",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/dogovory",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/dogovory"
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/cfe9cf74f934cac0dab9be1a90e16f587314e59b/",
+      "status": null,
+      "ok": false,
+      "method": "GET",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1001)>",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/366db9d9c7215d66ada95405f1654967f2ae5e4b/",
+      "status": null,
+      "ok": false,
+      "method": "GET",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1001)>",
+      "kind": "external",
+      "skipped": false
+    },
+    {
+      "url": "/srok_deystviya_avtorskogo_prava",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/srok_deystviya_avtorskogo_prava"
+    },
+    {
+      "url": "/zashchita_avtorskih_prav",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/zashchita_avtorskih_prav"
+    },
+    {
+      "url": "/yurist_po_intellektualnoy_sobstvennosti",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/yurist_po_intellektualnoy_sobstvennosti"
+    }
+  ]
+}

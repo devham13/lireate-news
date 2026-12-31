@@ -5318,7 +5318,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L232 — Не указали автора или изменили произведение: как готовить требования
 
-- **status:** new
+- **status:** written
 - **priority:** P2
 - **search_intent:** how_to
 - **site:** lireate
