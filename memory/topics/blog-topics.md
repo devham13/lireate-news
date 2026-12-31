@@ -5300,7 +5300,7 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 
 ## L231 — Переработали чужое произведение: какие права проверять
 
-- **status:** new
+- **status:** written
 - **priority:** P2
 - **search_intent:** how_to
 - **site:** lireate

@@ -1,0 +1,157 @@
+{
+  "article": "memory/blog/articles/L231-pererabotka-proizvedeniya-spor/article.html",
+  "fact_bank_source": "memory/brief/fact-bank.md",
+  "verdict": "warning",
+  "total_extracted_facts": 21,
+  "verified_facts_count": 3,
+  "unverified_facts_count": 18,
+  "facts": [
+    {
+      "fact": "10 000 000 рублей",
+      "kind": "price_or_currency",
+      "context": "правообладатель требует компенсацию: от 10 000 до 10 000 000 рублей; либо двукратную стоимость контрафактных экземпля",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2019",
+      "kind": "date_or_year",
+      "context": "тиза ( п. 95 постановления Пленума ВС РФ от 23.04.2019 № 10 ). Пока этот вопрос открыт, рано спорить о с",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2024",
+      "kind": "date_or_year",
+      "context": "статьи 1270 нет (Обзор Президиума ВС РФ от 29.05.2024, дело А40-145258/2022). Самостоятельное произведе",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2022",
+      "kind": "date_or_year",
+      "context": "р Президиума ВС РФ от 29.05.2024, дело А40-145258/2022). Самостоятельное произведение появляется, когда",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2026 года",
+      "kind": "date_or_year",
+      "context": "итель ( п. 1 ст. 1301 ГК РФ в редакции с 4 января 2026 года). Суд не обязан назначать верхнюю границу: смотря",
+      "verified": true,
+      "reason": "Numerical value '2026' matched in fact-bank context"
+    },
+    {
+      "fact": "30 дней",
+      "kind": "metric_or_duration",
+      "context": "после отказа либо если ответ не получен в течение 30 дней ( п. 5.1 ст. 1252 ГК РФ ). В претензии указывают",
+      "verified": true,
+      "reason": "Numerical value '30' matched in fact-bank context"
+    },
+    {
+      "fact": "1270",
+      "kind": "large_number",
+      "context": "ользования исключительного права ( пп. 9 п. 2 ст. 1270 ГК РФ ). Согласие даёт правообладатель исключитель",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1229",
+      "kind": "large_number",
+      "context": "ой, кто назвал себя автором в соцсети» ( п. 1 ст. 1229 ГК РФ ). В лицензии способ, прямо не указанный, не",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1235",
+      "kind": "large_number",
+      "context": "казанный, не считается предоставленным ( п. 1 ст. 1235 ГК РФ ). Для нарушения нужно установить, что одно",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1259",
+      "kind": "large_number",
+      "context": "момента создания, регистрация не нужна ( п. 4 ст. 1259 ГК РФ ). Идеи, методы, факты и языки программирова",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "145258",
+      "kind": "large_number",
+      "context": "т (Обзор Президиума ВС РФ от 29.05.2024, дело А40-145258/2022). Самостоятельное произведение появляется, к",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1260",
+      "kind": "large_number",
+      "context": "отки возникают права на свой результат ( п. 1 ст. 1260 ГК РФ ). Осуществлять их можно при соблюдении прав",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1281",
+      "kind": "large_number",
+      "context": "нваря года, следующего за годом смерти ( п. 1 ст. 1281 ГК РФ ). После прекращения права произведение пере",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1282",
+      "kind": "large_number",
+      "context": "зведение переходит в общественное достояние ( ст. 1282 ГК РФ ). Как считать даты, разобрано в материале о",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1286",
+      "kind": "large_number",
+      "context": "случае для периодического печатного издания ( ст. 1286 ГК РФ ). Существенные условия — предмет и способы",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1274",
+      "kind": "large_number",
+      "context": "вать без согласия и без вознаграждения ( п. 4 ст. 1274 ГК РФ ). Пародия узнаваемо обыгрывает оригинал в к",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1252",
+      "kind": "large_number",
+      "context": ", изъятия носителя, публикации решения суда ( ст. 1252 ГК РФ ). Нарушением признаётся незаконное использо",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000",
+      "kind": "large_number",
+      "context": "о убытков правообладатель требует компенсацию: от 10 000 до 10 000 000 рублей; либо двукратную стоимость ко",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "10 000 000",
+      "kind": "large_number",
+      "context": "правообладатель требует компенсацию: от 10 000 до 10 000 000 рублей; либо двукратную стоимость контрафактных эк",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "1301",
+      "kind": "large_number",
+      "context": "способом, который применил нарушитель ( п. 1 ст. 1301 ГК РФ в редакции с 4 января 2026 года). Суд не обя",
+      "verified": false,
+      "reason": "No matching fact or number found in fact-bank"
+    },
+    {
+      "fact": "2026",
+      "kind": "large_number",
+      "context": "итель ( п. 1 ст. 1301 ГК РФ в редакции с 4 января 2026 года). Суд не обязан назначать верхнюю границу: см",
+      "verified": true,
+      "reason": "Exact match found in fact-bank"
+    }
+  ]
+}
