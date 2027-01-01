@@ -1,0 +1,186 @@
+{
+  "source": "memory/blog/articles/L236-ustupka-kompensatsii/article.html",
+  "total_links": 19,
+  "failed_count": 0,
+  "privacy_policy_violations": [],
+  "verdict": "pass",
+  "links": [
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_5142/5da4828afa5956f0e1837c437b43c2772783b98a/",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_5142/ace84bb57e717c90748ea8a3d275972501d7f980/",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_323470/c01923bc1d0db60508e82c505d7d29b544e91443/",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "https://streetlaw.ru/act/sip-%D0%9041-32800-2025",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_5142/914e77863f829e148c62945125a8f33a111e6fd6/",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_5142/0c48739925c91a7cc4f5593ddfc7840ccfa01cdb/",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_5142/8827d995cee4871343af7d09165d9e5f7b015fcb/",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_5142/d4646f34d4ec875fc5e10abd9c450dbb3fe618e9/",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "/isk_o_narushenii_tovarnogo_znaka_trebovaniya_i_dokazatelstva",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/isk_o_narushenii_tovarnogo_znaka_trebovaniya_i_dokazatelstva"
+    },
+    {
+      "url": "https://www.garant.ru/products/ipo/prime/doc/412779161/",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/30b5dcf84a37025180fb190af31a4d052ae27ec3/",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "https://streetlaw.ru/act/sip-%D0%9041-80451-2025",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "/kompensatsiya_za_narushenie_avtorskih_prav_kak_podgotovit_raschet",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/kompensatsiya_za_narushenie_avtorskih_prav_kak_podgotovit_raschet"
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_5142/c191a72b9d3e3954f2ec35b7c7b27ae563cb4188/",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "/otzyv_na_isk_o_narushenii_prav_kak_postroit_vozrazheniya",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/otzyv_na_isk_o_narushenii_prav_kak_postroit_vozrazheniya"
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/a68c2e03d7967da86ff598906972cd025196845e/",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "/yurist_po_intellektualnoy_sobstvennosti",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/yurist_po_intellektualnoy_sobstvennosti"
+    },
+    {
+      "url": "/zashchita_avtorskih_prav",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/zashchita_avtorskih_prav"
+    },
+    {
+      "url": "/dogovory",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/dogovory"
+    }
+  ]
+}

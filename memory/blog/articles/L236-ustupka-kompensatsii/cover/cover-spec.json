@@ -1,0 +1,32 @@
+{
+  "headline_lines": [
+    "Компенсацию требует новый кредитор"
+  ],
+  "highlight": "кредитор",
+  "sticky_text": "проверь цессию",
+  "sticky_underline": "цессию",
+  "sticky_color": "yellow",
+  "badge_label": "©",
+  "label_chips": [
+    [
+      "цессия",
+      "white"
+    ],
+    [
+      "объекты",
+      "black"
+    ],
+    [
+      "эпизод",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "Проверка уступки",
+  "ui_card_rows": [
+    "договор",
+    "приложение",
+    "возражения"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": "цессия · объект · эпизод"
+}

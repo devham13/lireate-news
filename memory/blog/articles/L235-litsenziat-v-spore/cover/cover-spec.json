@@ -1,0 +1,33 @@
+{
+  "headline_lines": [
+    "Может ли",
+    "лицензиат подать иск"
+  ],
+  "highlight": "лицензиат",
+  "sticky_text": "какая лицензия",
+  "sticky_underline": "лицензия",
+  "sticky_color": "yellow",
+  "badge_label": "ТЗ",
+  "label_chips": [
+    [
+      "лицензия",
+      "white"
+    ],
+    [
+      "реестр",
+      "black"
+    ],
+    [
+      "иск",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "Полномочия",
+  "ui_card_rows": [
+    "вид лицензии",
+    "регистрация",
+    "доказательства"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": "договор · реестр · нарушение"
+}
