@@ -5351,3 +5351,75 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **primary_query:** мой архитектурный проект используют без разрешения как действовать
 - **article_mode:** B
 - **target_service:** zashchita_avtorskih_prav
+
+## L234 — Авторский заказ: результат, сроки и права в судебном споре
+
+- **status:** written
+- **priority:** P2
+- **search_intent:** how_to
+- **site:** lireate
+- **lireate_category_id:** 17
+- **lireate_category_name:** Авторское право
+- **slug:** avtorskiy-zakaz-spor
+- **h1:** Авторский заказ: результат, сроки и права в судебном споре
+- **title:** Авторский заказ: результат, сроки и права в судебном споре
+- **seo_title:** Авторский заказ: результат, сроки и права в споре
+- **description:** Спор по договору авторского заказа: задание, сроки и приёмка, права на произведение, расчёты и расторжение. Что доказывать и пример из практики СИП.
+- **lireate_seo_url:** avtorskiy_zakaz_rezultat_sroki_i_prava_v_sudebnom_spore
+- **primary_query:** спор по договору авторского заказа
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav
+
+## L235 — Лицензиат в споре с нарушителем: полномочия и документы
+
+- **status:** written
+- **priority:** P2
+- **search_intent:** how_to
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** litsenziat-v-spore
+- **h1:** Лицензиат в споре с нарушителем: полномочия и документы
+- **title:** Лицензиат в споре с нарушителем: полномочия и документы
+- **seo_title:** Может ли лицензиат подать иск о нарушении прав
+- **description:** Может ли лицензиат подать иск о нарушении прав: исключительная и простая лицензия, регистрация, полномочия, расчёт компенсации и практика СИП.
+- **lireate_seo_url:** licenziat_v_spore_s_narushitelem_polnomochiya_i_dokumentyi
+- **primary_query:** может ли лицензиат подать иск о нарушении прав
+- **article_mode:** B
+- **target_service:** registraciya_tovarnogo_znaka
+
+## L236 — Компенсацию требует новый кредитор: как проверить уступку
+
+- **status:** written
+- **priority:** P2
+- **search_intent:** how_to
+- **site:** lireate
+- **lireate_category_id:** 17
+- **lireate_category_name:** Авторское право
+- **slug:** ustupka-kompensatsii
+- **h1:** Компенсацию требует новый кредитор: как проверить уступку
+- **title:** Компенсацию требует новый кредитор: как проверить уступку
+- **seo_title:** Уступка требования компенсации: как проверить кредитора
+- **description:** Уступка требования компенсации за нарушение прав: что должно быть в цессии, какие документы запросить и как возражать новому кредитору.
+- **lireate_seo_url:** kompensaciyu_trebuet_novyiy_kreditor_kak_proverit_ustupku
+- **primary_query:** уступка требования компенсации за нарушение прав
+- **article_mode:** B
+- **target_service:** yurist_po_intellektualnoy_sobstvennosti
+
+## L237 — Заказчик опубликовал дизайн интерьера без согласования: что делать?
+
+- **status:** written
+- **priority:** P2
+- **search_intent:** how_to
+- **site:** lireate
+- **lireate_category_id:** 17
+- **lireate_category_name:** Авторское право
+- **slug:** publikaciya-interera
+- **h1:** Заказчик опубликовал дизайн интерьера без согласования: что делать?
+- **title:** Заказчик опубликовал дизайн интерьера без согласования: что делать
+- **seo_title:** Заказчик опубликовал дизайн интерьера: что делать?
+- **description:** Заказчик опубликовал дизайн интерьера без согласования: что делать дизайнеру. Договор, авторство, права на публикацию, фиксация и требования.
+- **lireate_seo_url:** zakazchik_opublikoval_dizayn_interera_bez_soglasovaniya_chto_delat
+- **primary_query:** заказчик опубликовал дизайн интерьера без согласования что делать
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav

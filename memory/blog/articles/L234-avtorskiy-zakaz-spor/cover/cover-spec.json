@@ -1,0 +1,32 @@
+{
+  "headline_lines": [
+    "Спор об авторском заказе"
+  ],
+  "highlight": "заказе",
+  "sticky_text": "нужна приёмка",
+  "sticky_underline": "приёмка",
+  "sticky_color": "yellow",
+  "badge_label": "©",
+  "label_chips": [
+    [
+      "задание",
+      "white"
+    ],
+    [
+      "сроки",
+      "black"
+    ],
+    [
+      "права",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "Досье заказа",
+  "ui_card_rows": [
+    "задание",
+    "приёмка",
+    "расчёты"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": "задание · акты · права"
+}

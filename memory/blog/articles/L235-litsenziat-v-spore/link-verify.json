@@ -1,0 +1,177 @@
+{
+  "source": "memory/blog/articles/L235-litsenziat-v-spore/article.html",
+  "total_links": 18,
+  "failed_count": 0,
+  "privacy_policy_violations": [],
+  "verdict": "pass",
+  "links": [
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/640cbca01ece35bc535ffe5e6d96b7988d2daf6b/",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/09556492a2ba0089c3fcf9127ec45166d5ecccfb/",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_323470/c01923bc1d0db60508e82c505d7d29b544e91443/",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/1e55b2c783fea90d228b43b1b447e0c04738a80d/",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/a68c2e03d7967da86ff598906972cd025196845e/",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/fdc59b28ee833cde980c9281e107bcaa6308bf1a/",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "/kak_zaregistrirovat_licenziyu_na_tovarnyy_znak_v_rospatente",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/kak_zaregistrirovat_licenziyu_na_tovarnyy_znak_v_rospatente"
+    },
+    {
+      "url": "/registraciya_tovarnogo_znaka",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/registraciya_tovarnogo_znaka"
+    },
+    {
+      "url": "https://www.garant.ru/products/ipo/prime/doc/71422346/",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "https://www.garant.ru/products/ipo/prime/doc/71136172/",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "https://streetlaw.ru/act/sip-%D0%9045-23436-2024",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/44bf2477089f6ece7185aaf3e37bae5ace2954cf/",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/c2f79b53ce582e92680379e2ebd23eeb9fb7855a/",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_64629/30b5dcf84a37025180fb190af31a4d052ae27ec3/",
+      "kind": "external",
+      "status": null,
+      "ok": true,
+      "skipped": true,
+      "method": null,
+      "error": null
+    },
+    {
+      "url": "/kompensatsiya_za_narushenie_tovarnogo_znaka_raschet_i_dokazatelstva",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/kompensatsiya_za_narushenie_tovarnogo_znaka_raschet_i_dokazatelstva"
+    },
+    {
+      "url": "/isk_o_narushenii_tovarnogo_znaka_trebovaniya_i_dokazatelstva",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/isk_o_narushenii_tovarnogo_znaka_trebovaniya_i_dokazatelstva"
+    },
+    {
+      "url": "/yurist_po_intellektualnoy_sobstvennosti",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/yurist_po_intellektualnoy_sobstvennosti"
+    },
+    {
+      "url": "/dogovory",
+      "status": 200,
+      "ok": true,
+      "method": "HEAD",
+      "error": null,
+      "kind": "internal_relative",
+      "skipped": false,
+      "checked_url": "/dogovory"
+    }
+  ]
+}

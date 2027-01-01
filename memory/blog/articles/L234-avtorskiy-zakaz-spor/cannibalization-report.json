@@ -1,0 +1,18 @@
+{
+  "verdict": "warning",
+  "total_issues": 1,
+  "issues": [
+    {
+      "severity": "warning",
+      "type": "primary_secondary_cannibalization",
+      "message": "WARNING: Primary query of 'L234-avtorskiy-zakaz-spor' ('спор по договору авторского заказа') highly overlaps with secondary query of 'L35-avtorskoe-voznagrazhdenie-po-gk-rf' ('договор авторского заказа'). Similarity: 75%",
+      "articles": [
+        "L35-avtorskoe-voznagrazhdenie-po-gk-rf",
+        "L234-avtorskiy-zakaz-spor"
+      ],
+      "primary_query": "спор по договору авторского заказа",
+      "secondary_query": "договор авторского заказа",
+      "similarity": 0.75
+    }
+  ]
+}

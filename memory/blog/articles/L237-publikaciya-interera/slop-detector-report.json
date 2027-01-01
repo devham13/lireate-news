@@ -1,0 +1,13 @@
+{
+  "verdict": "pass",
+  "total_slop_hits": 0,
+  "slop_hits": [],
+  "total_over_long_sentences": 0,
+  "over_long_sentences": [],
+  "readability": {
+    "score": 40.9,
+    "level": "Hard (Academic / specialized / complex structures)",
+    "avg_sentence_len": 8.9,
+    "avg_syllables_per_word": 2.6
+  }
+}
