@@ -5441,3 +5441,21 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **primary_query:** кому принадлежат права на 3d-модель, созданную на заказ
 - **article_mode:** B
 - **target_service:** zashchita_avtorskih_prav
+
+## L240 — Как выбрать юриста для интеллектуального спора
+
+- **status:** written
+- **priority:** P2
+- **search_intent:** how_to
+- **site:** lireate
+- **lireate_category_id:** 15
+- **lireate_category_name:** Бизнес
+- **slug:** vybor-yurista-intellektualnyy-spor
+- **h1:** Как выбрать юриста для интеллектуального спора
+- **title:** Как выбрать юриста для интеллектуального спора
+- **seo_title:** Как выбрать юриста для интеллектуального спора
+- **description:** Какие вопросы задать о релевантных делах, составе работ, расходах и стратегии. Какие документы передать для первой оценки спора без обещаний результата.
+- **lireate_seo_url:** kak_vyibrat_yurista_dlya_intellektualnogo_spora
+- **primary_query:** как выбрать юриста по интеллектуальным правам
+- **article_mode:** B
+- **target_service:** yurist_po_intellektualnoy_sobstvennosti
