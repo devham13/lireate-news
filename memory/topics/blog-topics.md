@@ -5423,3 +5423,21 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **primary_query:** заказчик опубликовал дизайн интерьера без согласования что делать
 - **article_mode:** B
 - **target_service:** zashchita_avtorskih_prav
+
+## L241 — Кому принадлежат права на 3D-модель, созданную на заказ?
+
+- **status:** written
+- **priority:** P2
+- **search_intent:** how_to
+- **site:** lireate
+- **lireate_category_id:** 17
+- **lireate_category_name:** Авторское право
+- **slug:** prava-na-3d-model
+- **h1:** Кому принадлежат права на 3D-модель, созданную на заказ?
+- **title:** Кому принадлежат права на 3D-модель, созданную на заказ?
+- **seo_title:** Кому принадлежат права на 3D-модель на заказ
+- **description:** Кому принадлежат права на 3D-модель, созданную на заказ. Разбираем: исходники, лицензии, условия заказа. Что подготовить для оценки ситуации юристом.
+- **lireate_seo_url:** komu_prinadlezhat_prava_na_3d_model_sozdannuyu_na_zakaz
+- **primary_query:** кому принадлежат права на 3d-модель, созданную на заказ
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav
