@@ -1,0 +1,32 @@
+{
+  "headline_lines": [
+    "Спор с иностранной компанией"
+  ],
+  "highlight": "компанией",
+  "sticky_text": "есть апостиль?",
+  "sticky_underline": "апостиль?",
+  "sticky_color": "yellow",
+  "badge_label": "ТЗ",
+  "label_chips": [
+    [
+      "охрана",
+      "white"
+    ],
+    [
+      "полномочия",
+      "black"
+    ],
+    [
+      "перевод",
+      "pink"
+    ]
+  ],
+  "ui_card_title": "Досье заявителя",
+  "ui_card_rows": [
+    "охрана",
+    "статус",
+    "полномочия"
+  ],
+  "stage_background": "#ffffff",
+  "left_memo": "выписка · доверенность · перевод"
+}

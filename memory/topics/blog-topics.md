@@ -5423,3 +5423,75 @@ python scripts/excalibur_blog_utility_gate.py --topic-id <ID>
 - **primary_query:** заказчик опубликовал дизайн интерьера без согласования что делать
 - **article_mode:** B
 - **target_service:** zashchita_avtorskih_prav
+
+## L238 — Иностранный правообладатель в российском споре: какие документы проверить
+
+- **status:** written
+- **priority:** P2
+- **search_intent:** how_to
+- **site:** lireate
+- **lireate_category_id:** 9
+- **lireate_category_name:** Товарный знак
+- **slug:** inostrannyy-pravoobladatel
+- **h1:** Иностранный правообладатель в российском споре: какие документы проверить
+- **title:** Иностранный правообладатель в российском споре: какие документы проверить
+- **seo_title:** Иностранный правообладатель в российском судебном споре
+- **description:** Как проверить охрану объекта в России, полномочия заявителя и документы иностранной компании. Какие вопросы требуют проверки актуальной практики.
+- **lireate_seo_url:** inostrannyiy_pravoobladatel_v_rossiyskom_spore_kakie_dokumentyi_proverit
+- **primary_query:** иностранный правообладатель судебный спор в россии
+- **article_mode:** B
+- **target_service:** registraciya_tovarnogo_znaka
+
+## L239 — Компенсация за нарушение патента: объект, расчет и доказательства
+
+- **status:** written
+- **priority:** P2
+- **search_intent:** how_to
+- **site:** lireate
+- **lireate_category_id:** 20
+- **lireate_category_name:** Патент
+- **slug:** kompensatsiya-patenta
+- **h1:** Компенсация за нарушение патента: объект, расчет и доказательства
+- **title:** Компенсация за нарушение патента: объект, расчет и доказательства
+- **seo_title:** Компенсация за нарушение патента: расчёт и доказательства
+- **description:** Как сопоставить нарушение патентного права со способом расчета требования. Какие технические и стоимостные документы нужны правообладателю и ответчику.
+- **lireate_seo_url:** kompensaciya_za_narushenie_patenta_obekt_raschet_i_dokazatelstva
+- **primary_query:** компенсация за нарушение патента
+- **article_mode:** B
+- **target_service:** patent
+
+## L240 — Как выбрать юриста для интеллектуального спора
+
+- **status:** written
+- **priority:** P2
+- **search_intent:** how_to
+- **site:** lireate
+- **lireate_category_id:** 15
+- **lireate_category_name:** Бизнес
+- **slug:** vybor-yurista-intellektualnyy-spor
+- **h1:** Как выбрать юриста для интеллектуального спора
+- **title:** Как выбрать юриста для интеллектуального спора
+- **seo_title:** Как выбрать юриста для интеллектуального спора
+- **description:** Какие вопросы задать о релевантных делах, составе работ, расходах и стратегии. Какие документы передать для первой оценки спора без обещаний результата.
+- **lireate_seo_url:** kak_vyibrat_yurista_dlya_intellektualnogo_spora
+- **primary_query:** как выбрать юриста по интеллектуальным правам
+- **article_mode:** B
+- **target_service:** yurist_po_intellektualnoy_sobstvennosti
+
+## L241 — Кому принадлежат права на 3D-модель, созданную на заказ?
+
+- **status:** written
+- **priority:** P2
+- **search_intent:** how_to
+- **site:** lireate
+- **lireate_category_id:** 17
+- **lireate_category_name:** Авторское право
+- **slug:** prava-na-3d-model
+- **h1:** Кому принадлежат права на 3D-модель, созданную на заказ?
+- **title:** Кому принадлежат права на 3D-модель, созданную на заказ?
+- **seo_title:** Кому принадлежат права на 3D-модель на заказ
+- **description:** Кому принадлежат права на 3D-модель, созданную на заказ. Разбираем: исходники, лицензии, условия заказа. Что подготовить для оценки ситуации юристом.
+- **lireate_seo_url:** komu_prinadlezhat_prava_na_3d_model_sozdannuyu_na_zakaz
+- **primary_query:** кому принадлежат права на 3d-модель, созданную на заказ
+- **article_mode:** B
+- **target_service:** zashchita_avtorskih_prav

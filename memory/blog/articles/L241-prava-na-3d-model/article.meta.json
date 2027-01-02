@@ -1,0 +1,63 @@
+{
+  "topic_id": "L241",
+  "slug": "prava-na-3d-model",
+  "h1": "Кому принадлежат права на 3D-модель, созданную на заказ?",
+  "title": "Кому принадлежат права на 3D-модель, созданную на заказ?",
+  "seo_title": "Кому принадлежат права на 3D-модель на заказ",
+  "description": "Кому принадлежат права на 3D-модель, созданную на заказ: как оформить договор, передать исходники и проверить лицензии на сторонние материалы.",
+  "keywords": [
+    "кому принадлежат права на 3d-модель, созданную на заказ",
+    "что проверить в договоре на создание 3d-модели"
+  ],
+  "primary_query": "кому принадлежат права на 3d-модель, созданную на заказ",
+  "secondary_queries": [
+    "что проверить в договоре на создание 3d-модели"
+  ],
+  "char_count": 19676,
+  "article_mode": "B",
+  "site": "lireate",
+  "lireate_category_id": 17,
+  "lireate_category_name": "Авторское право",
+  "target_service": "zashchita_avtorskih_prav",
+  "lireate_seo_url": "komu_prinadlezhat_prava_na_3d_model_sozdannuyu_na_zakaz",
+  "canonical_path": "/komu_prinadlezhat_prava_na_3d_model_sozdannuyu_na_zakaz",
+  "news_list_url": "/news?num=2&category=17",
+  "cover_family": "lireate_collage_v1",
+  "cover_style": "collage-v1",
+  "cover_scene_hint": "3D-модель на экране, договор и архив с исходниками на столе",
+  "cover_headline": "Чьи права на 3D-модель?",
+  "cover_highlight": "3D-модель",
+  "cover_sticky": "файл — не права",
+  "cover_sticky_underline": "права",
+  "cover_label_chips": [
+    [
+      "заказ",
+      "white"
+    ],
+    [
+      "исходники",
+      "black"
+    ],
+    [
+      "права",
+      "pink"
+    ]
+  ],
+  "cover_stage_background": "#ffffff",
+  "cover_left_memo": "ТЗ · файлы · договор",
+  "cover_ui_title": "Заказ модели",
+  "cover_ui_rows": [
+    "задание",
+    "исходники",
+    "рендеры"
+  ],
+  "cover_renderer": "html_chromium",
+  "meta_ab": {
+    "title_seo": "Кому принадлежат права на 3D-модель на заказ",
+    "title_ctr": "Оплатили 3D-модель? Проверьте, чьи на неё права",
+    "title_aeo": "Кому принадлежат права на 3D-модель, созданную на заказ?",
+    "description_seo": "Кому принадлежат права на 3D-модель на заказ: автор или студия, исходники, рендеры, лицензии ассетов и что проверить в договоре.",
+    "description_ctr": "Заплатили за модель, а прав может не быть. Разбор статей 1288 и 1296 ГК РФ и таблица проверки договора.",
+    "description_aeo": "Права на 3D-модель на заказ зависят от исполнителя: с компанией они по общему правилу у заказчика, с автором их передают договором."
+  }
+}
